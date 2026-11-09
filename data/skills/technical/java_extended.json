@@ -1,0 +1,613 @@
+{
+  "skill_name": "Java Extended",
+  "skill_id": "java_extended",
+  "description": "Comprehensive Java programming concepts and applications with extensive question coverage",
+  "questions": {
+    "easy": [
+      {
+        "id": "JAVA_EASY_001",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which method is used to start execution of a Java program?",
+        "options": [
+          "init()",
+          "start()",
+          "main()",
+          "run()"
+        ],
+        "correct_answer": "main()",
+        "explanation": "The main() method is the entry point for Java applications.",
+        "keywords": ["java", "main method", "entry point", "execution"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JAVA_EASY_002",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which of these is NOT a primitive data type in Java?",
+        "options": [
+          "int",
+          "float",
+          "String",
+          "boolean"
+        ],
+        "correct_answer": "String",
+        "explanation": "String is a class in Java, not a primitive data type. The primitives are int, float, boolean, etc.",
+        "keywords": ["java", "data types", "primitives", "String"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JAVA_EASY_003",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the correct way to declare a constant in Java?",
+        "options": [
+          "const int x = 5;",
+          "final int x = 5;",
+          "constant int x = 5;",
+          "int x = 5;"
+        ],
+        "correct_answer": "final int x = 5;",
+        "explanation": "In Java, constants are declared using the 'final' keyword.",
+        "keywords": ["java", "constants", "final", "variables"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JAVA_EASY_004",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which keyword is used to inherit a class in Java?",
+        "options": [
+          "extends",
+          "implements",
+          "inherits",
+          "parent"
+        ],
+        "correct_answer": "extends",
+        "explanation": "The 'extends' keyword is used to inherit a class in Java.",
+        "keywords": ["java", "inheritance", "extends", "OOP"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JAVA_EASY_005",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the size of the float data type in Java?",
+        "options": [
+          "8 bits",
+          "16 bits",
+          "32 bits",
+          "64 bits"
+        ],
+        "correct_answer": "32 bits",
+        "explanation": "The float data type in Java is 32 bits (4 bytes).",
+        "keywords": ["java", "data types", "float", "size"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JAVA_EASY_006",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which method is called when an object is garbage collected in Java?",
+        "options": [
+          "destroy()",
+          "finalize()",
+          "cleanup()",
+          "free()"
+        ],
+        "correct_answer": "finalize()",
+        "explanation": "The finalize() method is called by the garbage collector before an object is removed from memory.",
+        "keywords": ["java", "garbage collection", "finalize", "memory"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JAVA_EASY_007",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which of the following is the correct syntax for creating an array in Java?",
+        "options": [
+          "int arr[] = new int[5];",
+          "int[] arr = new int[5];",
+          "int arr = new int[5];",
+          "Both A and B"
+        ],
+        "correct_answer": "Both A and B",
+        "explanation": "Both 'int arr[] = new int[5];' and 'int[] arr = new int[5];' are valid syntax for creating arrays in Java.",
+        "keywords": ["java", "arrays", "syntax", "declaration"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JAVA_EASY_008",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the default value of a boolean variable in Java?",
+        "options": [
+          "true",
+          "false",
+          "null",
+          "0"
+        ],
+        "correct_answer": "false",
+        "explanation": "The default value of a boolean variable in Java is false.",
+        "keywords": ["java", "boolean", "default value", "data types"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JAVA_EASY_009",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which of the following is true about Java?",
+        "options": [
+          "Java is platform dependent",
+          "Java is platform independent",
+          "Java is case insensitive",
+          "Java does not support OOP"
+        ],
+        "correct_answer": "Java is platform independent",
+        "explanation": "Java is platform independent due to the Java Virtual Machine (JVM).",
+        "keywords": ["java", "platform independent", "JVM", "WORA"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JAVA_EASY_010",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which keyword is used to create an interface in Java?",
+        "options": [
+          "interface",
+          "abstract",
+          "implements",
+          "extends"
+        ],
+        "correct_answer": "interface",
+        "explanation": "The 'interface' keyword is used to create an interface in Java.",
+        "keywords": ["java", "interface", "keywords", "OOP"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JAVA_EASY_011",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the parent class of all classes in Java?",
+        "options": [
+          "Object",
+          "Class",
+          "Main",
+          "Parent"
+        ],
+        "correct_answer": "Object",
+        "explanation": "The Object class is the parent class of all classes in Java.",
+        "keywords": ["java", "Object class", "parent class", "inheritance"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JAVA_EASY_012",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which of the following is a valid declaration of a char?",
+        "options": [
+          "char ch = '\\utea';",
+          "char ch = '\\u0041';",
+          "char ch = '\\u004';",
+          "char ch = '\\u4001f';"
+        ],
+        "correct_answer": "char ch = '\\u0041';",
+        "explanation": "A valid Unicode character literal in Java has 4 hexadecimal digits after \\u.",
+        "keywords": ["java", "char", "Unicode", "literals"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JAVA_EASY_013",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the output of the following code?\n```java\nint x = 5;\nSystem.out.println(x++);\n```",
+        "options": [
+          "5",
+          "6",
+          "4",
+          "Compilation error"
+        ],
+        "correct_answer": "5",
+        "explanation": "The post-increment operator (x++) returns the value of x before incrementing it.",
+        "keywords": ["java", "increment", "operators", "post-increment"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JAVA_EASY_014",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which of these packages contains the Random class?",
+        "options": [
+          "java.util",
+          "java.lang",
+          "java.io",
+          "java.awt"
+        ],
+        "correct_answer": "java.util",
+        "explanation": "The Random class is part of the java.util package.",
+        "keywords": ["java", "Random class", "packages", "java.util"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JAVA_EASY_015",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which of the following is true about constructors in Java?",
+        "options": [
+          "Constructors can be inherited",
+          "Constructors can be overridden",
+          "Constructors can be overloaded",
+          "Constructors can be abstract"
+        ],
+        "correct_answer": "Constructors can be overloaded",
+        "explanation": "Constructors in Java can be overloaded but cannot be inherited or overridden.",
+        "keywords": ["java", "constructors", "overloading", "inheritance"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JAVA_EASY_016",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the size of the int data type in Java?",
+        "options": [
+          "8 bits",
+          "16 bits",
+          "32 bits",
+          "64 bits"
+        ],
+        "correct_answer": "32 bits",
+        "explanation": "The int data type in Java is 32 bits (4 bytes).",
+        "keywords": ["java", "data types", "int", "size"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JAVA_EASY_017",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which method is used to get the length of a String in Java?",
+        "options": [
+          "size()",
+          "length()",
+          "len()",
+          "getSize()"
+        ],
+        "correct_answer": "length()",
+        "explanation": "The length() method is used to get the length of a String in Java.",
+        "keywords": ["java", "String", "length", "methods"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JAVA_EASY_018",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which of the following is NOT a Java keyword?",
+        "options": [
+          "static",
+          "finally",
+          "private",
+          "null"
+        ],
+        "correct_answer": "null",
+        "explanation": "null is a literal in Java, not a keyword. static, finally, and private are keywords.",
+        "keywords": ["java", "keywords", "literals", "null"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JAVA_EASY_019",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the correct way to create an object of a class in Java?",
+        "options": [
+          "obj = new MyClass();",
+          "MyClass obj = new MyClass();",
+          "MyClass obj = MyClass();",
+          "obj = MyClass();"
+        ],
+        "correct_answer": "MyClass obj = new MyClass();",
+        "explanation": "Objects in Java are created using the 'new' keyword with the class constructor.",
+        "keywords": ["java", "objects", "instantiation", "new"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JAVA_EASY_020",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which of the following is true about an abstract class in Java?",
+        "options": [
+          "It can be instantiated",
+          "It cannot contain abstract methods",
+          "It cannot contain concrete methods",
+          "It cannot be instantiated"
+        ],
+        "correct_answer": "It cannot be instantiated",
+        "explanation": "Abstract classes in Java cannot be instantiated directly and must be extended by a subclass.",
+        "keywords": ["java", "abstract class", "instantiation", "OOP"],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ],
+    "medium": [
+      {
+        "id": "JAVA_MEDIUM_001",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What will be the output of the following code?\n```java\npublic class Test {\n    public static void main(String[] args) {\n        String s1 = \"Hello\";\n        String s2 = \"Hello\";\n        System.out.println(s1 == s2);\n    }\n}\n```",
+        "options": [
+          "true",
+          "false",
+          "Compilation error",
+          "Runtime error"
+        ],
+        "correct_answer": "true",
+        "explanation": "String literals are stored in the string pool, so s1 and s2 refer to the same object in memory.",
+        "keywords": ["java", "String", "string pool", "equality", "=="],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JAVA_MEDIUM_002",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which of the following statements about static blocks is true?",
+        "options": [
+          "Static blocks are executed when the class is instantiated",
+          "Static blocks are executed when the class is loaded",
+          "Static blocks are executed when the main method is called",
+          "Static blocks are executed when the constructor is called"
+        ],
+        "correct_answer": "Static blocks are executed when the class is loaded",
+        "explanation": "Static blocks are executed when the class is loaded into memory, before any objects are created.",
+        "keywords": ["java", "static blocks", "class loading", "initialization"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JAVA_MEDIUM_003",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What will be the output of the following code?\n```java\npublic class Test {\n    public static void main(String[] args) {\n        int x = 5;\n        int y = 10;\n        System.out.println(x++ + ++y);\n    }\n}\n```",
+        "options": [
+          "16",
+          "17",
+          "15",
+          "Compilation error"
+        ],
+        "correct_answer": "16",
+        "explanation": "x++ returns 5 (then x becomes 6), ++y returns 11 (y was incremented before), so 5 + 11 = 16.",
+        "keywords": ["java", "increment", "operators", "expressions"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JAVA_MEDIUM_004",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which of the following is true about the 'final' keyword in Java?",
+        "options": [
+          "final variables cannot be changed after initialization",
+          "final methods cannot be overridden",
+          "final classes cannot be extended",
+          "All of the above"
+        ],
+        "correct_answer": "All of the above",
+        "explanation": "The final keyword can be applied to variables (cannot be changed), methods (cannot be overridden), and classes (cannot be extended).",
+        "keywords": ["java", "final", "variables", "methods", "classes"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JAVA_MEDIUM_005",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the result of compiling and running the following code?\n```java\nclass Parent {\n    public void method() {\n        System.out.println(\"Parent\");\n    }\n}\nclass Child extends Parent {\n    public void method() {\n        System.out.println(\"Child\");\n    }\n}\npublic class Test {\n    public static void main(String[] args) {\n        Parent p = new Child();\n        p.method();\n    }\n}\n```",
+        "options": [
+          "Parent",
+          "Child",
+          "Compilation error",
+          "Runtime error"
+        ],
+        "correct_answer": "Child",
+        "explanation": "Method overriding occurs at runtime, so the Child's method() will be called due to dynamic method dispatch.",
+        "keywords": ["java", "method overriding", "polymorphism", "dynamic dispatch"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JAVA_MEDIUM_006",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which of the following is NOT a valid way to create a thread in Java?",
+        "options": [
+          "Extending the Thread class",
+          "Implementing the Runnable interface",
+          "Implementing the Thread interface",
+          "Using the Executor framework"
+        ],
+        "correct_answer": "Implementing the Thread interface",
+        "explanation": "There is no Thread interface in Java. The correct interfaces are Runnable and Callable.",
+        "keywords": ["java", "threads", "Thread class", "Runnable", "concurrency"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JAVA_MEDIUM_007",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What will be the output of the following code?\n```java\npublic class Test {\n    public static void main(String[] args) {\n        String s = \"abc\";\n        s += \"def\";\n        System.out.println(s == \"abcdef\");\n    }\n}\n```",
+        "options": [
+          "true",
+          "false",
+          "Compilation error",
+          "null"
+        ],
+        "correct_answer": "false",
+        "explanation": "When using +=, a new String object is created. The result is not in the string pool, so == returns false.",
+        "keywords": ["java", "String", "concatenation", "string pool", "equality"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JAVA_MEDIUM_008",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which of the following statements about interfaces in Java is true?",
+        "options": [
+          "Interfaces can have instance variables",
+          "Interfaces can have constructor methods",
+          "Interfaces can have default methods since Java 8",
+          "Interfaces can have private methods"
+        ],
+        "correct_answer": "Interfaces can have default methods since Java 8",
+        "explanation": "Since Java 8, interfaces can have default methods with implementation.",
+        "keywords": ["java", "interfaces", "default methods", "Java 8"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JAVA_MEDIUM_009",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the result of the following code?\n```java\nInteger a = 127;\nInteger b = 127;\nInteger c = 128;\nInteger d = 128;\nSystem.out.println(a == b);\nSystem.out.println(c == d);\n```",
+        "options": [
+          "true true",
+          "false false",
+          "true false",
+          "false true"
+        ],
+        "correct_answer": "true false",
+        "explanation": "Integers between -128 and 127 are cached by Java, so a and b refer to the same object. 128 is not cached, so c and d are different objects.",
+        "keywords": ["java", "Integer cache", "boxing", "equality"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JAVA_MEDIUM_010",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which of the following statements about the try-with-resources statement is correct?",
+        "options": [
+          "It automatically closes resources in the finally block",
+          "It automatically closes resources that implement AutoCloseable",
+          "It only works with file I/O resources",
+          "It requires explicit catch blocks for all exceptions"
+        ],
+        "correct_answer": "It automatically closes resources that implement AutoCloseable",
+        "explanation": "Try-with-resources automatically closes resources that implement AutoCloseable after the try block is executed.",
+        "keywords": ["java", "try-with-resources", "AutoCloseable", "exception handling"],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ],
+    "advanced": [
+      {
+        "id": "JAVA_ADVANCED_001",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain Java's memory management system, including heap, stack, and garbage collection. Describe different garbage collection algorithms and their trade-offs.",
+        "keywords": ["java", "memory management", "heap", "stack", "garbage collection", "algorithms"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JAVA_ADVANCED_002",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe Java's class loading mechanism. Explain the different class loaders and the delegation model. Discuss when and how classes are loaded and initialized.",
+        "keywords": ["java", "class loading", "class loaders", "delegation model", "initialization"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JAVA_ADVANCED_003",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Analyze Java's concurrency model, including threads, synchronization, and the Java Memory Model. Explain the use of volatile, synchronized, and concurrent utilities.",
+        "keywords": ["java", "concurrency", "threads", "synchronization", "JMM", "volatile", "synchronized"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JAVA_ADVANCED_004",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain Java's reflection API and its applications. Discuss the performance implications and security considerations of using reflection.",
+        "keywords": ["java", "reflection", "API", "performance", "security"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JAVA_ADVANCED_005",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe the Java Virtual Machine (JVM) architecture and its components. Explain how Java bytecode is executed and the role of JIT compilation.",
+        "keywords": ["java", "JVM", "architecture", "bytecode", "JIT", "execution"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JAVA_ADVANCED_006",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Discuss Java's generics system and type erasure. Explain how generics work at compile time and runtime, and describe common generic patterns and limitations.",
+        "keywords": ["java", "generics", "type erasure", "compile time", "runtime"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JAVA_ADVANCED_007",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain Java's exception handling mechanism in depth. Compare checked and unchecked exceptions, discuss exception propagation, and describe best practices for exception handling.",
+        "keywords": ["java", "exception handling", "checked", "unchecked", "propagation", "best practices"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JAVA_ADVANCED_008",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Analyze Java's collection framework, including the hierarchy of interfaces and implementations. Discuss the performance characteristics of different collections and when to use each.",
+        "keywords": ["java", "collections", "framework", "hierarchy", "performance", "interfaces"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JAVA_ADVANCED_009",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe Java's Stream API and functional programming features. Explain intermediate and terminal operations, parallel streams, and performance considerations.",
+        "keywords": ["java", "Stream API", "functional programming", "operations", "parallel streams"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JAVA_ADVANCED_010",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain Java's security model and sandbox architecture. Discuss class loaders, security managers, and protection domains. Address common security vulnerabilities in Java applications.",
+        "keywords": ["java", "security", "sandbox", "class loaders", "security manager", "vulnerabilities"],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ]
+  }
+}

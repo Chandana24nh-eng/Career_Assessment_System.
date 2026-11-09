@@ -1,0 +1,3083 @@
+{
+  "skill_name": "Python Extended",
+  "skill_id": "python_extended",
+  "description": "Advanced Python programming concepts and applications with comprehensive question coverage",
+  "questions": {
+    "easy": [
+      {
+        "id": "PY_EASY_001",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the correct file extension for Python files?",
+        "options": [
+          ".pt",
+          ".pyth",
+          ".py",
+          ".python"
+        ],
+        "correct_answer": ".py",
+        "explanation": "Python files use the .py extension by convention.",
+        "keywords": [
+          "python",
+          "file extension",
+          "basics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_002",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which of the following is a valid Python identifier?",
+        "options": [
+          "7variable",
+          "variable-name",
+          "variable_name",
+          "class"
+        ],
+        "correct_answer": "variable_name",
+        "explanation": "In Python, identifiers can contain letters, numbers, and underscores but cannot start with a number. 'class' is a reserved keyword.",
+        "keywords": [
+          "python",
+          "identifiers",
+          "naming conventions"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_003",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the output of print(type(1//2)) in Python?",
+        "options": [
+          "<class 'float'>",
+          "<class 'int'>",
+          "<class 'double'>",
+          "<class 'number'>"
+        ],
+        "correct_answer": "<class 'int'>",
+        "explanation": "The // operator performs floor division. 1//2 equals 0 (integer), so the type is int.",
+        "keywords": [
+          "python",
+          "operators",
+          "data types",
+          "division"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_004",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which keyword is used to define a function in Python?",
+        "options": [
+          "define",
+          "function",
+          "def",
+          "func"
+        ],
+        "correct_answer": "def",
+        "explanation": "In Python, the 'def' keyword is used to define a function.",
+        "keywords": [
+          "python",
+          "functions",
+          "def",
+          "syntax"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_005",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the output of print(2**3)?",
+        "options": [
+          "6",
+          "8",
+          "9",
+          "5"
+        ],
+        "correct_answer": "8",
+        "explanation": "The ** operator is exponentiation in Python. 2**3 = 2^3 = 8.",
+        "keywords": [
+          "python",
+          "operators",
+          "exponentiation"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_006",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which of the following is immutable in Python?",
+        "options": [
+          "List",
+          "Dictionary",
+          "Set",
+          "Tuple"
+        ],
+        "correct_answer": "Tuple",
+        "explanation": "Tuples are immutable in Python, meaning their elements cannot be changed after creation.",
+        "keywords": [
+          "python",
+          "data structures",
+          "immutable",
+          "tuple"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_007",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "How do you start a comment in Python?",
+        "options": [
+          "//",
+          "/*",
+          "#",
+          "<!--"
+        ],
+        "correct_answer": "#",
+        "explanation": "In Python, comments start with the # symbol.",
+        "keywords": [
+          "python",
+          "comments",
+          "syntax"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_008",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What does the len() function do in Python?",
+        "options": [
+          "Returns the length of an object",
+          "Returns the first element",
+          "Returns the last element",
+          "Returns the type of object"
+        ],
+        "correct_answer": "Returns the length of an object",
+        "explanation": "The len() function returns the number of items in an object (length).",
+        "keywords": [
+          "python",
+          "functions",
+          "len",
+          "built-in"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_009",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which of the following is a correct way to create an empty list in Python?",
+        "options": [
+          "list[]",
+          "[]",
+          "list()",
+          "Both [] and list()"
+        ],
+        "correct_answer": "Both [] and list()",
+        "explanation": "Both [] and list() create an empty list in Python.",
+        "keywords": [
+          "python",
+          "data structures",
+          "list",
+          "creation"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_010",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the correct syntax to output 'Hello World' in Python?",
+        "options": [
+          "print('Hello World')",
+          "echo('Hello World')",
+          "cout << 'Hello World';",
+          "printf('Hello World')"
+        ],
+        "correct_answer": "print('Hello World')",
+        "explanation": "In Python, the print() function is used to output data to standard output.",
+        "keywords": [
+          "python",
+          "output",
+          "print",
+          "syntax"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_011",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which method can be used to remove whitespace from both sides of a string?",
+        "options": [
+          "strip()",
+          "trim()",
+          "len()",
+          "slice()"
+        ],
+        "correct_answer": "strip()",
+        "explanation": "The strip() method removes whitespace from both sides of a string.",
+        "keywords": [
+          "python",
+          "string methods",
+          "strip",
+          "whitespace"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_012",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the correct way to create a dictionary in Python?",
+        "options": [
+          "d = []",
+          "d = ()",
+          "d = {}",
+          "d = \"\""
+        ],
+        "correct_answer": "d = {}",
+        "explanation": "Dictionaries in Python are created using curly braces {}.",
+        "keywords": [
+          "python",
+          "data structures",
+          "dictionary",
+          "creation"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_013",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which operator is used to check equality in Python?",
+        "options": [
+          "=",
+          "==",
+          "===",
+          "equals"
+        ],
+        "correct_answer": "==",
+        "explanation": "The == operator is used to check equality in Python. The = operator is for assignment.",
+        "keywords": [
+          "python",
+          "operators",
+          "equality",
+          "comparison"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_014",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the output of print(10%3) in Python?",
+        "options": [
+          "3",
+          "1",
+          "0",
+          "3.33"
+        ],
+        "correct_answer": "1",
+        "explanation": "The % operator is the modulo operator, which returns the remainder. 10%3 = 1 (since 10 = 3*3 + 1).",
+        "keywords": [
+          "python",
+          "operators",
+          "modulo",
+          "remainder"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_015",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "In Python, which of these collections is ordered and changeable?",
+        "options": [
+          "Tuple",
+          "Dictionary",
+          "Set",
+          "List"
+        ],
+        "correct_answer": "List",
+        "explanation": "Lists in Python are ordered and changeable (mutable).",
+        "keywords": [
+          "python",
+          "data structures",
+          "list",
+          "ordered",
+          "mutable"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_016",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the output of the following code: x = 5; y = 2; print(x // y)?",
+        "options": [
+          "2.5",
+          "2",
+          "2.0",
+          "3"
+        ],
+        "correct_answer": "2",
+        "explanation": "The // operator performs floor division. 5 // 2 = 2 (integer division, discarding remainder).",
+        "keywords": [
+          "python",
+          "operators",
+          "division",
+          "floor"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_017",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which of the following is a valid variable name in Python?",
+        "options": [
+          "2variable",
+          "variable-name",
+          "_variable",
+          "variable name"
+        ],
+        "correct_answer": "_variable",
+        "explanation": "Variable names can start with underscore, but not with numbers or contain spaces or hyphens.",
+        "keywords": [
+          "python",
+          "variables",
+          "naming",
+          "conventions"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_018",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the correct way to open a file in Python?",
+        "options": [
+          "open('filename', 'r')",
+          "file.open('filename', 'r')",
+          "File.open('filename', 'r')",
+          "open.file('filename', 'r')"
+        ],
+        "correct_answer": "open('filename', 'r')",
+        "explanation": "The open() function is used to open files in Python.",
+        "keywords": [
+          "python",
+          "file handling",
+          "open",
+          "io"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_019",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the result of bool([]) in Python?",
+        "options": [
+          "True",
+          "False",
+          "Error",
+          "None"
+        ],
+        "correct_answer": "False",
+        "explanation": "Empty collections (like lists, tuples, dictionaries, sets) evaluate to False in Python.",
+        "keywords": [
+          "python",
+          "boolean",
+          "truthiness",
+          "collections"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_020",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which method adds an element at the end of a list?",
+        "options": [
+          "insert()",
+          "add()",
+          "append()",
+          "push()"
+        ],
+        "correct_answer": "append()",
+        "explanation": "The append() method adds an element to the end of a list.",
+        "keywords": [
+          "python",
+          "list methods",
+          "append",
+          "manipulation"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_021",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the output of print(type([]))?",
+        "options": [
+          "<class 'tuple'>",
+          "<class 'list'>",
+          "<class 'set'>",
+          "<class 'dict'>"
+        ],
+        "correct_answer": "<class 'list'>",
+        "explanation": "[] creates an empty list, so type([]) returns <class 'list'>.",
+        "keywords": [
+          "python",
+          "data types",
+          "list",
+          "type"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_022",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which of these is NOT a keyword in Python?",
+        "options": [
+          "def",
+          "import",
+          "elif",
+          "function"
+        ],
+        "correct_answer": "function",
+        "explanation": "'function' is not a keyword in Python. The others (def, import, elif) are keywords.",
+        "keywords": [
+          "python",
+          "keywords",
+          "syntax"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_023",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What does the range() function return in Python?",
+        "options": [
+          "A list",
+          "A tuple",
+          "A range object",
+          "An integer"
+        ],
+        "correct_answer": "A range object",
+        "explanation": "The range() function returns a range object, which is iterable.",
+        "keywords": [
+          "python",
+          "range",
+          "iterable",
+          "built-in functions"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_024",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which of the following is used to handle exceptions in Python?",
+        "options": [
+          "try/except",
+          "catch/throw",
+          "try/catch",
+          "except/throw"
+        ],
+        "correct_answer": "try/except",
+        "explanation": "Python uses try/except blocks to handle exceptions.",
+        "keywords": [
+          "python",
+          "exceptions",
+          "error handling",
+          "try",
+          "except"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_025",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the correct way to create a set in Python?",
+        "options": [
+          "set = []",
+          "set = {}",
+          "set = ()",
+          "set() or {1, 2, 3}"
+        ],
+        "correct_answer": "set() or {1, 2, 3}",
+        "explanation": "Sets can be created using set() or with curly braces containing elements like {1, 2, 3}. Note that {} creates an empty dictionary, not an empty set.",
+        "keywords": [
+          "python",
+          "data structures",
+          "set",
+          "creation"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_026",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the output of print('Hello' + 'World')?",
+        "options": [
+          "Hello World",
+          "HelloWorld",
+          "Hello",
+          "World"
+        ],
+        "correct_answer": "HelloWorld",
+        "explanation": "The + operator concatenates strings without adding a space.",
+        "keywords": [
+          "python",
+          "string operations",
+          "concatenation"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_027",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which method returns the number of occurrences of an element in a list?",
+        "options": [
+          "count()",
+          "len()",
+          "sum()",
+          "total()"
+        ],
+        "correct_answer": "count()",
+        "explanation": "The count() method returns the number of occurrences of an element in a list.",
+        "keywords": [
+          "python",
+          "list methods",
+          "count",
+          "occurrences"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_028",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the output of bool(0) in Python?",
+        "options": [
+          "True",
+          "False",
+          "Error",
+          "None"
+        ],
+        "correct_answer": "False",
+        "explanation": "0 is considered falsy in Python, so bool(0) returns False.",
+        "keywords": [
+          "python",
+          "boolean",
+          "truthiness",
+          "zero"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_029",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which symbol is used for floor division in Python?",
+        "options": [
+          "/",
+          "//",
+          "%",
+          "**"
+        ],
+        "correct_answer": "//",
+        "explanation": "The // operator performs floor division in Python.",
+        "keywords": [
+          "python",
+          "operators",
+          "floor division"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_030",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the output of print(3 * 2)?",
+        "options": [
+          "32",
+          "6",
+          "5",
+          "9"
+        ],
+        "correct_answer": "6",
+        "explanation": "The * operator performs multiplication. 3 * 2 = 6.",
+        "keywords": [
+          "python",
+          "operators",
+          "multiplication"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_031",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which method is used to convert a string to lowercase in Python?",
+        "options": [
+          "lowercase()",
+          "tolower()",
+          "lower()",
+          "casefold()"
+        ],
+        "correct_answer": "lower()",
+        "explanation": "The lower() method converts a string to lowercase.",
+        "keywords": [
+          "python",
+          "string methods",
+          "lowercase",
+          "manipulation"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_032",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What does the 'not' operator do in Python?",
+        "options": [
+          "Adds two numbers",
+          "Performs division",
+          "Negates a boolean value",
+          "Creates a new variable"
+        ],
+        "correct_answer": "Negates a boolean value",
+        "explanation": "The 'not' operator negates a boolean value in Python.",
+        "keywords": [
+          "python",
+          "operators",
+          "boolean",
+          "not"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_033",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which of the following is NOT a valid data type in Python?",
+        "options": [
+          "int",
+          "float",
+          "char",
+          "bool"
+        ],
+        "correct_answer": "char",
+        "explanation": "Python does not have a 'char' data type. Single characters are represented as strings of length 1.",
+        "keywords": [
+          "python",
+          "data types",
+          "char",
+          "string"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_034",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the output of print('Python'[0])?",
+        "options": [
+          "P",
+          "y",
+          "Python",
+          "0"
+        ],
+        "correct_answer": "P",
+        "explanation": "String indexing starts at 0, so 'Python'[0] returns 'P'.",
+        "keywords": [
+          "python",
+          "string indexing",
+          "index"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_035",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which method is used to add items to a dictionary?",
+        "options": [
+          "add()",
+          "insert()",
+          "append()",
+          "Assigning to a key"
+        ],
+        "correct_answer": "Assigning to a key",
+        "explanation": "Items are added to dictionaries by assigning values to keys (dict['key'] = value).",
+        "keywords": [
+          "python",
+          "dictionary methods",
+          "add",
+          "assignment"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_036",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the result of 10 > 5 in Python?",
+        "options": [
+          "0",
+          "1",
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "explanation": "The > operator checks if the left operand is greater than the right operand. Since 10 > 5, the result is True.",
+        "keywords": [
+          "python",
+          "comparison operators",
+          "boolean",
+          "greater than"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_037",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which of the following is a mutable data type in Python?",
+        "options": [
+          "String",
+          "Tuple",
+          "List",
+          "Integer"
+        ],
+        "correct_answer": "List",
+        "explanation": "Lists are mutable, meaning their elements can be changed after creation.",
+        "keywords": [
+          "python",
+          "data types",
+          "mutable",
+          "list"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_038",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the output of print(len('Python'))?",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "Syntax Error"
+        ],
+        "correct_answer": "6",
+        "explanation": "The len() function returns the length of the string. 'Python' has 6 characters.",
+        "keywords": [
+          "python",
+          "string",
+          "length",
+          "len"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_039",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which keyword is used to create a class in Python?",
+        "options": [
+          "def",
+          "function",
+          "class",
+          "create"
+        ],
+        "correct_answer": "class",
+        "explanation": "The 'class' keyword is used to create a class in Python.",
+        "keywords": [
+          "python",
+          "classes",
+          "oop",
+          "keyword"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_040",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the default return value of a function that doesn't explicitly return anything?",
+        "options": [
+          "0",
+          "1",
+          "None",
+          "False"
+        ],
+        "correct_answer": "None",
+        "explanation": "Functions that don't explicitly return a value return None by default in Python.",
+        "keywords": [
+          "python",
+          "functions",
+          "return",
+          "none"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_041",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the output of print(type(5.0))?",
+        "options": [
+          "<class 'int'>",
+          "<class 'float'>",
+          "<class 'double'>",
+          "<class 'number'>"
+        ],
+        "correct_answer": "<class 'float'>",
+        "explanation": "5.0 is a floating-point literal, so its type is float.",
+        "keywords": [
+          "python",
+          "data types",
+          "float",
+          "type"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_042",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which of the following is the correct way to import a module in Python?",
+        "options": [
+          "#import module",
+          "include module",
+          "import module",
+          "use module"
+        ],
+        "correct_answer": "import module",
+        "explanation": "The 'import' statement is used to import modules in Python.",
+        "keywords": [
+          "python",
+          "import",
+          "modules",
+          "syntax"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_043",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the result of '5' + '3' in Python?",
+        "options": [
+          "8",
+          "53",
+          "5 3",
+          "Error"
+        ],
+        "correct_answer": "53",
+        "explanation": "When using + with strings, it concatenates them. So '5' + '3' results in '53'.",
+        "keywords": [
+          "python",
+          "string concatenation",
+          "operators",
+          "strings"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_044",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which method removes the last item from a list?",
+        "options": [
+          "remove()",
+          "delete()",
+          "pop()",
+          "cut()"
+        ],
+        "correct_answer": "pop()",
+        "explanation": "The pop() method removes and returns the last item from a list (or at a specified index).",
+        "keywords": [
+          "python",
+          "list methods",
+          "pop",
+          "removal"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_045",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the output of print(2 != 3)?",
+        "options": [
+          "True",
+          "False",
+          "0",
+          "1"
+        ],
+        "correct_answer": "True",
+        "explanation": "The != operator checks for inequality. Since 2 is not equal to 3, the result is True.",
+        "keywords": [
+          "python",
+          "comparison operators",
+          "inequality",
+          "not equal"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_046",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which of the following is a sequence data type in Python?",
+        "options": [
+          "Dictionary",
+          "Set",
+          "Tuple",
+          "None of these"
+        ],
+        "correct_answer": "Tuple",
+        "explanation": "Tuple is a sequence data type in Python, along with strings and lists.",
+        "keywords": [
+          "python",
+          "data types",
+          "sequence",
+          "tuple"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_047",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What does the 'pass' statement do in Python?",
+        "options": [
+          "Stops execution",
+          "Does nothing",
+          "Skips to next iteration",
+          "Returns a value"
+        ],
+        "correct_answer": "Does nothing",
+        "explanation": "The 'pass' statement is a null operation in Python. It does nothing when executed.",
+        "keywords": [
+          "python",
+          "pass",
+          "null operation",
+          "syntax"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_048",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the output of print(int('5'))?",
+        "options": [
+          "5",
+          "'5'",
+          "Error",
+          "5.0"
+        ],
+        "correct_answer": "5",
+        "explanation": "The int() function converts a string to an integer. So int('5') returns the integer 5.",
+        "keywords": [
+          "python",
+          "type conversion",
+          "int",
+          "string to int"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_049",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which operator is used for exponentiation in Python?",
+        "options": [
+          "^",
+          "**",
+          "exp()",
+          "pow()"
+        ],
+        "correct_answer": "**",
+        "explanation": "The ** operator is used for exponentiation in Python (e.g., 2**3 = 8).",
+        "keywords": [
+          "python",
+          "operators",
+          "exponentiation",
+          "power"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_050",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the output of print('Hello'[1:4])?",
+        "options": [
+          "Hel",
+          "ell",
+          "llo",
+          "He"
+        ],
+        "correct_answer": "ell",
+        "explanation": "String slicing [1:4] extracts characters from index 1 up to (but not including) index 4. So 'Hello'[1:4] gives 'ell'.",
+        "keywords": [
+          "python",
+          "string slicing",
+          "indexing"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_051",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which of the following is true about Python?",
+        "options": [
+          "Python is a low-level language",
+          "Python is an interpreted language",
+          "Python does not support OOP",
+          "Python is a compiled language only"
+        ],
+        "correct_answer": "Python is an interpreted language",
+        "explanation": "Python is an interpreted language, meaning code is executed line by line by the Python interpreter.",
+        "keywords": [
+          "python",
+          "interpreted",
+          "language characteristics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_052",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the correct syntax to check if an item is in a list?",
+        "options": [
+          "item in list",
+          "list.contains(item)",
+          "item inside list",
+          "list.has(item)"
+        ],
+        "correct_answer": "item in list",
+        "explanation": "The 'in' operator is used to check if an item exists in a list or other iterable.",
+        "keywords": [
+          "python",
+          "membership",
+          "in operator",
+          "lists"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_053",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the output of print(10 > 5 and 5 < 3)?",
+        "options": [
+          "True",
+          "False",
+          "Error",
+          "None"
+        ],
+        "correct_answer": "False",
+        "explanation": "The 'and' operator returns True only if both conditions are True. Here, 10 > 5 is True but 5 < 3 is False, so the result is False.",
+        "keywords": [
+          "python",
+          "logical operators",
+          "and",
+          "boolean"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_054",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which method returns the length of a string?",
+        "options": [
+          "size()",
+          "length()",
+          "len()",
+          "count()"
+        ],
+        "correct_answer": "len()",
+        "explanation": "The len() function returns the length of a string (or any other sequence).",
+        "keywords": [
+          "python",
+          "string methods",
+          "length",
+          "len"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_055",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the correct way to create a multi-line comment in Python?",
+        "options": [
+          "/* comment */",
+          "// comment",
+          "Using triple quotes",
+          "## comment"
+        ],
+        "correct_answer": "Using triple quotes",
+        "explanation": "Python doesn't have true multi-line comments, but triple quotes (\"\"\" or ''') can be used to create multi-line strings that serve as comments.",
+        "keywords": [
+          "python",
+          "comments",
+          "multi-line",
+          "triple quotes"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_056",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the output of print(type(None))?",
+        "options": [
+          "<class 'none'>",
+          "<class 'null'>",
+          "<class 'NoneType'>",
+          "<class 'undefined'>"
+        ],
+        "correct_answer": "<class 'NoneType'>",
+        "explanation": "The type of None in Python is NoneType.",
+        "keywords": [
+          "python",
+          "none",
+          "NoneType",
+          "type"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_057",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which of the following is NOT a Python sequence type?",
+        "options": [
+          "List",
+          "Tuple",
+          "String",
+          "Dictionary"
+        ],
+        "correct_answer": "Dictionary",
+        "explanation": "Dictionary is a mapping type, not a sequence type. Lists, tuples, and strings are sequence types.",
+        "keywords": [
+          "python",
+          "data types",
+          "sequence",
+          "mapping",
+          "dictionary"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_058",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What does the break statement do in a loop?",
+        "options": [
+          "Skips the current iteration",
+          "Terminates the loop",
+          "Pauses the loop",
+          "Restarts the loop"
+        ],
+        "correct_answer": "Terminates the loop",
+        "explanation": "The break statement terminates the loop it is in and transfers control to the statement immediately following the loop.",
+        "keywords": [
+          "python",
+          "loops",
+          "break",
+          "control flow"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_059",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the output of print(5 > 3 or 2 > 4)?",
+        "options": [
+          "True",
+          "False",
+          "Error",
+          "None"
+        ],
+        "correct_answer": "True",
+        "explanation": "The 'or' operator returns True if at least one of the conditions is True. Here, 5 > 3 is True, so the result is True regardless of the second condition.",
+        "keywords": [
+          "python",
+          "logical operators",
+          "or",
+          "boolean"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_EASY_060",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which method is used to find the position of a substring in a string?",
+        "options": [
+          "find()",
+          "search()",
+          "locate()",
+          "position()"
+        ],
+        "correct_answer": "find()",
+        "explanation": "The find() method returns the index of the first occurrence of a substring, or -1 if not found.",
+        "keywords": [
+          "python",
+          "string methods",
+          "find",
+          "substring"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ],
+    "medium": [
+      {
+        "id": "PY_MEDIUM_001",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What will be the output of the following code?\n```python\ndef func(x, l=[]):\n    l.append(x)\n    return l\nprint(func(1), func(2))\n```",
+        "options": [
+          "[1] [2]",
+          "[1] [1, 2]",
+          "[1, 2] [1, 2]",
+          "Error"
+        ],
+        "correct_answer": "[1, 2] [1, 2]",
+        "explanation": "This is a common Python gotcha. The default mutable argument (list) is shared between function calls. So the same list is used in both calls, resulting in [1, 2] for both.",
+        "keywords": [
+          "python",
+          "gotchas",
+          "mutable default arguments",
+          "function",
+          "lists"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_MEDIUM_002",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the output of the following code?\n```python\nx = [1, 2, 3]\ny = x\nx.append(4)\nprint(y)\n```",
+        "options": [
+          "[1, 2, 3]",
+          "[1, 2, 3, 4]",
+          "[4]",
+          "Error"
+        ],
+        "correct_answer": "[1, 2, 3, 4]",
+        "explanation": "In Python, assignment creates a reference, not a copy. So x and y point to the same list object. When x is modified, y reflects the same change.",
+        "keywords": [
+          "python",
+          "references",
+          "assignment",
+          "lists",
+          "mutability"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_MEDIUM_003",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the result of the following expression?\n```python\nlist(map(lambda x: x**2, filter(lambda x: x % 2 == 0, [1, 2, 3, 4, 5, 6])))\n```",
+        "options": [
+          "[1, 4, 9, 16, 25, 36]",
+          "[4, 16, 36]",
+          "[2, 4, 6]",
+          "[1, 3, 5]"
+        ],
+        "correct_answer": "[4, 16, 36]",
+        "explanation": "First, filter() keeps only even numbers [2, 4, 6]. Then map() squares each number, resulting in [4, 16, 36].",
+        "keywords": [
+          "python",
+          "lambda",
+          "map",
+          "filter",
+          "functional programming"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_MEDIUM_004",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which of the following is true about Python's Global Interpreter Lock (GIL)?",
+        "options": [
+          "It allows true parallelism in Python",
+          "It prevents multiple native threads from executing Python bytecodes simultaneously",
+          "It is only present in Python 2.x",
+          "It improves performance of multi-threaded CPU-bound programs"
+        ],
+        "correct_answer": "It prevents multiple native threads from executing Python bytecodes simultaneously",
+        "explanation": "The GIL is a mutex that prevents multiple native threads from executing Python bytecodes simultaneously, which means threads take turns executing.",
+        "keywords": [
+          "python",
+          "GIL",
+          "threads",
+          "concurrency",
+          "parallelism"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_MEDIUM_005",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What will be the output of the following code?\n```python\na = [1, 2, 3]\nb = a\na = a + [4]\nprint(a, b)\n```",
+        "options": [
+          "[1, 2, 3, 4] [1, 2, 3, 4]",
+          "[1, 2, 3, 4] [1, 2, 3]",
+          "[1, 2, 3] [1, 2, 3]",
+          "[4] [1, 2, 3]"
+        ],
+        "correct_answer": "[1, 2, 3, 4] [1, 2, 3]",
+        "explanation": "The + operator creates a new list object. So 'a = a + [4]' creates a new list and assigns it to 'a', but 'b' still refers to the original list.",
+        "keywords": [
+          "python",
+          "lists",
+          "assignment",
+          "references",
+          "immutability"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_MEDIUM_006",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the difference between 'is' and '==' in Python?",
+        "options": [
+          "Both check for equality",
+          "'==' checks for value equality, 'is' checks for object identity",
+          "'is' checks for value equality, '==' checks for object identity",
+          "There is no difference"
+        ],
+        "correct_answer": "'==' checks for value equality, 'is' checks for object identity",
+        "explanation": "The '==' operator checks if two objects have the same value, while 'is' checks if they are the exact same object in memory.",
+        "keywords": [
+          "python",
+          "operators",
+          "equality",
+          "identity",
+          "is vs =="
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_MEDIUM_007",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What will be the output of the following code?\n```python\na = 256\nb = 256\nprint(a is b)\nc = 257\nd = 257\nprint(c is d)\n```",
+        "options": [
+          "True True",
+          "True False",
+          "False True",
+          "False False"
+        ],
+        "correct_answer": "True False",
+        "explanation": "Python caches small integers (-5 to 256) for performance. So 'a is b' is True because they refer to the same cached object. But for 257, new objects are created, so 'c is d' is False.",
+        "keywords": [
+          "python",
+          "integer caching",
+          "object identity",
+          "is operator"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_MEDIUM_008",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of __slots__ in Python classes?",
+        "options": [
+          "To define private attributes",
+          "To restrict which attributes can be added to instances and save memory",
+          "To create static methods",
+          "To implement multiple inheritance"
+        ],
+        "correct_answer": "To restrict which attributes can be added to instances and save memory",
+        "explanation": "__slots__ is used to explicitly declare data attributes, preventing the automatic creation of __dict__ and __weakref__, which saves memory and restricts dynamic attribute addition.",
+        "keywords": [
+          "python",
+          "classes",
+          "__slots__",
+          "memory optimization",
+          "attributes"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_MEDIUM_009",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the output of the following code?\n```python\nfrom functools import wraps\n\ndef decorator(func):\n    @wraps(func)\n    def wrapper(*args, **kwargs):\n        print('Before')\n        result = func(*args, **kwargs)\n        print('After')\n        return result\n    return wrapper\n\n@decorator\ndef greet(name):\n    \"\"\"Greets a person\"\"\"\n    return f'Hello, {name}!'\n\nprint(greet.__name__)\nprint(greet.__doc__)\n```",
+        "options": [
+          "wrapper None",
+          "greet Greets a person",
+          "wrapper Greets a person",
+          "greet None"
+        ],
+        "correct_answer": "greet Greets a person",
+        "explanation": "The @wraps decorator copies metadata from the original function to the wrapper function, preserving the original function's name and docstring.",
+        "keywords": [
+          "python",
+          "decorators",
+          "@wraps",
+          "metadata",
+          "functools"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_MEDIUM_010",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which of the following is true about Python's memory management?",
+        "options": [
+          "Python uses manual memory management like C",
+          "Python uses reference counting along with a cycle-detecting garbage collector",
+          "Python does not have garbage collection",
+          "Python only uses a cycle-detecting garbage collector"
+        ],
+        "correct_answer": "Python uses reference counting along with a cycle-detecting garbage collector",
+        "explanation": "Python primarily uses reference counting for memory management, but also has a cycle-detecting garbage collector to handle reference cycles.",
+        "keywords": [
+          "python",
+          "memory management",
+          "garbage collection",
+          "reference counting"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_MEDIUM_011",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the output of the following code?\n```python\na = [1, 2, 3]\nb = [1, 2, 3]\nprint(a == b, a is b)\n```",
+        "options": [
+          "True True",
+          "True False",
+          "False True",
+          "False False"
+        ],
+        "correct_answer": "True False",
+        "explanation": "a == b is True because the lists have the same values. But a is b is False because they are different objects in memory.",
+        "keywords": [
+          "python",
+          "equality",
+          "identity",
+          "lists",
+          "objects"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_MEDIUM_012",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the result of the following code?\n```python\nimport copy\n\noriginal = [[1, 2, 3], [4, 5, 6]]\nshallow = copy.copy(original)\ndeep = copy.deepcopy(original)\n\noriginal[0][0] = 'X'\n\nprint(original, shallow, deep)\n```",
+        "options": [
+          "[['X', 2, 3], [4, 5, 6]] [['X', 2, 3], [4, 5, 6]] [['X', 2, 3], [4, 5, 6]]",
+          "[['X', 2, 3], [4, 5, 6]] [[1, 2, 3], [4, 5, 6]] [[1, 2, 3], [4, 5, 6]]",
+          "[['X', 2, 3], [4, 5, 6]] [['X', 2, 3], [4, 5, 6]] [[1, 2, 3], [4, 5, 6]]",
+          "[['X', 2, 3], [4, 5, 6]] [[1, 2, 3], [4, 5, 6]] [['X', 2, 3], [4, 5, 6]]"
+        ],
+        "correct_answer": "[['X', 2, 3], [4, 5, 6]] [['X', 2, 3], [4, 5, 6]] [[1, 2, 3], [4, 5, 6]]",
+        "explanation": "Shallow copy copies the outer list but references the same inner lists. So when original[0][0] changes, it affects both original and shallow. Deep copy creates completely independent copies.",
+        "keywords": [
+          "python",
+          "copy",
+          "shallow copy",
+          "deep copy",
+          "nested lists"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_MEDIUM_013",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the difference between __new__ and __init__ in Python?",
+        "options": [
+          "There is no difference between them",
+          "__new__ is called before __init__ and is responsible for creating the instance, while __init__ initializes it",
+          "__init__ is called before __new__ and is responsible for creating the instance",
+          "__new__ is for static methods and __init__ is for instance methods"
+        ],
+        "correct_answer": "__new__ is called before __init__ and is responsible for creating the instance, while __init__ initializes it",
+        "explanation": "__new__ is a static method that creates the instance and returns it. __init__ is an instance method that initializes the created instance.",
+        "keywords": [
+          "python",
+          "object creation",
+          "__new__",
+          "__init__",
+          "constructor"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_MEDIUM_014",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the output of the following code?\n```python\nnumbers = [1, 2, 3, 4, 5]\nresult = [x for x in numbers if x % 2 == 0]\nprint(result)\n```",
+        "options": [
+          "[1, 3, 5]",
+          "[2, 4]",
+          "[2, 4, 6]",
+          "[1, 2, 3, 4, 5]"
+        ],
+        "correct_answer": "[2, 4]",
+        "explanation": "This is a list comprehension that filters for even numbers (x % 2 == 0), which are 2 and 4.",
+        "keywords": [
+          "python",
+          "list comprehension",
+          "filtering",
+          "conditionals"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_MEDIUM_015",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of generators in Python?",
+        "options": [
+          "To define private attributes",
+          "To restrict which attributes can be added to instances and save memory",
+          "To create static methods",
+          "To implement multiple inheritance"
+        ],
+        "correct_answer": "To restrict which attributes can be added to instances and save memory",
+        "explanation": "__slots__ is used to explicitly declare data attributes, preventing the automatic creation of __dict__ and __weakref__, which saves memory and restricts dynamic attribute addition.",
+        "keywords": [
+          "python",
+          "classes",
+          "__slots__",
+          "memory optimization",
+          "attributes"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_MEDIUM_016",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What will be the output of the following code?\n```python\ndef multipliers():\n    return [lambda x: i * x for i in range(4)]\n\nresult = [m(2) for m in multipliers()]\nprint(result)\n```",
+        "options": [
+          "[0, 2, 4, 6]",
+          "[0, 0, 0, 0]",
+          "[6, 6, 6, 6]",
+          "[2, 2, 2, 2]"
+        ],
+        "correct_answer": "[6, 6, 6, 6]",
+        "explanation": "This is a closure gotcha. The lambda functions capture the variable i by reference, not by value. By the time the lambdas are called, i has the value 3 (the last value from the loop). So all lambdas return 3 * 2 = 6.",
+        "keywords": [
+          "python",
+          "closures",
+          "lambdas",
+          "late binding",
+          "gotchas"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_MEDIUM_017",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the difference between __str__ and __repr__ in Python?",
+        "options": [
+          "There is no difference between them",
+          "__repr__ is for developers and debugging, __str__ is for end users",
+          "__str__ is for developers and debugging, __repr__ is for end users",
+          "Both are used for string representation in the same way"
+        ],
+        "correct_answer": "__repr__ is for developers and debugging, __str__ is for end users",
+        "explanation": "__repr__ is meant to be unambiguous and helpful for developers/debugging, while __str__ is meant to be readable for end users.",
+        "keywords": [
+          "python",
+          "__str__",
+          "__repr__",
+          "string representation",
+          "methods"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_MEDIUM_018",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the output of the following code?\n```python\nimport sys\na = [1, 2, 3]\nb = a\nc = [1, 2, 3]\nprint(sys.getrefcount(a))\n```",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "correct_answer": "3",
+        "explanation": "sys.getrefcount() counts all references to the object. We have 'a', 'b' (which references the same list as 'a'), and one internal reference from getrefcount(), totaling 3.",
+        "keywords": [
+          "python",
+          "references",
+          "sys.getrefcount",
+          "memory management"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_MEDIUM_019",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of context managers in Python?",
+        "options": [
+          "To define private attributes",
+          "To restrict which attributes can be added to instances and save memory",
+          "To create static methods",
+          "To implement multiple inheritance"
+        ],
+        "correct_answer": "To restrict which attributes can be added to instances and save memory",
+        "explanation": "__slots__ is used to explicitly declare data attributes, preventing the automatic creation of __dict__ and __weakref__, which saves memory and restricts dynamic attribute addition.",
+        "keywords": [
+          "python",
+          "classes",
+          "__slots__",
+          "memory optimization",
+          "attributes"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_MEDIUM_020",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What will be the output of the following code?\n```python\na = [1, 2, 3]\nb = a\na += [4]\nprint(a, b)\n```",
+        "options": [
+          "[1, 2, 3, 4] [1, 2, 3]",
+          "[1, 2, 3, 4] [1, 2, 3, 4]",
+          "[1, 2, 3] [1, 2, 3]",
+          "[4] [1, 2, 3]"
+        ],
+        "correct_answer": "[1, 2, 3, 4] [1, 2, 3, 4]",
+        "explanation": "The += operator modifies the list in place (it's equivalent to extend()). Since 'a' and 'b' refer to the same list object, both will show the modified list.",
+        "keywords": [
+          "python",
+          "operators",
+          "+=",
+          "in-place modification",
+          "references"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_MEDIUM_021",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the difference between @staticmethod and @classmethod in Python?",
+        "options": [
+          "There is no difference between them",
+          "@staticmethod receives the class as first argument, @classmethod doesn't receive any implicit arguments",
+          "@classmethod receives the class as first argument, @staticmethod doesn't receive any implicit arguments",
+          "Both receive the instance as first argument"
+        ],
+        "correct_answer": "@classmethod receives the class as first argument, @staticmethod doesn't receive any implicit arguments",
+        "explanation": "@classmethod receives the class (cls) as the first argument, while @staticmethod doesn't receive any implicit arguments.",
+        "keywords": [
+          "python",
+          "decorators",
+          "@staticmethod",
+          "@classmethod",
+          "methods"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_MEDIUM_022",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the output of the following code?\n```python\nsquares = {x: x**2 for x in range(5) if x % 2 == 0}\nprint(squares)\n```",
+        "options": [
+          "{0: 0, 1: 1, 2: 4, 3: 9, 4: 16}",
+          "{0: 0, 2: 4, 4: 16}",
+          "{1: 1, 3: 9}",
+          "{2: 4, 4: 16}"
+        ],
+        "correct_answer": "{0: 0, 2: 4, 4: 16}",
+        "explanation": "This is a dictionary comprehension that creates key-value pairs where keys are even numbers from 0 to 4 and values are their squares.",
+        "keywords": [
+          "python",
+          "dictionary comprehension",
+          "conditionals",
+          "squares"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_MEDIUM_023",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of the __mro__ attribute in Python classes?",
+        "options": [
+          "To define private attributes",
+          "To restrict which attributes can be added to instances and save memory",
+          "To create static methods",
+          "To implement multiple inheritance"
+        ],
+        "correct_answer": "To restrict which attributes can be added to instances and save memory",
+        "explanation": "__slots__ is used to explicitly declare data attributes, preventing the automatic creation of __dict__ and __weakref__, which saves memory and restricts dynamic attribute addition.",
+        "keywords": [
+          "python",
+          "classes",
+          "__slots__",
+          "memory optimization",
+          "attributes"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_MEDIUM_024",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What will be the output of the following code?\n```python\nimport copy\n\nclass Point:\n    def __init__(self, x, y):\n        self.x = x\n        self.y = y\n    \n    def __repr__(self):\n        return f'Point({self.x}, {self.y})'\n\np1 = Point(1, 2)\np2 = copy.copy(p1)\np3 = copy.deepcopy(p1)\np1.x = 5\n\nprint(p1, p2, p3)\n```",
+        "options": [
+          "Point(5, 2) Point(1, 2) Point(1, 2)",
+          "Point(5, 2) Point(5, 2) Point(5, 2)",
+          "Point(1, 2) Point(1, 2) Point(1, 2)",
+          "Point(5, 2) Point(1, 2) Point(5, 2)"
+        ],
+        "correct_answer": "Point(5, 2) Point(1, 2) Point(1, 2)",
+        "explanation": "For simple objects without nested mutable objects, copy.copy() creates a new instance with the same attribute values. So changing p1.x doesn't affect p2 or p3.",
+        "keywords": [
+          "python",
+          "copy",
+          "deepcopy",
+          "objects",
+          "attributes"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_MEDIUM_025",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the difference between *args and **kwargs in Python?",
+        "options": [
+          "There is no difference between them",
+          "*args collects positional arguments into a tuple, **kwargs collects keyword arguments into a dictionary",
+          "**kwargs collects positional arguments into a tuple, *args collects keyword arguments into a dictionary",
+          "Both collect positional arguments into a list"
+        ],
+        "correct_answer": "*args collects positional arguments into a tuple, **kwargs collects keyword arguments into a dictionary",
+        "explanation": "*args collects extra positional arguments as a tuple, while **kwargs collects extra keyword arguments as a dictionary.",
+        "keywords": [
+          "python",
+          "*args",
+          "**kwargs",
+          "function arguments",
+          "variable arguments"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_MEDIUM_026",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the output of the following code?\n```python\ndef f(*args, **kwargs):\n    print(len(args), len(kwargs))\n\nf(1, 2, 3, a=4, b=5)\n```",
+        "options": [
+          "3 2",
+          "5 0",
+          "0 5",
+          "2 3"
+        ],
+        "correct_answer": "3 2",
+        "explanation": "The function receives 3 positional arguments (1, 2, 3) in args tuple and 2 keyword arguments (a=4, b=5) in kwargs dictionary.",
+        "keywords": [
+          "python",
+          "*args",
+          "**kwargs",
+          "function parameters",
+          "arguments"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_MEDIUM_027",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of descriptors in Python?",
+        "options": [
+          "To define private attributes",
+          "To restrict which attributes can be added to instances and save memory",
+          "To create static methods",
+          "To implement multiple inheritance"
+        ],
+        "correct_answer": "To restrict which attributes can be added to instances and save memory",
+        "explanation": "__slots__ is used to explicitly declare data attributes, preventing the automatic creation of __dict__ and __weakref__, which saves memory and restricts dynamic attribute addition.",
+        "keywords": [
+          "python",
+          "classes",
+          "__slots__",
+          "memory optimization",
+          "attributes"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_MEDIUM_028",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the result of the following code?\n```python\nfrom collections import defaultdict\nd = defaultdict(int)\nfor letter in 'hello':\n    d[letter] += 1\nprint(dict(d))\n```",
+        "options": [
+          "{'h': 1, 'e': 1, 'l': 2, 'o': 1}",
+          "{'h': 0, 'e': 0, 'l': 0, 'o': 0}",
+          "defaultdict(int, {'h': 1, 'e': 1, 'l': 2, 'o': 1})",
+          "Error"
+        ],
+        "correct_answer": "{'h': 1, 'e': 1, 'l': 2, 'o': 1}",
+        "explanation": "defaultdict(int) returns 0 for missing keys, so counting works correctly. The result is a regular dict with the character counts.",
+        "keywords": [
+          "python",
+          "collections",
+          "defaultdict",
+          "counting",
+          "dict"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_MEDIUM_029",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What will be the output of the following code?\n```python\ndef outer(x):\n    def inner():\n        return x\n    x = 5\n    return inner\n\nfunc = outer(10)\nprint(func())\n```",
+        "options": [
+          "10",
+          "5",
+          "Error",
+          "None"
+        ],
+        "correct_answer": "5",
+        "explanation": "The inner function captures the variable x by reference. When outer finishes executing x = 5, the inner function will return 5, not 10.",
+        "keywords": [
+          "python",
+          "closures",
+          "variable scope",
+          "nested functions",
+          "late binding"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_MEDIUM_030",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of the __call__ method in Python?",
+        "options": [
+          "To define private attributes",
+          "To restrict which attributes can be added to instances and save memory",
+          "To create static methods",
+          "To implement multiple inheritance"
+        ],
+        "correct_answer": "To restrict which attributes can be added to instances and save memory",
+        "explanation": "__slots__ is used to explicitly declare data attributes, preventing the automatic creation of __dict__ and __weakref__, which saves memory and restricts dynamic attribute addition.",
+        "keywords": [
+          "python",
+          "classes",
+          "__slots__",
+          "memory optimization",
+          "attributes"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_MEDIUM_031",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the output of the following code?\n```python\nimport asyncio\n\nasync def main():\n    print('Hello')\n    await asyncio.sleep(0.1)\n    print('World')\n\nasyncio.run(main())\n```",
+        "options": [
+          "Hello World",
+          "World Hello",
+          "Hello\\nWorld",
+          "Error"
+        ],
+        "correct_answer": "Hello\\nWorld",
+        "explanation": "The async function executes in order: first prints 'Hello', then awaits sleep (which yields control but doesn't change the sequence), then prints 'World'.",
+        "keywords": [
+          "python",
+          "asyncio",
+          "async/await",
+          "coroutines",
+          "concurrency"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_MEDIUM_032",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the difference between os.path.join() and string concatenation for file paths?",
+        "options": [
+          "There is no difference",
+          "os.path.join() properly handles path separators across different operating systems",
+          "os.path.join() is faster than string concatenation",
+          "os.path.join() only works on Windows"
+        ],
+        "correct_answer": "os.path.join() properly handles path separators across different operating systems",
+        "explanation": "os.path.join() automatically uses the correct path separator for the operating system (/ on Unix-like systems, \\ on Windows), making code more portable.",
+        "keywords": [
+          "python",
+          "os.path.join",
+          "file paths",
+          "cross-platform",
+          "path separators"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_MEDIUM_033",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the result of the following code?\n```python\nfrom functools import reduce\nresult = reduce(lambda x, y: x * y, [1, 2, 3, 4, 5])\nprint(result)\n```",
+        "options": [
+          "15",
+          "120",
+          "5",
+          "1"
+        ],
+        "correct_answer": "120",
+        "explanation": "The reduce function applies the lambda function cumulatively: 1*2=2, 2*3=6, 6*4=24, 24*5=120.",
+        "keywords": [
+          "python",
+          "functools",
+          "reduce",
+          "lambda",
+          "cumulative operations"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_MEDIUM_034",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of the __slots__ attribute in a Python class?",
+        "options": [
+          "To define private attributes",
+          "To restrict which attributes can be added to instances and save memory",
+          "To create static methods",
+          "To implement multiple inheritance"
+        ],
+        "correct_answer": "To restrict which attributes can be added to instances and save memory",
+        "explanation": "__slots__ is used to explicitly declare data attributes, preventing the automatic creation of __dict__ and __weakref__, which saves memory and restricts dynamic attribute addition.",
+        "keywords": [
+          "python",
+          "classes",
+          "__slots__",
+          "memory optimization",
+          "attributes"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ],
+    "advanced": [
+      {
+        "id": "PY_ADVANCED_001",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain the Python Global Interpreter Lock (GIL) and its implications for multi-threaded programs. How does it affect performance, and what are some strategies to work around its limitations?",
+        "keywords": [
+          "python",
+          "GIL",
+          "threads",
+          "concurrency",
+          "parallelism",
+          "performance"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_002",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe Python's memory management system, including reference counting and garbage collection. Explain how cyclic references are handled and the role of the gc module.",
+        "keywords": [
+          "python",
+          "memory management",
+          "reference counting",
+          "garbage collection",
+          "cyclic references",
+          "gc module"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_003",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain Python's descriptor protocol and provide examples of how it can be used to create custom property behavior, method binding, and class decorators.",
+        "keywords": [
+          "python",
+          "descriptors",
+          "descriptor protocol",
+          "properties",
+          "__get__",
+          "__set__",
+          "__delete__"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_004",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Analyze the differences between Python's mutable and immutable types. Discuss the implications for performance, memory usage, and potential side effects in function arguments.",
+        "keywords": [
+          "python",
+          "mutability",
+          "immutable",
+          "performance",
+          "side effects",
+          "function arguments"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_005",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain Python's metaclass system and provide an example of how metaclasses can be used to create custom class behaviors and enforce coding standards.",
+        "keywords": [
+          "python",
+          "metaclasses",
+          "metaprogramming",
+          "class creation",
+          "custom behavior"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_006",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Discuss Python's import system, including how modules are located, loaded, and cached. Explain the role of sys.modules, import hooks, and namespace packages.",
+        "keywords": [
+          "python",
+          "import system",
+          "modules",
+          "sys.modules",
+          "import hooks",
+          "namespace packages"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_007",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Analyze Python's exception handling mechanism, including the try/except/else/finally clauses. Explain exception propagation, custom exception classes, and context management.",
+        "keywords": [
+          "python",
+          "exception handling",
+          "try except",
+          "exception propagation",
+          "custom exceptions",
+          "context management"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_008",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain Python's iterator protocol and generator implementation. Discuss the yield statement, generator expressions, and the differences between iterators and iterables.",
+        "keywords": [
+          "python",
+          "iterators",
+          "generators",
+          "yield",
+          "iterator protocol",
+          "generator expressions"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_009",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe Python's context manager protocol and the 'with' statement. Explain how to implement context managers using __enter__/__exit__ methods and the contextlib module.",
+        "keywords": [
+          "python",
+          "context managers",
+          "with statement",
+          "__enter__",
+          "__exit__",
+          "contextlib"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_010",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Analyze Python's object model, including the relationship between objects, types, and classes. Discuss special methods, attribute access protocols, and the MRO (Method Resolution Order).",
+        "keywords": [
+          "python",
+          "object model",
+          "types",
+          "classes",
+          "special methods",
+          "MRO",
+          "attribute access"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_011",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain the differences between shallow and deep copying in Python. Discuss the copy module, custom __copy__ and __deepcopy__ methods, and the implications for mutable nested objects.",
+        "keywords": [
+          "python",
+          "copy",
+          "shallow copy",
+          "deep copy",
+          "__copy__",
+          "__deepcopy__",
+          "mutable objects"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_012",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Discuss Python's decorator implementation using higher-order functions and closures. Explain how to create decorators that preserve function metadata and handle different argument signatures.",
+        "keywords": [
+          "python",
+          "decorators",
+          "higher-order functions",
+          "closures",
+          "functools.wraps",
+          "metadata"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_013",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Analyze Python's concurrency models, including threading, multiprocessing, and asyncio. Compare their use cases, performance characteristics, and the GIL's impact on each.",
+        "keywords": [
+          "python",
+          "concurrency",
+          "threading",
+          "multiprocessing",
+          "asyncio",
+          "GIL",
+          "performance"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_014",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain Python's string interning mechanism and its implications for performance and memory usage. Discuss when strings are interned automatically and how to manually intern strings.",
+        "keywords": [
+          "python",
+          "string interning",
+          "performance",
+          "memory",
+          "optimization",
+          "sys.intern"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_015",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe the implementation of Python's dictionary data structure, including hash tables, collision resolution, and performance characteristics. Explain recent optimizations in Python 3.6+.",
+        "keywords": [
+          "python",
+          "dictionaries",
+          "hash tables",
+          "collision resolution",
+          "performance",
+          "optimizations"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_016",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Analyze Python's closure mechanism and late binding behavior. Explain common pitfalls with closures in loops and how to properly capture variables in closure scope.",
+        "keywords": [
+          "python",
+          "closures",
+          "late binding",
+          "lexical scoping",
+          "variable capture",
+          "loops"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_017",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain Python's abstract base classes (ABCs) and the concept of virtual subclasses. Discuss how ABCs can be used to define interfaces and enforce contracts in code.",
+        "keywords": [
+          "python",
+          "ABC",
+          "abstract base classes",
+          "interfaces",
+          "contracts",
+          "virtual subclasses"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_018",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Discuss Python's property mechanism and descriptor protocol implementation. Show how to create computed properties, validators, and custom attribute access patterns.",
+        "keywords": [
+          "python",
+          "properties",
+          "descriptors",
+          "computed properties",
+          "validation",
+          "attribute access"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_019",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Analyze Python's packaging and distribution system, including setup.py, pyproject.toml, pip, and virtual environments. Discuss best practices for dependency management.",
+        "keywords": [
+          "python",
+          "packaging",
+          "distribution",
+          "setup.py",
+          "pyproject.toml",
+          "pip",
+          "virtual environments"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_020",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain Python's profiling and performance optimization techniques. Discuss tools like cProfile, line_profiler, memory_profiler, and strategies for optimizing Python code.",
+        "keywords": [
+          "python",
+          "profiling",
+          "performance",
+          "cProfile",
+          "optimization",
+          "memory_profiler"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_021",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe Python's C API and the process of extending Python with C code. Discuss the Python/C API, Cython, and when to use each approach for performance-critical code.",
+        "keywords": [
+          "python",
+          "C API",
+          "extensions",
+          "Cython",
+          "performance",
+          "integration"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_022",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Analyze the differences between Python 2 and Python 3, focusing on major syntactic and semantic changes. Discuss migration strategies and compatibility considerations.",
+        "keywords": [
+          "python",
+          "python2 vs python3",
+          "migration",
+          "compatibility",
+          "syntax changes",
+          "semantics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_023",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain Python's logging module and best practices for implementing application logging. Discuss log levels, formatters, handlers, and structured logging.",
+        "keywords": [
+          "python",
+          "logging",
+          "log levels",
+          "formatters",
+          "handlers",
+          "structured logging",
+          "best practices"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_024",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Discuss Python's testing frameworks, including unittest, pytest, and doctest. Compare their features, use cases, and best practices for test-driven development.",
+        "keywords": [
+          "python",
+          "testing",
+          "unittest",
+          "pytest",
+          "doctest",
+          "TDD",
+          "best practices"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_025",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain the concept of duck typing in Python and its relationship to polymorphism. Discuss protocols, type hints, and the evolution of static typing in Python.",
+        "keywords": [
+          "python",
+          "duck typing",
+          "polymorphism",
+          "protocols",
+          "type hints",
+          "static typing",
+          "typing"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_026",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Analyze Python's serialization mechanisms, including pickle, JSON, and marshal. Discuss security considerations, performance characteristics, and use case recommendations.",
+        "keywords": [
+          "python",
+          "serialization",
+          "pickle",
+          "JSON",
+          "marshal",
+          "security",
+          "performance"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_027",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe Python's regular expression engine and the re module. Discuss pattern syntax, performance considerations, and common regex pitfalls.",
+        "keywords": [
+          "python",
+          "regular expressions",
+          "re module",
+          "pattern matching",
+          "performance",
+          "regex"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_028",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain Python's subprocess module and process management. Discuss security considerations, communication patterns, and best practices for executing external commands.",
+        "keywords": [
+          "python",
+          "subprocess",
+          "process management",
+          "security",
+          "external commands",
+          "communication"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_029",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Analyze Python's date and time handling with datetime, time, and calendar modules. Discuss timezone handling, daylight saving time issues, and third-party libraries like pytz and dateutil.",
+        "keywords": [
+          "python",
+          "datetime",
+          "time",
+          "timezone",
+          "pytz",
+          "dateutil",
+          "DST"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_030",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Discuss Python's data science ecosystem, including NumPy, Pandas, and Matplotlib. Explain their core concepts, performance characteristics, and interoperability.",
+        "keywords": [
+          "python",
+          "data science",
+          "numpy",
+          "pandas",
+          "matplotlib",
+          "performance",
+          "interoperability"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_031",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain Python's network programming capabilities with socket, urllib, and requests libraries. Discuss asynchronous networking with aiohttp and performance considerations.",
+        "keywords": [
+          "python",
+          "network programming",
+          "socket",
+          "urllib",
+          "requests",
+          "aiohttp",
+          "asynchronous"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_032",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe Python's database connectivity options, including sqlite3, DB-API, and ORM libraries like SQLAlchemy. Discuss connection pooling, transactions, and security best practices.",
+        "keywords": [
+          "python",
+          "database",
+          "sqlite3",
+          "DB-API",
+          "SQLAlchemy",
+          "ORM",
+          "connection pooling"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_033",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Analyze Python's design patterns implementation, including singleton, factory, observer, and decorator patterns. Discuss when to use each pattern and Python-specific idioms.",
+        "keywords": [
+          "python",
+          "design patterns",
+          "singleton",
+          "factory",
+          "observer",
+          "decorator",
+          "idioms"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_034",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain Python's functional programming features, including map, filter, reduce, and lambda functions. Discuss immutability patterns and comparison with dedicated functional languages.",
+        "keywords": [
+          "python",
+          "functional programming",
+          "map",
+          "filter",
+          "reduce",
+          "lambda",
+          "immutability"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_035",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Discuss Python's Unicode handling and string encoding/decoding. Explain the differences between Python 2 and 3 string handling, and best practices for internationalization.",
+        "keywords": [
+          "python",
+          "unicode",
+          "string encoding",
+          "internationalization",
+          "utf-8",
+          "bytes"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_036",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe Python's memory profiling tools and techniques for identifying and resolving memory leaks. Discuss object lifecycle, reference cycles, and weak references.",
+        "keywords": [
+          "python",
+          "memory profiling",
+          "memory leaks",
+          "object lifecycle",
+          "reference cycles",
+          "weak references"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_037",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain Python's signal handling and process lifecycle management. Discuss inter-process communication methods and considerations for robust application design.",
+        "keywords": [
+          "python",
+          "signal handling",
+          "process lifecycle",
+          "IPC",
+          "inter-process communication",
+          "robustness"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_038",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Analyze Python's cryptography capabilities with libraries like hashlib, hmac, and cryptography. Discuss secure coding practices and common cryptographic pitfalls.",
+        "keywords": [
+          "python",
+          "cryptography",
+          "hashlib",
+          "hmac",
+          "cryptography library",
+          "security",
+          "secure coding"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_039",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Discuss Python's approach to configuration management and environment variable handling. Explain best practices for managing settings in different deployment environments.",
+        "keywords": [
+          "python",
+          "configuration management",
+          "environment variables",
+          "settings",
+          "deployment",
+          "best practices"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_040",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain the Python package ecosystem, including PyPI, pip, conda, and virtual environments. Discuss dependency resolution, version management, and reproducible builds.",
+        "keywords": [
+          "python",
+          "package ecosystem",
+          "PyPI",
+          "pip",
+          "conda",
+          "virtual environments",
+          "dependencies"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_041",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe Python's approach to API design and the principles of creating intuitive, maintainable interfaces. Discuss versioning strategies and backward compatibility considerations.",
+        "keywords": [
+          "python",
+          "API design",
+          "interface design",
+          "maintainability",
+          "versioning",
+          "backward compatibility"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_042",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Analyze Python's integration capabilities with other languages and systems. Discuss REST APIs, GraphQL, message queues, and microservices architectures.",
+        "keywords": [
+          "python",
+          "integration",
+          "REST APIs",
+          "GraphQL",
+          "message queues",
+          "microservices",
+          "interoperability"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_043",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain Python's approach to error handling and resilience patterns. Discuss retry mechanisms, circuit breakers, and graceful degradation strategies.",
+        "keywords": [
+          "python",
+          "error handling",
+          "resilience",
+          "retry mechanisms",
+          "circuit breakers",
+          "graceful degradation"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_044",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Discuss Python's capabilities for building scalable applications, including load balancing, caching strategies, and horizontal scaling techniques.",
+        "keywords": [
+          "python",
+          "scalability",
+          "load balancing",
+          "caching",
+          "horizontal scaling",
+          "performance"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_045",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe Python's ecosystem for machine learning and artificial intelligence, including TensorFlow, PyTorch, scikit-learn, and related tools.",
+        "keywords": [
+          "python",
+          "machine learning",
+          "AI",
+          "TensorFlow",
+          "PyTorch",
+          "scikit-learn",
+          "ecosystem"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_046",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain Python's web development frameworks, comparing Django, Flask, FastAPI, and their respective use cases and architectural patterns.",
+        "keywords": [
+          "python",
+          "web development",
+          "Django",
+          "Flask",
+          "FastAPI",
+          "frameworks",
+          "architecture"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_047",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Analyze Python's approach to concurrent programming with asyncio, including event loops, coroutines, and async/await syntax. Discuss performance implications and best practices.",
+        "keywords": [
+          "python",
+          "asyncio",
+          "concurrency",
+          "event loops",
+          "coroutines",
+          "async/await",
+          "performance"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_048",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Discuss Python's capabilities for DevOps and infrastructure automation, including configuration management, deployment tools, and cloud integration.",
+        "keywords": [
+          "python",
+          "devops",
+          "infrastructure automation",
+          "configuration management",
+          "deployment",
+          "cloud integration"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_049",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain Python's testing strategies for different types of applications, including unit tests, integration tests, end-to-end tests, and property-based testing.",
+        "keywords": [
+          "python",
+          "testing strategies",
+          "unit tests",
+          "integration tests",
+          "end-to-end",
+          "property-based testing"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_050",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe Python's security model and best practices for writing secure applications. Discuss common vulnerabilities, secure coding practices, and security libraries.",
+        "keywords": [
+          "python",
+          "security",
+          "secure coding",
+          "vulnerabilities",
+          "security libraries",
+          "best practices"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_051",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Analyze Python's approach to code quality and maintainability, including linting tools, code formatting, static analysis, and documentation practices.",
+        "keywords": [
+          "python",
+          "code quality",
+          "linting",
+          "formatting",
+          "static analysis",
+          "documentation"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_052",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain Python's ecosystem for data engineering, including ETL pipelines, data lakes, stream processing, and big data frameworks.",
+        "keywords": [
+          "python",
+          "data engineering",
+          "ETL",
+          "data lakes",
+          "stream processing",
+          "big data"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_053",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Discuss Python's capabilities for building real-time applications, including WebSocket connections, server-sent events, and push notifications.",
+        "keywords": [
+          "python",
+          "real-time",
+          "websocket",
+          "server-sent events",
+          "push notifications",
+          "event-driven"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_054",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe Python's approach to microservices architecture, including service discovery, API gateways, distributed tracing, and containerization.",
+        "keywords": [
+          "python",
+          "microservices",
+          "service discovery",
+          "API gateways",
+          "distributed tracing",
+          "containerization"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_055",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain Python's capabilities for building CLI applications, including argument parsing, command organization, and user experience considerations.",
+        "keywords": [
+          "python",
+          "CLI",
+          "command line",
+          "argparse",
+          "click",
+          "user experience"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_056",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Analyze Python's approach to internationalization and localization, including translation workflows, pluralization, and cultural formatting considerations.",
+        "keywords": [
+          "python",
+          "internationalization",
+          "localization",
+          "translation",
+          "pluralization",
+          "cultural formatting"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_057",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Discuss Python's ecosystem for scientific computing, including NumPy, SciPy, SymPy, and visualization libraries like Matplotlib and Seaborn.",
+        "keywords": [
+          "python",
+          "scientific computing",
+          "NumPy",
+          "SciPy",
+          "SymPy",
+          "visualization",
+          "Matplotlib"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_058",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain Python's approach to building desktop applications using frameworks like Tkinter, PyQt, Kivy, and their respective trade-offs.",
+        "keywords": [
+          "python",
+          "desktop applications",
+          "Tkinter",
+          "PyQt",
+          "Kivy",
+          "GUI frameworks"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_059",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe Python's capabilities for monitoring and observability, including metrics collection, logging aggregation, and distributed tracing.",
+        "keywords": [
+          "python",
+          "monitoring",
+          "observability",
+          "metrics",
+          "logging",
+          "distributed tracing"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "PY_ADVANCED_060",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Analyze Python's approach to continuous integration and deployment, including testing pipelines, automated releases, and infrastructure as code.",
+        "keywords": [
+          "python",
+          "CI/CD",
+          "continuous integration",
+          "deployment",
+          "testing pipelines",
+          "infrastructure as code"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ]
+  }
+}

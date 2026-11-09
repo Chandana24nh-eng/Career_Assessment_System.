@@ -1,0 +1,4 @@
+#!/usr/bin/env python3
+"""
+AI Career Coach Bot Package
+"""

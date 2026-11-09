@@ -1,0 +1,82 @@
+[
+  {
+    "question_id": "TQ001",
+    "job_role": "Software Engineer",
+    "skill_tag": "python",
+    "difficulty": "easy",
+    "question_text": "What is the output of print(2 ** 3)?",
+    "options": [
+      "A) 6",
+      "B) 8",
+      "C) 9",
+      "D) 5"
+    ],
+    "correct_answer": "B) 8",
+    "keywords": ["exponentiation", "power", "operator"],
+    "ideal_answer": "The ** operator in Python is used for exponentiation. So 2 ** 3 means 2 to the power of 3, which equals 8."
+  },
+  {
+    "question_id": "TQ002",
+    "job_role": "Software Engineer",
+    "skill_tag": "python",
+    "difficulty": "easy",
+    "question_text": "Which of the following is a mutable data type in Python?",
+    "options": [
+      "A) tuple",
+      "B) string",
+      "C) list",
+      "D) integer"
+    ],
+    "correct_answer": "C) list",
+    "keywords": ["mutable", "immutable", "data types"],
+    "ideal_answer": "In Python, lists are mutable which means they can be changed after creation. Tuples, strings, and integers are immutable."
+  },
+  {
+    "question_id": "TQ003",
+    "job_role": "Software Engineer",
+    "skill_tag": "data_structures",
+    "difficulty": "medium",
+    "question_text": "What is the time complexity of searching in a balanced binary search tree?",
+    "options": [
+      "A) O(1)",
+      "B) O(n)",
+      "C) O(log n)",
+      "D) O(n log n)"
+    ],
+    "correct_answer": "C) O(log n)",
+    "keywords": ["time complexity", "binary search tree", "balanced tree"],
+    "ideal_answer": "In a balanced binary search tree, the height is kept logarithmic relative to the number of nodes. Therefore, searching takes O(log n) time."
+  },
+  {
+    "question_id": "TQ004",
+    "job_role": "Data Scientist",
+    "skill_tag": "machine_learning",
+    "difficulty": "medium",
+    "question_text": "Which algorithm is commonly used for classification tasks?",
+    "options": [
+      "A) Linear Regression",
+      "B) K-Means",
+      "C) Decision Tree",
+      "D) PCA"
+    ],
+    "correct_answer": "C) Decision Tree",
+    "keywords": ["classification", "machine learning algorithms", "supervised learning"],
+    "ideal_answer": "Decision Tree is a supervised learning algorithm commonly used for classification tasks. Linear Regression is for regression, K-Means is for clustering, and PCA is for dimensionality reduction."
+  },
+  {
+    "question_id": "TQ005",
+    "job_role": "Database Administrator",
+    "skill_tag": "sql",
+    "difficulty": "hard",
+    "question_text": "What is the purpose of a database index?",
+    "options": [
+      "A) To encrypt data",
+      "B) To improve query performance",
+      "C) To backup data",
+      "D) To compress data"
+    ],
+    "correct_answer": "B) To improve query performance",
+    "keywords": ["database index", "performance", "query optimization"],
+    "ideal_answer": "A database index is a data structure that improves the speed of data retrieval operations on a database table at the cost of additional writes and storage space."
+  }
+]

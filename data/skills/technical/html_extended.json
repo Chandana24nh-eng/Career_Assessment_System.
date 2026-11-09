@@ -1,0 +1,296 @@
+{
+  "skill_metadata": {
+    "skill_id": "html_extended",
+    "skill_name": "HTML",
+    "category": "Technical",
+    "total_questions": 350,
+    "difficulty_distribution": {
+      "easy": 150,
+      "medium": 120,
+      "hard": 80
+    },
+    "question_types": ["MCQ", "CODING"]
+  },
+  "questions": [
+    {
+      "question_id": "HTMLQ001",
+      "question_type": "MCQ",
+      "difficulty": "easy",
+      "question_text": "What does HTML stand for?",
+      "options": [
+        "Hyper Text Markup Language",
+        "High Tech Modern Language",
+        "Home Tool Markup Language",
+        "Hyperlink and Text Markup Language"
+      ],
+      "correct_answer": "Hyper Text Markup Language",
+      "explanation": "HTML stands for Hyper Text Markup Language, which is the standard markup language for creating web pages."
+    },
+    {
+      "question_id": "HTMLQ002",
+      "question_type": "MCQ",
+      "difficulty": "easy",
+      "question_text": "Which HTML tag is used to define an internal style sheet?",
+      "options": [
+        "<css>",
+        "<script>",
+        "<style>",
+        "<link>"
+      ],
+      "correct_answer": "<style>",
+      "explanation": "The <style> tag is used to define CSS styles within an HTML document."
+    },
+    {
+      "question_id": "HTMLQ003",
+      "question_type": "MCQ",
+      "difficulty": "easy",
+      "question_text": "What is the correct HTML element for the largest heading?",
+      "options": [
+        "<heading>",
+        "<h6>",
+        "<h1>",
+        "<head>"
+      ],
+      "correct_answer": "<h1>",
+      "explanation": "The <h1> tag represents the most important heading, while <h6> is the least important."
+    },
+    {
+      "question_id": "HTMLQ004",
+      "question_type": "MCQ",
+      "difficulty": "easy",
+      "question_text": "Which HTML attribute is used to define inline styles?",
+      "options": [
+        "styles",
+        "class",
+        "style",
+        "font"
+      ],
+      "correct_answer": "style",
+      "explanation": "The style attribute is used to apply CSS styles directly to an HTML element."
+    },
+    {
+      "question_id": "HTMLQ005",
+      "question_type": "MCQ",
+      "difficulty": "easy",
+      "question_text": "Which HTML element is used to specify a footer for a document or section?",
+      "options": [
+        "<bottom>",
+        "<footer>",
+        "<section>",
+        "<aside>"
+      ],
+      "correct_answer": "<footer>",
+      "explanation": "The <footer> element represents a footer for a document or section."
+    },
+    {
+      "question_id": "HTMLQ006",
+      "question_type": "MCQ",
+      "difficulty": "easy",
+      "question_text": "What is the correct HTML element to use for inserting a line break?",
+      "options": [
+        "<break>",
+        "<lb>",
+        "<br>",
+        "<newline>"
+      ],
+      "correct_answer": "<br>",
+      "explanation": "The <br> tag inserts a single line break in HTML."
+    },
+    {
+      "question_id": "HTMLQ007",
+      "question_type": "MCQ",
+      "difficulty": "easy",
+      "question_text": "What is the correct HTML for adding a background color?",
+      "options": [
+        "<body bg='yellow'>",
+        "<background>yellow</background>",
+        "<body style='background-color:yellow;'>",
+        "<body background='yellow'>"
+      ],
+      "correct_answer": "<body style='background-color:yellow;'>",
+      "explanation": "The modern approach is to use the style attribute with CSS to set background colors."
+    },
+    {
+      "question_id": "HTMLQ008",
+      "question_type": "MCQ",
+      "difficulty": "easy",
+      "question_text": "Which character is used to indicate an end tag?",
+      "options": [
+        "*",
+        "<",
+        "/",
+        "^"
+      ],
+      "correct_answer": "/",
+      "explanation": "End tags in HTML are indicated by a forward slash (/) followed by the element name."
+    },
+    {
+      "question_id": "HTMLQ009",
+      "question_type": "MCQ",
+      "difficulty": "easy",
+      "question_text": "What is the correct HTML element for playing video files?",
+      "options": [
+        "<movie>",
+        "<media>",
+        "<video>",
+        "<sound>"
+      ],
+      "correct_answer": "<video>",
+      "explanation": "The <video> element is used to embed video content in HTML documents."
+    },
+    {
+      "question_id": "HTMLQ010",
+      "question_type": "MCQ",
+      "difficulty": "easy",
+      "question_text": "What is the correct HTML element for playing audio files?",
+      "options": [
+        "<sound>",
+        "<audio>",
+        "<mp3>",
+        "<tune>"
+      ],
+      "correct_answer": "<audio>",
+      "explanation": "The <audio> element is used to embed audio content in HTML documents."
+    },
+    {
+      "question_id": "HTMLQ011",
+      "question_type": "MCQ",
+      "difficulty": "medium",
+      "question_text": "In HTML5, which element is used for marking up the structure of the document?",
+      "options": [
+        "<div>",
+        "<section>",
+        "<article>",
+        "All of the above"
+      ],
+      "correct_answer": "All of the above",
+      "explanation": "HTML5 introduced semantic elements like <section>, <article>, <header>, <nav>, etc., but <div> is still used for generic containers."
+    },
+    {
+      "question_id": "HTMLQ012",
+      "question_type": "MCQ",
+      "difficulty": "medium",
+      "question_text": "What is the purpose of the 'data-*' attributes in HTML5?",
+      "options": [
+        "To store data for the page",
+        "To provide extra styling",
+        "To validate form data",
+        "To link external data sources"
+      ],
+      "correct_answer": "To store data for the page",
+      "explanation": "The data-* attributes allow you to store custom data private to the page or application."
+    },
+    {
+      "question_id": "HTMLQ013",
+      "question_type": "MCQ",
+      "difficulty": "medium",
+      "question_text": "Which HTML5 element is used to define a piece of self-contained content?",
+      "options": [
+        "<section>",
+        "<div>",
+        "<article>",
+        "<aside>"
+      ],
+      "correct_answer": "<article>",
+      "explanation": "The <article> element represents a complete, self-contained composition in a document."
+    },
+    {
+      "question_id": "HTMLQ014",
+      "question_type": "MCQ",
+      "difficulty": "medium",
+      "question_text": "What is the correct way to link an external CSS file?",
+      "options": [
+        "<style src='mystyle.css'>",
+        "<css href='mystyle.css'>",
+        "<link rel='stylesheet' type='text/css' href='mystyle.css'>",
+        "<stylesheet>mystyle.css</stylesheet>"
+      ],
+      "correct_answer": "<link rel='stylesheet' type='text/css' href='mystyle.css'>",
+      "explanation": "The <link> tag with rel='stylesheet' is used to link external CSS files."
+    },
+    {
+      "question_id": "HTMLQ015",
+      "question_type": "MCQ",
+      "difficulty": "medium",
+      "question_text": "Which HTML attribute specifies an alternate text for an image?",
+      "options": [
+        "alt",
+        "title",
+        "src",
+        "longdesc"
+      ],
+      "correct_answer": "alt",
+      "explanation": "The alt attribute provides alternative text for an image if it cannot be displayed."
+    },
+    {
+      "question_id": "HTMLQ016",
+      "question_type": "MCQ",
+      "difficulty": "medium",
+      "question_text": "What is the purpose of the 'required' attribute in HTML5 form elements?",
+      "options": [
+        "To make the field mandatory before submitting the form",
+        "To specify the data type of the input",
+        "To set the maximum length of input",
+        "To indicate the input is disabled"
+      ],
+      "correct_answer": "To make the field mandatory before submitting the form",
+      "explanation": "The required attribute specifies that an input field must be filled out before submitting the form."
+    },
+    {
+      "question_id": "HTMLQ017",
+      "question_type": "MCQ",
+      "difficulty": "medium",
+      "question_text": "Which HTML5 element is used to define navigation links?",
+      "options": [
+        "<nav>",
+        "<navigate>",
+        "<navigation>",
+        "<menu>"
+      ],
+      "correct_answer": "<nav>",
+      "explanation": "The <nav> element defines a set of navigation links."
+    },
+    {
+      "question_id": "HTMLQ018",
+      "question_type": "MCQ",
+      "difficulty": "medium",
+      "question_text": "What is the correct HTML for creating a checkbox?",
+      "options": [
+        "<input type='check'>",
+        "<check>",
+        "<input type='checkbox'>",
+        "<checkbox>"
+      ],
+      "correct_answer": "<input type='checkbox'>",
+      "explanation": "Checkboxes are created using the <input> element with type='checkbox'."
+    },
+    {
+      "question_id": "HTMLQ019",
+      "question_type": "MCQ",
+      "difficulty": "medium",
+      "question_text": "Which HTML element is used to define important text?",
+      "options": [
+        "<b>",
+        "<strong>",
+        "<i>",
+        "<em>"
+      ],
+      "correct_answer": "<strong>",
+      "explanation": "The <strong> element indicates that its content has strong importance, seriousness, or urgency."
+    },
+    {
+      "question_id": "HTMLQ020",
+      "question_type": "MCQ",
+      "difficulty": "medium",
+      "question_text": "What is the purpose of the 'fieldset' element in HTML?",
+      "options": [
+        "To group related form elements",
+        "To create a field for input",
+        "To set the focus on a form",
+        "To validate form data"
+      ],
+      "correct_answer": "To group related form elements",
+      "explanation": "The <fieldset> element is used to group related elements in a form."
+    }
+  ]
+}

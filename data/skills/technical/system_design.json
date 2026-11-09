@@ -1,0 +1,139 @@
+{
+  "skill_metadata": {
+    "skill_id": "SK_TECH_04",
+    "skill_name": "System Design",
+    "track": "TECH",
+    "total_questions": 250
+  },
+  "questions": [
+    {
+      "question_id": "Q_SD_001",
+      "skill_id": "SK_TECH_04",
+      "round_type": "MCQ",
+      "difficulty": "easy",
+      "question_text": "What does CAP theorem state?",
+      "options": [
+        "Consistency, Availability, Partition tolerance - all three can be achieved simultaneously",
+        "Consistency, Availability, Partition tolerance - only two can be achieved simultaneously",
+        "Concurrency, Availability, Performance - trade-offs exist between them",
+        "Cost, Accuracy, Performance - only two can be optimized at once"
+      ],
+      "correct_answer": "Consistency, Availability, Partition tolerance - only two can be achieved simultaneously",
+      "explanation": "CAP theorem states that in a distributed data system, you can only guarantee two of the three properties: Consistency, Availability, and Partition tolerance."
+    },
+    {
+      "question_id": "Q_SD_002",
+      "skill_id": "SK_TECH_04",
+      "round_type": "MCQ",
+      "difficulty": "easy",
+      "question_text": "What is the main purpose of load balancing?",
+      "options": [
+        "To reduce the cost of servers",
+        "To distribute network traffic across multiple servers",
+        "To increase the security of the system",
+        "To backup data across multiple servers"
+      ],
+      "correct_answer": "To distribute network traffic across multiple servers",
+      "explanation": "Load balancing distributes incoming network traffic across multiple servers to ensure no single server is overwhelmed."
+    },
+    {
+      "question_id": "Q_SD_003",
+      "skill_id": "SK_TECH_04",
+      "round_type": "MCQ",
+      "difficulty": "medium",
+      "question_text": "Which design pattern is commonly used to implement a single instance of a class?",
+      "options": ["Factory", "Observer", "Singleton", "Strategy"],
+      "correct_answer": "Singleton",
+      "explanation": "The Singleton pattern ensures that a class has only one instance and provides a global point of access to it."
+    },
+    {
+      "question_id": "Q_SD_004",
+      "skill_id": "SK_TECH_04",
+      "round_type": "MCQ",
+      "difficulty": "medium",
+      "question_text": "What is the main advantage of using a Content Delivery Network (CDN)?",
+      "options": [
+        "Increased security",
+        "Reduced latency for users",
+        "Lower storage costs",
+        "Simplified application architecture"
+      ],
+      "correct_answer": "Reduced latency for users",
+      "explanation": "CDNs reduce latency by caching content closer to users geographically, reducing the distance data needs to travel."
+    },
+    {
+      "question_id": "Q_SD_005",
+      "skill_id": "SK_TECH_04",
+      "round_type": "MCQ",
+      "difficulty": "hard",
+      "question_text": "In a microservices architecture, what is the main challenge related to data consistency?",
+      "options": [
+        "Too much data storage required",
+        "Difficulty in maintaining ACID transactions across services",
+        "Inability to scale individual services",
+        "Increased network latency"
+      ],
+      "correct_answer": "Difficulty in maintaining ACID transactions across services",
+      "explanation": "In microservices, each service manages its own database, making it challenging to maintain ACID properties across service boundaries."
+    },
+    {
+      "question_id": "Q_SD_045",
+      "skill_id": "SK_TECH_04",
+      "round_type": "SCENARIO",
+      "difficulty": "medium",
+      "question_text": "Design a URL shortening service like bit.ly. What components would you consider?",
+      "evaluation_points": [
+        "Scalability requirements",
+        "Database design",
+        "Load balancing",
+        "Caching strategies",
+        "API design"
+      ],
+      "sample_response": "I would design components including: 1) API layer for shortening and redirection, 2) Hashing algorithm to generate short codes, 3) Database to store mappings, 4) Caching layer for frequently accessed URLs, 5) Analytics service for tracking clicks, 6) CDN for global distribution."
+    },
+    {
+      "question_id": "Q_SD_046",
+      "skill_id": "SK_TECH_04",
+      "round_type": "SCENARIO",
+      "difficulty": "hard",
+      "question_text": "How would you design a system to handle millions of concurrent users for a social media platform?",
+      "evaluation_points": [
+        "Horizontal scaling",
+        "Database sharding",
+        "Caching strategies",
+        "Message queues",
+        "CDN implementation",
+        "Load balancing"
+      ],
+      "sample_response": "I would implement: 1) Microservices architecture with API gateways, 2) Database sharding for user data, 3) Redis/Memcached for caching, 4) Message queues for asynchronous processing, 5) CDN for static content, 6) Multiple load balancers, 7) Content preloading, 8) Eventual consistency models."
+    },
+    {
+      "question_id": "Q_SD_150",
+      "skill_id": "SK_TECH_04",
+      "round_type": "HR",
+      "difficulty": "medium",
+      "question_text": "How do you approach system design problems when requirements are not clearly defined?",
+      "topic": "problem solving",
+      "evaluation_criteria": [
+        "Requirement gathering",
+        "Assumption making",
+        "Scalability planning",
+        "Risk assessment"
+      ]
+    },
+    {
+      "question_id": "Q_SD_151",
+      "skill_id": "SK_TECH_04",
+      "round_type": "HR",
+      "difficulty": "hard",
+      "question_text": "Describe a system design you implemented that had to handle unexpected growth in users. How did you handle it?",
+      "topic": "scalability experience",
+      "evaluation_criteria": [
+        "Real-world experience",
+        "Problem identification",
+        "Solution implementation",
+        "Results and lessons learned"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,873 @@
+{
+  "skill_name": "React",
+  "skill_id": "react",
+  "description": "React JavaScript library for building user interfaces",
+  "questions": {
+    "easy": [
+      {
+        "id": "REACT_EASY_001",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is React primarily used for?",
+        "options": [
+          "Server-side programming",
+          "Building user interfaces",
+          "Database management",
+          "Network protocols"
+        ],
+        "correct_answer": "Building user interfaces",
+        "explanation": "React is a JavaScript library primarily used for building user interfaces, especially for single-page applications.",
+        "keywords": ["react", "ui", "javascript", "frontend"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_EASY_002",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which company created React?",
+        "options": [
+          "Google",
+          "Microsoft",
+          "Facebook",
+          "Apple"
+        ],
+        "correct_answer": "Facebook",
+        "explanation": "React was developed and is maintained by Facebook (now Meta).",
+        "keywords": ["react", "facebook", "history", "company"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_EASY_003",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is JSX in React?",
+        "options": [
+          "A JavaScript library",
+          "A JavaScript syntax extension that looks like HTML",
+          "A CSS framework",
+          "A database technology"
+        ],
+        "correct_answer": "A JavaScript syntax extension that looks like HTML",
+        "explanation": "JSX is a syntax extension for JavaScript that allows you to write HTML-like code in your JavaScript files.",
+        "keywords": ["react", "jsx", "syntax", "javascript"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_EASY_004",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "How do you create a React component?",
+        "options": [
+          "Using a function or class",
+          "Using only functions",
+          "Using only classes",
+          "Using a constructor"
+        ],
+        "correct_answer": "Using a function or class",
+        "explanation": "In React, components can be created as either functional components (using functions) or class components (using ES6 classes).",
+        "keywords": ["react", "component", "function", "class"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_EASY_005",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the virtual DOM in React?",
+        "options": [
+          "A copy of the actual DOM",
+          "A lightweight representation of the actual DOM",
+          "A completely different DOM",
+          "A database technology"
+        ],
+        "correct_answer": "A lightweight representation of the actual DOM",
+        "explanation": "The virtual DOM is React's lightweight copy of the actual DOM that allows for efficient updates and rendering.",
+        "keywords": ["react", "virtual dom", "dom", "performance"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_EASY_006",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which method is required in a React class component?",
+        "options": [
+          "render()",
+          "constructor()",
+          "componentDidMount()",
+          "componentDidUpdate()"
+        ],
+        "correct_answer": "render()",
+        "explanation": "The render() method is the only required method in a React class component and returns the JSX to be rendered.",
+        "keywords": ["react", "class component", "render", "method"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_EASY_007",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "How do you pass data to a React component?",
+        "options": [
+          "Using states",
+          "Using props",
+          "Using refs",
+          "Using contexts"
+        ],
+        "correct_answer": "Using props",
+        "explanation": "Props (short for properties) are used to pass data from a parent component to a child component in React.",
+        "keywords": ["react", "props", "data", "component"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_EASY_008",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the correct way to write a React component name?",
+        "options": [
+          "lowercase",
+          "camelCase",
+          "PascalCase",
+          "snake_case"
+        ],
+        "correct_answer": "PascalCase",
+        "explanation": "React component names should be written in PascalCase (with the first letter capitalized) to distinguish them from regular HTML elements.",
+        "keywords": ["react", "naming", "convention", "component"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_EASY_009",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the purpose of keys in React lists?",
+        "options": [
+          "To style list items",
+          "To identify which items have changed, added, or removed",
+          "To add event listeners",
+          "To validate data"
+        ],
+        "correct_answer": "To identify which items have changed, added, or removed",
+        "explanation": "Keys help React identify which items have changed, are added, or are removed in a list for efficient updates.",
+        "keywords": ["react", "keys", "lists", "performance"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_EASY_010",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which hook is used to manage state in functional components?",
+        "options": [
+          "useEffect",
+          "useState",
+          "useContext",
+          "useReducer"
+        ],
+        "correct_answer": "useState",
+        "explanation": "The useState hook is used to add state to functional components in React.",
+        "keywords": ["react", "hooks", "state", "useState"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_EASY_011",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is Babel in the context of React?",
+        "options": [
+          "A package manager",
+          "A JavaScript compiler that converts JSX to JavaScript",
+          "A testing framework",
+          "A CSS preprocessor"
+        ],
+        "correct_answer": "A JavaScript compiler that converts JSX to JavaScript",
+        "explanation": "Babel is a JavaScript compiler that transforms JSX and other modern JavaScript features into code that browsers can understand.",
+        "keywords": ["react", "babel", "compiler", "jsx"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_EASY_012",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the correct way to handle events in React?",
+        "options": [
+          "Using lowercase event names like onclick",
+          "Using camelCase event names like onClick",
+          "Using uppercase event names like ONCLICK",
+          "Using hyphens like on-click"
+        ],
+        "correct_answer": "Using camelCase event names like onClick",
+        "explanation": "React follows camelCase naming convention for event handlers, such as onClick, onMouseOver, etc.",
+        "keywords": ["react", "events", "onclick", "naming"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_EASY_013",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "How do you import React in a component?",
+        "options": [
+          "import { React } from 'react'",
+          "import React from 'react'",
+          "require('react')",
+          "Both b and c are correct"
+        ],
+        "correct_answer": "Both b and c are correct",
+        "explanation": "You can import React using ES6 modules (import React from 'react') or CommonJS (require('react')).",
+        "keywords": ["react", "import", "modules", "syntax"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_EASY_014",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the purpose of the useEffect hook?",
+        "options": [
+          "To manage state",
+          "To handle side effects in functional components",
+          "To create components",
+          "To validate props"
+        ],
+        "correct_answer": "To handle side effects in functional components",
+        "explanation": "The useEffect hook is used to handle side effects in functional components, such as data fetching, subscriptions, or manually changing the DOM.",
+        "keywords": ["react", "hooks", "useEffect", "side effects"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_EASY_015",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "In React, what is a controlled component?",
+        "options": [
+          "A component that controls other components",
+          "A form component where the form data is handled by the React state",
+          "A component that is controlled by the DOM",
+          "A component with a constructor"
+        ],
+        "correct_answer": "A form component where the form data is handled by the React state",
+        "explanation": "A controlled component is a form component where the value is controlled by the React state, rather than the DOM.",
+        "keywords": ["react", "controlled component", "forms", "state"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_EASY_016",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the correct way to write inline styles in React?",
+        "options": [
+          "style='color: red'",
+          "style={{color: 'red'}}",
+          "styles={{color: 'red'}}",
+          "style={'color: red'}"
+        ],
+        "correct_answer": "style={{color: 'red'}}",
+        "explanation": "In React, inline styles are written as objects using double curly braces: style={{property: 'value'}}.",
+        "keywords": ["react", "styles", "inline styles", "css"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_EASY_017",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the purpose of React Developer Tools?",
+        "options": [
+          "To build React applications",
+          "To debug React applications",
+          "To test React applications",
+          "To deploy React applications"
+        ],
+        "correct_answer": "To debug React applications",
+        "explanation": "React Developer Tools is a browser extension that helps developers inspect and debug React component hierarchies.",
+        "keywords": ["react", "developer tools", "debugging", "extension"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_EASY_018",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "How do you create a React app using Create React App?",
+        "options": [
+          "npm create-react-app my-app",
+          "npx create-react-app my-app",
+          "npm install create-react-app",
+          "react create my-app"
+        ],
+        "correct_answer": "npx create-react-app my-app",
+        "explanation": "The standard way to create a new React app is using npx create-react-app my-app.",
+        "keywords": ["react", "create react app", "npx", "cli"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_EASY_019",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the purpose of the render() method in a React class component?",
+        "options": [
+          "To initialize the component",
+          "To update the component",
+          "To return the JSX to be rendered",
+          "To clean up the component"
+        ],
+        "correct_answer": "To return the JSX to be rendered",
+        "explanation": "The render() method is responsible for returning the JSX that represents the UI of the component.",
+        "keywords": ["react", "class component", "render", "jsx"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_EASY_020",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which lifecycle method is called after a component is rendered for the first time?",
+        "options": [
+          "componentWillMount",
+          "componentDidMount",
+          "render",
+          "constructor"
+        ],
+        "correct_answer": "componentDidMount",
+        "explanation": "componentDidMount is called after the component is rendered to the DOM for the first time, making it a good place for side effects.",
+        "keywords": ["react", "lifecycle", "componentDidMount", "mounting"],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ],
+    "medium": [
+      {
+        "id": "REACT_MEDIUM_001",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the difference between state and props in React?",
+        "options": [
+          "There is no difference",
+          "Props are used for communication between components, state is internal to a component",
+          "State is used for communication between components, props are internal to a component",
+          "Props can be changed, state cannot"
+        ],
+        "correct_answer": "Props are used for communication between components, state is internal to a component",
+        "explanation": "Props are passed from parent to child components for communication, while state is internal data managed by the component itself.",
+        "keywords": ["react", "state", "props", "data flow"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_MEDIUM_002",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of React's Context API?",
+        "options": [
+          "To provide a way to pass data through the component tree without having to pass props down manually at every level",
+          "To manage component state",
+          "To handle side effects",
+          "To optimize component rendering"
+        ],
+        "correct_answer": "To provide a way to pass data through the component tree without having to pass props down manually at every level",
+        "explanation": "The Context API allows data to be passed to components at any level without explicitly passing props through each intermediate component.",
+        "keywords": ["react", "context", "props drilling", "data flow"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_MEDIUM_003",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the difference between useMemo and useCallback hooks?",
+        "options": [
+          "There is no difference",
+          "useMemo memoizes values, useCallback memoizes functions",
+          "useCallback memoizes values, useMemo memoizes functions",
+          "useMemo is for state, useCallback is for props"
+        ],
+        "correct_answer": "useMemo memoizes values, useCallback memoizes functions",
+        "explanation": "useMemo is used to memoize values and prevent unnecessary recalculations, while useCallback is used to memoize functions.",
+        "keywords": ["react", "hooks", "useMemo", "useCallback", "memoization"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_MEDIUM_004",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of React.memo()?",
+        "options": [
+          "To create a new component",
+          "To optimize functional components by preventing unnecessary re-renders",
+          "To manage state in functional components",
+          "To handle side effects"
+        ],
+        "correct_answer": "To optimize functional components by preventing unnecessary re-renders",
+        "explanation": "React.memo is a higher-order component that memoizes a component, preventing re-renders when props haven't changed.",
+        "keywords": ["react", "memo", "performance", "optimization"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_MEDIUM_005",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "How do you handle forms with validation in React?",
+        "options": [
+          "Only using HTML5 validation",
+          "Using controlled components with state to track input values and validation",
+          "Using only DOM manipulation",
+          "Using CSS only"
+        ],
+        "correct_answer": "Using controlled components with state to track input values and validation",
+        "explanation": "In React, forms are typically handled using controlled components where state tracks the input values and validation logic.",
+        "keywords": ["react", "forms", "validation", "controlled components"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_MEDIUM_006",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of the key prop in React lists?",
+        "options": [
+          "To add styling to list items",
+          "To help React identify which items have changed, added, or removed",
+          "To add event listeners to list items",
+          "To validate list items"
+        ],
+        "correct_answer": "To help React identify which items have changed, added, or removed",
+        "explanation": "Keys help React efficiently update lists by identifying which items have changed, allowing for optimized rendering.",
+        "keywords": ["react", "keys", "lists", "performance"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_MEDIUM_007",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the difference between synthetic events and native events in React?",
+        "options": [
+          "There is no difference",
+          "Synthetic events are React's cross-browser wrapper around native events",
+          "Native events are React's events",
+          "Synthetic events only work in Chrome"
+        ],
+        "correct_answer": "Synthetic events are React's cross-browser wrapper around native events",
+        "explanation": "React's synthetic events are a cross-browser wrapper around native browser events, providing consistent behavior across different browsers.",
+        "keywords": ["react", "events", "synthetic events", "cross-browser"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_MEDIUM_008",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "How does React's reconciliation algorithm work?",
+        "options": [
+          "It re-renders the entire component tree",
+          "It compares the previous and current virtual DOM trees and only updates the differences",
+          "It only updates the DOM when state changes",
+          "It only updates the DOM when props change"
+        ],
+        "correct_answer": "It compares the previous and current virtual DOM trees and only updates the differences",
+        "explanation": "React's reconciliation algorithm compares the virtual DOM trees and efficiently updates only the parts that have changed.",
+        "keywords": ["react", "reconciliation", "virtual dom", "algorithm"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_MEDIUM_009",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of React's StrictMode?",
+        "options": [
+          "To make components render faster",
+          "To highlight potential problems in an application",
+          "To enforce styling rules",
+          "To handle errors"
+        ],
+        "correct_answer": "To highlight potential problems in an application",
+        "explanation": "React's StrictMode is a development tool that highlights potential problems in an application, such as unsafe lifecycle methods.",
+        "keywords": ["react", "strictmode", "development", "warnings"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_MEDIUM_010",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the difference between shallow rendering and full rendering in React testing?",
+        "options": [
+          "There is no difference",
+          "Shallow rendering renders only one component level deep, full rendering renders the entire component tree",
+          "Full rendering renders only one component level deep, shallow rendering renders the entire component tree",
+          "Shallow rendering is faster than full rendering"
+        ],
+        "correct_answer": "Shallow rendering renders only one component level deep, full rendering renders the entire component tree",
+        "explanation": "Shallow rendering tests a component one level deep without rendering child components, while full rendering renders the complete component tree.",
+        "keywords": ["react", "testing", "shallow rendering", "full rendering"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_MEDIUM_011",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of React's forwardRef?",
+        "options": [
+          "To create references",
+          "To pass refs through a component to a child component",
+          "To forward props",
+          "To handle routing"
+        ],
+        "correct_answer": "To pass refs through a component to a child component",
+        "explanation": "forwardRef is a React function that allows parent components to pass refs to child components, particularly useful with higher-order components.",
+        "keywords": ["react", "forwardref", "refs", "hoc"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_MEDIUM_012",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "How do you implement conditional rendering in React?",
+        "options": [
+          "Using if statements only",
+          "Using logical &&, ternary operator, or if statements",
+          "Using CSS only",
+          "Using JavaScript only"
+        ],
+        "correct_answer": "Using logical &&, ternary operator, or if statements",
+        "explanation": "Conditional rendering in React can be achieved using JavaScript expressions like logical &&, ternary operators, or traditional if statements.",
+        "keywords": ["react", "conditional rendering", "javascript", "logic"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_MEDIUM_013",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of React's Error Boundaries?",
+        "options": [
+          "To catch JavaScript errors in components",
+          "To handle network errors",
+          "To validate form inputs",
+          "To manage state errors"
+        ],
+        "correct_answer": "To catch JavaScript errors in components",
+        "explanation": "Error Boundaries are React components that catch JavaScript errors anywhere in the child component tree and log those errors.",
+        "keywords": ["react", "error boundaries", "error handling", "components"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_MEDIUM_014",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of React's Portals?",
+        "options": [
+          "To create new components",
+          "To render children into a DOM node that exists outside the DOM hierarchy of the parent component",
+          "To handle routing",
+          "To manage state"
+        ],
+        "correct_answer": "To render children into a DOM node that exists outside the DOM hierarchy of the parent component",
+        "explanation": "Portals provide a way to render children into a DOM node that exists outside the DOM hierarchy of the parent component.",
+        "keywords": ["react", "portals", "dom", "rendering"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_MEDIUM_015",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the difference between useEffect and useLayoutEffect?",
+        "options": [
+          "There is no difference",
+          "useEffect runs after browser paint, useLayoutEffect runs synchronously after all DOM mutations",
+          "useLayoutEffect runs after browser paint, useEffect runs synchronously after all DOM mutations",
+          "useEffect is for state, useLayoutEffect is for props"
+        ],
+        "correct_answer": "useEffect runs after browser paint, useLayoutEffect runs synchronously after all DOM mutations",
+        "explanation": "useEffect runs asynchronously after the DOM updates are painted to the screen, while useLayoutEffect runs synchronously after DOM mutations but before browser paint.",
+        "keywords": ["react", "hooks", "useEffect", "useLayoutEffect", "dom"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_MEDIUM_016",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "How do you optimize React performance?",
+        "options": [
+          "Using only functional components",
+          "Using React.memo, useCallback, useMemo, and code splitting",
+          "Using only class components",
+          "Using CSS only"
+        ],
+        "correct_answer": "Using React.memo, useCallback, useMemo, and code splitting",
+        "explanation": "React performance can be optimized using techniques like React.memo for component memoization, useCallback and useMemo for preventing unnecessary recalculations, and code splitting.",
+        "keywords": ["react", "performance", "optimization", "memoization"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_MEDIUM_017",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of React's Suspense component?",
+        "options": [
+          "To handle errors",
+          "To wrap components that might suspend rendering while loading data",
+          "To manage state",
+          "To handle routing"
+        ],
+        "correct_answer": "To wrap components that might suspend rendering while loading data",
+        "explanation": "Suspense lets you specify the loading state for components that aren't ready to render yet, commonly used with lazy loading.",
+        "keywords": ["react", "suspense", "loading", "lazy loading"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_MEDIUM_018",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of React's lazy function?",
+        "options": [
+          "To make components render slowly",
+          "To enable code splitting with dynamic imports",
+          "To add delays to rendering",
+          "To handle errors"
+        ],
+        "correct_answer": "To enable code splitting with dynamic imports",
+        "explanation": "React.lazy enables code splitting by allowing you to dynamically import components, which can be rendered like regular components.",
+        "keywords": ["react", "lazy", "code splitting", "dynamic import"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_MEDIUM_019",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the difference between controlled and uncontrolled components?",
+        "options": [
+          "There is no difference",
+          "Controlled components are managed by React state, uncontrolled components are managed by the DOM",
+          "Uncontrolled components are managed by React state, controlled components are managed by the DOM",
+          "Controlled components are faster than uncontrolled components"
+        ],
+        "correct_answer": "Controlled components are managed by React state, uncontrolled components are managed by the DOM",
+        "explanation": "Controlled components have their state managed by React and update it through event handlers, while uncontrolled components manage their own state via the DOM.",
+        "keywords": ["react", "controlled", "uncontrolled", "forms"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_MEDIUM_020",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "How do you handle side effects in React functional components?",
+        "options": [
+          "Using setState",
+          "Using the useEffect hook",
+          "Using props",
+          "Using refs"
+        ],
+        "correct_answer": "Using the useEffect hook",
+        "explanation": "The useEffect hook is used to handle side effects in functional components, such as data fetching, subscriptions, or DOM manipulation.",
+        "keywords": ["react", "side effects", "useEffect", "hooks"],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ],
+    "advanced": [
+      {
+        "id": "REACT_ADVANCED_001",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain React's Fiber reconciliation algorithm and how it enables features like time-slicing and suspense. How does Fiber improve the user experience compared to the previous stack reconciler?",
+        "keywords": ["react", "fiber", "reconciliation", "time-slicing", "suspense", "performance"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_ADVANCED_002",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe the implementation of React's Context API. How does it work under the hood, and what are the performance implications of using Context for state management in large applications?",
+        "keywords": ["react", "context", "state management", "performance", "implementation"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_ADVANCED_003",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain the React hooks implementation and the rules of hooks. How does React track hooks in the correct order, and what happens when the rules of hooks are violated?",
+        "keywords": ["react", "hooks", "rules of hooks", "implementation", "rendering"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_ADVANCED_004",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Analyze the trade-offs between using Redux and React's built-in state management for large-scale applications. When would you choose one over the other?",
+        "keywords": ["react", "redux", "state management", "scalability", "architecture"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_ADVANCED_005",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe how React's concurrent mode works and its impact on rendering. What are the benefits and challenges of concurrent rendering?",
+        "keywords": ["react", "concurrent mode", "rendering", "scheduling", "performance"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_ADVANCED_006",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain the concept of React's render props pattern and higher-order components (HOCs). How do they compare to hooks for code reuse, and when would you use each approach?",
+        "keywords": ["react", "render props", "hoc", "code reuse", "patterns"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_ADVANCED_007",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "How does React's reconciliation algorithm handle key changes in lists? Explain the different scenarios and their performance implications.",
+        "keywords": ["react", "reconciliation", "keys", "lists", "performance"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_ADVANCED_008",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe the implementation of React's error boundaries and how they interact with the component lifecycle. What are the limitations of error boundaries?",
+        "keywords": ["react", "error boundaries", "lifecycle", "error handling", "implementation"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_ADVANCED_009",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain how React's batching mechanism works for state updates. How has this changed in React 18 with automatic batching?",
+        "keywords": ["react", "batching", "state", "performance", "react 18"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_ADVANCED_0010",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Analyze the performance implications of different state management approaches in React: local state, Context API, and external libraries like Redux or Zustand.",
+        "keywords": ["react", "state management", "performance", "context", "redux", "zustand"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_ADVANCED_0011",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe how React's custom hooks enable code reuse and abstraction. What are the best practices for creating and using custom hooks?",
+        "keywords": ["react", "custom hooks", "abstraction", "code reuse", "best practices"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_ADVANCED_0012",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain how React's memoization techniques (React.memo, useMemo, useCallback) work internally and their performance trade-offs.",
+        "keywords": ["react", "memoization", "react.memo", "usememo", "usecallback", "performance"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_ADVANCED_0013",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "How does React handle refs internally? Explain the differences between useRef, callback refs, and createRef, and their use cases.",
+        "keywords": ["react", "refs", "useref", "callback refs", "createref", "implementation"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_ADVANCED_0014",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe React's server components and how they change the traditional client-server architecture. What are the benefits and limitations?",
+        "keywords": ["react", "server components", "architecture", "ssr", "performance"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_ADVANCED_0015",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain how React's Suspense and concurrent features work together to improve user experience. What are the challenges in implementing concurrent UI?",
+        "keywords": ["react", "suspense", "concurrent", "user experience", "implementation"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_ADVANCED_0016",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Analyze the security implications of React applications, including XSS prevention, secure state management, and safe component implementation.",
+        "keywords": ["react", "security", "xss", "state management", "vulnerabilities"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_ADVANCED_0017",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "How does React's testing ecosystem work? Compare different testing strategies for components, hooks, and application logic.",
+        "keywords": ["react", "testing", "jest", "react testing library", "strategies"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_ADVANCED_0018",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe how React's virtual DOM implementation differs from other frameworks. What are the advantages and limitations of this approach?",
+        "keywords": ["react", "virtual dom", "frameworks", "comparison", "implementation"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_ADVANCED_0019",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain React's hydration process for server-side rendered applications. What are the challenges and best practices?",
+        "keywords": ["react", "hydration", "ssr", "server-side rendering", "best practices"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "REACT_ADVANCED_0020",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "How do you architect a large-scale React application? Discuss patterns for state management, component organization, and performance optimization.",
+        "keywords": ["react", "architecture", "scalability", "patterns", "performance"],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ]
+  }
+}

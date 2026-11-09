@@ -1,0 +1,873 @@
+{
+  "skill_name": "SQL Extended",
+  "skill_id": "sql_extended",
+  "description": "Advanced SQL concepts and database management",
+  "questions": {
+    "easy": [
+      {
+        "id": "SQL_EASY_001",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What does SQL stand for?",
+        "options": [
+          "Structured Query Language",
+          "Sequential Query Language",
+          "Simple Query Language",
+          "Standard Query Language"
+        ],
+        "correct_answer": "Structured Query Language",
+        "explanation": "SQL stands for Structured Query Language, which is used to manage and manipulate relational databases.",
+        "keywords": ["sql", "structured", "query", "language"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_EASY_002",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which SQL command is used to retrieve data from a database?",
+        "options": [
+          "SELECT",
+          "INSERT",
+          "UPDATE",
+          "DELETE"
+        ],
+        "correct_answer": "SELECT",
+        "explanation": "The SELECT command is used to retrieve data from a database table.",
+        "keywords": ["sql", "select", "retrieve", "data"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_EASY_003",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the purpose of the WHERE clause in SQL?",
+        "options": [
+          "To sort the results",
+          "To filter records based on a condition",
+          "To join tables",
+          "To group records"
+        ],
+        "correct_answer": "To filter records based on a condition",
+        "explanation": "The WHERE clause is used to filter records based on a specified condition.",
+        "keywords": ["sql", "where", "filter", "condition"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_EASY_004",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which SQL command is used to add new records to a table?",
+        "options": [
+          "ADD",
+          "INSERT",
+          "CREATE",
+          "APPEND"
+        ],
+        "correct_answer": "INSERT",
+        "explanation": "The INSERT command is used to add new records to a database table.",
+        "keywords": ["sql", "insert", "add", "records"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_EASY_005",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What does the DISTINCT keyword do in SQL?",
+        "options": [
+          "Removes duplicates from the result set",
+          "Orders the results",
+          "Groups the results",
+          "Joins tables"
+        ],
+        "correct_answer": "Removes duplicates from the result set",
+        "explanation": "The DISTINCT keyword is used to return only unique values in the result set.",
+        "keywords": ["sql", "distinct", "unique", "duplicate"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_EASY_006",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which SQL command is used to modify existing records in a table?",
+        "options": [
+          "CHANGE",
+          "MODIFY",
+          "ALTER",
+          "UPDATE"
+        ],
+        "correct_answer": "UPDATE",
+        "explanation": "The UPDATE command is used to modify existing records in a database table.",
+        "keywords": ["sql", "update", "modify", "records"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_EASY_007",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the purpose of the ORDER BY clause in SQL?",
+        "options": [
+          "To filter records",
+          "To sort the results",
+          "To group records",
+          "To join tables"
+        ],
+        "correct_answer": "To sort the results",
+        "explanation": "The ORDER BY clause is used to sort the result set in ascending or descending order.",
+        "keywords": ["sql", "order by", "sort", "ascending", "descending"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_EASY_008",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which SQL command is used to remove records from a table?",
+        "options": [
+          "REMOVE",
+          "DROP",
+          "DELETE",
+          "ERASE"
+        ],
+        "correct_answer": "DELETE",
+        "explanation": "The DELETE command is used to remove records from a database table.",
+        "keywords": ["sql", "delete", "remove", "records"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_EASY_009",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is a primary key in SQL?",
+        "options": [
+          "A key used to encrypt data",
+          "A unique identifier for each record in a table",
+          "A foreign key from another table",
+          "A password for database access"
+        ],
+        "correct_answer": "A unique identifier for each record in a table",
+        "explanation": "A primary key is a column or set of columns that uniquely identifies each record in a table.",
+        "keywords": ["sql", "primary key", "unique", "identifier"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_EASY_0010",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What does the LIKE operator do in SQL?",
+        "options": [
+          "Compares two values",
+          "Matches patterns in string data",
+          "Adds two numbers",
+          "Counts records"
+        ],
+        "correct_answer": "Matches patterns in string data",
+        "explanation": "The LIKE operator is used to match patterns in string data with wildcard characters.",
+        "keywords": ["sql", "like", "pattern", "string", "wildcard"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_EASY_0011",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the purpose of the GROUP BY clause in SQL?",
+        "options": [
+          "To sort results",
+          "To filter records",
+          "To group rows with same values",
+          "To join tables"
+        ],
+        "correct_answer": "To group rows with same values",
+        "explanation": "The GROUP BY clause is used to group rows that have the same values in specified columns.",
+        "keywords": ["sql", "group by", "group", "aggregate"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_EASY_0012",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which SQL function is used to count the number of rows?",
+        "options": [
+          "SUM()",
+          "COUNT()",
+          "TOTAL()",
+          "NUMBER()"
+        ],
+        "correct_answer": "COUNT()",
+        "explanation": "The COUNT() function is used to count the number of rows in a result set.",
+        "keywords": ["sql", "count", "function", "rows"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_EASY_0013",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is a foreign key in SQL?",
+        "options": [
+          "A key from a foreign country",
+          "A field that refers to the primary key of another table",
+          "A type of encryption key",
+          "A key for foreign databases"
+        ],
+        "correct_answer": "A field that refers to the primary key of another table",
+        "explanation": "A foreign key is a field that refers to the primary key of another table, establishing a relationship between tables.",
+        "keywords": ["sql", "foreign key", "primary key", "relationship"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_EASY_0014",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What does the AS keyword do in SQL?",
+        "options": [
+          "Creates an alias for a column or table",
+          "Adds two values",
+          "Sorts the results",
+          "Filters the results"
+        ],
+        "correct_answer": "Creates an alias for a column or table",
+        "explanation": "The AS keyword is used to create an alias for a column or table in the result set.",
+        "keywords": ["sql", "as", "alias", "column", "table"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_EASY_0015",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which SQL clause is used to filter groups?",
+        "options": [
+          "WHERE",
+          "HAVING",
+          "FILTER",
+          "GROUP"
+        ],
+        "correct_answer": "HAVING",
+        "explanation": "The HAVING clause is used to filter groups after the GROUP BY clause.",
+        "keywords": ["sql", "having", "group", "filter"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_EASY_0016",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the purpose of the JOIN clause in SQL?",
+        "options": [
+          "To sort data",
+          "To combine rows from two or more tables",
+          "To filter data",
+          "To group data"
+        ],
+        "correct_answer": "To combine rows from two or more tables",
+        "explanation": "The JOIN clause is used to combine rows from two or more tables based on a related column.",
+        "keywords": ["sql", "join", "combine", "tables"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_EASY_0017",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which SQL command is used to create a new table?",
+        "options": [
+          "NEW TABLE",
+          "CREATE TABLE",
+          "MAKE TABLE",
+          "ADD TABLE"
+        ],
+        "correct_answer": "CREATE TABLE",
+        "explanation": "The CREATE TABLE command is used to create a new table in a database.",
+        "keywords": ["sql", "create table", "new", "table"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_EASY_0018",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What does the NULL value represent in SQL?",
+        "options": [
+          "Zero",
+          "Empty string",
+          "Unknown or missing value",
+          "False"
+        ],
+        "correct_answer": "Unknown or missing value",
+        "explanation": "NULL represents an unknown or missing value in SQL, not zero or an empty string.",
+        "keywords": ["sql", "null", "unknown", "missing", "value"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_EASY_0019",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the difference between INNER JOIN and LEFT JOIN?",
+        "options": [
+          "No difference",
+          "INNER JOIN returns matching rows, LEFT JOIN returns all rows from left table",
+          "LEFT JOIN returns matching rows, INNER JOIN returns all rows from left table",
+          "INNER JOIN is faster than LEFT JOIN"
+        ],
+        "correct_answer": "INNER JOIN returns matching rows, LEFT JOIN returns all rows from left table",
+        "explanation": "INNER JOIN returns only matching rows from both tables, while LEFT JOIN returns all rows from the left table.",
+        "keywords": ["sql", "inner join", "left join", "join", "matching"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_EASY_0020",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which SQL function is used to calculate the average of values?",
+        "options": [
+          "MEAN()",
+          "AVERAGE()",
+          "MEDIAN()",
+          "AVG()"
+        ],
+        "correct_answer": "AVG()",
+        "explanation": "The AVG() function is used to calculate the average of values in a column.",
+        "keywords": ["sql", "avg", "average", "function"],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ],
+    "medium": [
+      {
+        "id": "SQL_MEDIUM_001",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the difference between UNION and UNION ALL in SQL?",
+        "options": [
+          "No difference",
+          "UNION removes duplicates, UNION ALL keeps duplicates",
+          "UNION ALL removes duplicates, UNION keeps duplicates",
+          "UNION is for joins, UNION ALL is for subqueries"
+        ],
+        "correct_answer": "UNION removes duplicates, UNION ALL keeps duplicates",
+        "explanation": "UNION combines result sets and removes duplicates, while UNION ALL combines result sets and keeps duplicates.",
+        "keywords": ["sql", "union", "union all", "duplicates", "result set"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_MEDIUM_002",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is a correlated subquery in SQL?",
+        "options": [
+          "A subquery that runs independently",
+          "A subquery that depends on the outer query",
+          "A subquery with JOINs",
+          "A subquery with aggregate functions"
+        ],
+        "correct_answer": "A subquery that depends on the outer query",
+        "explanation": "A correlated subquery depends on the outer query and is executed once for each row processed by the outer query.",
+        "keywords": ["sql", "subquery", "correlated", "dependent", "execution"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_MEDIUM_003",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of indexes in SQL?",
+        "options": [
+          "To encrypt data",
+          "To improve query performance",
+          "To backup data",
+          "To validate data"
+        ],
+        "correct_answer": "To improve query performance",
+        "explanation": "Indexes are used to improve the speed of data retrieval operations on database tables.",
+        "keywords": ["sql", "index", "performance", "retrieval", "speed"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_MEDIUM_004",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is normalization in SQL?",
+        "options": [
+          "To make data look uniform",
+          "To reduce redundancy and improve data integrity",
+          "To encrypt data",
+          "To compress data"
+        ],
+        "correct_answer": "To reduce redundancy and improve data integrity",
+        "explanation": "Normalization is the process of organizing data to reduce redundancy and improve data integrity.",
+        "keywords": ["sql", "normalization", "redundancy", "integrity", "organization"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_MEDIUM_005",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the difference between clustered and non-clustered indexes?",
+        "options": [
+          "No difference",
+          "Clustered physically sorts data, non-clustered doesn't",
+          "Non-clustered physically sorts data, clustered doesn't",
+          "Clustered is faster than non-clustered"
+        ],
+        "correct_answer": "Clustered physically sorts data, non-clustered doesn't",
+        "explanation": "A clustered index determines the physical order of data in a table, while a non-clustered index doesn't.",
+        "keywords": ["sql", "clustered", "non-clustered", "index", "physical order"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_MEDIUM_006",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What are transactions in SQL?",
+        "options": [
+          "Financial operations",
+          "A sequence of operations treated as a single unit",
+          "Database connections",
+          "Query results"
+        ],
+        "correct_answer": "A sequence of operations treated as a single unit",
+        "explanation": "Transactions are sequences of database operations treated as a single unit that must be completed entirely or rolled back.",
+        "keywords": ["sql", "transaction", "sequence", "unit", "atomic"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_MEDIUM_007",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is ACID in SQL transactions?",
+        "options": [
+          "A database acid test",
+          "Atomicity, Consistency, Isolation, Durability",
+          "A coding standard",
+          "A query optimization technique"
+        ],
+        "correct_answer": "Atomicity, Consistency, Isolation, Durability",
+        "explanation": "ACID stands for Atomicity, Consistency, Isolation, and Durability - properties of reliable database transactions.",
+        "keywords": ["sql", "acid", "atomicity", "consistency", "isolation", "durability"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_MEDIUM_008",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of the CASE statement in SQL?",
+        "options": [
+          "To handle errors",
+          "To perform conditional logic",
+          "To create loops",
+          "To define functions"
+        ],
+        "correct_answer": "To perform conditional logic",
+        "explanation": "The CASE statement allows conditional logic in SQL queries, similar to if-then-else statements.",
+        "keywords": ["sql", "case", "conditional", "logic", "if-then"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_MEDIUM_009",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is a view in SQL?",
+        "options": [
+          "A physical table",
+          "A virtual table based on a query",
+          "A stored procedure",
+          "A trigger"
+        ],
+        "correct_answer": "A virtual table based on a query",
+        "explanation": "A view is a virtual table based on the result of an SQL query, not stored physically.",
+        "keywords": ["sql", "view", "virtual table", "query", "virtual"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_MEDIUM_0010",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the difference between DELETE and TRUNCATE in SQL?",
+        "options": [
+          "No difference",
+          "TRUNCATE is faster and cannot be rolled back",
+          "DELETE is faster and cannot be rolled back",
+          "TRUNCATE only works with specific data types"
+        ],
+        "correct_answer": "TRUNCATE is faster and cannot be rolled back",
+        "explanation": "TRUNCATE is faster than DELETE as it removes all rows at once and cannot be rolled back in most databases.",
+        "keywords": ["sql", "delete", "truncate", "performance", "rollback"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_MEDIUM_0011",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What are window functions in SQL?",
+        "options": [
+          "Functions that operate on windows",
+          "Functions that perform calculations across rows related to the current row",
+          "Functions for GUI applications",
+          "Functions for database connections"
+        ],
+        "correct_answer": "Functions that perform calculations across rows related to the current row",
+        "explanation": "Window functions perform calculations across a set of rows related to the current row without collapsing the result set.",
+        "keywords": ["sql", "window functions", "calculations", "rows", "partition"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_MEDIUM_0012",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of the OVER() clause in SQL?",
+        "options": [
+          "To end a query",
+          "To define a window for window functions",
+          "To sort results",
+          "To filter results"
+        ],
+        "correct_answer": "To define a window for window functions",
+        "explanation": "The OVER() clause defines the window or set of rows for window functions to operate on.",
+        "keywords": ["sql", "over", "window", "functions", "partition"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_MEDIUM_0013",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the difference between RANK() and ROW_NUMBER() in SQL?",
+        "options": [
+          "No difference",
+          "RANK() assigns same rank to ties, ROW_NUMBER() continues sequentially",
+          "ROW_NUMBER() assigns same rank to ties, RANK() continues sequentially",
+          "RANK() is for numbers, ROW_NUMBER() is for strings"
+        ],
+        "correct_answer": "RANK() assigns same rank to ties, ROW_NUMBER() continues sequentially",
+        "explanation": "RANK() assigns the same rank to tied values but skips subsequent ranks, while ROW_NUMBER() continues sequentially.",
+        "keywords": ["sql", "rank", "row_number", "ties", "ranking"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_MEDIUM_0014",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of stored procedures in SQL?",
+        "options": [
+          "To store data",
+          "To store precompiled SQL statements for reuse",
+          "To encrypt data",
+          "To backup data"
+        ],
+        "correct_answer": "To store precompiled SQL statements for reuse",
+        "explanation": "Stored procedures are precompiled collections of SQL statements that can be executed as a single unit.",
+        "keywords": ["sql", "stored procedure", "precompiled", "reuse", "statements"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_MEDIUM_0015",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What are triggers in SQL?",
+        "options": [
+          "Buttons in GUI",
+          "Special procedures that automatically execute in response to database events",
+          "Error handling mechanisms",
+          "Performance optimization tools"
+        ],
+        "correct_answer": "Special procedures that automatically execute in response to database events",
+        "explanation": "Triggers are special stored procedures that automatically execute in response to certain events on a table.",
+        "keywords": ["sql", "trigger", "automatically", "execute", "events"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_MEDIUM_0016",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the difference between a materialized view and a regular view?",
+        "options": [
+          "No difference",
+          "Materialized view stores data physically, regular view doesn't",
+          "Regular view stores data physically, materialized view doesn't",
+          "Materialized views are faster than regular views"
+        ],
+        "correct_answer": "Materialized view stores data physically, regular view doesn't",
+        "explanation": "A materialized view stores the result of a query physically, while a regular view is computed each time it's accessed.",
+        "keywords": ["sql", "materialized view", "regular view", "physical storage"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_MEDIUM_0017",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of the MERGE statement in SQL?",
+        "options": [
+          "To combine two queries",
+          "To perform INSERT, UPDATE, and DELETE operations based on conditions",
+          "To join tables",
+          "To sort data"
+        ],
+        "correct_answer": "To perform INSERT, UPDATE, and DELETE operations based on conditions",
+        "explanation": "The MERGE statement allows conditional INSERT, UPDATE, or DELETE operations based on whether matching records exist.",
+        "keywords": ["sql", "merge", "insert", "update", "delete", "conditional"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_MEDIUM_0018",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What are CTEs (Common Table Expressions) in SQL?",
+        "options": [
+          "Temporary tables",
+          "Named temporary result sets used within a single query",
+          "Views stored in memory",
+          "Functions in SQL"
+        ],
+        "correct_answer": "Named temporary result sets used within a single query",
+        "explanation": "CTEs are named temporary result sets that exist only within the execution of a single query.",
+        "keywords": ["sql", "CTE", "common table expression", "temporary", "result set"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_MEDIUM_0019",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the difference between EXISTS and IN in SQL?",
+        "options": [
+          "No difference",
+          "EXISTS is often more efficient for checking existence",
+          "IN is often more efficient for checking existence",
+          "EXISTS only works with numbers"
+        ],
+        "correct_answer": "EXISTS is often more efficient for checking existence",
+        "explanation": "EXISTS is often more efficient than IN for checking existence because it stops as soon as a match is found.",
+        "keywords": ["sql", "exists", "in", "efficiency", "existence"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_MEDIUM_0020",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of the GROUPING SETS clause in SQL?",
+        "options": [
+          "To create groups",
+          "To specify multiple grouping sets in one query",
+          "To filter groups",
+          "To sort groups"
+        ],
+        "correct_answer": "To specify multiple grouping sets in one query",
+        "explanation": "GROUPING SETS allows specifying multiple grouping sets in a single query, providing multiple levels of aggregation.",
+        "keywords": ["sql", "grouping sets", "grouping", "aggregation", "multiple"],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ],
+    "advanced": [
+      {
+        "id": "SQL_ADVANCED_001",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain the query optimization process in SQL databases. How do query optimizers work and what techniques do they use?",
+        "keywords": ["sql", "query optimization", "optimizer", "performance", "techniques"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_ADVANCED_002",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe the different isolation levels in SQL transactions. What are the trade-offs between consistency and performance?",
+        "keywords": ["sql", "isolation levels", "transactions", "consistency", "performance", "trade-offs"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_ADVANCED_003",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Analyze the implementation of B-trees and other data structures in SQL database indexing. How do they affect query performance?",
+        "keywords": ["sql", "b-trees", "indexing", "data structures", "performance", "implementation"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_ADVANCED_004",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain the architecture of a SQL database management system. How do the query parser, optimizer, and executor work together?",
+        "keywords": ["sql", "DBMS architecture", "parser", "optimizer", "executor", "components"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_ADVANCED_005",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe the different types of database normalization (1NF, 2NF, 3NF, BCNF). When should you normalize vs denormalize?",
+        "keywords": ["sql", "normalization", "1NF", "2NF", "3NF", "BCNF", "denormalization"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_ADVANCED_006",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Analyze the differences between SQL and NoSQL databases. What are the use cases for each and their respective trade-offs?",
+        "keywords": ["sql", "nosql", "databases", "use cases", "trade-offs", "comparison"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_ADVANCED_007",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain the implementation of distributed SQL databases. How do they handle consistency, availability, and partition tolerance?",
+        "keywords": ["sql", "distributed", "consistency", "availability", "partition tolerance", "CAP theorem"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_ADVANCED_008",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe advanced SQL tuning techniques: query rewriting, statistics, cardinality estimation, and execution plan analysis.",
+        "keywords": ["sql", "tuning", "query rewriting", "statistics", "cardinality", "execution plan"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_ADVANCED_009",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain the implementation of MVCC (Multi-Version Concurrency Control) in SQL databases. How does it handle concurrent transactions?",
+        "keywords": ["sql", "MVCC", "concurrency", "transactions", "multi-version", "isolation"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_ADVANCED_0010",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Analyze the design and implementation of SQL joins at the algorithmic level. What are the different join algorithms and when are they used?",
+        "keywords": ["sql", "joins", "algorithms", "implementation", "nested loop", "hash join", "merge join"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_ADVANCED_0011",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe the implementation of SQL aggregate functions and GROUP BY operations. How are they optimized in practice?",
+        "keywords": ["sql", "aggregate functions", "group by", "optimization", "implementation"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_ADVANCED_0012",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain the design of SQL query caches and result set caching mechanisms. How do they improve performance?",
+        "keywords": ["sql", "query cache", "caching", "performance", "result set", "optimization"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_ADVANCED_0013",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Analyze the implementation of SQL subqueries and correlated subqueries. How do database engines optimize their execution?",
+        "keywords": ["sql", "subqueries", "correlated", "optimization", "execution", "engines"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_ADVANCED_0014",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe the architecture of columnar SQL databases. How do they differ from traditional row-based systems?",
+        "keywords": ["sql", "columnar", "architecture", "row-based", "analytics", "performance"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_ADVANCED_0015",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain the implementation of SQL security models: access controls, role-based security, and SQL injection prevention.",
+        "keywords": ["sql", "security", "access control", "role-based", "SQL injection", "protection"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_ADVANCED_0016",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Analyze the implementation of SQL backup and recovery mechanisms. How do they ensure data integrity?",
+        "keywords": ["sql", "backup", "recovery", "data integrity", "transaction logs", "consistency"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_ADVANCED_0017",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe the implementation of SQL materialized views and their maintenance strategies. How do they differ from regular views?",
+        "keywords": ["sql", "materialized views", "maintenance", "strategies", "refresh", "performance"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_ADVANCED_0018",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain the implementation of SQL stored procedures, functions, and triggers. How do they interact with the database engine?",
+        "keywords": ["sql", "stored procedures", "functions", "triggers", "database engine", "interaction"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_ADVANCED_0019",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Analyze the implementation of SQL spatial data types and geographic information systems. How are spatial queries optimized?",
+        "keywords": ["sql", "spatial", "GIS", "geographic", "optimization", "R-trees"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "SQL_ADVANCED_0020",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe the implementation of SQL temporal databases and time-travel queries. How are historical data and time-varying information managed?",
+        "keywords": ["sql", "temporal", "time-travel", "historical", "time-varying", "versioning"],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ]
+  }
+}

@@ -1,0 +1,604 @@
+{
+  "job_roles": [
+    {
+      "job_role_id": "TR081",
+      "job_role_name": "Site Reliability Architect",
+      "category": "Technical",
+      "required_skills": [
+        "sre",
+        "system_architecture",
+        "infrastructure",
+        "automation",
+        "monitoring",
+        "incident_response",
+        "capacity_planning",
+        "performance_optimization",
+        "cloud_platforms",
+        "security"
+      ],
+      "skill_weight": {
+        "sre": 0.2,
+        "system_architecture": 0.15,
+        "infrastructure": 0.15,
+        "automation": 0.1,
+        "monitoring": 0.1,
+        "incident_response": 0.1,
+        "capacity_planning": 0.05,
+        "performance_optimization": 0.05,
+        "cloud_platforms": 0.05,
+        "security": 0.05
+      },
+      "experience_level": "Senior"
+    },
+    {
+      "job_role_id": "TR082",
+      "job_role_name": "Data Privacy Engineer",
+      "category": "Technical",
+      "required_skills": [
+        "data_privacy",
+        "gdpr",
+        "ccpa",
+        "data_protection",
+        "privacy_by_design",
+        "compliance",
+        "risk_assessment",
+        "data_governance",
+        "security",
+        "legal_knowledge"
+      ],
+      "skill_weight": {
+        "data_privacy": 0.2,
+        "gdpr": 0.15,
+        "ccpa": 0.15,
+        "data_protection": 0.1,
+        "privacy_by_design": 0.1,
+        "compliance": 0.1,
+        "risk_assessment": 0.05,
+        "data_governance": 0.05,
+        "security": 0.05,
+        "legal_knowledge": 0.05
+      },
+      "experience_level": "Mid"
+    },
+    {
+      "job_role_id": "TR083",
+      "job_role_name": "API Platform Engineer",
+      "category": "Technical",
+      "required_skills": [
+        "api_platform",
+        "api_management",
+        "microservices",
+        "restful_apis",
+        "graphql",
+        "oauth",
+        "developer_experience",
+        "documentation",
+        "monitoring",
+        "performance"
+      ],
+      "skill_weight": {
+        "api_platform": 0.2,
+        "api_management": 0.15,
+        "microservices": 0.15,
+        "restful_apis": 0.1,
+        "graphql": 0.1,
+        "oauth": 0.1,
+        "developer_experience": 0.05,
+        "documentation": 0.05,
+        "monitoring": 0.05,
+        "performance": 0.05
+      },
+      "experience_level": "Mid"
+    },
+    {
+      "job_role_id": "TR084",
+      "job_role_name": "Platform Engineer",
+      "category": "Technical",
+      "required_skills": [
+        "platform_engineering",
+        "devops",
+        "infrastructure_as_code",
+        "kubernetes",
+        "containerization",
+        "automation",
+        "monitoring",
+        "cloud_platforms",
+        "security",
+        "observability"
+      ],
+      "skill_weight": {
+        "platform_engineering": 0.2,
+        "devops": 0.15,
+        "infrastructure_as_code": 0.15,
+        "kubernetes": 0.1,
+        "containerization": 0.1,
+        "automation": 0.1,
+        "monitoring": 0.05,
+        "cloud_platforms": 0.05,
+        "security": 0.05,
+        "observability": 0.05
+      },
+      "experience_level": "Mid"
+    },
+    {
+      "job_role_id": "TR085",
+      "job_role_name": "Enterprise Architect",
+      "category": "Technical",
+      "required_skills": [
+        "enterprise_architecture",
+        "system_design",
+        "architecture_patterns",
+        "integration",
+        "strategic_planning",
+        "governance",
+        "standards",
+        "roadmapping",
+        "stakeholder_management",
+        "technology_assessment"
+      ],
+      "skill_weight": {
+        "enterprise_architecture": 0.2,
+        "system_design": 0.15,
+        "architecture_patterns": 0.15,
+        "integration": 0.1,
+        "strategic_planning": 0.1,
+        "governance": 0.1,
+        "standards": 0.05,
+        "roadmapping": 0.05,
+        "stakeholder_management": 0.05,
+        "technology_assessment": 0.05
+      },
+      "experience_level": "Senior"
+    },
+    {
+      "job_role_id": "TR086",
+      "job_role_name": "Security Solutions Architect",
+      "category": "Technical",
+      "required_skills": [
+        "security_architecture",
+        "cybersecurity",
+        "risk_management",
+        "compliance",
+        "identity_management",
+        "cloud_security",
+        "network_security",
+        "governance",
+        "threat_modeling",
+        "security_tools"
+      ],
+      "skill_weight": {
+        "security_architecture": 0.2,
+        "cybersecurity": 0.15,
+        "risk_management": 0.15,
+        "compliance": 0.1,
+        "identity_management": 0.1,
+        "cloud_security": 0.1,
+        "network_security": 0.05,
+        "governance": 0.05,
+        "threat_modeling": 0.05,
+        "security_tools": 0.05
+      },
+      "experience_level": "Senior"
+    },
+    {
+      "job_role_id": "TR087",
+      "job_role_name": "AI Ethicist",
+      "category": "Technical",
+      "required_skills": [
+        "ai_ethics",
+        "machine_learning",
+        "bias_detection",
+        "fairness",
+        "transparency",
+        "accountability",
+        "responsible_ai",
+        "policy_development",
+        "risk_assessment",
+        "human_rights"
+      ],
+      "skill_weight": {
+        "ai_ethics": 0.2,
+        "machine_learning": 0.15,
+        "bias_detection": 0.15,
+        "fairness": 0.1,
+        "transparency": 0.1,
+        "accountability": 0.1,
+        "responsible_ai": 0.05,
+        "policy_development": 0.05,
+        "risk_assessment": 0.05,
+        "human_rights": 0.05
+      },
+      "experience_level": "Mid"
+    },
+    {
+      "job_role_id": "TR088",
+      "job_role_name": "Technical Program Manager",
+      "category": "Technical",
+      "required_skills": [
+        "program_management",
+        "technical_knowledge",
+        "stakeholder_management",
+        "cross_functional_coordination",
+        "risk_management",
+        "resource_allocation",
+        "timeline_management",
+        "communication",
+        "change_management",
+        "data_analysis"
+      ],
+      "skill_weight": {
+        "program_management": 0.2,
+        "technical_knowledge": 0.15,
+        "stakeholder_management": 0.15,
+        "cross_functional_coordination": 0.1,
+        "risk_management": 0.1,
+        "resource_allocation": 0.1,
+        "timeline_management": 0.05,
+        "communication": 0.05,
+        "change_management": 0.05,
+        "data_analysis": 0.05
+      },
+      "experience_level": "Senior"
+    },
+    {
+      "job_role_id": "TR089",
+      "job_role_name": "DevTools Engineer",
+      "category": "Technical",
+      "required_skills": [
+        "developer_tools",
+        "tooling",
+        "automation",
+        "build_systems",
+        "ci_cd",
+        "testing_frameworks",
+        "debugging_tools",
+        "performance_tools",
+        "integration",
+        "usability"
+      ],
+      "skill_weight": {
+        "developer_tools": 0.2,
+        "tooling": 0.15,
+        "automation": 0.15,
+        "build_systems": 0.1,
+        "ci_cd": 0.1,
+        "testing_frameworks": 0.1,
+        "debugging_tools": 0.05,
+        "performance_tools": 0.05,
+        "integration": 0.05,
+        "usability": 0.05
+      },
+      "experience_level": "Mid"
+    },
+    {
+      "job_role_id": "TR090",
+      "job_role_name": "Infrastructure Security Engineer",
+      "category": "Technical",
+      "required_skills": [
+        "infrastructure_security",
+        "cybersecurity",
+        "network_security",
+        "cloud_security",
+        "vulnerability_management",
+        "compliance",
+        "monitoring",
+        "incident_response",
+        "penetration_testing",
+        "risk_assessment"
+      ],
+      "skill_weight": {
+        "infrastructure_security": 0.2,
+        "cybersecurity": 0.15,
+        "network_security": 0.15,
+        "cloud_security": 0.1,
+        "vulnerability_management": 0.1,
+        "compliance": 0.1,
+        "monitoring": 0.05,
+        "incident_response": 0.05,
+        "penetration_testing": 0.05,
+        "risk_assessment": 0.05
+      },
+      "experience_level": "Mid"
+    },
+    {
+      "job_role_id": "TR091",
+      "job_role_name": "Performance Architect",
+      "category": "Technical",
+      "required_skills": [
+        "performance_architecture",
+        "scalability",
+        "optimization",
+        "load_testing",
+        "profiling",
+        "monitoring",
+        "capacity_planning",
+        "tuning",
+        "analysis",
+        "benchmarking"
+      ],
+      "skill_weight": {
+        "performance_architecture": 0.2,
+        "scalability": 0.15,
+        "optimization": 0.15,
+        "load_testing": 0.1,
+        "profiling": 0.1,
+        "monitoring": 0.1,
+        "capacity_planning": 0.05,
+        "tuning": 0.05,
+        "analysis": 0.05,
+        "benchmarking": 0.05
+      },
+      "experience_level": "Senior"
+    },
+    {
+      "job_role_id": "TR092",
+      "job_role_name": "Observability Engineer",
+      "category": "Technical",
+      "required_skills": [
+        "observability",
+        "monitoring",
+        "logging",
+        "tracing",
+        "metrics",
+        "alerting",
+        "dashboarding",
+        "analysis",
+        "troubleshooting",
+        "visualization"
+      ],
+      "skill_weight": {
+        "observability": 0.2,
+        "monitoring": 0.15,
+        "logging": 0.15,
+        "tracing": 0.1,
+        "metrics": 0.1,
+        "alerting": 0.1,
+        "dashboarding": 0.05,
+        "analysis": 0.05,
+        "troubleshooting": 0.05,
+        "visualization": 0.05
+      },
+      "experience_level": "Mid"
+    },
+    {
+      "job_role_id": "TR093",
+      "job_role_name": "Data Governance Specialist",
+      "category": "Technical",
+      "required_skills": [
+        "data_governance",
+        "data_quality",
+        "metadata_management",
+        "data_stewardship",
+        "compliance",
+        "data_privacy",
+        "data_cataloging",
+        "data_lineage",
+        "policy_development",
+        "data_standards"
+      ],
+      "skill_weight": {
+        "data_governance": 0.2,
+        "data_quality": 0.15,
+        "metadata_management": 0.15,
+        "data_stewardship": 0.1,
+        "compliance": 0.1,
+        "data_privacy": 0.1,
+        "data_cataloging": 0.05,
+        "data_lineage": 0.05,
+        "policy_development": 0.05,
+        "data_standards": 0.05
+      },
+      "experience_level": "Mid"
+    },
+    {
+      "job_role_id": "TR094",
+      "job_role_name": "Container Orchestration Engineer",
+      "category": "Technical",
+      "required_skills": [
+        "container_orchestration",
+        "kubernetes",
+        "docker",
+        "microservices",
+        "cloud_native",
+        "automation",
+        "scaling",
+        "networking",
+        "storage",
+        "security"
+      ],
+      "skill_weight": {
+        "container_orchestration": 0.2,
+        "kubernetes": 0.2,
+        "docker": 0.15,
+        "microservices": 0.1,
+        "cloud_native": 0.1,
+        "automation": 0.05,
+        "scaling": 0.05,
+        "networking": 0.05,
+        "storage": 0.05,
+        "security": 0.05
+      },
+      "experience_level": "Mid"
+    },
+    {
+      "job_role_id": "TR095",
+      "job_role_name": "Serverless Architect",
+      "category": "Technical",
+      "required_skills": [
+        "serverless",
+        "faas",
+        "aws_lambda",
+        "azure_functions",
+        "google_cloud_functions",
+        "event_driven",
+        "scalability",
+        "cost_optimization",
+        "security",
+        "monitoring"
+      ],
+      "skill_weight": {
+        "serverless": 0.2,
+        "faas": 0.15,
+        "aws_lambda": 0.15,
+        "azure_functions": 0.1,
+        "google_cloud_functions": 0.1,
+        "event_driven": 0.1,
+        "scalability": 0.05,
+        "cost_optimization": 0.05,
+        "security": 0.05,
+        "monitoring": 0.05
+      },
+      "experience_level": "Senior"
+    },
+    {
+      "job_role_id": "TR096",
+      "job_role_name": "Digital Transformation Specialist",
+      "category": "Technical",
+      "required_skills": [
+        "digital_transformation",
+        "strategy_development",
+        "change_management",
+        "technology_adoption",
+        "process_improvement",
+        "innovation",
+        "stakeholder_management",
+        "data_analysis",
+        "project_management",
+        "communication"
+      ],
+      "skill_weight": {
+        "digital_transformation": 0.2,
+        "strategy_development": 0.15,
+        "change_management": 0.15,
+        "technology_adoption": 0.1,
+        "process_improvement": 0.1,
+        "innovation": 0.1,
+        "stakeholder_management": 0.05,
+        "data_analysis": 0.05,
+        "project_management": 0.05,
+        "communication": 0.05
+      },
+      "experience_level": "Senior"
+    },
+    {
+      "job_role_id": "TR097",
+      "job_role_name": "Cybersecurity Risk Manager",
+      "category": "Technical",
+      "required_skills": [
+        "cybersecurity",
+        "risk_management",
+        "threat_assessment",
+        "vulnerability_management",
+        "compliance",
+        "incident_response",
+        "governance",
+        "audit",
+        "policy_development",
+        "awareness_training"
+      ],
+      "skill_weight": {
+        "cybersecurity": 0.2,
+        "risk_management": 0.15,
+        "threat_assessment": 0.15,
+        "vulnerability_management": 0.1,
+        "compliance": 0.1,
+        "incident_response": 0.1,
+        "governance": 0.05,
+        "audit": 0.05,
+        "policy_development": 0.05,
+        "awareness_training": 0.05
+      },
+      "experience_level": "Senior"
+    },
+    {
+      "job_role_id": "TR098",
+      "job_role_name": "Technical Writer - Developer Documentation",
+      "category": "Technical",
+      "required_skills": [
+        "technical_writing",
+        "api_documentation",
+        "developer_documentation",
+        "content_strategy",
+        "editing",
+        "research",
+        "markdown",
+        "git",
+        "software_documentation",
+        "information_architecture"
+      ],
+      "skill_weight": {
+        "technical_writing": 0.2,
+        "api_documentation": 0.15,
+        "developer_documentation": 0.15,
+        "content_strategy": 0.1,
+        "editing": 0.1,
+        "research": 0.1,
+        "markdown": 0.05,
+        "git": 0.05,
+        "software_documentation": 0.05,
+        "information_architecture": 0.05
+      },
+      "experience_level": "Mid"
+    },
+    {
+      "job_role_id": "TR099",
+      "job_role_name": "Technical Sales Engineer",
+      "category": "Technical",
+      "required_skills": [
+        "technical_sales",
+        "solution_architecture",
+        "customer_success",
+        "product_knowledge",
+        "demo_presentation",
+        "requirement_analysis",
+        "proof_of_concept",
+        "stakeholder_management",
+        "negotiation",
+        "relationship_building"
+      ],
+      "skill_weight": {
+        "technical_sales": 0.2,
+        "solution_architecture": 0.15,
+        "customer_success": 0.15,
+        "product_knowledge": 0.1,
+        "demo_presentation": 0.1,
+        "requirement_analysis": 0.1,
+        "proof_of_concept": 0.05,
+        "stakeholder_management": 0.05,
+        "negotiation": 0.05,
+        "relationship_building": 0.05
+      },
+      "experience_level": "Mid"
+    },
+    {
+      "job_role_id": "TR100",
+      "job_role_name": "Principal Software Engineer",
+      "category": "Technical",
+      "required_skills": [
+        "software_engineering",
+        "system_architecture",
+        "technical_leadership",
+        "mentoring",
+        "code_review",
+        "best_practices",
+        "strategic_planning",
+        "innovation",
+        "stakeholder_management",
+        "decision_making"
+      ],
+      "skill_weight": {
+        "software_engineering": 0.2,
+        "system_architecture": 0.15,
+        "technical_leadership": 0.15,
+        "mentoring": 0.1,
+        "code_review": 0.1,
+        "best_practices": 0.1,
+        "strategic_planning": 0.05,
+        "innovation": 0.05,
+        "stakeholder_management": 0.05,
+        "decision_making": 0.05
+      },
+      "experience_level": "Senior"
+    }
+  ]
+}

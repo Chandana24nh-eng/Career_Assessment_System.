@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - Career Assessment System</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body class="text-white bg-gray-900">
+    <div class="min-h-screen bg-gradient-to-br from-gray-900 to-black">
+        <!-- Header -->
+        <header class="w-full flex justify-between items-center py-4 px-6 md:px-12 bg-transparent text-white">
+            <div class="text-xl font-bold cursor-pointer hover:text-blue-300 transition-colors duration-300" onclick="window.location.href='/'">CAREER SYSTEM</div>
+            <nav class="hidden md:flex space-x-6 text-lg">
+                <a href="/" class="hover:text-blue-300 transition-colors duration-300">Home</a>
+                <a href="/about.html" class="hover:text-blue-300 transition-colors duration-300">About Us</a>
+                <a href="/contact.html" class="hover:text-blue-300 transition-colors duration-300">Contact</a>
+            </nav>
+            <div class="space-x-4 header-buttons">
+                <button id="loginBtn" class="py-2 px-6 rounded-md bg-transparent border border-white hover:bg-white hover:text-black transition-colors duration-300"
+                        onclick="window.location.href='/login.html'">Login</button>
+            </div>
+        </header>
+
+        <div class="max-w-md mx-auto py-12 px-6 w-full">
+            <div class="glass-card p-8">
+                <h2 class="text-3xl font-bold mb-8 text-center">Create Your Account</h2>
+                <form id="signup-form">
+                    <div class="mb-4">
+                        <label for="signup-name" class="form-label">Full Name</label>
+                        <input type="text" id="signup-name" class="form-input" placeholder="Your full name" required>
+                    </div>
+                    <div class="mb-4">
+                        <label for="signup-email" class="form-label">Email Address</label>
+                        <input type="email" id="signup-email" class="form-input" placeholder="Your email address" required>
+                    </div>
+                    <div class="mb-4">
+                        <label for="signup-phone" class="form-label">Phone Number</label>
+                        <input type="tel" id="signup-phone" class="form-input" placeholder="e.g., +1234567890">
+                    </div>
+                    <div class="mb-4">
+                        <label for="signup-password" class="form-label">Password</label>
+                        <input type="password" id="signup-password" class="form-input" placeholder="Create a password" required>
+                    </div>
+                    <div class="mb-6">
+                        <label for="signup-confirm-password" class="form-label">Confirm Password</label>
+                        <input type="password" id="signup-confirm-password" class="form-input" placeholder="Confirm your password" required>
+                    </div>
+                    <button type="submit" id="signup-button" class="w-full py-3 px-4 rounded-md shadow-lg text-lg font-bold text-white bg-blue-600 hover:bg-blue-700 transition-colors duration-300 mb-4">
+                        Sign Up
+                    </button>
+                    <div id="signup-error" class="text-red-500 text-sm text-center mb-4 hidden"></div>
+                    <div class="text-center text-sm">
+                        <p>Already have an account? <a href="/login.html" class="text-blue-400 hover:underline">Login here</a></p>
+                    </div>
+                </form>
+            </div>
+            <div class="text-center mt-6">
+                <button onclick="window.location.href='/'" class="py-2 px-6 rounded-md bg-transparent border border-white hover:bg-white hover:text-black transition-colors duration-300">
+                    Back to Home
+                </button>
+            </div>
+        </div>
+
+        <script>
+            document.getElementById('signup-form').addEventListener('submit', async function(e) {
+                e.preventDefault();
+
+                const name = document.getElementById('signup-name').value;
+                const email = document.getElementById('signup-email').value;
+                const phone = document.getElementById('signup-phone').value;
+                const password = document.getElementById('signup-password').value;
+                const confirmPassword = document.getElementById('signup-confirm-password').value;
+
+                // Clear previous errors
+                document.getElementById('signup-error').classList.add('hidden');
+
+                if (password !== confirmPassword) {
+                    document.getElementById('signup-error').textContent = "Passwords don't match";
+                    document.getElementById('signup-error').classList.remove('hidden');
+                    return;
+                }
+
+                if (password.length < 6) {
+                    document.getElementById('signup-error').textContent = "Password must be at least 6 characters";
+                    document.getElementById('signup-error').classList.remove('hidden');
+                    return;
+                }
+
+                try {
+                    const response = await fetch('/api/register', {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json',
+                        },
+                        body: JSON.stringify({
+                            name: name,
+                            email: email,
+                            phone: phone,
+                            password: password
+                        })
+                    });
+
+                    const data = await response.json();
+
+                    if (response.ok) {
+                        // Registration successful
+                        alert('Registration successful! You can now log in.');
+                        window.location.href = '/login.html';
+                    } else {
+                        // Show error message
+                        document.getElementById('signup-error').textContent = data.error || 'Registration failed';
+                        document.getElementById('signup-error').classList.remove('hidden');
+                    }
+                } catch (error) {
+                    console.error('Error:', error);
+                    document.getElementById('signup-error').textContent = 'Network error. Please try again.';
+                    document.getElementById('signup-error').classList.remove('hidden');
+                }
+            });
+        </script>
+    </div>
+</body>
+</html>

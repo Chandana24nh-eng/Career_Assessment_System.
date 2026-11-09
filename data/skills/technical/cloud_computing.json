@@ -1,0 +1,136 @@
+{
+  "skill_metadata": {
+    "skill_id": "SK_TECH_06",
+    "skill_name": "Cloud Computing",
+    "track": "TECH",
+    "total_questions": 240
+  },
+  "questions": [
+    {
+      "question_id": "Q_CC_001",
+      "skill_id": "SK_TECH_06",
+      "round_type": "MCQ",
+      "difficulty": "easy",
+      "question_text": "What does IaaS stand for in cloud computing?",
+      "options": [
+        "Internet as a Service",
+        "Infrastructure as a Service",
+        "Integration as a Service",
+        "Information as a Service"
+      ],
+      "correct_answer": "Infrastructure as a Service",
+      "explanation": "IaaS (Infrastructure as a Service) provides virtualized computing resources over the internet."
+    },
+    {
+      "question_id": "Q_CC_002",
+      "skill_id": "SK_TECH_06",
+      "round_type": "MCQ",
+      "difficulty": "easy",
+      "question_text": "Which of the following is a major cloud service provider?",
+      "options": ["Microsoft Azure", "Adobe Creative Cloud", "Dropbox", "Slack"],
+      "correct_answer": "Microsoft Azure",
+      "explanation": "Microsoft Azure, along with AWS and Google Cloud Platform, is one of the major cloud service providers."
+    },
+    {
+      "question_id": "Q_CC_003",
+      "skill_id": "SK_TECH_06",
+      "round_type": "MCQ",
+      "difficulty": "medium",
+      "question_text": "What is the main advantage of auto-scaling in cloud computing?",
+      "options": [
+        "Reduced security risks",
+        "Automatic adjustment of resources based on demand",
+        "Simplified application development",
+        "Better user interface"
+      ],
+      "correct_answer": "Automatic adjustment of resources based on demand",
+      "explanation": "Auto-scaling automatically adjusts the number of compute resources based on demand, optimizing performance and cost."
+    },
+    {
+      "question_id": "Q_CC_004",
+      "skill_id": "SK_TECH_06",
+      "round_type": "MCQ",
+      "difficulty": "medium",
+      "question_text": "What is the difference between horizontal and vertical scaling?",
+      "options": [
+        "Horizontal adds more machines, vertical increases machine capacity",
+        "Vertical adds more machines, horizontal increases machine capacity",
+        "They are the same thing",
+        "Horizontal is for storage, vertical is for processing"
+      ],
+      "correct_answer": "Horizontal adds more machines, vertical increases machine capacity",
+      "explanation": "Horizontal scaling adds more machines to the resource pool, while vertical scaling increases the capacity of existing machines."
+    },
+    {
+      "question_id": "Q_CC_005",
+      "skill_id": "SK_TECH_06",
+      "round_type": "MCQ",
+      "difficulty": "hard",
+      "question_text": "What is the purpose of a Content Delivery Network (CDN) in cloud architecture?",
+      "options": [
+        "To store database backups",
+        "To cache content geographically closer to users",
+        "To encrypt data transmission",
+        "To manage virtual machines"
+      ],
+      "correct_answer": "To cache content geographically closer to users",
+      "explanation": "A CDN caches content at multiple geographic locations to reduce latency and improve user experience."
+    },
+    {
+      "question_id": "Q_CC_085",
+      "skill_id": "SK_TECH_06",
+      "round_type": "SCENARIO",
+      "difficulty": "medium",
+      "question_text": "Your application is experiencing high latency for users in Asia, while your servers are located in the US. How would you address this?",
+      "evaluation_points": [
+        "Geographic distribution",
+        "CDN implementation",
+        "Multi-region deployment",
+        "Performance optimization"
+      ],
+      "sample_response": "I would implement a multi-region deployment strategy by setting up servers in Asian regions or using a CDN to cache content closer to Asian users. This would reduce latency and improve user experience."
+    },
+    {
+      "question_id": "Q_CC_086",
+      "skill_id": "SK_TECH_06",
+      "round_type": "SCENARIO",
+      "difficulty": "hard",
+      "question_text": "You need to migrate a large, legacy application to the cloud with minimal downtime. What approach would you take?",
+      "evaluation_points": [
+        "Migration strategy",
+        "Risk mitigation",
+        "Downtime minimization",
+        "Resource planning"
+      ],
+      "sample_response": "I would use a phased migration approach, starting with non-critical components. I'd implement a parallel system where both old and new systems run simultaneously, perform thorough testing, and use techniques like blue-green deployment to minimize downtime during the final cutover."
+    },
+    {
+      "question_id": "Q_CC_220",
+      "skill_id": "SK_TECH_06",
+      "round_type": "HR",
+      "difficulty": "medium",
+      "question_text": "What factors do you consider when choosing a cloud provider for an enterprise application?",
+      "topic": "cloud strategy",
+      "evaluation_criteria": [
+        "Cost considerations",
+        "Security requirements",
+        "Compliance needs",
+        "Performance requirements"
+      ]
+    },
+    {
+      "question_id": "Q_CC_221",
+      "skill_id": "SK_TECH_06",
+      "round_type": "HR",
+      "difficulty": "hard",
+      "question_text": "Describe your experience with cloud cost optimization. What strategies have you implemented?",
+      "topic": "cost management",
+      "evaluation_criteria": [
+        "Cost optimization techniques",
+        "Resource management",
+        "Monitoring and analysis",
+        "Results achieved"
+      ]
+    }
+  ]
+}

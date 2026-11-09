@@ -1,0 +1,611 @@
+{
+  "skill_name": "JavaScript Extended",
+  "skill_id": "javascript_extended",
+  "description": "Comprehensive JavaScript programming concepts and applications with extensive question coverage",
+  "questions": {
+    "easy": [
+      {
+        "id": "JS_EASY_001",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which symbol is used for comments in JavaScript?",
+        "options": [
+          "//",
+          "/* */",
+          "#",
+          "<!-- -->"
+        ],
+        "correct_answer": "//",
+        "explanation": "In JavaScript, // is used for single-line comments and /* */ for multi-line comments.",
+        "keywords": ["javascript", "comments", "syntax"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JS_EASY_002",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "How do you declare a variable in JavaScript?",
+        "options": [
+          "var, let, const",
+          "variable",
+          "int, float, char",
+          "declare"
+        ],
+        "correct_answer": "var, let, const",
+        "explanation": "In JavaScript, variables can be declared using var, let, or const keywords.",
+        "keywords": ["javascript", "variables", "declaration", "var", "let", "const"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JS_EASY_003",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the correct way to write an IF statement in JavaScript?",
+        "options": [
+          "if i = 5 then",
+          "if (i == 5)",
+          "if i = 5",
+          "if i == 5 then"
+        ],
+        "correct_answer": "if (i == 5)",
+        "explanation": "The correct syntax for an IF statement in JavaScript is if (condition).",
+        "keywords": ["javascript", "if statement", "conditional", "syntax"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JS_EASY_004",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "How do you write 'Hello World' in an alert box?",
+        "options": [
+          "msg('Hello World');",
+          "alertBox('Hello World');",
+          "alert('Hello World');",
+          "msgBox('Hello World');"
+        ],
+        "correct_answer": "alert('Hello World');",
+        "explanation": "The alert() function displays an alert box with a specified message.",
+        "keywords": ["javascript", "alert", "popup", "message"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JS_EASY_005",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "How do you create a function in JavaScript?",
+        "options": [
+          "function myFunction()",
+          "create myFunction()",
+          "function:myFunction()",
+          "def myFunction()"
+        ],
+        "correct_answer": "function myFunction()",
+        "explanation": "Functions in JavaScript are declared using the function keyword followed by the function name and parentheses.",
+        "keywords": ["javascript", "functions", "function declaration", "syntax"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JS_EASY_006",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "How do you call a function named 'myFunction'?",
+        "options": [
+          "call myFunction()",
+          "myFunction()",
+          "call function myFunction",
+          "execute myFunction()"
+        ],
+        "correct_answer": "myFunction()",
+        "explanation": "Functions are called by using their name followed by parentheses.",
+        "keywords": ["javascript", "functions", "function call", "invocation"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JS_EASY_007",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "How to write an IF statement for executing some code if 'i' is NOT equal to 5?",
+        "options": [
+          "if (i <> 5)",
+          "if i =! 5 then",
+          "if (i != 5)",
+          "if (i <> 5)"
+        ],
+        "correct_answer": "if (i != 5)",
+        "explanation": "The != operator checks for inequality in JavaScript.",
+        "keywords": ["javascript", "if statement", "conditional", "inequality", "!="],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JS_EASY_008",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the correct way to create an array in JavaScript?",
+        "options": [
+          "var colors = 1,(2),3",
+          "var colors = 'red', 'green', 'blue'",
+          "var colors = ['red', 'green', 'blue']",
+          "var colors = (1), (2), (3)"
+        ],
+        "correct_answer": "var colors = ['red', 'green', 'blue']",
+        "explanation": "Arrays in JavaScript are created using square brackets with comma-separated values.",
+        "keywords": ["javascript", "arrays", "data structures", "syntax"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JS_EASY_009",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "How do you find the number with the highest value of x and y?",
+        "options": [
+          "Math.ceil(x, y)",
+          "top(x, y)",
+          "Math.max(x, y)",
+          "Math.largest(x, y)"
+        ],
+        "correct_answer": "Math.max(x, y)",
+        "explanation": "Math.max() returns the largest of zero or more numbers.",
+        "keywords": ["javascript", "math", "max", "numbers"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JS_EASY_010",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the correct JavaScript syntax for opening a new window called 'w2'?",
+        "options": [
+          "w2 = window.new('http://www.w3schools.com');",
+          "w2 = window.open('http://www.w3schools.com');",
+          "w2 = open.new('http://www.w3schools.com');",
+          "w2 = new.window('http://www.w3schools.com');"
+        ],
+        "correct_answer": "w2 = window.open('http://www.w3schools.com');",
+        "explanation": "window.open() opens a new browser window.",
+        "keywords": ["javascript", "window", "open", "browser"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JS_EASY_011",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "JavaScript is the same as Java.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "False",
+        "explanation": "JavaScript and Java are completely different languages, both in concept and design.",
+        "keywords": ["javascript", "java", "comparison", "misconception"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JS_EASY_012",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "How can you detect the client's browser name?",
+        "options": [
+          "client.navName",
+          "browser.name",
+          "navigator.appName",
+          "window.appName"
+        ],
+        "correct_answer": "navigator.appName",
+        "explanation": "navigator.appName returns the name of the browser.",
+        "keywords": ["javascript", "browser", "navigator", "detection"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JS_EASY_013",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which event occurs when the user clicks on an HTML element?",
+        "options": [
+          "onclick",
+          "onchange",
+          "onmouseclick",
+          "onmouseover"
+        ],
+        "correct_answer": "onclick",
+        "explanation": "The onclick event occurs when the user clicks on an element.",
+        "keywords": ["javascript", "events", "onclick", "user interaction"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JS_EASY_014",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "How do you declare a JavaScript variable?",
+        "options": [
+          "v carName;",
+          "variable carName;",
+          "var carName;",
+          "declare carName;"
+        ],
+        "correct_answer": "var carName;",
+        "explanation": "Variables in JavaScript are declared using var, let, or const keywords.",
+        "keywords": ["javascript", "variables", "declaration", "var"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JS_EASY_015",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the correct way to write a JavaScript array?",
+        "options": [
+          "var colors = (1), (2), (3)",
+          "var colors = ['red', 'green', 'blue']",
+          "var colors = 1, 2, 3",
+          "var colors = 'red', 'green', 'blue'"
+        ],
+        "correct_answer": "var colors = ['red', 'green', 'blue']",
+        "explanation": "Arrays in JavaScript are created using square brackets with comma-separated values.",
+        "keywords": ["javascript", "arrays", "syntax", "data structures"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JS_EASY_016",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "How do you round the number 7.25 to the nearest integer?",
+        "options": [
+          "Math.rnd(7.25)",
+          "Math.round(7.25)",
+          "round(7.25)",
+          "rnd(7.25)"
+        ],
+        "correct_answer": "Math.round(7.25)",
+        "explanation": "Math.round() rounds a number to the nearest integer.",
+        "keywords": ["javascript", "math", "round", "numbers"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JS_EASY_017",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the correct JavaScript syntax to insert a comment that has more than one line?",
+        "options": [
+          "//This comment has\n//more than one line",
+          "/*This comment has\nmore than one line*/",
+          "<!--This comment has\nmore than one line-->",
+          "**This comment has\nmore than one line**"
+        ],
+        "correct_answer": "/*This comment has\nmore than one line*/",
+        "explanation": "Multi-line comments in JavaScript are enclosed in /* and */.",
+        "keywords": ["javascript", "comments", "multi-line", "syntax"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JS_EASY_018",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which operator is used to assign a value to a variable?",
+        "options": [
+          "*",
+          "-",
+          "=",
+          "x"
+        ],
+        "correct_answer": "=",
+        "explanation": "The = operator is used to assign values to variables in JavaScript.",
+        "keywords": ["javascript", "operators", "assignment", "="],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JS_EASY_019",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What will the following code return: Boolean(10 > 9)?",
+        "options": [
+          "false",
+          "true",
+          "NaN",
+          "0"
+        ],
+        "correct_answer": "true",
+        "explanation": "Since 10 is greater than 9, the expression evaluates to true.",
+        "keywords": ["javascript", "boolean", "comparison", "expressions"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JS_EASY_020",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "How can you add a comment in a JavaScript?",
+        "options": [
+          "'This is a comment",
+          "//This is a comment",
+          "<!--This is a comment-->",
+          "**This is a comment**"
+        ],
+        "correct_answer": "//This is a comment",
+        "explanation": "Single-line comments in JavaScript start with //.",
+        "keywords": ["javascript", "comments", "syntax"],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ],
+    "medium": [
+      {
+        "id": "JS_MEDIUM_001",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What will be the output of the following code?\n```javascript\nconsole.log(typeof typeof 1);\n```",
+        "options": [
+          "\"number\"",
+          "\"string\"",
+          "\"undefined\"",
+          "Error"
+        ],
+        "correct_answer": "\"string\"",
+        "explanation": "typeof 1 returns \"number\", and typeof \"number\" returns \"string\".",
+        "keywords": ["javascript", "typeof", "operator", "data types"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JS_MEDIUM_002",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the result of the following expression?\n```javascript\nconsole.log(0.1 + 0.2 === 0.3);\n```",
+        "options": [
+          "true",
+          "false",
+          "undefined",
+          "Error"
+        ],
+        "correct_answer": "false",
+        "explanation": "Due to floating-point precision issues in JavaScript, 0.1 + 0.2 is not exactly equal to 0.3.",
+        "keywords": ["javascript", "floating point", "precision", "arithmetic"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JS_MEDIUM_003",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What will be logged to the console?\n```javascript\nvar a = 1;\nfunction f() {\n  console.log(a);\n  var a = 2;\n}\nf();\n```",
+        "options": [
+          "1",
+          "2",
+          "undefined",
+          "ReferenceError"
+        ],
+        "correct_answer": "undefined",
+        "explanation": "Due to hoisting, the variable 'a' is declared at the top of the function scope, but not assigned until after the console.log, so it's undefined.",
+        "keywords": ["javascript", "hoisting", "scope", "variables"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JS_MEDIUM_004",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the difference between == and === in JavaScript?",
+        "options": [
+          "There is no difference",
+          "== compares values and types, === compares only values",
+          "== compares only values, === compares values and types",
+          "They are used for different data types"
+        ],
+        "correct_answer": "== compares only values, === compares values and types",
+        "explanation": "The == operator performs type coercion before comparison, while === compares both value and type without coercion.",
+        "keywords": ["javascript", "comparison", "operators", "==", "===", "coercion"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JS_MEDIUM_005",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What will be the output of the following code?\n```javascript\nconsole.log(+true);\nconsole.log(!\"Lyfe\");\n```",
+        "options": [
+          "1 and true",
+          "NaN and false",
+          "1 and false",
+          "NaN and true"
+        ],
+        "correct_answer": "1 and false",
+        "explanation": "+true converts true to number 1. !\"Lyfe\" is false because non-empty strings are truthy, so ! makes it false.",
+        "keywords": ["javascript", "type conversion", "truthy", "falsy", "operators"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JS_MEDIUM_006",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the result of the following code?\n```javascript\nvar obj = { a: 1 };\nvar copy = Object.assign({}, obj);\nobj.a = 2;\nconsole.log(copy.a);\n```",
+        "options": [
+          "1",
+          "2",
+          "undefined",
+          "Error"
+        ],
+        "correct_answer": "1",
+        "explanation": "Object.assign() creates a shallow copy, so changing obj.a doesn't affect the copy.",
+        "keywords": ["javascript", "objects", "copy", "Object.assign", "shallow copy"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JS_MEDIUM_007",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What will the following code output?\n```javascript\nfunction foo() {\n  console.log(this.bar);\n}\nvar bar = \"global\";\nvar obj1 = { bar: \"obj1\", foo: foo };\nvar obj2 = { bar: \"obj2\", foo: foo };\nfoo();\nobj1.foo();\nobj2.foo();\n```",
+        "options": [
+          "global, obj1, obj2",
+          "global, global, global",
+          "undefined, obj1, obj2",
+          "global, undefined, undefined"
+        ],
+        "correct_answer": "global, obj1, obj2",
+        "explanation": "In non-strict mode, when foo() is called directly, 'this' refers to the global object. When called as obj1.foo() or obj2.foo(), 'this' refers to the respective object.",
+        "keywords": ["javascript", "this", "context", "function invocation"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JS_MEDIUM_008",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the output of the following code?\n```javascript\nvar arr = [1, 2, 3];\narr[10] = 10;\nconsole.log(arr.length);\n```",
+        "options": [
+          "3",
+          "10",
+          "11",
+          "Error"
+        ],
+        "correct_answer": "11",
+        "explanation": "Setting arr[10] creates an array with 11 elements, with indices 0-10. Elements 3-9 will be undefined.",
+        "keywords": ["javascript", "arrays", "length", "sparse arrays"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JS_MEDIUM_009",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What will be the output of the following code?\n```javascript\nPromise.resolve(1)\n  .then(2)\n  .then(Promise.resolve(3))\n  .then(console.log);\n```",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "undefined"
+        ],
+        "correct_answer": "1",
+        "explanation": "The .then() method expects a function as an argument. Non-function values are ignored, so the promise chain passes through the initial value of 1.",
+        "keywords": ["javascript", "promises", "then", "asynchronous"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JS_MEDIUM_010",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the result of the following code?\n```javascript\n(function(x) {\n  delete x;\n  console.log(x);\n})(1);\n```",
+        "options": [
+          "null",
+          "undefined",
+          "1",
+          "Error"
+        ],
+        "correct_answer": "1",
+        "explanation": "The delete operator cannot delete primitive parameters. The value of x remains unchanged.",
+        "keywords": ["javascript", "delete", "primitives", "parameters", "function scope"],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ],
+    "advanced": [
+      {
+        "id": "JS_ADVANCED_001",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain JavaScript's prototype-based inheritance model. How does the prototype chain work, and what are the differences between prototypal inheritance and classical inheritance?",
+        "keywords": ["javascript", "prototypes", "inheritance", "prototype chain", "classical inheritance"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JS_ADVANCED_002",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe JavaScript's event loop mechanism and explain how it handles synchronous and asynchronous operations. Include details about the call stack, callback queue, and microtask queue.",
+        "keywords": ["javascript", "event loop", "asynchronous", "call stack", "callback queue", "microtask queue"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JS_ADVANCED_003",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain the concept of closures in JavaScript. Provide examples of practical use cases and discuss how closures relate to scope, lexical environment, and memory management.",
+        "keywords": ["javascript", "closures", "scope", "lexical environment", "memory management"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JS_ADVANCED_004",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Analyze JavaScript's memory management system, including garbage collection algorithms and common memory leak patterns. Discuss strategies for optimizing memory usage in JavaScript applications.",
+        "keywords": ["javascript", "memory management", "garbage collection", "memory leaks", "optimization"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JS_ADVANCED_005",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe JavaScript's module systems (CommonJS, AMD, ES6 Modules). Compare their features, advantages, and use cases. Explain how module bundlers work.",
+        "keywords": ["javascript", "modules", "CommonJS", "AMD", "ES6 Modules", "bundlers"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JS_ADVANCED_006",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain JavaScript's 'this' binding rules in detail. Describe the four ways 'this' is determined (default, implicit, explicit, new) and provide examples of each.",
+        "keywords": ["javascript", "this", "binding", "context", "function invocation"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JS_ADVANCED_007",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Discuss JavaScript's type coercion system. Explain the abstract equality comparison algorithm, and provide examples of common coercion gotchas and best practices for avoiding them.",
+        "keywords": ["javascript", "type coercion", "equality", "comparison", "gotchas"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JS_ADVANCED_008",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Analyze JavaScript promises and async/await. Explain the promise states, chaining, error handling, and how async/await transforms promise-based code.",
+        "keywords": ["javascript", "promises", "async/await", "asynchronous", "error handling"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JS_ADVANCED_009",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe JavaScript's performance optimization techniques. Discuss V8 engine optimizations, memory management, and strategies for improving runtime performance.",
+        "keywords": ["javascript", "performance", "V8", "optimization", "runtime"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JS_ADVANCED_010",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain JavaScript's security model and common security vulnerabilities. Discuss cross-site scripting (XSS), same-origin policy, and secure coding practices.",
+        "keywords": ["javascript", "security", "XSS", "same-origin policy", "vulnerabilities"],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ]
+  }
+}

@@ -1,0 +1,873 @@
+{
+  "skill_name": "CSS Extended",
+  "skill_id": "css_extended",
+  "description": "Advanced CSS concepts and styling techniques",
+  "questions": {
+    "easy": [
+      {
+        "id": "CSS_EASY_001",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What does CSS stand for?",
+        "options": [
+          "Computer Style Sheets",
+          "Creative Style Sheets",
+          "Cascading Style Sheets",
+          "Colorful Style Sheets"
+        ],
+        "correct_answer": "Cascading Style Sheets",
+        "explanation": "CSS stands for Cascading Style Sheets, which is used to style HTML documents.",
+        "keywords": ["css", "cascading", "style", "sheets"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_EASY_002",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which HTML tag is used to link an external CSS file?",
+        "options": [
+          "<style>",
+          "<link>",
+          "<css>",
+          "<script>"
+        ],
+        "correct_answer": "<link>",
+        "explanation": "The <link> tag is used to link external CSS files to HTML documents.",
+        "keywords": ["css", "link", "external", "stylesheet"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_EASY_003",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the correct CSS syntax?",
+        "options": [
+          "selector {property: value;}",
+          "selector (property: value;)",
+          "selector [property: value;]",
+          "property: value; selector"
+        ],
+        "correct_answer": "selector {property: value;}",
+        "explanation": "The correct CSS syntax is selector followed by curly braces containing property-value pairs.",
+        "keywords": ["css", "syntax", "selector", "property", "value"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_EASY_004",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which CSS property is used to change the text color?",
+        "options": [
+          "font-color",
+          "text-color",
+          "color",
+          "background-color"
+        ],
+        "correct_answer": "color",
+        "explanation": "The color property is used to change the text color in CSS.",
+        "keywords": ["css", "color", "text", "property"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_EASY_005",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What does the 'margin' property in CSS control?",
+        "options": [
+          "The space inside an element",
+          "The space outside an element",
+          "The border thickness",
+          "The text spacing"
+        ],
+        "correct_answer": "The space outside an element",
+        "explanation": "The margin property controls the space outside an element, between the element and adjacent elements.",
+        "keywords": ["css", "margin", "spacing", "element"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_EASY_006",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What does the 'padding' property in CSS control?",
+        "options": [
+          "The space outside an element",
+          "The space inside an element",
+          "The border thickness",
+          "The text size"
+        ],
+        "correct_answer": "The space inside an element",
+        "explanation": "The padding property controls the space inside an element, between the content and the border.",
+        "keywords": ["css", "padding", "spacing", "element"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_EASY_007",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which CSS property is used to change the background color?",
+        "options": [
+          "color",
+          "text-background",
+          "bg-color",
+          "background-color"
+        ],
+        "correct_answer": "background-color",
+        "explanation": "The background-color property is used to change the background color of an element.",
+        "keywords": ["css", "background-color", "background", "color"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_EASY_008",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "How do you select an element with the ID 'header' in CSS?",
+        "options": [
+          ".header",
+          "#header",
+          "*header",
+          "@header"
+        ],
+        "correct_answer": "#header",
+        "explanation": "The # symbol is used to select elements by their ID in CSS.",
+        "keywords": ["css", "id", "selector", "#"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_EASY_009",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "How do you select elements with the class 'button' in CSS?",
+        "options": [
+          "#button",
+          "$button",
+          ".button",
+          "@button"
+        ],
+        "correct_answer": ".button",
+        "explanation": "The . symbol is used to select elements by their class in CSS.",
+        "keywords": ["css", "class", "selector", "."],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_EASY_0010",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the default value of the 'position' property in CSS?",
+        "options": [
+          "relative",
+          "absolute",
+          "fixed",
+          "static"
+        ],
+        "correct_answer": "static",
+        "explanation": "The default value of the position property is 'static', which means elements flow in the normal document flow.",
+        "keywords": ["css", "position", "static", "default"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_EASY_0011",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which CSS property is used to change the font size?",
+        "options": [
+          "text-size",
+          "font-size",
+          "size",
+          "text-font"
+        ],
+        "correct_answer": "font-size",
+        "explanation": "The font-size property is used to change the size of the text in CSS.",
+        "keywords": ["css", "font-size", "text", "size"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_EASY_0012",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What does the 'display' property 'none' do in CSS?",
+        "options": [
+          "Hides the element",
+          "Shows the element",
+          "Makes the element invisible",
+          "Changes the element color"
+        ],
+        "correct_answer": "Hides the element",
+        "explanation": "Setting display to 'none' completely hides an element and removes it from the document flow.",
+        "keywords": ["css", "display", "none", "hide", "element"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_EASY_0013",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which CSS property is used to control text alignment?",
+        "options": [
+          "align",
+          "text-align",
+          "text-position",
+          "align-text"
+        ],
+        "correct_answer": "text-align",
+        "explanation": "The text-align property is used to control the horizontal alignment of text in CSS.",
+        "keywords": ["css", "text-align", "alignment", "text"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_EASY_0014",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What does the 'border' property in CSS control?",
+        "options": [
+          "Element width",
+          "Element height",
+          "Element outline",
+          "Text color"
+        ],
+        "correct_answer": "Element outline",
+        "explanation": "The border property controls the outline of an element, including its style, width, and color.",
+        "keywords": ["css", "border", "outline", "element"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_EASY_0015",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which CSS unit is relative to the viewport width?",
+        "options": [
+          "px",
+          "em",
+          "vw",
+          "rem"
+        ],
+        "correct_answer": "vw",
+        "explanation": "The vw (viewport width) unit is relative to 1% of the viewport's width.",
+        "keywords": ["css", "units", "vw", "viewport", "responsive"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_EASY_0016",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What does the 'z-index' property in CSS control?",
+        "options": [
+          "Element width",
+          "Element height",
+          "Element stacking order",
+          "Element color"
+        ],
+        "correct_answer": "Element stacking order",
+        "explanation": "The z-index property controls the stacking order of positioned elements along the z-axis.",
+        "keywords": ["css", "z-index", "stacking", "position", "layer"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_EASY_0017",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which CSS property is used to add rounded corners to an element?",
+        "options": [
+          "corner-radius",
+          "border-radius",
+          "round-corners",
+          "edge-radius"
+        ],
+        "correct_answer": "border-radius",
+        "explanation": "The border-radius property is used to add rounded corners to an element's border.",
+        "keywords": ["css", "border-radius", "rounded", "corners"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_EASY_0018",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What does the 'float' property do in CSS?",
+        "options": [
+          "Changes text color",
+          "Positions elements to the left or right",
+          "Adds shadows",
+          "Changes font size"
+        ],
+        "correct_answer": "Positions elements to the left or right",
+        "explanation": "The float property positions elements to the left or right of their container, allowing text and inline elements to wrap around them.",
+        "keywords": ["css", "float", "position", "layout"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_EASY_0019",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which CSS property is used to control the opacity of an element?",
+        "options": [
+          "transparency",
+          "opacity",
+          "visible",
+          "transparent"
+        ],
+        "correct_answer": "opacity",
+        "explanation": "The opacity property is used to control the transparency of an element.",
+        "keywords": ["css", "opacity", "transparency", "alpha"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_EASY_0020",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the purpose of the 'box-sizing' property in CSS?",
+        "options": [
+          "To change box color",
+          "To control how element dimensions are calculated",
+          "To add borders",
+          "To change text size"
+        ],
+        "correct_answer": "To control how element dimensions are calculated",
+        "explanation": "The box-sizing property controls how the width and height of an element are calculated, including padding and borders.",
+        "keywords": ["css", "box-sizing", "dimensions", "padding", "border"],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ],
+    "medium": [
+      {
+        "id": "CSS_MEDIUM_001",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the difference between 'em' and 'rem' units in CSS?",
+        "options": [
+          "No difference",
+          "em is relative to parent, rem is relative to root element",
+          "rem is relative to parent, em is relative to root element",
+          "em is for fonts, rem is for layout"
+        ],
+        "correct_answer": "em is relative to parent, rem is relative to root element",
+        "explanation": "em units are relative to the font-size of the parent element, while rem units are relative to the root element's font-size.",
+        "keywords": ["css", "em", "rem", "units", "relative", "font-size"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_MEDIUM_002",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the CSS specificity hierarchy from highest to lowest?",
+        "options": [
+          "Inline > ID > Class > Element",
+          "ID > Inline > Class > Element",
+          "Class > ID > Inline > Element",
+          "Element > Class > ID > Inline"
+        ],
+        "correct_answer": "Inline > ID > Class > Element",
+        "explanation": "CSS specificity hierarchy is: inline styles (1000), IDs (100), classes/attributes (10), elements (1).",
+        "keywords": ["css", "specificity", "hierarchy", "selectors", "priority"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_MEDIUM_003",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of CSS Flexbox?",
+        "options": [
+          "To create animations",
+          "To create flexible one-dimensional layouts",
+          "To add shadows",
+          "To change colors"
+        ],
+        "correct_answer": "To create flexible one-dimensional layouts",
+        "explanation": "Flexbox is a layout model that allows elements to be arranged in one dimension (either as a row or column) with flexible sizing.",
+        "keywords": ["css", "flexbox", "layout", "flexible", "one-dimensional"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_MEDIUM_004",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the difference between 'position: relative' and 'position: absolute'?",
+        "options": [
+          "No difference",
+          "Relative positions from original spot, absolute from nearest positioned ancestor",
+          "Absolute positions from original spot, relative from nearest positioned ancestor",
+          "Relative is for text, absolute is for images"
+        ],
+        "correct_answer": "Relative positions from original spot, absolute from nearest positioned ancestor",
+        "explanation": "Relative positioning moves an element relative to its normal position, while absolute positioning moves it relative to its nearest positioned ancestor.",
+        "keywords": ["css", "position", "relative", "absolute", "coordinates"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_MEDIUM_005",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the CSS Grid Layout used for?",
+        "options": [
+          "To create animations",
+          "To create two-dimensional grid-based layouts",
+          "To add backgrounds",
+          "To change fonts"
+        ],
+        "correct_answer": "To create two-dimensional grid-based layouts",
+        "explanation": "CSS Grid is a layout system designed for creating two-dimensional layouts with rows and columns.",
+        "keywords": ["css", "grid", "layout", "two-dimensional", "rows", "columns"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_MEDIUM_006",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What does the 'transform' property do in CSS?",
+        "options": [
+          "Changes element size only",
+          "Applies 2D or 3D transformations to elements",
+          "Changes element color",
+          "Moves elements only"
+        ],
+        "correct_answer": "Applies 2D or 3D transformations to elements",
+        "explanation": "The transform property allows applying 2D or 3D transformations like rotate, scale, translate, and skew.",
+        "keywords": ["css", "transform", "2d", "3d", "rotation", "scale"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_MEDIUM_007",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of the 'pseudo-class' selector in CSS?",
+        "options": [
+          "To select fake elements",
+          "To select elements in a specific state",
+          "To delete elements",
+          "To duplicate elements"
+        ],
+        "correct_answer": "To select elements in a specific state",
+        "explanation": "Pseudo-classes select elements in a specific state, like :hover, :focus, :first-child, etc.",
+        "keywords": ["css", "pseudo-class", "selector", "state", ":hover", ":focus"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_MEDIUM_008",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the difference between 'visibility: hidden' and 'display: none'?",
+        "options": [
+          "No difference",
+          "Hidden hides but reserves space, none hides and removes from flow",
+          "None hides but reserves space, hidden hides and removes from flow",
+          "Hidden is for text, none is for images"
+        ],
+        "correct_answer": "Hidden hides but reserves space, none hides and removes from flow",
+        "explanation": "visibility: hidden hides the element but reserves its space, while display: none hides it and removes it from the document flow.",
+        "keywords": ["css", "visibility", "display", "space", "flow"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_MEDIUM_009",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of CSS Media Queries?",
+        "options": [
+          "To embed videos",
+          "To apply styles based on device characteristics",
+          "To add audio",
+          "To create animations"
+        ],
+        "correct_answer": "To apply styles based on device characteristics",
+        "explanation": "Media queries allow applying CSS styles based on device characteristics like screen width, height, or orientation.",
+        "keywords": ["css", "media queries", "responsive", "device", "screen"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_MEDIUM_0010",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the CSS Box Model composed of?",
+        "options": [
+          "Content, Padding, Border",
+          "Padding, Border, Margin",
+          "Content, Padding, Border, Margin",
+          "Width, Height, Color"
+        ],
+        "correct_answer": "Content, Padding, Border, Margin",
+        "explanation": "The CSS Box Model consists of Content, Padding, Border, and Margin from inside to outside.",
+        "keywords": ["css", "box model", "content", "padding", "border", "margin"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_MEDIUM_0011",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of the 'overflow' property in CSS?",
+        "options": [
+          "To change color",
+          "To control what happens when content overflows its container",
+          "To add shadows",
+          "To resize elements"
+        ],
+        "correct_answer": "To control what happens when content overflows its container",
+        "explanation": "The overflow property controls how content that overflows its container is handled (visible, hidden, scroll, auto).",
+        "keywords": ["css", "overflow", "content", "container", "scroll"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_MEDIUM_0012",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the difference between 'inline' and 'block' display properties?",
+        "options": [
+          "No difference",
+          "Block starts on new line and takes full width, inline flows with text",
+          "Inline starts on new line and takes full width, block flows with text",
+          "Block is for images, inline is for text"
+        ],
+        "correct_answer": "Block starts on new line and takes full width, inline flows with text",
+        "explanation": "Block elements start on a new line and take up the full width available, while inline elements flow with surrounding text.",
+        "keywords": ["css", "display", "inline", "block", "layout"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_MEDIUM_0013",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of the 'transition' property in CSS?",
+        "options": [
+          "To create animations",
+          "To smoothly animate changes in property values",
+          "To change colors",
+          "To position elements"
+        ],
+        "correct_answer": "To smoothly animate changes in property values",
+        "explanation": "The transition property allows smooth animation of changes to CSS properties over a specified duration.",
+        "keywords": ["css", "transition", "animation", "smooth", "duration"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_MEDIUM_0014",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What does the 'calc()' function do in CSS?",
+        "options": [
+          "Calculates dimensions using mathematical expressions",
+          "Changes colors",
+          "Creates animations",
+          "Positions elements"
+        ],
+        "correct_answer": "Calculates dimensions using mathematical expressions",
+        "explanation": "The calc() function allows performing calculations to determine CSS property values.",
+        "keywords": ["css", "calc", "calculation", "mathematical", "dimensions"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_MEDIUM_0015",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of the 'transform-origin' property in CSS?",
+        "options": [
+          "To change the origin of an element",
+          "To set the point around which transformations are applied",
+          "To move elements",
+          "To change colors"
+        ],
+        "correct_answer": "To set the point around which transformations are applied",
+        "explanation": "The transform-origin property sets the point around which transformations like rotation and scaling are applied.",
+        "keywords": ["css", "transform-origin", "transformation", "point", "rotation"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_MEDIUM_0016",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the difference between 'min-width' and 'max-width' in CSS?",
+        "options": [
+          "No difference",
+          "Min-width sets minimum, max-width sets maximum",
+          "Max-width sets minimum, min-width sets maximum",
+          "Min-width is for height, max-width is for width"
+        ],
+        "correct_answer": "Min-width sets minimum, max-width sets maximum",
+        "explanation": "min-width sets the minimum width an element can have, while max-width sets the maximum width.",
+        "keywords": ["css", "min-width", "max-width", "width", "constraints"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_MEDIUM_0017",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of the 'clip-path' property in CSS?",
+        "options": [
+          "To copy elements",
+          "To define a clipping region to show/hide parts of an element",
+          "To move elements",
+          "To change colors"
+        ],
+        "correct_answer": "To define a clipping region to show/hide parts of an element",
+        "explanation": "The clip-path property creates a clipping region that sets which parts of an element are shown.",
+        "keywords": ["css", "clip-path", "clipping", "region", "shape"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_MEDIUM_0018",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of CSS Custom Properties (CSS Variables)?",
+        "options": [
+          "To create animations",
+          "To define reusable values that can be referenced throughout CSS",
+          "To position elements",
+          "To add shadows"
+        ],
+        "correct_answer": "To define reusable values that can be referenced throughout CSS",
+        "explanation": "CSS Custom Properties allow defining reusable values that can be referenced throughout the CSS code.",
+        "keywords": ["css", "custom properties", "variables", "reusable", "--variable"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_MEDIUM_0019",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the difference between 'justify-content' and 'align-items' in Flexbox?",
+        "options": [
+          "No difference",
+          "justify-content aligns along main axis, align-items aligns along cross axis",
+          "align-items aligns along main axis, justify-content aligns along cross axis",
+          "justify-content is for text, align-items is for images"
+        ],
+        "correct_answer": "justify-content aligns along main axis, align-items aligns along cross axis",
+        "explanation": "justify-content aligns items along the main axis of a flex container, while align-items aligns them along the cross axis.",
+        "keywords": ["css", "flexbox", "justify-content", "align-items", "main axis", "cross axis"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_MEDIUM_0020",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of the 'will-change' property in CSS?",
+        "options": [
+          "To change colors",
+          "To inform browser about expected property changes for optimization",
+          "To position elements",
+          "To create animations"
+        ],
+        "correct_answer": "To inform browser about expected property changes for optimization",
+        "explanation": "The will-change property informs the browser about properties that are expected to change, allowing for optimization.",
+        "keywords": ["css", "will-change", "optimization", "performance", "expectation"],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ],
+    "advanced": [
+      {
+        "id": "CSS_ADVANCED_001",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain the CSS cascade and how specificity, importance, and source order affect CSS rule application. How do you resolve conflicts?",
+        "keywords": ["css", "cascade", "specificity", "importance", "source order", "conflicts"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_ADVANCED_002",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe CSS containment and the 'contain' property. How does it improve performance and what are the different containment types?",
+        "keywords": ["css", "containment", "contain", "performance", "layout", "style", "paint"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_ADVANCED_003",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Analyze the differences between CSS Flexbox and CSS Grid. When should you use each layout method and what are their respective strengths?",
+        "keywords": ["css", "flexbox", "grid", "layout", "comparison", "strengths"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_ADVANCED_004",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain CSS painting order and the stacking context. How do z-index, opacity, and transform affect layering?",
+        "keywords": ["css", "painting order", "stacking context", "z-index", "opacity", "transform"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_ADVANCED_005",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe CSS Scroll Snap and how it enables smooth scrolling experiences. What are the properties and best practices?",
+        "keywords": ["css", "scroll snap", "scrolling", "experience", "properties", "snapping"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_ADVANCED_006",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain CSS Blend Modes and Compositing. How do blend modes work and what are their practical applications?",
+        "keywords": ["css", "blend modes", "compositing", "mix-blend-mode", "background-blend-mode", "graphics"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_ADVANCED_007",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Analyze CSS Shapes and exclusions. How do you create non-rectangular layouts and wrap content around custom shapes?",
+        "keywords": ["css", "shapes", "exclusions", "layout", "non-rectangular", "content wrapping"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_ADVANCED_008",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe CSS Subgrid and the future of Grid layouts. How does subgrid solve parent-child grid alignment problems?",
+        "keywords": ["css", "subgrid", "grid", "alignment", "parent-child", "layouts"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_ADVANCED_009",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain CSS Houdini and the CSS Typed OM. How does it provide low-level access to CSS engines?",
+        "keywords": ["css", "houdini", "typed om", "low-level", "css engine", "api"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_ADVANCED_0010",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe CSS Motion Path and how to animate elements along custom paths. What are the motion path properties?",
+        "keywords": ["css", "motion path", "animation", "offset-path", "offset-distance", "paths"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_ADVANCED_0011",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Analyze CSS Color Spaces and Color Functions. How do modern color spaces like lab, lch, and oklab improve color representation?",
+        "keywords": ["css", "color spaces", "color functions", "lab", "lch", "oklab", "representation"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_ADVANCED_0012",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain CSS Container Queries and @container rules. How do they enable more responsive and modular design?",
+        "keywords": ["css", "container queries", "@container", "responsive", "modular", "design"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_ADVANCED_0013",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe CSS Anchor Positioning and how it revolutionizes tooltip and popover positioning. What are the anchor() functions?",
+        "keywords": ["css", "anchor positioning", "tooltip", "popover", "anchor()", "positioning"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_ADVANCED_0014",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain CSS View Transitions and the @view-transition rules. How do they enable animated page transitions?",
+        "keywords": ["css", "view transitions", "@view-transition", "animations", "page transitions", "navigations"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_ADVANCED_0015",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Analyze CSS Overscroll Behavior and Scroll-boundary Adjustment. How do you control scroll chaining and rubber banding?",
+        "keywords": ["css", "overscroll", "scroll-boundary", "scroll chaining", "rubber banding", "behavior"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_ADVANCED_0016",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe CSS Custom Highlight API and how to style text selections programmatically. What are the highlight pseudo-elements?",
+        "keywords": ["css", "custom highlight", "text selection", "programmatic", "pseudo-elements", "styling"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_ADVANCED_0017",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain CSS Property Registration with @property. How do you define custom properties with type checking and inheritance?",
+        "keywords": ["css", "property registration", "@property", "custom properties", "type checking", "inheritance"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_ADVANCED_0018",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe CSS Math Functions and Trigonometry. How do clamp(), min(), max(), and trigonometric functions work?",
+        "keywords": ["css", "math functions", "clamp", "min", "max", "trigonometry", "sin", "cos", "tan"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_ADVANCED_0019",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Analyze CSS Animation Worklets and the Animation API. How do they provide high-performance animations off the main thread?",
+        "keywords": ["css", "animation worklets", "animation api", "performance", "main thread", "off-thread"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "CSS_ADVANCED_0020",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain CSS Layout API and how to create custom layout algorithms. What are the capabilities of layout worklets?",
+        "keywords": ["css", "layout api", "custom layout", "algorithms", "layout worklets", "algorithms"],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ]
+  }
+}

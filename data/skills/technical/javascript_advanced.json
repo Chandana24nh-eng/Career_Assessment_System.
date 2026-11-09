@@ -1,0 +1,873 @@
+{
+  "skill_name": "JavaScript Advanced",
+  "skill_id": "javascript_advanced",
+  "description": "Advanced JavaScript programming concepts and practices",
+  "questions": {
+    "easy": [
+      {
+        "id": "JSADV_EASY_001",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the difference between 'let' and 'var' in JavaScript?",
+        "options": [
+          "No difference",
+          "'let' has block scope, 'var' has function scope",
+          "'var' has block scope, 'let' has function scope",
+          "'let' is for constants, 'var' is for variables"
+        ],
+        "correct_answer": "'let' has block scope, 'var' has function scope",
+        "explanation": "The 'let' keyword has block scope, while 'var' has function scope and is hoisted.",
+        "keywords": ["javascript", "let", "var", "scope", "hoisting"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_EASY_002",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What does 'this' keyword refer to in JavaScript?",
+        "options": [
+          "The current function",
+          "The object that owns the current code",
+          "The global object",
+          "The parent object"
+        ],
+        "correct_answer": "The object that owns the current code",
+        "explanation": "The 'this' keyword refers to the object that owns the current code, depending on how the function is called.",
+        "keywords": ["javascript", "this", "context", "object"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_EASY_003",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is closure in JavaScript?",
+        "options": [
+          "A function that closes other functions",
+          "A function that has access to variables in its outer scope",
+          "A function that runs only once",
+          "A function that returns another function"
+        ],
+        "correct_answer": "A function that has access to variables in its outer scope",
+        "explanation": "A closure is a function that has access to variables in its outer (enclosing) scope even after the outer function has returned.",
+        "keywords": ["javascript", "closure", "scope", "function"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_EASY_004",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the purpose of the 'use strict' directive in JavaScript?",
+        "options": [
+          "To make the code run faster",
+          "To enable strict parsing and error handling",
+          "To compress the code",
+          "To encrypt the code"
+        ],
+        "correct_answer": "To enable strict parsing and error handling",
+        "explanation": "The 'use strict' directive enables strict mode, which provides more thorough error checking and disables certain features.",
+        "keywords": ["javascript", "strict mode", "directive", "error handling"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_EASY_005",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the difference between '==' and '===' in JavaScript?",
+        "options": [
+          "No difference",
+          "'===' is strict equality (no type conversion), '==' allows type conversion",
+          "'==' is strict equality (no type conversion), '===' allows type conversion",
+          "'===' is for numbers, '==' is for strings"
+        ],
+        "correct_answer": "'===' is strict equality (no type conversion), '==' allows type conversion",
+        "explanation": "Triple equals (===) checks for both value and type equality without type conversion, while double equals (==) allows type conversion.",
+        "keywords": ["javascript", "==", "===", "equality", "comparison"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_EASY_006",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the purpose of the 'bind' method in JavaScript?",
+        "options": [
+          "To create a new function with a specific 'this' value",
+          "To call a function immediately",
+          "To delete a function",
+          "To copy a function"
+        ],
+        "correct_answer": "To create a new function with a specific 'this' value",
+        "explanation": "The 'bind' method creates a new function with a specific 'this' value and optional arguments.",
+        "keywords": ["javascript", "bind", "this", "function"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_EASY_007",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the difference between 'call' and 'apply' in JavaScript?",
+        "options": [
+          "No difference",
+          "call() takes arguments separately, apply() takes arguments as an array",
+          "apply() takes arguments separately, call() takes arguments as an array",
+          "call() is for objects, apply() is for functions"
+        ],
+        "correct_answer": "call() takes arguments separately, apply() takes arguments as an array",
+        "explanation": "Both 'call' and 'apply' set the 'this' value, but 'call' takes arguments separately while 'apply' takes them as an array.",
+        "keywords": ["javascript", "call", "apply", "arguments", "this"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_EASY_008",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the purpose of the 'Promise' object in JavaScript?",
+        "options": [
+          "To make a promise to the user",
+          "To handle asynchronous operations",
+          "To store data",
+          "To create functions"
+        ],
+        "correct_answer": "To handle asynchronous operations",
+        "explanation": "Promises are used to handle asynchronous operations and represent values that may be available now, in the future, or never.",
+        "keywords": ["javascript", "Promise", "asynchronous", "operations"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_EASY_009",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the difference between 'null' and 'undefined' in JavaScript?",
+        "options": [
+          "No difference",
+          "'null' means no value, 'undefined' means variable declared but not assigned",
+          "'undefined' means no value, 'null' means variable declared but not assigned",
+          "null is for objects, undefined is for primitives"
+        ],
+        "correct_answer": "'null' means no value, 'undefined' means variable declared but not assigned",
+        "explanation": "'null' is an assignment value representing no value, while 'undefined' means a variable has been declared but not assigned a value.",
+        "keywords": ["javascript", "null", "undefined", "value", "assignment"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_EASY_0010",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the purpose of the 'async/await' syntax in JavaScript?",
+        "options": [
+          "To create asynchronous functions",
+          "To make asynchronous code look synchronous",
+          "To delete functions",
+          "To create arrays"
+        ],
+        "correct_answer": "To make asynchronous code look synchronous",
+        "explanation": "Async/await is syntactic sugar over promises that allows writing asynchronous code that looks synchronous.",
+        "keywords": ["javascript", "async", "await", "asynchronous", "syntax"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_EASY_0011",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is hoisting in JavaScript?",
+        "options": [
+          "Moving functions to the top",
+          "Moving variable and function declarations to the top of their scope",
+          "Lifting variables",
+          "Deleting variables"
+        ],
+        "correct_answer": "Moving variable and function declarations to the top of their scope",
+        "explanation": "Hoisting is JavaScript's default behavior of moving declarations to the top of the scope.",
+        "keywords": ["javascript", "hoisting", "declaration", "scope"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_EASY_0012",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the difference between 'forEach' and 'map' in JavaScript?",
+        "options": [
+          "No difference",
+          "map returns a new array, forEach returns undefined",
+          "forEach returns a new array, map returns undefined",
+          "map is for arrays, forEach is for objects"
+        ],
+        "correct_answer": "map returns a new array, forEach returns undefined",
+        "explanation": "map() returns a new array with transformed elements, while forEach() executes a function for each element and returns undefined.",
+        "keywords": ["javascript", "forEach", "map", "array", "methods"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_EASY_0013",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the purpose of the 'spread operator' (...) in JavaScript?",
+        "options": [
+          "To spread values in arrays",
+          "To expand iterables into individual elements",
+          "To create spreadsheets",
+          "To duplicate arrays"
+        ],
+        "correct_answer": "To expand iterables into individual elements",
+        "explanation": "The spread operator (...) expands iterables like arrays or objects into individual elements.",
+        "keywords": ["javascript", "spread operator", "expand", "iterable", "..."],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_EASY_0014",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is a 'pure function' in JavaScript?",
+        "options": [
+          "A function that is clean",
+          "A function that always returns the same output for the same input and has no side effects",
+          "A function that is small",
+          "A function that has no parameters"
+        ],
+        "correct_answer": "A function that always returns the same output for the same input and has no side effects",
+        "explanation": "A pure function always returns the same output for the same input and has no side effects.",
+        "keywords": ["javascript", "pure function", "output", "side effects"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_EASY_0015",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the purpose of 'IIFE' in JavaScript?",
+        "options": [
+          "Immediately Invoked Function Expression - to execute a function immediately",
+          "To create a function",
+          "To delete a function",
+          "To copy a function"
+        ],
+        "correct_answer": "Immediately Invoked Function Expression - to execute a function immediately",
+        "explanation": "IIFE (Immediately Invoked Function Expression) is a function that runs as soon as it's defined.",
+        "keywords": ["javascript", "IIFE", "immediately", "function", "expression"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_EASY_0016",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the difference between 'const' and 'let' in JavaScript?",
+        "options": [
+          "No difference",
+          "const cannot be reassigned, let can be reassigned",
+          "let cannot be reassigned, const can be reassigned",
+          "const is for objects, let is for primitives"
+        ],
+        "correct_answer": "const cannot be reassigned, let can be reassigned",
+        "explanation": "Variables declared with 'const' cannot be reassigned, while those with 'let' can be reassigned.",
+        "keywords": ["javascript", "const", "let", "reassignment", "variables"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_EASY_0017",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the purpose of the 'prototype' property in JavaScript?",
+        "options": [
+          "To create prototypes",
+          "To add properties and methods to objects",
+          "To delete objects",
+          "To create functions"
+        ],
+        "correct_answer": "To add properties and methods to objects",
+        "explanation": "The prototype property allows adding properties and methods to object constructors.",
+        "keywords": ["javascript", "prototype", "properties", "methods", "objects"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_EASY_0018",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the difference between 'for...in' and 'for...of' loops in JavaScript?",
+        "options": [
+          "No difference",
+          "for...in iterates over property names, for...of iterates over values",
+          "for...of iterates over property names, for...in iterates over values",
+          "for...in is for arrays, for...of is for objects"
+        ],
+        "correct_answer": "for...in iterates over property names, for...of iterates over values",
+        "explanation": "for...in iterates over property names (keys), while for...of iterates over property values.",
+        "keywords": ["javascript", "for...in", "for...of", "loops", "iteration"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_EASY_0019",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the purpose of the 'reduce' method in JavaScript?",
+        "options": [
+          "To reduce array size",
+          "To reduce an array to a single value",
+          "To delete elements",
+          "To sort elements"
+        ],
+        "correct_answer": "To reduce an array to a single value",
+        "explanation": "The reduce() method reduces an array to a single value by running a function for each array element.",
+        "keywords": ["javascript", "reduce", "array", "single value", "method"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_EASY_0020",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the event loop in JavaScript?",
+        "options": [
+          "A loop that handles events",
+          "The mechanism that handles asynchronous callbacks",
+          "A loop for events",
+          "A loop for functions"
+        ],
+        "correct_answer": "The mechanism that handles asynchronous callbacks",
+        "explanation": "The event loop is the mechanism that monitors the call stack and callback queue to execute asynchronous callbacks.",
+        "keywords": ["javascript", "event loop", "asynchronous", "callbacks", "mechanism"],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ],
+    "medium": [
+      {
+        "id": "JSADV_MEDIUM_001",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the difference between microtasks and macrotasks in JavaScript's event loop?",
+        "options": [
+          "No difference",
+          "Microtasks are executed before macrotasks in each event loop iteration",
+          "Macrotasks are executed before microtasks in each event loop iteration",
+          "Microtasks are for promises, macrotasks are for timeouts"
+        ],
+        "correct_answer": "Microtasks are executed before macrotasks in each event loop iteration",
+        "explanation": "Microtasks (like Promise callbacks) are executed before macrotasks (like setTimeout) in each event loop iteration.",
+        "keywords": ["javascript", "microtasks", "macrotasks", "event loop", "callbacks"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_MEDIUM_002",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of the 'Symbol' data type in JavaScript?",
+        "options": [
+          "To create symbols",
+          "To create unique identifiers",
+          "To store symbols",
+          "To represent mathematical symbols"
+        ],
+        "correct_answer": "To create unique identifiers",
+        "explanation": "Symbol is a primitive data type that creates unique and immutable values, often used as object property keys.",
+        "keywords": ["javascript", "Symbol", "primitive", "unique", "identifiers"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_MEDIUM_003",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the difference between 'Object.create()' and 'new Constructor()' in JavaScript?",
+        "options": [
+          "No difference",
+          "Object.create() creates an object with specified prototype, new creates instance of constructor",
+          "new creates an object with specified prototype, Object.create() creates instance of constructor",
+          "Object.create() is for objects, new is for arrays"
+        ],
+        "correct_answer": "Object.create() creates an object with specified prototype, new creates instance of constructor",
+        "explanation": "Object.create() creates a new object with the specified prototype, while 'new Constructor()' creates an instance and calls the constructor.",
+        "keywords": ["javascript", "Object.create", "new", "constructor", "prototype"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_MEDIUM_004",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of the 'Proxy' object in JavaScript?",
+        "options": [
+          "To create proxies for networks",
+          "To create objects that can intercept and redefine fundamental operations",
+          "To store proxy data",
+          "To create duplicate objects"
+        ],
+        "correct_answer": "To create objects that can intercept and redefine fundamental operations",
+        "explanation": "Proxy objects allow intercepting and redefining fundamental operations for other objects.",
+        "keywords": ["javascript", "Proxy", "intercept", "operations", "redefine"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_MEDIUM_005",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the difference between 'debounce' and 'throttle' in JavaScript?",
+        "options": [
+          "No difference",
+          "Debounce delays execution until after stops, throttle limits frequency",
+          "Throttle delays execution until after stops, debounce limits frequency",
+          "Debounce is for functions, throttle is for events"
+        ],
+        "correct_answer": "Debounce delays execution until after stops, throttle limits frequency",
+        "explanation": "Debounce waits until activity stops before executing, while throttle limits how often a function can run.",
+        "keywords": ["javascript", "debounce", "throttle", "execution", "frequency"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_MEDIUM_006",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of 'WeakMap' and 'WeakSet' in JavaScript?",
+        "options": [
+          "To create weak collections",
+          "To hold references that don't prevent garbage collection",
+          "To create weak references",
+          "To store weak data"
+        ],
+        "correct_answer": "To hold references that don't prevent garbage collection",
+        "explanation": "WeakMap and WeakSet hold weak references to objects, which don't prevent garbage collection of those objects.",
+        "keywords": ["javascript", "WeakMap", "WeakSet", "weak references", "garbage collection"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_MEDIUM_007",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the difference between 'Object.freeze()' and 'Object.seal()' in JavaScript?",
+        "options": [
+          "No difference",
+          "freeze prevents all changes, seal prevents adding/removing properties",
+          "seal prevents all changes, freeze prevents adding/removing properties",
+          "freeze is for objects, seal is for arrays"
+        ],
+        "correct_answer": "freeze prevents all changes, seal prevents adding/removing properties",
+        "explanation": "Object.freeze() prevents all changes to an object, while Object.seal() prevents adding or removing properties but allows modifying existing ones.",
+        "keywords": ["javascript", "Object.freeze", "Object.seal", "changes", "properties"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_MEDIUM_008",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of generators in JavaScript?",
+        "options": [
+          "To generate values",
+          "To create functions that can pause and resume execution",
+          "To generate code",
+          "To create arrays"
+        ],
+        "correct_answer": "To create functions that can pause and resume execution",
+        "explanation": "Generators are functions that can pause and resume execution, allowing for custom iteration.",
+        "keywords": ["javascript", "generators", "pause", "resume", "execution"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_MEDIUM_009",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the difference between 'function declaration' and 'function expression' in JavaScript?",
+        "options": [
+          "No difference",
+          "Declaration is hoisted, expression is not",
+          "Expression is hoisted, declaration is not",
+          "Declaration is for functions, expression is for variables"
+        ],
+        "correct_answer": "Declaration is hoisted, expression is not",
+        "explanation": "Function declarations are hoisted and can be called before they're defined, while function expressions cannot.",
+        "keywords": ["javascript", "function declaration", "function expression", "hoisting"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_MEDIUM_0010",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of the 'async' keyword in JavaScript?",
+        "options": [
+          "To make functions run faster",
+          "To automatically handle promises and return a promise",
+          "To create asynchronous functions",
+          "To delete functions"
+        ],
+        "correct_answer": "To automatically handle promises and return a promise",
+        "explanation": "The 'async' keyword automatically wraps the function's return value in a Promise and allows using 'await' inside.",
+        "keywords": ["javascript", "async", "promise", "await", "function"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_MEDIUM_0011",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the difference between 'Object.keys()', 'Object.values()', and 'Object.entries()' in JavaScript?",
+        "options": [
+          "No difference",
+          "keys() returns keys, values() returns values, entries() returns key-value pairs",
+          "values() returns keys, keys() returns values, entries() returns key-value pairs",
+          "They all return the same thing"
+        ],
+        "correct_answer": "keys() returns keys, values() returns values, entries() returns key-value pairs",
+        "explanation": "Object.keys() returns an array of keys, Object.values() returns an array of values, and Object.entries() returns key-value pairs.",
+        "keywords": ["javascript", "Object.keys", "Object.values", "Object.entries", "properties"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_MEDIUM_0012",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of 'destructuring assignment' in JavaScript?",
+        "options": [
+          "To assign values",
+          "To extract values from arrays and objects into distinct variables",
+          "To destroy objects",
+          "To create assignments"
+        ],
+        "correct_answer": "To extract values from arrays and objects into distinct variables",
+        "explanation": "Destructuring assignment allows extracting values from arrays or properties from objects into distinct variables.",
+        "keywords": ["javascript", "destructuring", "assignment", "extract", "arrays", "objects"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_MEDIUM_0013",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the difference between 'call stack' and 'callback queue' in JavaScript?",
+        "options": [
+          "No difference",
+          "Call stack tracks function calls, callback queue holds async callbacks",
+          "Callback queue tracks function calls, call stack holds async callbacks",
+          "Call stack is for sync, callback queue is for sync"
+        ],
+        "correct_answer": "Call stack tracks function calls, callback queue holds async callbacks",
+        "explanation": "The call stack tracks active function calls, while the callback queue holds completed async operations waiting to be executed.",
+        "keywords": ["javascript", "call stack", "callback queue", "function", "async"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_MEDIUM_0014",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of 'Object.defineProperty()' in JavaScript?",
+        "options": [
+          "To define objects",
+          "To define a property on an object with specific characteristics",
+          "To delete properties",
+          "To create objects"
+        ],
+        "correct_answer": "To define a property on an object with specific characteristics",
+        "explanation": "Object.defineProperty() defines a new property or modifies an existing one with specific characteristics.",
+        "keywords": ["javascript", "Object.defineProperty", "property", "characteristics", "define"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_MEDIUM_0015",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the difference between 'map', 'filter', and 'reduce' methods in JavaScript?",
+        "options": [
+          "No difference",
+          "map transforms, filter selects, reduce combines into single value",
+          "filter transforms, map selects, reduce combines into single value",
+          "They all do the same thing"
+        ],
+        "correct_answer": "map transforms, filter selects, reduce combines into single value",
+        "explanation": "map() transforms each element, filter() selects elements based on condition, reduce() combines elements into a single value.",
+        "keywords": ["javascript", "map", "filter", "reduce", "methods", "array"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_MEDIUM_0016",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of 'template literals' in JavaScript?",
+        "options": [
+          "To create templates",
+          "To create strings with embedded expressions and multiline support",
+          "To create literals",
+          "To create arrays"
+        ],
+        "correct_answer": "To create strings with embedded expressions and multiline support",
+        "explanation": "Template literals allow embedding expressions in strings and support multiline strings using backticks.",
+        "keywords": ["javascript", "template literals", "strings", "expressions", "multiline"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_MEDIUM_0017",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the difference between '==', '===', and 'Object.is()' in JavaScript?",
+        "options": [
+          "No difference",
+          "=== is strict, == allows type conversion, Object.is() handles special cases like NaN",
+          "All handle equality the same way",
+          "=== is loose, == is strict, Object.is() is special"
+        ],
+        "correct_answer": "=== is strict, == allows type conversion, Object.is() handles special cases like NaN",
+        "explanation": "=== is strict equality, == allows type conversion, and Object.is() handles special cases like NaN and -0/+0.",
+        "keywords": ["javascript", "==", "===", "Object.is", "equality", "comparison"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_MEDIUM_0018",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of 'async iterators' and 'for await...of' in JavaScript?",
+        "options": [
+          "To iterate over sync data",
+          "To iterate over async data",
+          "To create iterators",
+          "To await iterators"
+        ],
+        "correct_answer": "To iterate over async data",
+        "explanation": "Async iterators and for await...of allow iterating over asynchronous data sources.",
+        "keywords": ["javascript", "async iterator", "for await...of", "asynchronous", "iteration"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_MEDIUM_0019",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the difference between 'function constructor', 'ES6 class', and 'factory functions' in JavaScript?",
+        "options": [
+          "No difference",
+          "Different ways to create objects with different characteristics",
+          "All create the same type of objects",
+          "Only function constructor creates objects"
+        ],
+        "correct_answer": "Different ways to create objects with different characteristics",
+        "explanation": "All three are patterns for creating objects, each with different syntax and characteristics.",
+        "keywords": ["javascript", "constructor", "class", "factory function", "objects", "patterns"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_MEDIUM_0020",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of 'Reflect' API in JavaScript?",
+        "options": [
+          "To reflect objects",
+          "To provide methods for interceptable JavaScript operations",
+          "To create reflections",
+          "To mirror objects"
+        ],
+        "correct_answer": "To provide methods for interceptable JavaScript operations",
+        "explanation": "The Reflect API provides methods for interceptable JavaScript operations, often used with Proxies.",
+        "keywords": ["javascript", "Reflect", "API", "operations", "Proxy"],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ],
+    "advanced": [
+      {
+        "id": "JSADV_ADVANCED_001",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain JavaScript's execution context and call stack in detail. How does scope resolution work in nested functions?",
+        "keywords": ["javascript", "execution context", "call stack", "scope resolution", "nested functions"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_ADVANCED_002",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe JavaScript's memory management and garbage collection. How do circular references affect memory usage?",
+        "keywords": ["javascript", "memory management", "garbage collection", "circular references", "memory"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_ADVANCED_003",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Analyze the JavaScript event loop with respect to promises, async/await, and microtasks. How do they interact?",
+        "keywords": ["javascript", "event loop", "promises", "async/await", "microtasks", "execution"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_ADVANCED_004",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain JavaScript's prototype chain and inheritance model. How does it differ from classical inheritance?",
+        "keywords": ["javascript", "prototype chain", "inheritance", "classical inheritance", "objects"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_ADVANCED_005",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe JavaScript's module systems: CommonJS, AMD, and ES6 modules. What are the differences and use cases?",
+        "keywords": ["javascript", "modules", "CommonJS", "AMD", "ES6", "import", "export"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_ADVANCED_006",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain JavaScript's type coercion rules and the abstract equality comparison algorithm. When do type conversions occur?",
+        "keywords": ["javascript", "type coercion", "equality", "comparison", "algorithm", "conversion"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_ADVANCED_007",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Analyze JavaScript's functional programming concepts: immutability, higher-order functions, and composition. How are they implemented?",
+        "keywords": ["javascript", "functional programming", "immutability", "higher-order", "composition"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_ADVANCED_008",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe JavaScript's performance optimization techniques: event delegation, virtual DOM, and memory optimization strategies.",
+        "keywords": ["javascript", "performance", "optimization", "event delegation", "virtual DOM", "memory"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_ADVANCED_009",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain JavaScript's error handling mechanisms and debugging strategies. How do you handle errors in asynchronous code?",
+        "keywords": ["javascript", "error handling", "debugging", "asynchronous", "try-catch", "promises"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_ADVANCED_0010",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Analyze JavaScript's security model: XSS, CSRF, and other common vulnerabilities. How can they be prevented?",
+        "keywords": ["javascript", "security", "XSS", "CSRF", "vulnerabilities", "prevention"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_ADVANCED_0011",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe JavaScript's testing strategies: unit testing, integration testing, and end-to-end testing. What tools are available?",
+        "keywords": ["javascript", "testing", "unit", "integration", "end-to-end", "tools"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_ADVANCED_0012",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain JavaScript's compilation and optimization by the V8 engine. How does Just-In-Time compilation work?",
+        "keywords": ["javascript", "V8", "compilation", "optimization", "JIT", "engine"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_ADVANCED_0013",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Analyze JavaScript's concurrency model with Web Workers. How do they differ from the main thread model?",
+        "keywords": ["javascript", "Web Workers", "concurrency", "thread", "parallelism", "main thread"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_ADVANCED_0014",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe JavaScript's internationalization and localization features. How do you handle different languages and regions?",
+        "keywords": ["javascript", "internationalization", "localization", "i18n", "l10n", "languages"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_ADVANCED_0015",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain JavaScript's design patterns: Module, Factory, Observer, and Singleton. When should each be used?",
+        "keywords": ["javascript", "design patterns", "Module", "Factory", "Observer", "Singleton"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_ADVANCED_0016",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Analyze JavaScript's data structures and algorithms implementation. How do they compare to other languages?",
+        "keywords": ["javascript", "data structures", "algorithms", "implementation", "comparison"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_ADVANCED_0017",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe JavaScript's functional reactive programming concepts. How do libraries like RxJS implement these concepts?",
+        "keywords": ["javascript", "reactive programming", "functional", "RxJS", "observables", "streams"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_ADVANCED_0018",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain JavaScript's dependency injection patterns and inversion of control. How are they implemented in frameworks?",
+        "keywords": ["javascript", "dependency injection", "IoC", "patterns", "frameworks", "inversion of control"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_ADVANCED_0019",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Analyze JavaScript's state management solutions: Redux, Context API, and MobX. What are their trade-offs?",
+        "keywords": ["javascript", "state management", "Redux", "Context API", "MobX", "trade-offs"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "JSADV_ADVANCED_0020",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe JavaScript's profiling and debugging tools. How do you identify and fix performance bottlenecks?",
+        "keywords": ["javascript", "profiling", "debugging", "tools", "performance", "bottlenecks"],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ]
+  }
+}

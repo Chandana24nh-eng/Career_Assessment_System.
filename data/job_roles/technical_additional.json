@@ -1,0 +1,604 @@
+{
+  "job_roles": [
+    {
+      "job_role_id": "TR021",
+      "job_role_name": "Machine Learning Engineer",
+      "category": "Technical",
+      "required_skills": [
+        "python",
+        "machine_learning",
+        "statistics",
+        "data_science",
+        "deep_learning",
+        "tensorflow",
+        "pytorch",
+        "data_visualization",
+        "sql",
+        "mathematics"
+      ],
+      "skill_weight": {
+        "python": 0.15,
+        "machine_learning": 0.2,
+        "statistics": 0.1,
+        "data_science": 0.1,
+        "deep_learning": 0.15,
+        "tensorflow": 0.1,
+        "pytorch": 0.1,
+        "data_visualization": 0.05,
+        "sql": 0.05,
+        "mathematics": 0.1
+      },
+      "experience_level": "Senior"
+    },
+    {
+      "job_role_id": "TR022",
+      "job_role_name": "Frontend Developer",
+      "category": "Technical",
+      "required_skills": [
+        "javascript",
+        "html",
+        "css",
+        "react",
+        "vue",
+        "angular",
+        "typescript",
+        "ui_ux_design",
+        "responsive_design",
+        "web_performance"
+      ],
+      "skill_weight": {
+        "javascript": 0.2,
+        "html": 0.1,
+        "css": 0.1,
+        "react": 0.15,
+        "vue": 0.05,
+        "angular": 0.05,
+        "typescript": 0.1,
+        "ui_ux_design": 0.1,
+        "responsive_design": 0.1,
+        "web_performance": 0.05
+      },
+      "experience_level": "Mid"
+    },
+    {
+      "job_role_id": "TR023",
+      "job_role_name": "Backend Developer",
+      "category": "Technical",
+      "required_skills": [
+        "python",
+        "java",
+        "nodejs",
+        "restful_apis",
+        "database_design",
+        "microservices",
+        "authentication",
+        "caching",
+        "load_balancing",
+        "message_queues"
+      ],
+      "skill_weight": {
+        "python": 0.15,
+        "java": 0.15,
+        "nodejs": 0.1,
+        "restful_apis": 0.15,
+        "database_design": 0.1,
+        "microservices": 0.1,
+        "authentication": 0.05,
+        "caching": 0.1,
+        "load_balancing": 0.1,
+        "message_queues": 0.1
+      },
+      "experience_level": "Mid"
+    },
+    {
+      "job_role_id": "TR024",
+      "job_role_name": "Full Stack Developer",
+      "category": "Technical",
+      "required_skills": [
+        "javascript",
+        "python",
+        "react",
+        "nodejs",
+        "database_management",
+        "restful_apis",
+        "html",
+        "css",
+        "git",
+        "agile"
+      ],
+      "skill_weight": {
+        "javascript": 0.15,
+        "python": 0.15,
+        "react": 0.1,
+        "nodejs": 0.1,
+        "database_management": 0.1,
+        "restful_apis": 0.1,
+        "html": 0.1,
+        "css": 0.1,
+        "git": 0.05,
+        "agile": 0.05
+      },
+      "experience_level": "Mid"
+    },
+    {
+      "job_role_id": "TR025",
+      "job_role_name": "Game Developer",
+      "category": "Technical",
+      "required_skills": [
+        "csharp",
+        "unity",
+        "game_design",
+        "3d_modeling",
+        "c_plus_plus",
+        "graphics_programming",
+        "game_engines",
+        "animation",
+        "physics",
+        "audio_engineering"
+      ],
+      "skill_weight": {
+        "csharp": 0.2,
+        "unity": 0.2,
+        "game_design": 0.15,
+        "3d_modeling": 0.1,
+        "c_plus_plus": 0.1,
+        "graphics_programming": 0.05,
+        "game_engines": 0.05,
+        "animation": 0.05,
+        "physics": 0.05,
+        "audio_engineering": 0.05
+      },
+      "experience_level": "Mid"
+    },
+    {
+      "job_role_id": "TR026",
+      "job_role_name": "Blockchain Developer",
+      "category": "Technical",
+      "required_skills": [
+        "solidity",
+        "ethereum",
+        "smart_contracts",
+        "cryptocurrency",
+        "web3",
+        "javascript",
+        "security",
+        "decentralized_apps",
+        "crypto_economics",
+        "distributed_systems"
+      ],
+      "skill_weight": {
+        "solidity": 0.2,
+        "ethereum": 0.15,
+        "smart_contracts": 0.15,
+        "cryptocurrency": 0.1,
+        "web3": 0.1,
+        "javascript": 0.1,
+        "security": 0.05,
+        "decentralized_apps": 0.1,
+        "crypto_economics": 0.05,
+        "distributed_systems": 0.05
+      },
+      "experience_level": "Senior"
+    },
+    {
+      "job_role_id": "TR027",
+      "job_role_name": "Quality Assurance Engineer",
+      "category": "Technical",
+      "required_skills": [
+        "testing",
+        "automation",
+        "selenium",
+        "junit",
+        "testng",
+        "cucumber",
+        "ci_cd",
+        "performance_testing",
+        "security_testing",
+        "manual_testing"
+      ],
+      "skill_weight": {
+        "testing": 0.2,
+        "automation": 0.15,
+        "selenium": 0.1,
+        "junit": 0.05,
+        "testng": 0.05,
+        "cucumber": 0.05,
+        "ci_cd": 0.1,
+        "performance_testing": 0.1,
+        "security_testing": 0.1,
+        "manual_testing": 0.1
+      },
+      "experience_level": "Mid"
+    },
+    {
+      "job_role_id": "TR028",
+      "job_role_name": "Technical Writer",
+      "category": "Technical",
+      "required_skills": [
+        "technical_writing",
+        "documentation",
+        "api_documentation",
+        "content_strategy",
+        "editing",
+        "research",
+        "markdown",
+        "git",
+        "software_documentation",
+        "information_architecture"
+      ],
+      "skill_weight": {
+        "technical_writing": 0.2,
+        "documentation": 0.15,
+        "api_documentation": 0.1,
+        "content_strategy": 0.1,
+        "editing": 0.1,
+        "research": 0.1,
+        "markdown": 0.05,
+        "git": 0.05,
+        "software_documentation": 0.1,
+        "information_architecture": 0.05
+      },
+      "experience_level": "Mid"
+    },
+    {
+      "job_role_id": "TR029",
+      "job_role_name": "Data Analyst",
+      "category": "Technical",
+      "required_skills": [
+        "sql",
+        "excel",
+        "power_bi",
+        "tableau",
+        "statistics",
+        "data_visualization",
+        "python",
+        "r",
+        "data_cleaning",
+        "reporting"
+      ],
+      "skill_weight": {
+        "sql": 0.2,
+        "excel": 0.15,
+        "power_bi": 0.1,
+        "tableau": 0.1,
+        "statistics": 0.1,
+        "data_visualization": 0.1,
+        "python": 0.1,
+        "r": 0.1,
+        "data_cleaning": 0.05,
+        "reporting": 0.05
+      },
+      "experience_level": "Entry"
+    },
+    {
+      "job_role_id": "TR030",
+      "job_role_name": "System Administrator",
+      "category": "Technical",
+      "required_skills": [
+        "linux",
+        "windows_server",
+        "networking",
+        "active_directory",
+        "virtualization",
+        "security",
+        "monitoring",
+        "scripting",
+        "backup_recovery",
+        "cloud_infrastructure"
+      ],
+      "skill_weight": {
+        "linux": 0.2,
+        "windows_server": 0.15,
+        "networking": 0.15,
+        "active_directory": 0.1,
+        "virtualization": 0.1,
+        "security": 0.1,
+        "monitoring": 0.05,
+        "scripting": 0.05,
+        "backup_recovery": 0.05,
+        "cloud_infrastructure": 0.05
+      },
+      "experience_level": "Mid"
+    },
+    {
+      "job_role_id": "TR031",
+      "job_role_name": "Security Analyst",
+      "category": "Technical",
+      "required_skills": [
+        "cybersecurity",
+        "risk_assessment",
+        "vulnerability_management",
+        "incident_response",
+        "compliance",
+        "firewalls",
+        "siem",
+        "penetration_testing",
+        "encryption",
+        "access_control"
+      ],
+      "skill_weight": {
+        "cybersecurity": 0.2,
+        "risk_assessment": 0.15,
+        "vulnerability_management": 0.15,
+        "incident_response": 0.1,
+        "compliance": 0.1,
+        "firewalls": 0.05,
+        "siem": 0.05,
+        "penetration_testing": 0.1,
+        "encryption": 0.05,
+        "access_control": 0.05
+      },
+      "experience_level": "Mid"
+    },
+    {
+      "job_role_id": "TR032",
+      "job_role_name": "Network Engineer",
+      "category": "Technical",
+      "required_skills": [
+        "networking",
+        "cisco",
+        "routing_switching",
+        "tcp_ip",
+        "firewalls",
+        "load_balancers",
+        "vpn",
+        "network_security",
+        "wireless_networking",
+        "network_monitoring"
+      ],
+      "skill_weight": {
+        "networking": 0.2,
+        "cisco": 0.15,
+        "routing_switching": 0.15,
+        "tcp_ip": 0.1,
+        "firewalls": 0.1,
+        "load_balancers": 0.05,
+        "vpn": 0.05,
+        "network_security": 0.1,
+        "wireless_networking": 0.05,
+        "network_monitoring": 0.05
+      },
+      "experience_level": "Mid"
+    },
+    {
+      "job_role_id": "TR033",
+      "job_role_name": "DevSecOps Engineer",
+      "category": "Technical",
+      "required_skills": [
+        "devops",
+        "security",
+        "automation",
+        "containerization",
+        "kubernetes",
+        "ci_cd",
+        "cloud_platforms",
+        "iac",
+        "monitoring",
+        "compliance"
+      ],
+      "skill_weight": {
+        "devops": 0.2,
+        "security": 0.15,
+        "automation": 0.15,
+        "containerization": 0.1,
+        "kubernetes": 0.1,
+        "ci_cd": 0.1,
+        "cloud_platforms": 0.05,
+        "iac": 0.05,
+        "monitoring": 0.05,
+        "compliance": 0.05
+      },
+      "experience_level": "Senior"
+    },
+    {
+      "job_role_id": "TR034",
+      "job_role_name": "Business Intelligence Analyst",
+      "category": "Technical",
+      "required_skills": [
+        "sql",
+        "data_visualization",
+        "power_bi",
+        "tableau",
+        "etl",
+        "data_warehousing",
+        "reporting",
+        "dashboard_design",
+        "business_analysis",
+        "statistics"
+      ],
+      "skill_weight": {
+        "sql": 0.2,
+        "data_visualization": 0.15,
+        "power_bi": 0.15,
+        "tableau": 0.1,
+        "etl": 0.1,
+        "data_warehousing": 0.1,
+        "reporting": 0.05,
+        "dashboard_design": 0.05,
+        "business_analysis": 0.05,
+        "statistics": 0.05
+      },
+      "experience_level": "Mid"
+    },
+    {
+      "job_role_id": "TR035",
+      "job_role_name": "IoT Developer",
+      "category": "Technical",
+      "required_skills": [
+        "embedded_systems",
+        "c",
+        "python",
+        "hardware_programming",
+        "sensor_integration",
+        "iot_protocols",
+        "cloud_connectivity",
+        "data_analytics",
+        "security",
+        "edge_computing"
+      ],
+      "skill_weight": {
+        "embedded_systems": 0.2,
+        "c": 0.15,
+        "python": 0.1,
+        "hardware_programming": 0.1,
+        "sensor_integration": 0.1,
+        "iot_protocols": 0.1,
+        "cloud_connectivity": 0.1,
+        "data_analytics": 0.05,
+        "security": 0.05,
+        "edge_computing": 0.05
+      },
+      "experience_level": "Mid"
+    },
+    {
+      "job_role_id": "TR036",
+      "job_role_name": "AR/VR Developer",
+      "category": "Technical",
+      "required_skills": [
+        "unity",
+        "unreal_engine",
+        "3d_modeling",
+        "csharp",
+        "game_engines",
+        "graphics_programming",
+        "animation",
+        "user_interaction",
+        "spatial_computing",
+        "immersive_design"
+      ],
+      "skill_weight": {
+        "unity": 0.2,
+        "unreal_engine": 0.15,
+        "3d_modeling": 0.15,
+        "csharp": 0.1,
+        "game_engines": 0.1,
+        "graphics_programming": 0.05,
+        "animation": 0.05,
+        "user_interaction": 0.1,
+        "spatial_computing": 0.05,
+        "immersive_design": 0.05
+      },
+      "experience_level": "Mid"
+    },
+    {
+      "job_role_id": "TR037",
+      "job_role_name": "Big Data Engineer",
+      "category": "Technical",
+      "required_skills": [
+        "hadoop",
+        "spark",
+        "kafka",
+        "scala",
+        "data_pipeline",
+        "etl",
+        "hdfs",
+        "mapreduce",
+        "streaming",
+        "data_lakes"
+      ],
+      "skill_weight": {
+        "hadoop": 0.2,
+        "spark": 0.2,
+        "kafka": 0.15,
+        "scala": 0.1,
+        "data_pipeline": 0.1,
+        "etl": 0.1,
+        "hdfs": 0.05,
+        "mapreduce": 0.05,
+        "streaming": 0.05,
+        "data_lakes": 0.05
+      },
+      "experience_level": "Senior"
+    },
+    {
+      "job_role_id": "TR038",
+      "job_role_name": "Software Architect",
+      "category": "Technical",
+      "required_skills": [
+        "system_design",
+        "architecture_patterns",
+        "microservices",
+        "cloud_architecture",
+        "security",
+        "scalability",
+        "performance",
+        "devops",
+        "leadership",
+        "communication"
+      ],
+      "skill_weight": {
+        "system_design": 0.2,
+        "architecture_patterns": 0.15,
+        "microservices": 0.15,
+        "cloud_architecture": 0.1,
+        "security": 0.1,
+        "scalability": 0.1,
+        "performance": 0.05,
+        "devops": 0.05,
+        "leadership": 0.05,
+        "communication": 0.05
+      },
+      "experience_level": "Senior"
+    },
+    {
+      "job_role_id": "TR039",
+      "job_role_name": "API Developer",
+      "category": "Technical",
+      "required_skills": [
+        "restful_apis",
+        "graphql",
+        "api_design",
+        "oauth",
+        "swagger",
+        "postman",
+        "nodejs",
+        "python",
+        "versioning",
+        "documentation"
+      ],
+      "skill_weight": {
+        "restful_apis": 0.2,
+        "graphql": 0.15,
+        "api_design": 0.15,
+        "oauth": 0.1,
+        "swagger": 0.1,
+        "postman": 0.05,
+        "nodejs": 0.1,
+        "python": 0.05,
+        "versioning": 0.05,
+        "documentation": 0.05
+      },
+      "experience_level": "Mid"
+    },
+    {
+      "job_role_id": "TR040",
+      "job_role_name": "Technical Support Engineer",
+      "category": "Technical",
+      "required_skills": [
+        "troubleshooting",
+        "customer_service",
+        "diagnostics",
+        "ticketing_systems",
+        "problem_solving",
+        "documentation",
+        "escalation",
+        "remote_support",
+        "knowledge_base",
+        "product_knowledge"
+      ],
+      "skill_weight": {
+        "troubleshooting": 0.2,
+        "customer_service": 0.15,
+        "diagnostics": 0.15,
+        "ticketing_systems": 0.1,
+        "problem_solving": 0.1,
+        "documentation": 0.1,
+        "escalation": 0.05,
+        "remote_support": 0.05,
+        "knowledge_base": 0.05,
+        "product_knowledge": 0.05
+      },
+      "experience_level": "Entry"
+    }
+  ]
+}

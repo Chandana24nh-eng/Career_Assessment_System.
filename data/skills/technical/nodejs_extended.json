@@ -1,0 +1,873 @@
+{
+  "skill_name": "Node.js Extended",
+  "skill_id": "nodejs_extended",
+  "description": "Advanced Node.js concepts and practices for experienced developers",
+  "questions": {
+    "easy": [
+      {
+        "id": "NEX_EASY_001",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the purpose of the 'cluster' module in Node.js?",
+        "options": [
+          "To create multiple threads for CPU-intensive tasks",
+          "To create multiple processes to utilize multiple CPU cores",
+          "To connect to database clusters",
+          "To manage network clusters"
+        ],
+        "correct_answer": "To create multiple processes to utilize multiple CPU cores",
+        "explanation": "The cluster module allows Node.js to create multiple child processes that share server ports, enabling utilization of multiple CPU cores.",
+        "keywords": ["nodejs", "cluster", "multi-core", "processes", "performance"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_EASY_002",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is PM2 used for in Node.js applications?",
+        "options": [
+          "To debug applications",
+          "To manage and daemonize Node.js applications",
+          "To test applications",
+          "To build applications"
+        ],
+        "correct_answer": "To manage and daemonize Node.js applications",
+        "explanation": "PM2 is a process manager for Node.js applications that helps manage and keep applications alive.",
+        "keywords": ["nodejs", "pm2", "process manager", "daemonize", "production"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_EASY_003",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the purpose of the 'child_process' module?",
+        "options": [
+          "To create child components",
+          "To spawn child processes from the main process",
+          "To manage child threads",
+          "To handle errors in child components"
+        ],
+        "correct_answer": "To spawn child processes from the main process",
+        "explanation": "The child_process module provides the ability to spawn child processes in a similar manner to popen.",
+        "keywords": ["nodejs", "child_process", "spawn", "process", "execution"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_EASY_004",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the difference between 'process.nextTick' and 'setImmediate'?",
+        "options": [
+          "There is no difference",
+          "process.nextTick executes before I/O, setImmediate executes after I/O",
+          "setImmediate executes before I/O, process.nextTick executes after I/O",
+          "process.nextTick is synchronous, setImmediate is asynchronous"
+        ],
+        "correct_answer": "process.nextTick executes before I/O, setImmediate executes after I/O",
+        "explanation": "process.nextTick fires immediately on the same phase, while setImmediate fires on the following iteration or 'tick' of the event loop.",
+        "keywords": ["nodejs", "process.nextTick", "setImmediate", "event loop", "timing"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_EASY_005",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is a Buffer in Node.js?",
+        "options": [
+          "A temporary storage for data",
+          "A class for handling binary data",
+          "A cache for frequently accessed data",
+          "A queue for asynchronous operations"
+        ],
+        "correct_answer": "A class for handling binary data",
+        "explanation": "Buffer class is used to handle binary data in Node.js, which is essential for working with files, network protocols, and other binary data sources.",
+        "keywords": ["nodejs", "buffer", "binary data", "data handling"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_EASY_006",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the purpose of the 'util' module in Node.js?",
+        "options": [
+          "To handle HTTP requests",
+          "To provide utility functions for debugging and object inspection",
+          "To manage databases",
+          "To handle file operations"
+        ],
+        "correct_answer": "To provide utility functions for debugging and object inspection",
+        "explanation": "The util module provides utility functions for debugging, object inspection, and other common tasks in Node.js applications.",
+        "keywords": ["nodejs", "util", "utilities", "debugging", "inspection"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_EASY_007",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the purpose of the 'crypto' module in Node.js?",
+        "options": [
+          "To handle HTTP requests",
+          "To provide cryptographic functionality",
+          "To manage databases",
+          "To handle file operations"
+        ],
+        "correct_answer": "To provide cryptographic functionality",
+        "explanation": "The crypto module provides cryptographic functionality including hashing, HMAC, cipher, decipher, sign, and verify functions.",
+        "keywords": ["nodejs", "crypto", "cryptography", "security", "hashing"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_EASY_008",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the purpose of the 'dns' module in Node.js?",
+        "options": [
+          "To handle file system operations",
+          "To perform DNS lookups",
+          "To manage databases",
+          "To handle HTTP requests"
+        ],
+        "correct_answer": "To perform DNS lookups",
+        "explanation": "The dns module provides functions for performing DNS lookups and resolving domain names to IP addresses.",
+        "keywords": ["nodejs", "dns", "lookups", "domain", "ip"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_EASY_009",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the purpose of the 'net' module in Node.js?",
+        "options": [
+          "To handle HTTP requests",
+          "To create TCP servers and clients",
+          "To manage databases",
+          "To handle file operations"
+        ],
+        "correct_answer": "To create TCP servers and clients",
+        "explanation": "The net module provides an asynchronous network API for creating TCP or IPC servers and clients.",
+        "keywords": ["nodejs", "net", "tcp", "network", "server"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_EASY_010",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the purpose of the 'tls' module in Node.js?",
+        "options": [
+          "To handle HTTP requests",
+          "To implement TLS and SSL protocols",
+          "To manage databases",
+          "To handle file operations"
+        ],
+        "correct_answer": "To implement TLS and SSL protocols",
+        "explanation": "The tls module provides an implementation of Transport Layer Security (TLS) and Secure Socket Layer (SSL) protocols.",
+        "keywords": ["nodejs", "tls", "ssl", "security", "encryption"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_EASY_011",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the purpose of the 'zlib' module in Node.js?",
+        "options": [
+          "To handle HTTP requests",
+          "To provide compression and decompression functionality",
+          "To manage databases",
+          "To handle file operations"
+        ],
+        "correct_answer": "To provide compression and decompression functionality",
+        "explanation": "The zlib module provides compression and decompression functionality using Gzip, Deflate/Inflate, and Brotli algorithms.",
+        "keywords": ["nodejs", "zlib", "compression", "decompression", "gzip"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_EASY_012",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the purpose of the 'os' module in Node.js?",
+        "options": [
+          "To handle HTTP requests",
+          "To provide operating system-related utility methods",
+          "To manage databases",
+          "To handle file operations"
+        ],
+        "correct_answer": "To provide operating system-related utility methods",
+        "explanation": "The os module provides operating system-related utility methods and properties.",
+        "keywords": ["nodejs", "os", "operating system", "utilities", "system"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_EASY_013",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the purpose of the 'vm' module in Node.js?",
+        "options": [
+          "To handle HTTP requests",
+          "To provide access to V8 virtual machine",
+          "To manage databases",
+          "To handle file operations"
+        ],
+        "correct_answer": "To provide access to V8 virtual machine",
+        "explanation": "The vm module provides APIs for compiling and running code within V8 Virtual Machine contexts.",
+        "keywords": ["nodejs", "vm", "virtual machine", "v8", "context"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_EASY_014",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the purpose of the 'worker_threads' module in Node.js?",
+        "options": [
+          "To handle HTTP requests",
+          "To enable parallel execution of JavaScript in multiple threads",
+          "To manage databases",
+          "To handle file operations"
+        ],
+        "correct_answer": "To enable parallel execution of JavaScript in multiple threads",
+        "explanation": "The worker_threads module enables parallel execution of JavaScript code in multiple threads, useful for CPU-intensive tasks.",
+        "keywords": ["nodejs", "worker_threads", "threads", "parallel", "cpu-intensive"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_EASY_015",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the purpose of the 'readline' module in Node.js?",
+        "options": [
+          "To read files",
+          "To read data from readable streams one line at a time",
+          "To manage databases",
+          "To handle HTTP requests"
+        ],
+        "correct_answer": "To read data from readable streams one line at a time",
+        "explanation": "The readline module provides an interface for reading data from readable streams one line at a time.",
+        "keywords": ["nodejs", "readline", "streams", "line-by-line", "interface"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_EASY_016",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the purpose of the 'repl' module in Node.js?",
+        "options": [
+          "To handle HTTP requests",
+          "To provide a Read-Eval-Print-Loop interface",
+          "To manage databases",
+          "To handle file operations"
+        ],
+        "correct_answer": "To provide a Read-Eval-Print-Loop interface",
+        "explanation": "The repl module provides a Read-Eval-Print-Loop (REPL) implementation that can be accessed via the command line or embedded in other applications.",
+        "keywords": ["nodejs", "repl", "read-eval-print-loop", "interactive", "shell"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_EASY_017",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the purpose of the 'stream' module in Node.js?",
+        "options": [
+          "To handle HTTP requests",
+          "To provide an abstract interface for handling streaming data",
+          "To manage databases",
+          "To handle file operations"
+        ],
+        "correct_answer": "To provide an abstract interface for handling streaming data",
+        "explanation": "The stream module provides an abstract interface for handling streaming data in Node.js applications.",
+        "keywords": ["nodejs", "stream", "streaming", "data", "interface"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_EASY_018",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the purpose of the 'timers' module in Node.js?",
+        "options": [
+          "To handle HTTP requests",
+          "To provide timing functions like setTimeout and setInterval",
+          "To manage databases",
+          "To handle file operations"
+        ],
+        "correct_answer": "To provide timing functions like setTimeout and setInterval",
+        "explanation": "The timers module provides timing functions such as setTimeout, setInterval, and setImmediate.",
+        "keywords": ["nodejs", "timers", "setTimeout", "setInterval", "timing"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_EASY_019",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the purpose of the 'url' module in Node.js?",
+        "options": [
+          "To handle HTTP requests",
+          "To provide utilities for URL resolution and parsing",
+          "To manage databases",
+          "To handle file operations"
+        ],
+        "correct_answer": "To provide utilities for URL resolution and parsing",
+        "explanation": "The url module provides utilities for URL resolution and parsing in Node.js applications.",
+        "keywords": ["nodejs", "url", "resolution", "parsing", "utilities"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_EASY_020",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the purpose of the 'querystring' module in Node.js?",
+        "options": [
+          "To handle database queries",
+          "To parse and format URL query strings",
+          "To manage HTTP requests",
+          "To handle file operations"
+        ],
+        "correct_answer": "To parse and format URL query strings",
+        "explanation": "The querystring module provides utilities for parsing and formatting URL query strings.",
+        "keywords": ["nodejs", "querystring", "url", "parsing", "formatting"],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ],
+    "medium": [
+      {
+        "id": "NEX_MEDIUM_001",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "How does Node.js handle module caching?",
+        "options": [
+          "Modules are never cached",
+          "Modules are cached after the first time they are loaded",
+          "Modules are cached only if specified",
+          "Modules are cached in a separate process"
+        ],
+        "correct_answer": "Modules are cached after the first time they are loaded",
+        "explanation": "When a module is required for the first time, it gets cached in the module system, so subsequent requires return the cached module.",
+        "keywords": ["nodejs", "modules", "caching", "require", "performance"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_MEDIUM_002",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the difference between CommonJS and ES Modules in Node.js?",
+        "options": [
+          "There is no difference",
+          "CommonJS uses require/module.exports, ES Modules use import/export",
+          "ES Modules use require/module.exports, CommonJS use import/export",
+          "CommonJS is faster than ES Modules"
+        ],
+        "correct_answer": "CommonJS uses require/module.exports, ES Modules use import/export",
+        "explanation": "CommonJS uses require() and module.exports for module loading, while ES Modules use import/export syntax.",
+        "keywords": ["nodejs", "commonjs", "es modules", "import", "export", "require"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_MEDIUM_003",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of the Event Emitter in Node.js?",
+        "options": [
+          "To handle HTTP requests",
+          "To handle events using publish-subscribe pattern",
+          "To manage databases",
+          "To handle file operations"
+        ],
+        "correct_answer": "To handle events using publish-subscribe pattern",
+        "explanation": "EventEmitter is a class that allows objects to emit custom events and register listeners for those events.",
+        "keywords": ["nodejs", "event emitter", "events", "publish-subscribe", "pattern"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_MEDIUM_004",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "How do you handle memory leaks in Node.js applications?",
+        "options": [
+          "By using more memory",
+          "By monitoring global variables, closures, event listeners, and using profiling tools",
+          "By restarting the application",
+          "By using less code"
+        ],
+        "correct_answer": "By monitoring global variables, closures, event listeners, and using profiling tools",
+        "explanation": "Memory leaks in Node.js can be prevented by monitoring global variables, closures, event listeners, and using tools like heap snapshots.",
+        "keywords": ["nodejs", "memory leaks", "performance", "profiling", "debugging"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_MEDIUM_005",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the difference between synchronous and asynchronous file operations in Node.js?",
+        "options": [
+          "Synchronous operations are faster",
+          "Synchronous operations block the event loop, asynchronous operations don't",
+          "Asynchronous operations block the event loop, synchronous operations don't",
+          "There is no difference in performance"
+        ],
+        "correct_answer": "Synchronous operations block the event loop, asynchronous operations don't",
+        "explanation": "Synchronous operations block the event loop until they complete, while asynchronous operations allow other code to run during I/O operations.",
+        "keywords": ["nodejs", "synchronous", "asynchronous", "event loop", "blocking"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_MEDIUM_006",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "How do you handle errors in asynchronous operations in Node.js?",
+        "options": [
+          "Only with try/catch blocks",
+          "With error-first callbacks, Promises with .catch(), or async/await with try/catch",
+          "With console.error only",
+          "Errors are handled automatically"
+        ],
+        "correct_answer": "With error-first callbacks, Promises with .catch(), or async/await with try/catch",
+        "explanation": "Different asynchronous patterns in Node.js require different error handling approaches depending on the method used.",
+        "keywords": ["nodejs", "error handling", "asynchronous", "callbacks", "promises", "async/await"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_MEDIUM_007",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of middleware in Express.js?",
+        "options": [
+          "To store data",
+          "To intercept and modify request and response objects",
+          "To create databases",
+          "To handle errors only"
+        ],
+        "correct_answer": "To intercept and modify request and response objects",
+        "explanation": "Middleware functions in Express.js can modify req and res objects, end the request-response cycle, or call the next middleware.",
+        "keywords": ["nodejs", "express", "middleware", "request", "response"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_MEDIUM_008",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is CORS and how is it handled in Node.js?",
+        "options": [
+          "Cross-Origin Resource Sharing, handled with cors middleware",
+          "A database technology",
+          "A templating engine",
+          "A file system operation"
+        ],
+        "correct_answer": "Cross-Origin Resource Sharing, handled with cors middleware",
+        "explanation": "CORS (Cross-Origin Resource Sharing) is a security feature that restricts how resources can be shared across domains, handled in Node.js with the cors middleware.",
+        "keywords": ["nodejs", "cors", "security", "middleware", "cross-origin"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_MEDIUM_009",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "How do you implement authentication in a Node.js application?",
+        "options": [
+          "Using sessions only",
+          "Using JWT tokens, sessions, OAuth, or other authentication strategies",
+          "Using passwords only",
+          "Authentication is not supported"
+        ],
+        "correct_answer": "Using JWT tokens, sessions, OAuth, or other authentication strategies",
+        "explanation": "Node.js supports various authentication methods including JWT tokens, sessions, OAuth, Passport.js, and others.",
+        "keywords": ["nodejs", "authentication", "jwt", "sessions", "passport"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_MEDIUM_010",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "How do you handle file uploads in Node.js?",
+        "options": [
+          "Using only built-in modules",
+          "Using libraries like Multer, Busboy, or Formidable",
+          "File uploads are not supported",
+          "Using only the fs module"
+        ],
+        "correct_answer": "Using libraries like Multer, Busboy, or Formidable",
+        "explanation": "File uploads in Node.js are typically handled using specialized libraries that parse multipart form data.",
+        "keywords": ["nodejs", "file upload", "multer", "busboy", "formidable"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_MEDIUM_011",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of clustering in Node.js?",
+        "options": [
+          "To create multiple applications",
+          "To create multiple worker processes to utilize multiple CPU cores",
+          "To manage databases",
+          "To handle multiple servers"
+        ],
+        "correct_answer": "To create multiple worker processes to utilize multiple CPU cores",
+        "explanation": "Clustering allows Node.js to create multiple worker processes that can share server ports and utilize multiple CPU cores effectively.",
+        "keywords": ["nodejs", "cluster", "performance", "multi-core", "scaling"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_MEDIUM_012",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "How does Node.js handle database connections?",
+        "options": [
+          "Using only built-in modules",
+          "Using database-specific drivers or ORMs like Mongoose for MongoDB or mysql2 for MySQL",
+          "Database connections are not supported",
+          "Using only the http module"
+        ],
+        "correct_answer": "Using database-specific drivers or ORMs like Mongoose for MongoDB or mysql2 for MySQL",
+        "explanation": "Node.js connects to databases using specific drivers or Object-Relational Mapping (ORM) libraries.",
+        "keywords": ["nodejs", "database", "drivers", "orm", "mongoose", "mysql2"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_MEDIUM_013",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of the process object in Node.js?",
+        "options": [
+          "To handle HTTP requests",
+          "To provide information about and control over the current Node.js process",
+          "To manage databases",
+          "To handle file operations"
+        ],
+        "correct_answer": "To provide information about and control over the current Node.js process",
+        "explanation": "The process object provides information about the current Node.js process and allows control over it.",
+        "keywords": ["nodejs", "process", "information", "control", "environment"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_MEDIUM_014",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of the global object in Node.js?",
+        "options": [
+          "To handle HTTP requests",
+          "To provide access to variables and functions available in all modules",
+          "To manage databases",
+          "To handle file operations"
+        ],
+        "correct_answer": "To provide access to variables and functions available in all modules",
+        "explanation": "The global object in Node.js provides access to variables and functions that are available in all modules.",
+        "keywords": ["nodejs", "global", "variables", "functions", "scope"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_MEDIUM_015",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of the require.resolve function in Node.js?",
+        "options": [
+          "To handle HTTP requests",
+          "To resolve the absolute path of a module without loading it",
+          "To manage databases",
+          "To handle file operations"
+        ],
+        "correct_answer": "To resolve the absolute path of a module without loading it",
+        "explanation": "require.resolve() resolves the absolute path of a module without actually loading it.",
+        "keywords": ["nodejs", "require.resolve", "module", "path", "resolution"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_MEDIUM_016",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of the __dirname and __filename variables in Node.js?",
+        "options": [
+          "To handle HTTP requests",
+          "To provide the directory name and file name of the current module",
+          "To manage databases",
+          "To handle file operations"
+        ],
+        "correct_answer": "To provide the directory name and file name of the current module",
+        "explanation": "__dirname provides the directory name of the current module, and __filename provides the file name.",
+        "keywords": ["nodejs", "__dirname", "__filename", "directory", "file", "path"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_MEDIUM_017",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of the module object in Node.js?",
+        "options": [
+          "To handle HTTP requests",
+          "To provide information about the current module",
+          "To manage databases",
+          "To handle file operations"
+        ],
+        "correct_answer": "To provide information about the current module",
+        "explanation": "The module object provides information about the current module, including its exports, id, and parent.",
+        "keywords": ["nodejs", "module", "information", "exports", "id", "parent"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_MEDIUM_018",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of the exports object in Node.js?",
+        "options": [
+          "To handle HTTP requests",
+          "To define what a module exports to be used by other modules",
+          "To manage databases",
+          "To handle file operations"
+        ],
+        "correct_answer": "To define what a module exports to be used by other modules",
+        "explanation": "The exports object is used to define what a module exports to be used by other modules.",
+        "keywords": ["nodejs", "exports", "module", "interface", "api"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_MEDIUM_019",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the difference between module.exports and exports in Node.js?",
+        "options": [
+          "There is no difference",
+          "module.exports is the actual exported object, exports is a reference to it",
+          "exports is the actual exported object, module.exports is a reference to it",
+          "module.exports is for functions, exports is for objects"
+        ],
+        "correct_answer": "module.exports is the actual exported object, exports is a reference to it",
+        "explanation": "module.exports is the actual object that gets exported, while exports is just a reference to it.",
+        "keywords": ["nodejs", "module.exports", "exports", "export", "reference"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_MEDIUM_020",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the purpose of the package-lock.json file in Node.js?",
+        "options": [
+          "To handle HTTP requests",
+          "To maintain exact versions of dependencies for reproducible builds",
+          "To manage databases",
+          "To handle file operations"
+        ],
+        "correct_answer": "To maintain exact versions of dependencies for reproducible builds",
+        "explanation": "package-lock.json maintains exact versions of dependencies to ensure reproducible builds across different environments.",
+        "keywords": ["nodejs", "package-lock.json", "dependencies", "versions", "reproducible", "builds"],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ],
+    "advanced": [
+      {
+        "id": "NEX_ADVANCED_001",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain the internals of Node.js event loop phases. How do timers, pending callbacks, idle/prepare, poll, check, and close callbacks work together?",
+        "keywords": ["nodejs", "event loop", "internals", "phases", "performance", "asynchronous"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_ADVANCED_002",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe the architecture of Node.js and how the V8 engine integrates with libuv. How does this architecture contribute to Node.js performance characteristics?",
+        "keywords": ["nodejs", "architecture", "v8", "libuv", "performance", "integration"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_ADVANCED_003",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Analyze the memory management in Node.js. How does V8's garbage collection work, and what are the strategies for optimizing memory usage in Node.js applications?",
+        "keywords": ["nodejs", "memory management", "garbage collection", "v8", "optimization", "performance"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_ADVANCED_004",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain how to properly structure a large-scale Node.js application. What are the architectural patterns, dependency injection, and testing strategies involved?",
+        "keywords": ["nodejs", "architecture", "large-scale", "patterns", "dependency injection", "testing"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_ADVANCED_005",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe the implementation of Node.js streams and their different types (Readable, Writable, Duplex, Transform). How do you properly handle backpressure?",
+        "keywords": ["nodejs", "streams", "readable", "writable", "backpressure", "implementation"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_ADVANCED_006",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "How does Node.js clustering work internally? Explain the master-worker pattern, IPC communication, and load balancing mechanisms.",
+        "keywords": ["nodejs", "clustering", "master-worker", "ipc", "load balancing", "scaling"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_ADVANCED_007",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Analyze the security considerations in Node.js applications. What are the common vulnerabilities, and how do you implement proper security measures?",
+        "keywords": ["nodejs", "security", "vulnerabilities", "authentication", "authorization", "best practices"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_ADVANCED_008",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain how to implement microservices architecture with Node.js. What are the challenges, communication patterns, and service discovery mechanisms?",
+        "keywords": ["nodejs", "microservices", "architecture", "communication", "service discovery", "patterns"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_ADVANCED_009",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe the performance profiling and debugging techniques for Node.js applications. How do you identify bottlenecks and optimize performance?",
+        "keywords": ["nodejs", "performance", "profiling", "debugging", "optimization", "bottlenecks"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_ADVANCED_0010",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "How do you implement real-time applications with Node.js? Discuss WebSocket, Socket.IO, and handling millions of concurrent connections.",
+        "keywords": ["nodejs", "real-time", "websocket", "socket.io", "concurrency", "connections"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_ADVANCED_0011",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain the module resolution algorithm in Node.js. How does it resolve require paths and handle different file extensions?",
+        "keywords": ["nodejs", "module resolution", "require", "algorithm", "paths", "extensions"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_ADVANCED_0012",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe how to implement and optimize REST APIs with Node.js. What are the best practices for rate limiting, caching, and error handling?",
+        "keywords": ["nodejs", "rest api", "optimization", "rate limiting", "caching", "error handling"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_ADVANCED_0013",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Analyze the differences between CommonJS and ES Modules in Node.js. How do you handle interop between them?",
+        "keywords": ["nodejs", "commonjs", "es modules", "interop", "modules", "import"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_ADVANCED_0014",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain how to implement distributed tracing and monitoring in Node.js applications. What tools and techniques are available?",
+        "keywords": ["nodejs", "distributed tracing", "monitoring", "observability", "tools", "telemetry"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_ADVANCED_0015",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe how to implement proper error handling and resilience patterns in Node.js applications. What are circuit breakers, retries, and fallbacks?",
+        "keywords": ["nodejs", "error handling", "resilience", "circuit breaker", "retry", "fallback"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_ADVANCED_0016",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "How do you handle database scaling and connection pooling in Node.js applications? What are the strategies for read/write separation?",
+        "keywords": ["nodejs", "database", "scaling", "connection pooling", "read/write", "separation"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_ADVANCED_0017",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Explain the implementation of Node.js worker threads and how they differ from the cluster module. When should you use each?",
+        "keywords": ["nodejs", "worker threads", "cluster", "threads", "processes", "parallelism"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_ADVANCED_0018",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Describe how to implement CI/CD pipelines for Node.js applications. What are the testing, deployment, and containerization strategies?",
+        "keywords": ["nodejs", "ci/cd", "pipeline", "testing", "deployment", "containerization"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_ADVANCED_0019",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "Analyze the performance implications of different Node.js frameworks (Express, Koa, Fastify, NestJS). When would you choose each one?",
+        "keywords": ["nodejs", "frameworks", "express", "koa", "fastify", "nestjs", "performance"],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "NEX_ADVANCED_0020",
+        "type": "open",
+        "difficulty": "advanced",
+        "question": "How do you architect a Node.js application for horizontal scaling? Discuss load balancing, state management, and distributed caching strategies.",
+        "keywords": ["nodejs", "horizontal scaling", "load balancing", "state management", "caching", "distributed"],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ]
+  }
+}

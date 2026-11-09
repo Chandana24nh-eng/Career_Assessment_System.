@@ -1,0 +1,296 @@
+{
+  "skill_metadata": {
+    "skill_id": "angular_extended",
+    "skill_name": "Angular",
+    "category": "Technical",
+    "total_questions": 350,
+    "difficulty_distribution": {
+      "easy": 150,
+      "medium": 120,
+      "hard": 80
+    },
+    "question_types": ["MCQ", "CODING"]
+  },
+  "questions": [
+    {
+      "question_id": "ANGQ001",
+      "question_type": "MCQ",
+      "difficulty": "easy",
+      "question_text": "What is Angular?",
+      "options": [
+        "A JavaScript library",
+        "A TypeScript framework for building web applications",
+        "A CSS framework",
+        "A database management system"
+      ],
+      "correct_answer": "A TypeScript framework for building web applications",
+      "explanation": "Angular is a TypeScript-based open-source web application framework developed by Google."
+    },
+    {
+      "question_id": "ANGQ002",
+      "question_type": "MCQ",
+      "difficulty": "easy",
+      "question_text": "Which command is used to create a new Angular project?",
+      "options": [
+        "ng create my-app",
+        "ng new my-app",
+        "angular create my-app",
+        "npm create-angular my-app"
+      ],
+      "correct_answer": "ng new my-app",
+      "explanation": "The 'ng new' command creates a new Angular project with the specified name."
+    },
+    {
+      "question_id": "ANGQ003",
+      "question_type": "MCQ",
+      "difficulty": "easy",
+      "question_text": "What is a component in Angular?",
+      "options": [
+        "A CSS file",
+        "A TypeScript class that controls a view template",
+        "A JavaScript function",
+        "A database connection"
+      ],
+      "correct_answer": "A TypeScript class that controls a view template",
+      "explanation": "A component in Angular is a TypeScript class that controls a view template."
+    },
+    {
+      "question_id": "ANGQ004",
+      "question_type": "MCQ",
+      "difficulty": "easy",
+      "question_text": "What is the purpose of the @Component decorator?",
+      "options": [
+        "To define CSS styles",
+        "To define metadata for a component class",
+        "To handle HTTP requests",
+        "To manage routing"
+      ],
+      "correct_answer": "To define metadata for a component class",
+      "explanation": "The @Component decorator defines metadata for a component class in Angular."
+    },
+    {
+      "question_id": "ANGQ005",
+      "question_type": "MCQ",
+      "difficulty": "easy",
+      "question_text": "Which Angular feature allows data to flow from the component to the template?",
+      "options": [
+        "Event binding",
+        "Property binding",
+        "Two-way binding",
+        "Service binding"
+      ],
+      "correct_answer": "Property binding",
+      "explanation": "Property binding allows data to flow from the component to the template."
+    },
+    {
+      "question_id": "ANGQ006",
+      "question_type": "MCQ",
+      "difficulty": "easy",
+      "question_text": "What is the purpose of the *ngIf directive?",
+      "options": [
+        "To loop through items",
+        "To conditionally include or exclude elements",
+        "To handle events",
+        "To bind properties"
+      ],
+      "correct_answer": "To conditionally include or exclude elements",
+      "explanation": "The *ngIf directive conditionally includes or excludes elements based on a condition."
+    },
+    {
+      "question_id": "ANGQ007",
+      "question_type": "MCQ",
+      "difficulty": "easy",
+      "question_text": "Which directive is used to iterate over a collection?",
+      "options": [
+        "*ngIf",
+        "*ngFor",
+        "*ngSwitch",
+        "*ngModel"
+      ],
+      "correct_answer": "*ngFor",
+      "explanation": "The *ngFor directive is used to iterate over a collection and create elements for each item."
+    },
+    {
+      "question_id": "ANGQ008",
+      "question_type": "MCQ",
+      "difficulty": "easy",
+      "question_text": "What is the purpose of services in Angular?",
+      "options": [
+        "To style components",
+        "To share data and functionality across components",
+        "To handle routing",
+        "To define templates"
+      ],
+      "correct_answer": "To share data and functionality across components",
+      "explanation": "Services in Angular are used to share data and functionality across components."
+    },
+    {
+      "question_id": "ANGQ009",
+      "question_type": "MCQ",
+      "difficulty": "easy",
+      "question_text": "Which decorator is used to inject dependencies in Angular?",
+      "options": [
+        "@Injectable",
+        "@Inject",
+        "@Dependency",
+        "@Service"
+      ],
+      "correct_answer": "@Injectable",
+      "explanation": "The @Injectable decorator is used to mark a class as available to the dependency injection system."
+    },
+    {
+      "question_id": "ANGQ010",
+      "question_type": "MCQ",
+      "difficulty": "easy",
+      "question_text": "What is the purpose of modules in Angular?",
+      "options": [
+        "To define styling",
+        "To group related components, directives, and services",
+        "To handle HTTP requests",
+        "To manage state"
+      ],
+      "correct_answer": "To group related components, directives, and services",
+      "explanation": "Modules in Angular are used to group related components, directives, and services."
+    },
+    {
+      "question_id": "ANGQ011",
+      "question_type": "MCQ",
+      "difficulty": "medium",
+      "question_text": "What is the difference between a component and a directive in Angular?",
+      "options": [
+        "There is no difference",
+        "Components have templates, directives do not",
+        "Directives have templates, components do not",
+        "Components are faster than directives"
+      ],
+      "correct_answer": "Components have templates, directives do not",
+      "explanation": "Components are directives with templates, while directives are instructions in the DOM without templates."
+    },
+    {
+      "question_id": "ANGQ012",
+      "question_type": "MCQ",
+      "difficulty": "medium",
+      "question_text": "What is the purpose of the OnInit lifecycle hook?",
+      "options": [
+        "Called when component is destroyed",
+        "Called after component's view is initialized",
+        "Called when component is initialized",
+        "Called when input properties change"
+      ],
+      "correct_answer": "Called when component is initialized",
+      "explanation": "ngOnInit is called once after the component is initialized and input properties are set."
+    },
+    {
+      "question_id": "ANGQ013",
+      "question_type": "MCQ",
+      "difficulty": "medium",
+      "question_text": "What is the purpose of the HttpClient module?",
+      "options": [
+        "To handle routing",
+        "To manage state",
+        "To make HTTP requests",
+        "To define components"
+      ],
+      "correct_answer": "To make HTTP requests",
+      "explanation": "HttpClient is used to make HTTP requests to communicate with backend services."
+    },
+    {
+      "question_id": "ANGQ014",
+      "question_type": "MCQ",
+      "difficulty": "medium",
+      "question_text": "What is the purpose of the Router module in Angular?",
+      "options": [
+        "To handle HTTP requests",
+        "To manage navigation between views",
+        "To handle forms",
+        "To manage state"
+      ],
+      "correct_answer": "To manage navigation between views",
+      "explanation": "The Router module manages navigation between different views in an Angular application."
+    },
+    {
+      "question_id": "ANGQ015",
+      "question_type": "MCQ",
+      "difficulty": "medium",
+      "question_text": "What is the purpose of observables in Angular?",
+      "options": [
+        "To define components",
+        "To handle asynchronous data streams",
+        "To style elements",
+        "To manage routing"
+      ],
+      "correct_answer": "To handle asynchronous data streams",
+      "explanation": "Observables are used to handle asynchronous data streams in Angular applications."
+    },
+    {
+      "question_id": "ANGQ016",
+      "question_type": "MCQ",
+      "difficulty": "medium",
+      "question_text": "What is the purpose of the async pipe in Angular?",
+      "options": [
+        "To make HTTP requests",
+        "To handle asynchronous data in templates",
+        "To define components",
+        "To manage routing"
+      ],
+      "correct_answer": "To handle asynchronous data in templates",
+      "explanation": "The async pipe is used to subscribe to observables and handle asynchronous data in templates."
+    },
+    {
+      "question_id": "ANGQ017",
+      "question_type": "MCQ",
+      "difficulty": "medium",
+      "question_text": "What is the purpose of Angular's dependency injection?",
+      "options": [
+        "To make components faster",
+        "To manage dependencies between classes",
+        "To handle HTTP requests",
+        "To define templates"
+      ],
+      "correct_answer": "To manage dependencies between classes",
+      "explanation": "Dependency injection in Angular manages dependencies between classes, making them easier to test and maintain."
+    },
+    {
+      "question_id": "ANGQ018",
+      "question_type": "MCQ",
+      "difficulty": "medium",
+      "question_text": "What is the purpose of Angular's change detection?",
+      "options": [
+        "To change CSS styles",
+        "To detect changes in component data and update the view",
+        "To handle routing",
+        "To manage HTTP requests"
+      ],
+      "correct_answer": "To detect changes in component data and update the view",
+      "explanation": "Change detection in Angular detects changes in component data and updates the view accordingly."
+    },
+    {
+      "question_id": "ANGQ019",
+      "question_type": "MCQ",
+      "difficulty": "medium",
+      "question_text": "What is the purpose of the ngZone in Angular?",
+      "options": [
+        "To define CSS zones",
+        "To manage change detection",
+        "To handle routing",
+        "To manage HTTP requests"
+      ],
+      "correct_answer": "To manage change detection",
+      "explanation": "NgZone is Angular's wrapper around Zones that manages change detection."
+    },
+    {
+      "question_id": "ANGQ020",
+      "question_type": "MCQ",
+      "difficulty": "medium",
+      "question_text": "What is the purpose of the Angular CLI?",
+      "options": [
+        "To manage databases",
+        "To provide command-line tools for Angular development",
+        "To handle HTTP requests",
+        "To define components"
+      ],
+      "correct_answer": "To provide command-line tools for Angular development",
+      "explanation": "The Angular CLI provides command-line tools to initialize, develop, scaffold, and maintain Angular applications."
+    }
+  ]
+}

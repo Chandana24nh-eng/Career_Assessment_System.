@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Career Assessment System</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body class="text-white bg-gray-900">
+    <div class="min-h-screen bg-gradient-to-br from-gray-900 to-black">
+        <!-- Header -->
+        <header class="w-full flex justify-between items-center py-4 px-6 md:px-12 bg-transparent text-white">
+            <div class="text-xl font-bold cursor-pointer hover:text-blue-300 transition-colors duration-300" onclick="window.location.href='/'">CAREER SYSTEM</div>
+            <nav class="hidden md:flex space-x-6 text-lg">
+                <a href="/" class="hover:text-blue-300 transition-colors duration-300">Home</a>
+                <a href="/about.html" class="hover:text-blue-300 transition-colors duration-300">About Us</a>
+                <a href="/contact.html" class="hover:text-blue-300 transition-colors duration-300">Contact</a>
+            </nav>
+            <div class="space-x-4 header-buttons">
+                <button id="loginBtn" class="py-2 px-6 rounded-md bg-transparent border border-white hover:bg-white hover:text-black transition-colors duration-300"
+                        onclick="window.location.href='/login.html'">Login</button>
+            </div>
+        </header>
+
+        <div class="max-w-md mx-auto py-12 px-6 w-full">
+            <div class="glass-card p-8">
+                <h2 class="text-3xl font-bold mb-8 text-center">Contact Us</h2>
+                <form id="contact-form">
+                    <div class="mb-4">
+                        <label for="contact-name" class="form-label">Your Name</label>
+                        <input type="text" id="contact-name" class="form-input" placeholder="Enter your name" required>
+                    </div>
+                    <div class="mb-4">
+                        <label for="contact-email" class="form-label">Your Email</label>
+                        <input type="email" id="contact-email" class="form-input" placeholder="Enter your email" required>
+                    </div>
+                    <div class="mb-6">
+                        <label for="contact-message" class="form-label">Message</label>
+                        <textarea id="contact-message" class="form-input form-textarea" rows="5" placeholder="Your message here..." required></textarea>
+                    </div>
+                    <button type="submit" class="w-full py-3 px-4 rounded-md shadow-lg text-lg font-bold text-white bg-blue-600 hover:bg-blue-700 transition-colors duration-300 mb-4">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+            <div class="text-center mt-6">
+                <button onclick="window.location.href='/'" class="py-2 px-6 rounded-md bg-transparent border border-white hover:bg-white hover:text-black transition-colors duration-300">
+                    Back to Home
+                </button>
+            </div>
+        </div>
+
+        <script>
+            document.getElementById('contact-form').addEventListener('submit', function(e) {
+                e.preventDefault();
+                alert('Thank you for your message! We will get back to you soon.');
+                this.reset();
+            });
+        </script>
+    </div>
+</body>
+</html>

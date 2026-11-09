@@ -1,0 +1,60 @@
+﻿# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+.venv/
+.venv*/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Node dependencies and generated builds
+node_modules/
+**/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Logs and temporary files
+*.log
+logs/
+tmp/
+temp/
+
+# IDE and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated reports and local databases
+*.sqlite
+*.sqlite3
+*.db
+
+# Local tool configuration
+.qodo/
+.zencoder/
+.zenflow/
+
+# Generated duplicate-check report
+scripts/duplicate_report.json
+ml_models/job_role_predictor_model.pkl
+
+# Vite cache
+.vite/
+**/.vite/
+
+# Local backup copies (not part of the active application)
+backend/routes/assessment_api_backup.py
+backend/routes/assessment_api_before_selection_update.py
+backend/routes/questions_api_backup.py
+data/skills/non_technical/operations_extended.backup.json
+data/skills/technical/backup_extended.json
+frontend/src/styles.css.bak

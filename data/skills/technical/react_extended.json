@@ -1,0 +1,296 @@
+{
+  "skill_metadata": {
+    "skill_id": "react_extended",
+    "skill_name": "React",
+    "category": "Technical",
+    "total_questions": 350,
+    "difficulty_distribution": {
+      "easy": 150,
+      "medium": 120,
+      "hard": 80
+    },
+    "question_types": ["MCQ", "CODING"]
+  },
+  "questions": [
+    {
+      "question_id": "REACTQ001",
+      "question_type": "MCQ",
+      "difficulty": "easy",
+      "question_text": "What is React?",
+      "options": [
+        "A JavaScript framework",
+        "A JavaScript library for building user interfaces",
+        "A database management system",
+        "A web server"
+      ],
+      "correct_answer": "A JavaScript library for building user interfaces",
+      "explanation": "React is a JavaScript library developed by Facebook for building user interfaces."
+    },
+    {
+      "question_id": "REACTQ002",
+      "question_type": "MCQ",
+      "difficulty": "easy",
+      "question_text": "Which method is used to render a React element to the DOM?",
+      "options": [
+        "react.render()",
+        "ReactDOM.render()",
+        "element.render()",
+        "component.render()"
+      ],
+      "correct_answer": "ReactDOM.render()",
+      "explanation": "ReactDOM.render() is used to render React elements to the DOM."
+    },
+    {
+      "question_id": "REACTQ003",
+      "question_type": "MCQ",
+      "difficulty": "easy",
+      "question_text": "What is JSX?",
+      "options": [
+        "A JavaScript extension that allows HTML in JavaScript",
+        "A JavaScript framework",
+        "A database query language",
+        "A CSS preprocessor"
+      ],
+      "correct_answer": "A JavaScript extension that allows HTML in JavaScript",
+      "explanation": "JSX is a syntax extension for JavaScript that allows writing HTML-like code in JavaScript."
+    },
+    {
+      "question_id": "REACTQ004",
+      "question_type": "MCQ",
+      "difficulty": "easy",
+      "question_text": "How do you write a comment in JSX?",
+      "options": [
+        "// Comment",
+        "/* Comment */",
+        "{/* Comment */}",
+        "<!-- Comment -->"
+      ],
+      "correct_answer": "{/* Comment */}",
+      "explanation": "In JSX, JavaScript expressions including comments are wrapped in curly braces."
+    },
+    {
+      "question_id": "REACTQ005",
+      "question_type": "MCQ",
+      "difficulty": "easy",
+      "question_text": "What is the correct way to create a React component?",
+      "options": [
+        "function MyComponent() { return <div>Hello</div>; }",
+        "class MyComponent extends React.Component { render() { return <div>Hello</div>; } }",
+        "Both function and class components are valid",
+        "React.component('MyComponent', () => <div>Hello</div>)"
+      ],
+      "correct_answer": "Both function and class components are valid",
+      "explanation": "React supports both functional and class-based components."
+    },
+    {
+      "question_id": "REACTQ006",
+      "question_type": "MCQ",
+      "difficulty": "easy",
+      "question_text": "What is the purpose of 'props' in React?",
+      "options": [
+        "To manage component state",
+        "To pass data from parent to child components",
+        "To handle events",
+        "To access the DOM"
+      ],
+      "correct_answer": "To pass data from parent to child components",
+      "explanation": "Props (short for properties) are used to pass data from parent to child components."
+    },
+    {
+      "question_id": "REACTQ007",
+      "question_type": "MCQ",
+      "difficulty": "easy",
+      "question_text": "How do you update state in a React class component?",
+      "options": [
+        "this.state = newValue",
+        "this.setState({key: value})",
+        "this.updateState({key: value})",
+        "state.key = value"
+      ],
+      "correct_answer": "this.setState({key: value})",
+      "explanation": "In class components, state is updated using the setState method."
+    },
+    {
+      "question_id": "REACTQ008",
+      "question_type": "MCQ",
+      "difficulty": "easy",
+      "question_text": "What is the virtual DOM in React?",
+      "options": [
+        "A lightweight representation of the actual DOM",
+        "A complete copy of the HTML document",
+        "A CSS styling system",
+        "A database for React components"
+      ],
+      "correct_answer": "A lightweight representation of the actual DOM",
+      "explanation": "The virtual DOM is React's lightweight copy of the actual DOM that improves performance."
+    },
+    {
+      "question_id": "REACTQ009",
+      "question_type": "MCQ",
+      "difficulty": "easy",
+      "question_text": "Which hook is used to manage state in functional components?",
+      "options": [
+        "useEffect",
+        "useContext",
+        "useState",
+        "useReducer"
+      ],
+      "correct_answer": "useState",
+      "explanation": "The useState hook is used to add state to functional components."
+    },
+    {
+      "question_id": "REACTQ010",
+      "question_type": "MCQ",
+      "difficulty": "easy",
+      "question_text": "What is the purpose of 'key' prop in React lists?",
+      "options": [
+        "To style list items",
+        "To identify elements uniquely for efficient updates",
+        "To add event handlers",
+        "To store data in the list"
+      ],
+      "correct_answer": "To identify elements uniquely for efficient updates",
+      "explanation": "Keys help React identify which items have changed, are added, or are removed."
+    },
+    {
+      "question_id": "REACTQ011",
+      "question_type": "MCQ",
+      "difficulty": "medium",
+      "question_text": "What is the correct way to bind event handlers in React class components?",
+      "options": [
+        "Using arrow functions in render",
+        "Binding in constructor",
+        "Using class properties with arrow functions",
+        "All of the above"
+      ],
+      "correct_answer": "All of the above",
+      "explanation": "Event handlers can be bound using any of these approaches in class components."
+    },
+    {
+      "question_id": "REACTQ012",
+      "question_type": "MCQ",
+      "difficulty": "medium",
+      "question_text": "What is the useEffect hook used for?",
+      "options": [
+        "To manage state",
+        "To perform side effects in functional components",
+        "To create components",
+        "To handle events"
+      ],
+      "correct_answer": "To perform side effects in functional components",
+      "explanation": "useEffect is used to handle side effects like data fetching, subscriptions, etc."
+    },
+    {
+      "question_id": "REACTQ013",
+      "question_type": "MCQ",
+      "difficulty": "medium",
+      "question_text": "What is the difference between controlled and uncontrolled components?",
+      "options": [
+        "Controlled components use refs, uncontrolled use state",
+        "Controlled components store data in state, uncontrolled use refs",
+        "There is no difference",
+        "Controlled components are faster"
+      ],
+      "correct_answer": "Controlled components store data in state, uncontrolled use refs",
+      "explanation": "Controlled components have their data controlled by React state, uncontrolled by DOM."
+    },
+    {
+      "question_id": "REACTQ014",
+      "question_type": "MCQ",
+      "difficulty": "medium",
+      "question_text": "What is the purpose of React Context?",
+      "options": [
+        "To manage global state",
+        "To pass data through component tree without props drilling",
+        "To handle events",
+        "To style components"
+      ],
+      "correct_answer": "To pass data through component tree without props drilling",
+      "explanation": "Context provides a way to share values between components without passing props."
+    },
+    {
+      "question_id": "REACTQ015",
+      "question_type": "MCQ",
+      "difficulty": "medium",
+      "question_text": "What is the correct syntax for conditional rendering in React?",
+      "options": [
+        "{condition && <Component />}",
+        "{condition ? <Component /> : <OtherComponent />}",
+        "Both && and ternary operator",
+        "None of the above"
+      ],
+      "correct_answer": "Both && and ternary operator",
+      "explanation": "React supports multiple approaches for conditional rendering."
+    },
+    {
+      "question_id": "REACTQ016",
+      "question_type": "MCQ",
+      "difficulty": "medium",
+      "question_text": "What is the purpose of React.memo()?",
+      "options": [
+        "To memoize component calculations",
+        "To prevent unnecessary re-renders",
+        "To manage state",
+        "To handle events"
+      ],
+      "correct_answer": "To prevent unnecessary re-renders",
+      "explanation": "React.memo() is a higher-order component that prevents re-renders if props haven't changed."
+    },
+    {
+      "question_id": "REACTQ017",
+      "question_type": "MCQ",
+      "difficulty": "medium",
+      "question_text": "What is the useReducer hook used for?",
+      "options": [
+        "To manage simple state",
+        "To manage complex state with multiple sub-values",
+        "To handle side effects",
+        "To create context"
+      ],
+      "correct_answer": "To manage complex state with multiple sub-values",
+      "explanation": "useReducer is used for complex state logic that involves multiple sub-values."
+    },
+    {
+      "question_id": "REACTQ018",
+      "question_type": "MCQ",
+      "difficulty": "medium",
+      "question_text": "What is the purpose of the useCallback hook?",
+      "options": [
+        "To memoize functions",
+        "To memoize values",
+        "To handle effects",
+        "To manage state"
+      ],
+      "correct_answer": "To memoize functions",
+      "explanation": "useCallback returns a memoized callback that only changes when dependencies change."
+    },
+    {
+      "question_id": "REACTQ019",
+      "question_type": "MCQ",
+      "difficulty": "medium",
+      "question_text": "What is the purpose of the useMemo hook?",
+      "options": [
+        "To memoize functions",
+        "To memoize computed values",
+        "To handle effects",
+        "To manage state"
+      ],
+      "correct_answer": "To memoize computed values",
+      "explanation": "useMemo returns a memoized value that only recalculates when dependencies change."
+    },
+    {
+      "question_id": "REACTQ020",
+      "question_type": "MCQ",
+      "difficulty": "medium",
+      "question_text": "What is the correct way to handle forms in React?",
+      "options": [
+        "Using controlled components with state",
+        "Using refs to access form data",
+        "Using uncontrolled components",
+        "All of the above are valid approaches"
+      ],
+      "correct_answer": "All of the above are valid approaches",
+      "explanation": "React supports multiple approaches for form handling depending on the use case."
+    }
+  ]
+}

@@ -1,0 +1,604 @@
+{
+  "job_roles": [
+    {
+      "job_role_id": "TR041",
+      "job_role_name": "Data Engineer",
+      "category": "Technical",
+      "required_skills": [
+        "python",
+        "sql",
+        "big_data",
+        "etl",
+        "data_pipeline",
+        "spark",
+        "hadoop",
+        "kafka",
+        "airflow",
+        "cloud_platforms"
+      ],
+      "skill_weight": {
+        "python": 0.2,
+        "sql": 0.15,
+        "big_data": 0.15,
+        "etl": 0.1,
+        "data_pipeline": 0.1,
+        "spark": 0.1,
+        "hadoop": 0.05,
+        "kafka": 0.05,
+        "airflow": 0.05,
+        "cloud_platforms": 0.05
+      },
+      "experience_level": "Mid"
+    },
+    {
+      "job_role_id": "TR042",
+      "job_role_name": "Mobile App Developer",
+      "category": "Technical",
+      "required_skills": [
+        "swift",
+        "kotlin",
+        "react_native",
+        "flutter",
+        "ios_development",
+        "android_development",
+        "ui_ux_design",
+        "api_integration",
+        "mobile_testing",
+        "app_store_publishing"
+      ],
+      "skill_weight": {
+        "swift": 0.15,
+        "kotlin": 0.15,
+        "react_native": 0.1,
+        "flutter": 0.1,
+        "ios_development": 0.1,
+        "android_development": 0.1,
+        "ui_ux_design": 0.1,
+        "api_integration": 0.1,
+        "mobile_testing": 0.05,
+        "app_store_publishing": 0.05
+      },
+      "experience_level": "Mid"
+    },
+    {
+      "job_role_id": "TR043",
+      "job_role_name": "UX Designer",
+      "category": "Technical",
+      "required_skills": [
+        "ui_ux_design",
+        "user_research",
+        "wireframing",
+        "prototyping",
+        "user_testing",
+        "design_tools",
+        "interaction_design",
+        "information_architecture",
+        "visual_design",
+        "design_systems"
+      ],
+      "skill_weight": {
+        "ui_ux_design": 0.2,
+        "user_research": 0.15,
+        "wireframing": 0.15,
+        "prototyping": 0.1,
+        "user_testing": 0.1,
+        "design_tools": 0.1,
+        "interaction_design": 0.05,
+        "information_architecture": 0.05,
+        "visual_design": 0.05,
+        "design_systems": 0.05
+      },
+      "experience_level": "Mid"
+    },
+    {
+      "job_role_id": "TR044",
+      "job_role_name": "UI Developer",
+      "category": "Technical",
+      "required_skills": [
+        "html",
+        "css",
+        "javascript",
+        "react",
+        "vue",
+        "angular",
+        "responsive_design",
+        "accessibility",
+        "ui_frameworks",
+        "front_end_optimization"
+      ],
+      "skill_weight": {
+        "html": 0.15,
+        "css": 0.15,
+        "javascript": 0.15,
+        "react": 0.1,
+        "vue": 0.05,
+        "angular": 0.05,
+        "responsive_design": 0.1,
+        "accessibility": 0.1,
+        "ui_frameworks": 0.1,
+        "front_end_optimization": 0.1
+      },
+      "experience_level": "Mid"
+    },
+    {
+      "job_role_id": "TR045",
+      "job_role_name": "Database Administrator",
+      "category": "Technical",
+      "required_skills": [
+        "database_management",
+        "sql",
+        "database_design",
+        "performance_tuning",
+        "backup_recovery",
+        "security",
+        "monitoring",
+        "migration",
+        "clustering",
+        "replication"
+      ],
+      "skill_weight": {
+        "database_management": 0.2,
+        "sql": 0.15,
+        "database_design": 0.15,
+        "performance_tuning": 0.1,
+        "backup_recovery": 0.1,
+        "security": 0.1,
+        "monitoring": 0.05,
+        "migration": 0.05,
+        "clustering": 0.05,
+        "replication": 0.05
+      },
+      "experience_level": "Mid"
+    },
+    {
+      "job_role_id": "TR046",
+      "job_role_name": "Site Reliability Engineer",
+      "category": "Technical",
+      "required_skills": [
+        "devops",
+        "automation",
+        "monitoring",
+        "incident_response",
+        "capacity_planning",
+        "performance_optimization",
+        "cloud_platforms",
+        "containerization",
+        "kubernetes",
+        "scripting"
+      ],
+      "skill_weight": {
+        "devops": 0.2,
+        "automation": 0.15,
+        "monitoring": 0.15,
+        "incident_response": 0.1,
+        "capacity_planning": 0.1,
+        "performance_optimization": 0.1,
+        "cloud_platforms": 0.05,
+        "containerization": 0.05,
+        "kubernetes": 0.05,
+        "scripting": 0.05
+      },
+      "experience_level": "Senior"
+    },
+    {
+      "job_role_id": "TR047",
+      "job_role_name": "Technical Product Manager",
+      "category": "Technical",
+      "required_skills": [
+        "product_management",
+        "technical_knowledge",
+        "agile",
+        "stakeholder_management",
+        "requirements_analysis",
+        "data_analysis",
+        "roadmapping",
+        "user_research",
+        "market_analysis",
+        "project_coordination"
+      ],
+      "skill_weight": {
+        "product_management": 0.2,
+        "technical_knowledge": 0.15,
+        "agile": 0.15,
+        "stakeholder_management": 0.1,
+        "requirements_analysis": 0.1,
+        "data_analysis": 0.1,
+        "roadmapping": 0.05,
+        "user_research": 0.05,
+        "market_analysis": 0.05,
+        "project_coordination": 0.05
+      },
+      "experience_level": "Senior"
+    },
+    {
+      "job_role_id": "TR048",
+      "job_role_name": "Computer Vision Engineer",
+      "category": "Technical",
+      "required_skills": [
+        "python",
+        "machine_learning",
+        "computer_vision",
+        "opencv",
+        "image_processing",
+        "deep_learning",
+        "tensorflow",
+        "pytorch",
+        "mathematics",
+        "statistics"
+      ],
+      "skill_weight": {
+        "python": 0.15,
+        "machine_learning": 0.15,
+        "computer_vision": 0.2,
+        "opencv": 0.15,
+        "image_processing": 0.1,
+        "deep_learning": 0.1,
+        "tensorflow": 0.05,
+        "pytorch": 0.05,
+        "mathematics": 0.05,
+        "statistics": 0.05
+      },
+      "experience_level": "Senior"
+    },
+    {
+      "job_role_id": "TR049",
+      "job_role_name": "NLP Engineer",
+      "category": "Technical",
+      "required_skills": [
+        "python",
+        "nlp",
+        "machine_learning",
+        "natural_language_processing",
+        "text_processing",
+        "deep_learning",
+        "tensorflow",
+        "pytorch",
+        "linguistics",
+        "statistics"
+      ],
+      "skill_weight": {
+        "python": 0.15,
+        "nlp": 0.2,
+        "machine_learning": 0.15,
+        "natural_language_processing": 0.15,
+        "text_processing": 0.1,
+        "deep_learning": 0.1,
+        "tensorflow": 0.05,
+        "pytorch": 0.05,
+        "linguistics": 0.05,
+        "statistics": 0.05
+      },
+      "experience_level": "Senior"
+    },
+    {
+      "job_role_id": "TR050",
+      "job_role_name": "Embedded Systems Engineer",
+      "category": "Technical",
+      "required_skills": [
+        "c",
+        "c_plus_plus",
+        "embedded_c",
+        "microcontrollers",
+        "hardware_programming",
+        "rtos",
+        "electronics",
+        "pcb_design",
+        "firmware",
+        "debugging"
+      ],
+      "skill_weight": {
+        "c": 0.2,
+        "c_plus_plus": 0.15,
+        "embedded_c": 0.15,
+        "microcontrollers": 0.15,
+        "hardware_programming": 0.1,
+        "rtos": 0.1,
+        "electronics": 0.05,
+        "pcb_design": 0.05,
+        "firmware": 0.05,
+        "debugging": 0.05
+      },
+      "experience_level": "Mid"
+    },
+    {
+      "job_role_id": "TR051",
+      "job_role_name": "Penetration Tester",
+      "category": "Technical",
+      "required_skills": [
+        "cybersecurity",
+        "penetration_testing",
+        "ethical_hacking",
+        "vulnerability_assessment",
+        "network_security",
+        "web_security",
+        "exploitation",
+        "reporting",
+        "risk_assessment",
+        "compliance"
+      ],
+      "skill_weight": {
+        "cybersecurity": 0.2,
+        "penetration_testing": 0.2,
+        "ethical_hacking": 0.15,
+        "vulnerability_assessment": 0.1,
+        "network_security": 0.1,
+        "web_security": 0.1,
+        "exploitation": 0.05,
+        "reporting": 0.05,
+        "risk_assessment": 0.05,
+        "compliance": 0.05
+      },
+      "experience_level": "Mid"
+    },
+    {
+      "job_role_id": "TR052",
+      "job_role_name": "Data Visualization Specialist",
+      "category": "Technical",
+      "required_skills": [
+        "data_visualization",
+        "tableau",
+        "power_bi",
+        "d3_js",
+        "python",
+        "sql",
+        "dashboard_design",
+        "storytelling",
+        "statistics",
+        "business_intelligence"
+      ],
+      "skill_weight": {
+        "data_visualization": 0.2,
+        "tableau": 0.15,
+        "power_bi": 0.15,
+        "d3_js": 0.1,
+        "python": 0.1,
+        "sql": 0.1,
+        "dashboard_design": 0.05,
+        "storytelling": 0.05,
+        "statistics": 0.05,
+        "business_intelligence": 0.05
+      },
+      "experience_level": "Mid"
+    },
+    {
+      "job_role_id": "TR053",
+      "job_role_name": "Chatbot Developer",
+      "category": "Technical",
+      "required_skills": [
+        "nlp",
+        "ai",
+        "python",
+        "dialogue_systems",
+        "machine_learning",
+        "api_integration",
+        "natural_language_processing",
+        "conversational_design",
+        "bot_frameworks",
+        "user_experience"
+      ],
+      "skill_weight": {
+        "nlp": 0.2,
+        "ai": 0.15,
+        "python": 0.15,
+        "dialogue_systems": 0.1,
+        "machine_learning": 0.1,
+        "api_integration": 0.1,
+        "natural_language_processing": 0.05,
+        "conversational_design": 0.05,
+        "bot_frameworks": 0.05,
+        "user_experience": 0.05
+      },
+      "experience_level": "Mid"
+    },
+    {
+      "job_role_id": "TR054",
+      "job_role_name": "Salesforce Developer",
+      "category": "Technical",
+      "required_skills": [
+        "salesforce",
+        "apex",
+        "visualforce",
+        "lightning",
+        "soql",
+        "sosl",
+        "integration",
+        "workflow",
+        "customization",
+        "crm"
+      ],
+      "skill_weight": {
+        "salesforce": 0.2,
+        "apex": 0.15,
+        "visualforce": 0.15,
+        "lightning": 0.1,
+        "soql": 0.1,
+        "sosl": 0.05,
+        "integration": 0.1,
+        "workflow": 0.05,
+        "customization": 0.05,
+        "crm": 0.05
+      },
+      "experience_level": "Mid"
+    },
+    {
+      "job_role_id": "TR055",
+      "job_role_name": "Elasticsearch Engineer",
+      "category": "Technical",
+      "required_skills": [
+        "elasticsearch",
+        "search_engines",
+        "kibana",
+        "logstash",
+        "elk_stack",
+        "search_optimization",
+        "data_indexing",
+        "query_optimization",
+        "distributed_systems",
+        "monitoring"
+      ],
+      "skill_weight": {
+        "elasticsearch": 0.2,
+        "search_engines": 0.15,
+        "kibana": 0.15,
+        "logstash": 0.1,
+        "elk_stack": 0.1,
+        "search_optimization": 0.1,
+        "data_indexing": 0.05,
+        "query_optimization": 0.05,
+        "distributed_systems": 0.05,
+        "monitoring": 0.05
+      },
+      "experience_level": "Mid"
+    },
+    {
+      "job_role_id": "TR056",
+      "job_role_name": "RPA Developer",
+      "category": "Technical",
+      "required_skills": [
+        "rpa",
+        "automation_anywhere",
+        "blue_prism",
+        "uibot",
+        "process_automation",
+        "scripting",
+        "workflow_design",
+        "bpm",
+        "testing",
+        "maintenance"
+      ],
+      "skill_weight": {
+        "rpa": 0.2,
+        "automation_anywhere": 0.15,
+        "blue_prism": 0.15,
+        "uibot": 0.1,
+        "process_automation": 0.1,
+        "scripting": 0.1,
+        "workflow_design": 0.05,
+        "bpm": 0.05,
+        "testing": 0.05,
+        "maintenance": 0.05
+      },
+      "experience_level": "Mid"
+    },
+    {
+      "job_role_id": "TR057",
+      "job_role_name": "Mainframe Developer",
+      "category": "Technical",
+      "required_skills": [
+        "mainframe",
+        "cobol",
+        "jcl",
+        "db2",
+        "cics",
+        "ims",
+        "vsam",
+        "z_os",
+        "legacy_systems",
+        "modernization"
+      ],
+      "skill_weight": {
+        "mainframe": 0.2,
+        "cobol": 0.2,
+        "jcl": 0.15,
+        "db2": 0.1,
+        "cics": 0.1,
+        "ims": 0.05,
+        "vsam": 0.05,
+        "z_os": 0.05,
+        "legacy_systems": 0.05,
+        "modernization": 0.05
+      },
+      "experience_level": "Mid"
+    },
+    {
+      "job_role_id": "TR058",
+      "job_role_name": "ETL Developer",
+      "category": "Technical",
+      "required_skills": [
+        "etl",
+        "data_integration",
+        "informatica",
+        "ssis",
+        "talend",
+        "sql",
+        "data_warehousing",
+        "data_mapping",
+        "validation",
+        "transformation"
+      ],
+      "skill_weight": {
+        "etl": 0.2,
+        "data_integration": 0.15,
+        "informatica": 0.15,
+        "ssis": 0.1,
+        "talend": 0.1,
+        "sql": 0.1,
+        "data_warehousing": 0.05,
+        "data_mapping": 0.05,
+        "validation": 0.05,
+        "transformation": 0.05
+      },
+      "experience_level": "Mid"
+    },
+    {
+      "job_role_id": "TR059",
+      "job_role_name": "Solution Architect",
+      "category": "Technical",
+      "required_skills": [
+        "system_design",
+        "architecture_patterns",
+        "cloud_platforms",
+        "integration",
+        "microservices",
+        "security",
+        "scalability",
+        "performance",
+        "stakeholder_management",
+        "business_analysis"
+      ],
+      "skill_weight": {
+        "system_design": 0.2,
+        "architecture_patterns": 0.15,
+        "cloud_platforms": 0.15,
+        "integration": 0.1,
+        "microservices": 0.1,
+        "security": 0.1,
+        "scalability": 0.05,
+        "performance": 0.05,
+        "stakeholder_management": 0.05,
+        "business_analysis": 0.05
+      },
+      "experience_level": "Senior"
+    },
+    {
+      "job_role_id": "TR060",
+      "job_role_name": "Test Automation Engineer",
+      "category": "Technical",
+      "required_skills": [
+        "automation",
+        "selenium",
+        "cypress",
+        "playwright",
+        "test_frameworks",
+        "ci_cd",
+        "programming",
+        "api_testing",
+        "performance_testing",
+        "reporting"
+      ],
+      "skill_weight": {
+        "automation": 0.2,
+        "selenium": 0.15,
+        "cypress": 0.15,
+        "playwright": 0.1,
+        "test_frameworks": 0.1,
+        "ci_cd": 0.1,
+        "programming": 0.1,
+        "api_testing": 0.05,
+        "performance_testing": 0.05,
+        "reporting": 0.05
+      },
+      "experience_level": "Mid"
+    }
+  ]
+}

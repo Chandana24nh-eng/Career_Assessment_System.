@@ -1,0 +1,604 @@
+{
+  "job_roles": [
+    {
+      "job_role_id": "TR061",
+      "job_role_name": "Data Architect",
+      "category": "Technical",
+      "required_skills": [
+        "data_architecture",
+        "database_design",
+        "data_modeling",
+        "etl",
+        "data_warehousing",
+        "sql",
+        "big_data",
+        "cloud_platforms",
+        "data_governance",
+        "business_intelligence"
+      ],
+      "skill_weight": {
+        "data_architecture": 0.2,
+        "database_design": 0.15,
+        "data_modeling": 0.15,
+        "etl": 0.1,
+        "data_warehousing": 0.1,
+        "sql": 0.1,
+        "big_data": 0.05,
+        "cloud_platforms": 0.05,
+        "data_governance": 0.05,
+        "business_intelligence": 0.05
+      },
+      "experience_level": "Senior"
+    },
+    {
+      "job_role_id": "TR062",
+      "job_role_name": "Cloud Security Engineer",
+      "category": "Technical",
+      "required_skills": [
+        "cloud_security",
+        "cybersecurity",
+        "iam",
+        "encryption",
+        "compliance",
+        "monitoring",
+        "vulnerability_assessment",
+        "incident_response",
+        "risk_management",
+        "governance"
+      ],
+      "skill_weight": {
+        "cloud_security": 0.2,
+        "cybersecurity": 0.15,
+        "iam": 0.15,
+        "encryption": 0.1,
+        "compliance": 0.1,
+        "monitoring": 0.1,
+        "vulnerability_assessment": 0.05,
+        "incident_response": 0.05,
+        "risk_management": 0.05,
+        "governance": 0.05
+      },
+      "experience_level": "Senior"
+    },
+    {
+      "job_role_id": "TR063",
+      "job_role_name": "API Security Engineer",
+      "category": "Technical",
+      "required_skills": [
+        "api_security",
+        "authentication",
+        "authorization",
+        "oauth",
+        "encryption",
+        "penetration_testing",
+        "security_auditing",
+        "threat_modeling",
+        "vulnerability_management",
+        "security_tools"
+      ],
+      "skill_weight": {
+        "api_security": 0.2,
+        "authentication": 0.15,
+        "authorization": 0.15,
+        "oauth": 0.1,
+        "encryption": 0.1,
+        "penetration_testing": 0.1,
+        "security_auditing": 0.05,
+        "threat_modeling": 0.05,
+        "vulnerability_management": 0.05,
+        "security_tools": 0.05
+      },
+      "experience_level": "Mid"
+    },
+    {
+      "job_role_id": "TR064",
+      "job_role_name": "Performance Engineer",
+      "category": "Technical",
+      "required_skills": [
+        "performance_testing",
+        "load_testing",
+        "stress_testing",
+        "monitoring",
+        "optimization",
+        "profiling",
+        "scalability",
+        "jmeter",
+        "gatling",
+        "analysis"
+      ],
+      "skill_weight": {
+        "performance_testing": 0.2,
+        "load_testing": 0.15,
+        "stress_testing": 0.15,
+        "monitoring": 0.1,
+        "optimization": 0.1,
+        "profiling": 0.1,
+        "scalability": 0.05,
+        "jmeter": 0.05,
+        "gatling": 0.05,
+        "analysis": 0.05
+      },
+      "experience_level": "Mid"
+    },
+    {
+      "job_role_id": "TR065",
+      "job_role_name": "Integration Engineer",
+      "category": "Technical",
+      "required_skills": [
+        "integration",
+        "api_integration",
+        "middleware",
+        "etl",
+        "messaging_systems",
+        "data_mapping",
+        "validation",
+        "transformation",
+        "orchestration",
+        "testing"
+      ],
+      "skill_weight": {
+        "integration": 0.2,
+        "api_integration": 0.15,
+        "middleware": 0.15,
+        "etl": 0.1,
+        "messaging_systems": 0.1,
+        "data_mapping": 0.1,
+        "validation": 0.05,
+        "transformation": 0.05,
+        "orchestration": 0.05,
+        "testing": 0.05
+      },
+      "experience_level": "Mid"
+    },
+    {
+      "job_role_id": "TR066",
+      "job_role_name": "Firmware Engineer",
+      "category": "Technical",
+      "required_skills": [
+        "embedded_c",
+        "c",
+        "c_plus_plus",
+        "microcontrollers",
+        "rtos",
+        "hardware_programming",
+        "debugging",
+        "testing",
+        "version_control",
+        "electronics"
+      ],
+      "skill_weight": {
+        "embedded_c": 0.2,
+        "c": 0.15,
+        "c_plus_plus": 0.15,
+        "microcontrollers": 0.1,
+        "rtos": 0.1,
+        "hardware_programming": 0.1,
+        "debugging": 0.05,
+        "testing": 0.05,
+        "version_control": 0.05,
+        "electronics": 0.05
+      },
+      "experience_level": "Mid"
+    },
+    {
+      "job_role_id": "TR067",
+      "job_role_name": "Computer Vision Researcher",
+      "category": "Technical",
+      "required_skills": [
+        "computer_vision",
+        "deep_learning",
+        "python",
+        "opencv",
+        "image_processing",
+        "machine_learning",
+        "tensorflow",
+        "pytorch",
+        "mathematics",
+        "research"
+      ],
+      "skill_weight": {
+        "computer_vision": 0.2,
+        "deep_learning": 0.15,
+        "python": 0.15,
+        "opencv": 0.1,
+        "image_processing": 0.1,
+        "machine_learning": 0.1,
+        "tensorflow": 0.05,
+        "pytorch": 0.05,
+        "mathematics": 0.05,
+        "research": 0.05
+      },
+      "experience_level": "Senior"
+    },
+    {
+      "job_role_id": "TR068",
+      "job_role_name": "DevOps Security Engineer",
+      "category": "Technical",
+      "required_skills": [
+        "devsecops",
+        "security",
+        "devops",
+        "automation",
+        "containerization",
+        "kubernetes",
+        "ci_cd",
+        "cloud_platforms",
+        "monitoring",
+        "compliance"
+      ],
+      "skill_weight": {
+        "devsecops": 0.2,
+        "security": 0.15,
+        "devops": 0.15,
+        "automation": 0.1,
+        "containerization": 0.1,
+        "kubernetes": 0.1,
+        "ci_cd": 0.05,
+        "cloud_platforms": 0.05,
+        "monitoring": 0.05,
+        "compliance": 0.05
+      },
+      "experience_level": "Senior"
+    },
+    {
+      "job_role_id": "TR069",
+      "job_role_name": "Quantum Computing Developer",
+      "category": "Technical",
+      "required_skills": [
+        "quantum_computing",
+        "quantum_mechanics",
+        "python",
+        "qiskit",
+        "quantum_algorithms",
+        "linear_algebra",
+        "physics",
+        "simulation",
+        "research",
+        "mathematics"
+      ],
+      "skill_weight": {
+        "quantum_computing": 0.2,
+        "quantum_mechanics": 0.15,
+        "python": 0.15,
+        "qiskit": 0.1,
+        "quantum_algorithms": 0.1,
+        "linear_algebra": 0.1,
+        "physics": 0.05,
+        "simulation": 0.05,
+        "research": 0.05,
+        "mathematics": 0.05
+      },
+      "experience_level": "Senior"
+    },
+    {
+      "job_role_id": "TR070",
+      "job_role_name": "Bioinformatics Developer",
+      "category": "Technical",
+      "required_skills": [
+        "bioinformatics",
+        "python",
+        "r",
+        "genomics",
+        "data_analysis",
+        "statistics",
+        "biology",
+        "databases",
+        "algorithms",
+        "visualization"
+      ],
+      "skill_weight": {
+        "bioinformatics": 0.2,
+        "python": 0.15,
+        "r": 0.15,
+        "genomics": 0.1,
+        "data_analysis": 0.1,
+        "statistics": 0.1,
+        "biology": 0.05,
+        "databases": 0.05,
+        "algorithms": 0.05,
+        "visualization": 0.05
+      },
+      "experience_level": "Mid"
+    },
+    {
+      "job_role_id": "TR071",
+      "job_role_name": "Voice User Interface Developer",
+      "category": "Technical",
+      "required_skills": [
+        "voice_ui",
+        "nlp",
+        "alexa",
+        "google_assistant",
+        "dialogue_systems",
+        "javascript",
+        "api_integration",
+        "user_experience",
+        "testing",
+        "analytics"
+      ],
+      "skill_weight": {
+        "voice_ui": 0.2,
+        "nlp": 0.15,
+        "alexa": 0.15,
+        "google_assistant": 0.1,
+        "dialogue_systems": 0.1,
+        "javascript": 0.1,
+        "api_integration": 0.05,
+        "user_experience": 0.05,
+        "testing": 0.05,
+        "analytics": 0.05
+      },
+      "experience_level": "Mid"
+    },
+    {
+      "job_role_id": "TR072",
+      "job_role_name": "Blockchain Security Engineer",
+      "category": "Technical",
+      "required_skills": [
+        "blockchain_security",
+        "smart_contracts",
+        "solidity",
+        "auditing",
+        "cryptocurrency",
+        "cryptography",
+        "penetration_testing",
+        "vulnerability_assessment",
+        "web3",
+        "security"
+      ],
+      "skill_weight": {
+        "blockchain_security": 0.2,
+        "smart_contracts": 0.15,
+        "solidity": 0.15,
+        "auditing": 0.1,
+        "cryptocurrency": 0.1,
+        "cryptography": 0.1,
+        "penetration_testing": 0.05,
+        "vulnerability_assessment": 0.05,
+        "web3": 0.05,
+        "security": 0.05
+      },
+      "experience_level": "Senior"
+    },
+    {
+      "job_role_id": "TR073",
+      "job_role_name": "Edge Computing Engineer",
+      "category": "Technical",
+      "required_skills": [
+        "edge_computing",
+        "iot",
+        "cloud_computing",
+        "distributed_systems",
+        "containerization",
+        "kubernetes",
+        "networking",
+        "security",
+        "monitoring",
+        "optimization"
+      ],
+      "skill_weight": {
+        "edge_computing": 0.2,
+        "iot": 0.15,
+        "cloud_computing": 0.15,
+        "distributed_systems": 0.1,
+        "containerization": 0.1,
+        "kubernetes": 0.1,
+        "networking": 0.05,
+        "security": 0.05,
+        "monitoring": 0.05,
+        "optimization": 0.05
+      },
+      "experience_level": "Mid"
+    },
+    {
+      "job_role_id": "TR074",
+      "job_role_name": "Digital Forensics Engineer",
+      "category": "Technical",
+      "required_skills": [
+        "digital_forensics",
+        "cybersecurity",
+        "investigation",
+        "data_recovery",
+        "network_forensics",
+        "malware_analysis",
+        "incident_response",
+        "legal_compliance",
+        "analysis",
+        "reporting"
+      ],
+      "skill_weight": {
+        "digital_forensics": 0.2,
+        "cybersecurity": 0.15,
+        "investigation": 0.15,
+        "data_recovery": 0.1,
+        "network_forensics": 0.1,
+        "malware_analysis": 0.1,
+        "incident_response": 0.05,
+        "legal_compliance": 0.05,
+        "analysis": 0.05,
+        "reporting": 0.05
+      },
+      "experience_level": "Mid"
+    },
+    {
+      "job_role_id": "TR075",
+      "job_role_name": "3D Graphics Developer",
+      "category": "Technical",
+      "required_skills": [
+        "3d_graphics",
+        "webgl",
+        "three_js",
+        "opengl",
+        "shaders",
+        "javascript",
+        "mathematics",
+        "rendering",
+        "animation",
+        "game_engines"
+      ],
+      "skill_weight": {
+        "3d_graphics": 0.2,
+        "webgl": 0.15,
+        "three_js": 0.15,
+        "opengl": 0.1,
+        "shaders": 0.1,
+        "javascript": 0.1,
+        "mathematics": 0.05,
+        "rendering": 0.05,
+        "animation": 0.05,
+        "game_engines": 0.05
+      },
+      "experience_level": "Mid"
+    },
+    {
+      "job_role_id": "TR076",
+      "job_role_name": "Machine Learning Operations (MLOps) Engineer",
+      "category": "Technical",
+      "required_skills": [
+        "mlops",
+        "machine_learning",
+        "devops",
+        "model_deployment",
+        "model_monitoring",
+        "pipelines",
+        "containerization",
+        "kubernetes",
+        "cloud_platforms",
+        "automation"
+      ],
+      "skill_weight": {
+        "mlops": 0.2,
+        "machine_learning": 0.15,
+        "devops": 0.15,
+        "model_deployment": 0.1,
+        "model_monitoring": 0.1,
+        "pipelines": 0.1,
+        "containerization": 0.05,
+        "kubernetes": 0.05,
+        "cloud_platforms": 0.05,
+        "automation": 0.05
+      },
+      "experience_level": "Senior"
+    },
+    {
+      "job_role_id": "TR077",
+      "job_role_name": "API Gateway Developer",
+      "category": "Technical",
+      "required_skills": [
+        "api_gateway",
+        "microservices",
+        "restful_apis",
+        "graphql",
+        "oauth",
+        "rate_limiting",
+        "authentication",
+        "monitoring",
+        "load_balancing",
+        "documentation"
+      ],
+      "skill_weight": {
+        "api_gateway": 0.2,
+        "microservices": 0.15,
+        "restful_apis": 0.15,
+        "graphql": 0.1,
+        "oauth": 0.1,
+        "rate_limiting": 0.1,
+        "authentication": 0.05,
+        "monitoring": 0.05,
+        "load_balancing": 0.05,
+        "documentation": 0.05
+      },
+      "experience_level": "Mid"
+    },
+    {
+      "job_role_id": "TR078",
+      "job_role_name": "Web Accessibility Specialist",
+      "category": "Technical",
+      "required_skills": [
+        "web_accessibility",
+        "a11y",
+        "html",
+        "css",
+        "javascript",
+        "wcag",
+        "testing",
+        "screen_readers",
+        "inclusive_design",
+        "compliance"
+      ],
+      "skill_weight": {
+        "web_accessibility": 0.2,
+        "a11y": 0.15,
+        "html": 0.15,
+        "css": 0.1,
+        "javascript": 0.1,
+        "wcag": 0.1,
+        "testing": 0.1,
+        "screen_readers": 0.05,
+        "inclusive_design": 0.05,
+        "compliance": 0.05
+      },
+      "experience_level": "Mid"
+    },
+    {
+      "job_role_id": "TR079",
+      "job_role_name": "Robotic Process Automation (RPA) Developer",
+      "category": "Technical",
+      "required_skills": [
+        "rpa",
+        "automation_anywhere",
+        "blue_prism",
+        "uibot",
+        "process_automation",
+        "scripting",
+        "workflow_design",
+        "bpm",
+        "testing",
+        "maintenance"
+      ],
+      "skill_weight": {
+        "rpa": 0.2,
+        "automation_anywhere": 0.15,
+        "blue_prism": 0.15,
+        "uibot": 0.1,
+        "process_automation": 0.1,
+        "scripting": 0.1,
+        "workflow_design": 0.05,
+        "bpm": 0.05,
+        "testing": 0.05,
+        "maintenance": 0.05
+      },
+      "experience_level": "Mid"
+    },
+    {
+      "job_role_id": "TR080",
+      "job_role_name": "Quantitative Developer",
+      "category": "Technical",
+      "required_skills": [
+        "quantitative_analysis",
+        "python",
+        "r",
+        "mathematics",
+        "statistics",
+        "financial_modeling",
+        "algorithms",
+        "data_analysis",
+        "risk_management",
+        "backtesting"
+      ],
+      "skill_weight": {
+        "quantitative_analysis": 0.2,
+        "python": 0.15,
+        "r": 0.15,
+        "mathematics": 0.1,
+        "statistics": 0.1,
+        "financial_modeling": 0.1,
+        "algorithms": 0.05,
+        "data_analysis": 0.05,
+        "risk_management": 0.05,
+        "backtesting": 0.05
+      },
+      "experience_level": "Senior"
+    }
+  ]
+}

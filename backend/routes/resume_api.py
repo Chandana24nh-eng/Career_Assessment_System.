@@ -3,20 +3,28 @@ import os
 import pdfplumber
 from werkzeug.utils import secure_filename
 import docx
-import spacy
 import re
+
+# spaCy is optional; keyword-based skill extraction works without it.
+try:
+    import spacy
+
+    try:
+        nlp = spacy.load("en_core_web_sm")
+    except OSError:
+        print("spaCy model not found. Using keyword-based skill extraction.")
+        nlp = None
+
+except ImportError:
+    print("spaCy is not installed. Using keyword-based skill extraction.")
+    nlp = None
+
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics import jaccard_score
 import json
 
 bp = Blueprint('resume', __name__, url_prefix='/api/resume')
 
-# Load spaCy model for NLP
-try:
-    nlp = spacy.load("en_core_web_sm")
-except OSError:
-    print("spaCy model not found. Please install with: python -m spacy download en_core_web_sm")
-    nlp = None
 
 # Allowed file extensions
 ALLOWED_EXTENSIONS = {'pdf', 'doc', 'docx'}

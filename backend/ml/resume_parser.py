@@ -2,7 +2,11 @@
 Resume Parsing Model
 This module extracts skills and experience from resumes using NLP techniques
 """
-import spacy
+# spaCy is optional; keyword-based extraction works without it.
+try:
+    import spacy
+except ImportError:
+    spacy = None
 import re
 import pdfplumber
 import docx
@@ -38,12 +42,17 @@ class ResumeParser:
         ]
 
     def load_spacy_model(self):
-        """Load the spaCy NLP model"""
+        """Load spaCy NLP model if available."""
+        if spacy is None:
+            print("spaCy is not installed. Using keyword-based skill extraction.")
+            self.nlp = None
+            return
+
         try:
             self.nlp = spacy.load("en_core_web_sm")
+            print("spaCy model loaded successfully.")
         except OSError:
-            print("spaCy model not found. Please install with: python -m spacy download en_core_web_sm")
-            # Fallback to basic regex-based extraction
+            print("spaCy model not found. Using keyword-based skill extraction.")
             self.nlp = None
 
     def connect_to_mongodb(self):

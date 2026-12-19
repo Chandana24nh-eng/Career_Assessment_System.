@@ -1,0 +1,619 @@
+{
+  "skill_name": "Amazon S3",
+  "skill_id": "s3",
+  "track": "technical",
+  "description": "Technical assessment questions for Amazon S3",
+  "questions": {
+    "easy": [
+      {
+        "id": "TECH_S3_EASY_01",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the primary purpose of Amazon S3?",
+        "options": [
+          "Measuring how easily and effectively users can accomplish tasks in a product",
+          "Setting up software, network, and os parameters accurately and securely",
+          "Storing durable, scalable object data in aws buckets",
+          "Delivering on-demand compute, storage, and networking over the internet"
+        ],
+        "correct_answer": "Storing durable, scalable object data in aws buckets",
+        "explanation": "Amazon S3 focuses on storing durable, scalable object data in AWS buckets.",
+        "keywords": [
+          "s3",
+          "fundamentals",
+          "purpose"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_S3_EASY_02",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which tools, elements, or concepts are most directly associated with Amazon S3?",
+        "options": [
+          "Preventive vs Reactive, Checklists, and MTBF",
+          "Gradle and Kotlin Multiplatform",
+          "Buckets, Object Keys, Storage Classes, and Bucket Policies",
+          "CPU, RAM, NVMe/SSD, BIOS/UEFI, and POST diagnostics"
+        ],
+        "correct_answer": "Buckets, Object Keys, Storage Classes, and Bucket Policies",
+        "explanation": "Amazon S3 commonly relies on Buckets, Object Keys, Storage Classes, and Bucket Policies.",
+        "keywords": [
+          "s3",
+          "tools",
+          "basics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_S3_EASY_03",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which foundational concept is central to understanding Amazon S3?",
+        "options": [
+          "Storage vs memory vs calldata and payable/view/pure function modifiers",
+          "Entities, relationships (1:1, 1:n, m:n), and primary/foreign key constraints",
+          "11 nines durability, flat key-value object storage, and s3 standard vs glacier",
+          "Relational tables, primary/foreign keys, and acid transactions"
+        ],
+        "correct_answer": "11 nines durability, flat key-value object storage, and s3 standard vs glacier",
+        "explanation": "A core foundation of Amazon S3 is 11 nines durability, flat key-value object storage, and S3 Standard vs Glacier.",
+        "keywords": [
+          "s3",
+          "core",
+          "concept"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_S3_EASY_04",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which practice is recommended as a standard best practice in Amazon S3?",
+        "options": [
+          "Confirming every action item has a single clear owner and due date",
+          "Storing sensitive tokens in keychain rather than userdefaults",
+          "Blocking public access by default and using presigned urls for temporary downloads",
+          "Linking every defect fix to a regression test so the bug never returns"
+        ],
+        "correct_answer": "Blocking public access by default and using presigned urls for temporary downloads",
+        "explanation": "In Amazon S3, blocking public access by default and using presigned URLs for temporary downloads helps ensure consistent, reliable outcomes.",
+        "keywords": [
+          "s3",
+          "best-practice"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_S3_EASY_05",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which metric or standard is commonly tracked to evaluate success in Amazon S3?",
+        "options": [
+          "Durability (99.999999999%) and storage cost",
+          "Resource compliance and availability",
+          "Execution plan reuse and batch throughput",
+          "Process cycle time and automation rate"
+        ],
+        "correct_answer": "Durability (99.999999999%) and storage cost",
+        "explanation": "Durability (99.999999999%) and storage cost is a standard indicator used to assess Amazon S3.",
+        "keywords": [
+          "s3",
+          "metrics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_S3_EASY_06",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "When starting a task involving Amazon S3, what should you prioritize first?",
+        "options": [
+          "Understanding 11 nines durability, flat key-value object storage, and S3 Standard vs Glacier and applying blocking public access by default and using presigned URLs for temporary downloads",
+          "Replacing Buckets, Object Keys, Storage Classes, and Bucket Policies with unverified manual guesswork",
+          "Applying random changes without checking requirements or inputs",
+          "Skipping validation and ignoring durability (99.999999999%) and storage cost"
+        ],
+        "correct_answer": "Understanding 11 nines durability, flat key-value object storage, and S3 Standard vs Glacier and applying blocking public access by default and using presigned URLs for temporary downloads",
+        "explanation": "Effective work in Amazon S3 starts with understanding 11 nines durability, flat key-value object storage, and S3 Standard vs Glacier and following blocking public access by default and using presigned URLs for temporary downloads.",
+        "keywords": [
+          "s3",
+          "getting-started"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_S3_EASY_07",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "In a team setting, why is Amazon S3 valuable?",
+        "options": [
+          "It eliminates the need for any communication or documentation",
+          "It directly supports storing durable, scalable object data in AWS buckets",
+          "It guarantees zero planning is ever required on a project",
+          "It replaces all testing, verification, and peer review"
+        ],
+        "correct_answer": "It directly supports storing durable, scalable object data in AWS buckets",
+        "explanation": "Teams rely on Amazon S3 specifically because it enables storing durable, scalable object data in AWS buckets.",
+        "keywords": [
+          "s3",
+          "team-value"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_S3_EASY_08",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which statement accurately describes a basic building block of Amazon S3?",
+        "options": [
+          "It combines Buckets, Object Keys, Storage Classes, and Bucket Policies to achieve storing durable, scalable object data in AWS buckets",
+          "It avoids Buckets, Object Keys, Storage Classes, and Bucket Policies completely in favor of undocumented shortcuts",
+          "It operates without any structured rules, inputs, or feedback",
+          "It is only useful when durability (99.999999999%) and storage cost is completely ignored"
+        ],
+        "correct_answer": "It combines Buckets, Object Keys, Storage Classes, and Bucket Policies to achieve storing durable, scalable object data in AWS buckets",
+        "explanation": "Amazon S3 uses Buckets, Object Keys, Storage Classes, and Bucket Policies in a structured way to achieve storing durable, scalable object data in AWS buckets.",
+        "keywords": [
+          "s3",
+          "building-blocks"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_S3_EASY_09",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What indicates a healthy baseline implementation of Amazon S3?",
+        "options": [
+          "Frequent ad-hoc fixes without tracking root causes",
+          "Consistent use of blocking public access by default and using presigned URLs for temporary downloads with positive durability (99.999999999%) and storage cost",
+          "Leaving configurations and expectations undocumented",
+          "Bypassing quality checks to rush initial delivery"
+        ],
+        "correct_answer": "Consistent use of blocking public access by default and using presigned URLs for temporary downloads with positive durability (99.999999999%) and storage cost",
+        "explanation": "A strong baseline in Amazon S3 demonstrates blocking public access by default and using presigned URLs for temporary downloads and healthy durability (99.999999999%) and storage cost.",
+        "keywords": [
+          "s3",
+          "baseline"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_S3_EASY_10",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which of the following would be considered a common beginner mistake in Amazon S3?",
+        "options": [
+          "Neglecting 11 nines durability, flat key-value object storage, and S3 Standard vs Glacier and failing to apply blocking public access by default and using presigned URLs for temporary downloads",
+          "Aligning deliverables with storing durable, scalable object data in AWS buckets",
+          "Carefully utilizing Buckets, Object Keys, Storage Classes, and Bucket Policies according to established standards",
+          "Monitoring durability (99.999999999%) and storage cost to confirm outcomes"
+        ],
+        "correct_answer": "Neglecting 11 nines durability, flat key-value object storage, and S3 Standard vs Glacier and failing to apply blocking public access by default and using presigned URLs for temporary downloads",
+        "explanation": "Beginners often overlook 11 nines durability, flat key-value object storage, and S3 Standard vs Glacier or skip blocking public access by default and using presigned URLs for temporary downloads, causing preventable errors.",
+        "keywords": [
+          "s3",
+          "mistakes"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ],
+    "medium": [
+      {
+        "id": "TECH_S3_MED_01",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which intermediate technique or mechanism is essential for effective Amazon S3?",
+        "options": [
+          "Versioning, lifecycle rules, server-side encryption (sse), and presigned urls",
+          "Tracking vendor scorecard performance, billing accuracy, and security compliance",
+          "Preventing sqli, xss, csrf, and securing jwt/session cookies",
+          "Boundary value analysis, state transition tables, and requirement traceability"
+        ],
+        "correct_answer": "Versioning, lifecycle rules, server-side encryption (sse), and presigned urls",
+        "explanation": "At an intermediate level, Amazon S3 requires mastering versioning, lifecycle rules, server-side encryption (SSE), and presigned URLs.",
+        "keywords": [
+          "s3",
+          "intermediate",
+          "technique"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_S3_MED_02",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "When applying Amazon S3 to a real project, how does versioning help?",
+        "options": [
+          "It removes the need to measure durability (99.999999999%) and storage cost",
+          "It improves reliability and supports storing durable, scalable object data in AWS buckets",
+          "It prevents other team members from reviewing your work",
+          "It intentionally increases complexity with no measurable benefit"
+        ],
+        "correct_answer": "It improves reliability and supports storing durable, scalable object data in AWS buckets",
+        "explanation": "Using versioning strengthens execution and directly supports storing durable, scalable object data in AWS buckets.",
+        "keywords": [
+          "s3",
+          "application"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_S3_MED_03",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "If quality drops during a Amazon S3 workflow, what is the most effective diagnostic step?",
+        "options": [
+          "Ignore edge cases since they rarely occur in testing",
+          "Disable logging and metrics to speed up execution",
+          "Proceed to final delivery without investigating the cause",
+          "Review how Buckets, Object Keys, Storage Classes, and Bucket Policies are applied and verify durability (99.999999999%) and storage cost"
+        ],
+        "correct_answer": "Review how Buckets, Object Keys, Storage Classes, and Bucket Policies are applied and verify durability (99.999999999%) and storage cost",
+        "explanation": "Checking Buckets, Object Keys, Storage Classes, and Bucket Policies usage and durability (99.999999999%) and storage cost quickly isolates where Amazon S3 is failing.",
+        "keywords": [
+          "s3",
+          "diagnostics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_S3_MED_04",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "How do Buckets, Object Keys, Storage Classes, and Bucket Policies relate to versioning in Amazon S3?",
+        "options": [
+          "Neither has any impact on project outcomes",
+          "Buckets, Object Keys, Storage Classes, and Bucket Policies provide the concrete foundation for executing versioning",
+          "Buckets, Object Keys, Storage Classes, and Bucket Policies only apply after versioning is removed",
+          "They are mutually exclusive and cannot be used together"
+        ],
+        "correct_answer": "Buckets, Object Keys, Storage Classes, and Bucket Policies provide the concrete foundation for executing versioning",
+        "explanation": "Practitioners use Buckets, Object Keys, Storage Classes, and Bucket Policies to implement versioning effectively.",
+        "keywords": [
+          "s3",
+          "integration"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_S3_MED_05",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which approach best prevents recurring mistakes in Amazon S3?",
+        "options": [
+          "Skipping peer review whenever timelines are tight",
+          "Standardizing blocking public access by default and using presigned URLs for temporary downloads and tracking durability (99.999999999%) and storage cost consistently",
+          "Relying solely on memory during high-pressure deadlines",
+          "Making undocumented changes directly in final deliverables"
+        ],
+        "correct_answer": "Standardizing blocking public access by default and using presigned URLs for temporary downloads and tracking durability (99.999999999%) and storage cost consistently",
+        "explanation": "Consistent blocking public access by default and using presigned URLs for temporary downloads paired with durability (99.999999999%) and storage cost tracking prevents repeat defects.",
+        "keywords": [
+          "s3",
+          "quality"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_S3_MED_06",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which scenario shows proper intermediate mastery of Amazon S3?",
+        "options": [
+          "Working in isolation without validating assumptions",
+          "Applying versioning, lifecycle rules, server-side encryption (SSE), and presigned URLs while upholding blocking public access by default and using presigned URLs for temporary downloads",
+          "Optimizing vanity outputs while ignoring core stakeholder needs",
+          "Copying unverified templates without adapting them to requirements"
+        ],
+        "correct_answer": "Applying versioning, lifecycle rules, server-side encryption (SSE), and presigned URLs while upholding blocking public access by default and using presigned URLs for temporary downloads",
+        "explanation": "Intermediate proficiency combines versioning, lifecycle rules, server-side encryption (SSE), and presigned URLs with blocking public access by default and using presigned URLs for temporary downloads.",
+        "keywords": [
+          "s3",
+          "mastery"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_S3_MED_07",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "When scaling Amazon S3 across a growing team, what becomes most critical?",
+        "options": [
+          "Removing all automated or peer verification steps",
+          "Clear standards around 11 nines durability, flat key-value object storage, and S3 Standard vs Glacier and blocking public access by default and using presigned URLs for temporary downloads",
+          "Hiding {metric} results from contributors",
+          "Allowing every team member to invent incompatible conventions"
+        ],
+        "correct_answer": "Clear standards around 11 nines durability, flat key-value object storage, and S3 Standard vs Glacier and blocking public access by default and using presigned URLs for temporary downloads",
+        "explanation": "Scaling Amazon S3 depends on shared standards for 11 nines durability, flat key-value object storage, and S3 Standard vs Glacier and blocking public access by default and using presigned URLs for temporary downloads.",
+        "keywords": [
+          "s3",
+          "scaling"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_S3_MED_08",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "During a review of Amazon S3 deliverables, which question is most important to ask?",
+        "options": [
+          "Does this satisfy blocking public access by default and using presigned URLs for temporary downloads and measurably improve durability (99.999999999%) and storage cost?",
+          "Can we ship this without checking edge cases or requirements?",
+          "Which verification steps can be skipped permanently?",
+          "How can we avoid documenting the rationale behind key choices?"
+        ],
+        "correct_answer": "Does this satisfy blocking public access by default and using presigned URLs for temporary downloads and measurably improve durability (99.999999999%) and storage cost?",
+        "explanation": "Effective reviews verify adherence to blocking public access by default and using presigned URLs for temporary downloads and impact on durability (99.999999999%) and storage cost.",
+        "keywords": [
+          "s3",
+          "review"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_S3_MED_09",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which trade-off must practitioners manage regularly in Amazon S3?",
+        "options": [
+          "Deciding whether to track any requirements at all",
+          "Avoiding all collaboration with adjacent roles",
+          "Balancing delivery speed against blocking public access by default and using presigned URLs for temporary downloads and durability (99.999999999%) and storage cost",
+          "Choosing between accurate results and complete guesswork"
+        ],
+        "correct_answer": "Balancing delivery speed against blocking public access by default and using presigned URLs for temporary downloads and durability (99.999999999%) and storage cost",
+        "explanation": "Real-world Amazon S3 requires balancing speed with blocking public access by default and using presigned URLs for temporary downloads and strong durability (99.999999999%) and storage cost.",
+        "keywords": [
+          "s3",
+          "tradeoffs"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_S3_MED_10",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What distinguishes an intermediate Amazon S3 practitioner from a beginner?",
+        "options": [
+          "Applying one rigid template regardless of context",
+          "Avoiding feedback so work appears complete faster",
+          "Fluency with versioning, lifecycle rules, server-side encryption (SSE), and presigned URLs and proactive handling of edge cases",
+          "Memorizing buzzwords without applying them to real workflows"
+        ],
+        "correct_answer": "Fluency with versioning, lifecycle rules, server-side encryption (SSE), and presigned URLs and proactive handling of edge cases",
+        "explanation": "Intermediate practitioners apply versioning, lifecycle rules, server-side encryption (SSE), and presigned URLs thoughtfully to handle real-world edge cases.",
+        "keywords": [
+          "s3",
+          "proficiency"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ],
+    "advanced": [
+      {
+        "id": "TECH_S3_ADV_01",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "Which complex challenge is characteristic of senior-level Amazon S3?",
+        "options": [
+          "Designing vpc service controls, shared vpcs, and bigquery slot optimization",
+          "Optimizing draw calls, gpu instancing, lods, and shader instruction throughput",
+          "Preventing accidental public bucket exposure and optimizing multipart/prefix throughput",
+          "Balancing deployment frequency with low change-failure rate and fast mttr"
+        ],
+        "correct_answer": "Preventing accidental public bucket exposure and optimizing multipart/prefix throughput",
+        "explanation": "At an advanced level, Amazon S3 involves resolving preventing accidental public bucket exposure and optimizing multipart/prefix throughput.",
+        "keywords": [
+          "s3",
+          "advanced",
+          "challenge"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_S3_ADV_02",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "When confronted with preventing accidental public bucket exposure and optimizing multipart/prefix throughput in Amazon S3, what is the strongest architectural or strategic response?",
+        "options": [
+          "Ignore the warning signs until a major failure forces an emergency halt",
+          "Apply temporary surface patches without measuring downstream effects",
+          "Address root causes systematically using blocking public access by default and using presigned URLs for temporary downloads and verify via durability (99.999999999%) and storage cost",
+          "Add unmonitored complexity without clear ownership"
+        ],
+        "correct_answer": "Address root causes systematically using blocking public access by default and using presigned URLs for temporary downloads and verify via durability (99.999999999%) and storage cost",
+        "explanation": "Senior execution resolves preventing accidental public bucket exposure and optimizing multipart/prefix throughput at the root while measuring durability (99.999999999%) and storage cost.",
+        "keywords": [
+          "s3",
+          "strategy"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_S3_ADV_03",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "How does preventing accidental public bucket exposure and optimizing multipart/prefix throughput impact overall outcomes if left unaddressed in Amazon S3?",
+        "options": [
+          "It only affects cosmetic details with zero operational risk",
+          "It simplifies maintenance by removing guardrails",
+          "It degrades durability (99.999999999%) and storage cost and undermines storing durable, scalable object data in AWS buckets",
+          "It automatically improves reliability over time"
+        ],
+        "correct_answer": "It degrades durability (99.999999999%) and storage cost and undermines storing durable, scalable object data in AWS buckets",
+        "explanation": "Unresolved preventing accidental public bucket exposure and optimizing multipart/prefix throughput directly harms durability (99.999999999%) and storage cost and compromises storing durable, scalable object data in AWS buckets.",
+        "keywords": [
+          "s3",
+          "risk"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_S3_ADV_04",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "In high-stakes environments, how should a lead practitioner govern Amazon S3?",
+        "options": [
+          "Establish measurable guardrails around durability (99.999999999%) and storage cost and audit blocking public access by default and using presigned URLs for temporary downloads",
+          "Eliminate retrospectives to save meeting time",
+          "Mandate manual sign-offs for every minor change without automation",
+          "Optimize exclusively for short-term speed regardless of failure risk"
+        ],
+        "correct_answer": "Establish measurable guardrails around durability (99.999999999%) and storage cost and audit blocking public access by default and using presigned URLs for temporary downloads",
+        "explanation": "Strong governance pairs blocking public access by default and using presigned URLs for temporary downloads with continuous tracking of durability (99.999999999%) and storage cost.",
+        "keywords": [
+          "s3",
+          "governance"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_S3_ADV_05",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "Which advanced integration pattern elevates Amazon S3 across an organization?",
+        "options": [
+          "Combining versioning, lifecycle rules, server-side encryption (SSE), and presigned URLs with automated feedback loops on durability (99.999999999%) and storage cost",
+          "Siloing {name} knowledge with a single individual",
+          "Deferring all quality checks until after customer impact",
+          "Replacing structured standards with ad-hoc tribal knowledge"
+        ],
+        "correct_answer": "Combining versioning, lifecycle rules, server-side encryption (SSE), and presigned URLs with automated feedback loops on durability (99.999999999%) and storage cost",
+        "explanation": "High-maturity organizations connect versioning, lifecycle rules, server-side encryption (SSE), and presigned URLs to continuous durability (99.999999999%) and storage cost feedback.",
+        "keywords": [
+          "s3",
+          "maturity"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_S3_ADV_06",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "When mentoring a team on Amazon S3, which principle should you emphasize most?",
+        "options": [
+          "Blocking public access by default and using presigned urls for temporary downloads as the safeguard against preventing accidental public bucket exposure and optimizing multipart/prefix throughput",
+          "Never questioning legacy conventions even when requirements change",
+          "Treating symptoms quickly instead of investigating root causes",
+          "Avoiding cross-functional reviews to move faster"
+        ],
+        "correct_answer": "Blocking public access by default and using presigned urls for temporary downloads as the safeguard against preventing accidental public bucket exposure and optimizing multipart/prefix throughput",
+        "explanation": "Emphasizing blocking public access by default and using presigned URLs for temporary downloads equips teams to prevent preventing accidental public bucket exposure and optimizing multipart/prefix throughput.",
+        "keywords": [
+          "s3",
+          "mentoring"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_S3_ADV_07",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "If two senior proposals for Amazon S3 conflict, how should you decide between them?",
+        "options": [
+          "Choose the newest trend without checking fit or risk",
+          "Select whichever proposal has the longest slide deck",
+          "Avoid deciding and run both incompatible approaches simultaneously",
+          "Evaluate both objectively against durability (99.999999999%) and storage cost, risks of preventing accidental public bucket exposure and optimizing multipart/prefix throughput, and storing durable, scalable object data in AWS buckets"
+        ],
+        "correct_answer": "Evaluate both objectively against durability (99.999999999%) and storage cost, risks of preventing accidental public bucket exposure and optimizing multipart/prefix throughput, and storing durable, scalable object data in AWS buckets",
+        "explanation": "Objective evaluation weighs durability (99.999999999%) and storage cost, preventing accidental public bucket exposure and optimizing multipart/prefix throughput risk, and alignment with storing durable, scalable object data in AWS buckets.",
+        "keywords": [
+          "s3",
+          "decision-making"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_S3_ADV_08",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "What is the subtle risk of over-engineering Amazon S3?",
+        "options": [
+          "Making workflows too simple and easy to maintain",
+          "Achieving excessively clear documentation for new team members",
+          "Reducing error rates faster than planned",
+          "Introducing unnecessary friction while failing to improve durability (99.999999999%) and storage cost or storing durable, scalable object data in AWS buckets"
+        ],
+        "correct_answer": "Introducing unnecessary friction while failing to improve durability (99.999999999%) and storage cost or storing durable, scalable object data in AWS buckets",
+        "explanation": "Over-engineering adds complexity without proportional gains in durability (99.999999999%) and storage cost or storing durable, scalable object data in AWS buckets.",
+        "keywords": [
+          "s3",
+          "over-engineering"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_S3_ADV_09",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "After an incident involving preventing accidental public bucket exposure and optimizing multipart/prefix throughput in Amazon S3, what should happen next?",
+        "options": [
+          "Hide the incident metrics so dashboards look unchanged",
+          "Conduct a blameless root-cause review and strengthen blocking public access by default and using presigned URLs for temporary downloads",
+          "Blame a single contributor without improving the underlying workflow",
+          "Stop using {tools} altogether without a replacement plan"
+        ],
+        "correct_answer": "Conduct a blameless root-cause review and strengthen blocking public access by default and using presigned URLs for temporary downloads",
+        "explanation": "Blameless postmortems turn preventing accidental public bucket exposure and optimizing multipart/prefix throughput incidents into durable improvements in blocking public access by default and using presigned URLs for temporary downloads.",
+        "keywords": [
+          "s3",
+          "postmortem"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_S3_ADV_10",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "Which outcome best demonstrates senior mastery of Amazon S3?",
+        "options": [
+          "Delivering one-off results that cannot be repeated by the rest of the team",
+          "Ignoring evolving requirements once initial setup is finished",
+          "Requiring constant heroic firefighting to keep basic workflows alive",
+          "Sustaining high durability (99.999999999%) and storage cost at scale while proactively preventing preventing accidental public bucket exposure and optimizing multipart/prefix throughput"
+        ],
+        "correct_answer": "Sustaining high durability (99.999999999%) and storage cost at scale while proactively preventing preventing accidental public bucket exposure and optimizing multipart/prefix throughput",
+        "explanation": "Senior mastery means repeatable excellence in durability (99.999999999%) and storage cost and resilience against preventing accidental public bucket exposure and optimizing multipart/prefix throughput.",
+        "keywords": [
+          "s3",
+          "senior-mastery"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ]
+  }
+}

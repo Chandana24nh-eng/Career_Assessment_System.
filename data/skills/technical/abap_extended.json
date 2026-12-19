@@ -1,0 +1,619 @@
+{
+  "skill_name": "SAP ABAP",
+  "skill_id": "abap",
+  "track": "technical",
+  "description": "Technical assessment questions for SAP ABAP",
+  "questions": {
+    "easy": [
+      {
+        "id": "TECH_ABAP_EASY_01",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the primary purpose of SAP ABAP?",
+        "options": [
+          "Developing custom reports, interfaces, and business logic inside sap erp systems",
+          "Inspecting and servicing equipment regularly to prevent unexpected breakdowns",
+          "Architecting scalable, fault-tolerant distributed applications for real-world traffic",
+          "Building cross-platform ios and android apps from a shared react codebase"
+        ],
+        "correct_answer": "Developing custom reports, interfaces, and business logic inside sap erp systems",
+        "explanation": "SAP ABAP focuses on developing custom reports, interfaces, and business logic inside SAP ERP systems.",
+        "keywords": [
+          "abap",
+          "fundamentals",
+          "purpose"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_ABAP_EASY_02",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which tools, elements, or concepts are most directly associated with SAP ABAP?",
+        "options": [
+          "CAD, Stress/Strain, Tolerances, and Thermodynamics",
+          "BPMN Diagrams, ERP Workflows, and Approval Rules",
+          "Internal Tables, Data Dictionary, BAPI, and ALV",
+          "Playwright, Selenium, Pytest, and Page Object Model"
+        ],
+        "correct_answer": "Internal Tables, Data Dictionary, BAPI, and ALV",
+        "explanation": "SAP ABAP commonly relies on Internal Tables, Data Dictionary, BAPI, and ALV.",
+        "keywords": [
+          "abap",
+          "tools",
+          "basics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_ABAP_EASY_03",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which foundational concept is central to understanding SAP ABAP?",
+        "options": [
+          "Data dictionary objects, internal tables, and modularization (subroutines/methods)",
+          "Longest-prefix match, default gateways, and hop-by-hop forwarding",
+          "Distinguishing monitoring (known thresholds) from observability (explaining unknown states)",
+          "Reproducing the error, checking recent deployments, and reading error logs"
+        ],
+        "correct_answer": "Data dictionary objects, internal tables, and modularization (subroutines/methods)",
+        "explanation": "A core foundation of SAP ABAP is Data Dictionary objects, internal tables, and modularization (subroutines/methods).",
+        "keywords": [
+          "abap",
+          "core",
+          "concept"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_ABAP_EASY_04",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which practice is recommended as a standard best practice in SAP ABAP?",
+        "options": [
+          "Never placing database select statements inside nested loop blocks",
+          "Always encrypting sensitive traffic in transit using tls 1.2/1.3",
+          "Enabling watchdog timers so firmware recovers safely from unexpected hangs",
+          "Testing backup restores regularly and enforcing least-privilege database roles"
+        ],
+        "correct_answer": "Never placing database select statements inside nested loop blocks",
+        "explanation": "In SAP ABAP, never placing database SELECT statements inside nested LOOP blocks helps ensure consistent, reliable outcomes.",
+        "keywords": [
+          "abap",
+          "best-practice"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_ABAP_EASY_05",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which metric or standard is commonly tracked to evaluate success in SAP ABAP?",
+        "options": [
+          "Component render time and core web vitals",
+          "Map (mean average precision) and fps",
+          "Sap dialog response time",
+          "Transaction confirmation ux"
+        ],
+        "correct_answer": "Sap dialog response time",
+        "explanation": "Sap dialog response time is a standard indicator used to assess SAP ABAP.",
+        "keywords": [
+          "abap",
+          "metrics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_ABAP_EASY_06",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "When starting a task involving SAP ABAP, what should you prioritize first?",
+        "options": [
+          "Skipping validation and ignoring SAP dialog response time",
+          "Replacing Internal Tables, Data Dictionary, BAPI, and ALV with unverified manual guesswork",
+          "Applying random changes without checking requirements or inputs",
+          "Understanding Data Dictionary objects, internal tables, and modularization (subroutines/methods) and applying never placing database SELECT statements inside nested LOOP blocks"
+        ],
+        "correct_answer": "Understanding Data Dictionary objects, internal tables, and modularization (subroutines/methods) and applying never placing database SELECT statements inside nested LOOP blocks",
+        "explanation": "Effective work in SAP ABAP starts with understanding Data Dictionary objects, internal tables, and modularization (subroutines/methods) and following never placing database SELECT statements inside nested LOOP blocks.",
+        "keywords": [
+          "abap",
+          "getting-started"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_ABAP_EASY_07",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "In a team setting, why is SAP ABAP valuable?",
+        "options": [
+          "It replaces all testing, verification, and peer review",
+          "It directly supports developing custom reports, interfaces, and business logic inside SAP ERP systems",
+          "It eliminates the need for any communication or documentation",
+          "It guarantees zero planning is ever required on a project"
+        ],
+        "correct_answer": "It directly supports developing custom reports, interfaces, and business logic inside SAP ERP systems",
+        "explanation": "Teams rely on SAP ABAP specifically because it enables developing custom reports, interfaces, and business logic inside SAP ERP systems.",
+        "keywords": [
+          "abap",
+          "team-value"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_ABAP_EASY_08",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which statement accurately describes a basic building block of SAP ABAP?",
+        "options": [
+          "It is only useful when SAP dialog response time is completely ignored",
+          "It combines Internal Tables, Data Dictionary, BAPI, and ALV to achieve developing custom reports, interfaces, and business logic inside SAP ERP systems",
+          "It operates without any structured rules, inputs, or feedback",
+          "It avoids Internal Tables, Data Dictionary, BAPI, and ALV completely in favor of undocumented shortcuts"
+        ],
+        "correct_answer": "It combines Internal Tables, Data Dictionary, BAPI, and ALV to achieve developing custom reports, interfaces, and business logic inside SAP ERP systems",
+        "explanation": "SAP ABAP uses Internal Tables, Data Dictionary, BAPI, and ALV in a structured way to achieve developing custom reports, interfaces, and business logic inside SAP ERP systems.",
+        "keywords": [
+          "abap",
+          "building-blocks"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_ABAP_EASY_09",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What indicates a healthy baseline implementation of SAP ABAP?",
+        "options": [
+          "Leaving configurations and expectations undocumented",
+          "Consistent use of never placing database SELECT statements inside nested LOOP blocks with positive SAP dialog response time",
+          "Frequent ad-hoc fixes without tracking root causes",
+          "Bypassing quality checks to rush initial delivery"
+        ],
+        "correct_answer": "Consistent use of never placing database SELECT statements inside nested LOOP blocks with positive SAP dialog response time",
+        "explanation": "A strong baseline in SAP ABAP demonstrates never placing database SELECT statements inside nested LOOP blocks and healthy SAP dialog response time.",
+        "keywords": [
+          "abap",
+          "baseline"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_ABAP_EASY_10",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which of the following would be considered a common beginner mistake in SAP ABAP?",
+        "options": [
+          "Carefully utilizing Internal Tables, Data Dictionary, BAPI, and ALV according to established standards",
+          "Monitoring SAP dialog response time to confirm outcomes",
+          "Aligning deliverables with developing custom reports, interfaces, and business logic inside SAP ERP systems",
+          "Neglecting Data Dictionary objects, internal tables, and modularization (subroutines/methods) and failing to apply never placing database SELECT statements inside nested LOOP blocks"
+        ],
+        "correct_answer": "Neglecting Data Dictionary objects, internal tables, and modularization (subroutines/methods) and failing to apply never placing database SELECT statements inside nested LOOP blocks",
+        "explanation": "Beginners often overlook Data Dictionary objects, internal tables, and modularization (subroutines/methods) or skip never placing database SELECT statements inside nested LOOP blocks, causing preventable errors.",
+        "keywords": [
+          "abap",
+          "mistakes"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ],
+    "medium": [
+      {
+        "id": "TECH_ABAP_MED_01",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which intermediate technique or mechanism is essential for effective SAP ABAP?",
+        "options": [
+          "Configuring automated linters (eslint/ruff), pre-commit hooks, and api clients",
+          "Open sql, alv grid reports, bapis, and user exits/badis",
+          "Quantitative/qualitative risk matrices, blast-radius analysis, and compensating controls",
+          "Rc filtering, mosfet switching, voltage regulation, and signal integrity"
+        ],
+        "correct_answer": "Open sql, alv grid reports, bapis, and user exits/badis",
+        "explanation": "At an intermediate level, SAP ABAP requires mastering Open SQL, ALV grid reports, BAPIs, and User Exits/BADIs.",
+        "keywords": [
+          "abap",
+          "intermediate",
+          "technique"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_ABAP_MED_02",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "When applying SAP ABAP to a real project, how does Open SQL help?",
+        "options": [
+          "It intentionally increases complexity with no measurable benefit",
+          "It removes the need to measure SAP dialog response time",
+          "It prevents other team members from reviewing your work",
+          "It improves reliability and supports developing custom reports, interfaces, and business logic inside SAP ERP systems"
+        ],
+        "correct_answer": "It improves reliability and supports developing custom reports, interfaces, and business logic inside SAP ERP systems",
+        "explanation": "Using Open SQL strengthens execution and directly supports developing custom reports, interfaces, and business logic inside SAP ERP systems.",
+        "keywords": [
+          "abap",
+          "application"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_ABAP_MED_03",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "If quality drops during a SAP ABAP workflow, what is the most effective diagnostic step?",
+        "options": [
+          "Disable logging and metrics to speed up execution",
+          "Proceed to final delivery without investigating the cause",
+          "Review how Internal Tables, Data Dictionary, BAPI, and ALV are applied and verify SAP dialog response time",
+          "Ignore edge cases since they rarely occur in testing"
+        ],
+        "correct_answer": "Review how Internal Tables, Data Dictionary, BAPI, and ALV are applied and verify SAP dialog response time",
+        "explanation": "Checking Internal Tables, Data Dictionary, BAPI, and ALV usage and SAP dialog response time quickly isolates where SAP ABAP is failing.",
+        "keywords": [
+          "abap",
+          "diagnostics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_ABAP_MED_04",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "How do Internal Tables, Data Dictionary, BAPI, and ALV relate to Open SQL in SAP ABAP?",
+        "options": [
+          "Internal Tables, Data Dictionary, BAPI, and ALV only apply after Open SQL is removed",
+          "Internal Tables, Data Dictionary, BAPI, and ALV provide the concrete foundation for executing Open SQL",
+          "Neither has any impact on project outcomes",
+          "They are mutually exclusive and cannot be used together"
+        ],
+        "correct_answer": "Internal Tables, Data Dictionary, BAPI, and ALV provide the concrete foundation for executing Open SQL",
+        "explanation": "Practitioners use Internal Tables, Data Dictionary, BAPI, and ALV to implement Open SQL effectively.",
+        "keywords": [
+          "abap",
+          "integration"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_ABAP_MED_05",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which approach best prevents recurring mistakes in SAP ABAP?",
+        "options": [
+          "Skipping peer review whenever timelines are tight",
+          "Making undocumented changes directly in final deliverables",
+          "Relying solely on memory during high-pressure deadlines",
+          "Standardizing never placing database SELECT statements inside nested LOOP blocks and tracking SAP dialog response time consistently"
+        ],
+        "correct_answer": "Standardizing never placing database SELECT statements inside nested LOOP blocks and tracking SAP dialog response time consistently",
+        "explanation": "Consistent never placing database SELECT statements inside nested LOOP blocks paired with SAP dialog response time tracking prevents repeat defects.",
+        "keywords": [
+          "abap",
+          "quality"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_ABAP_MED_06",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which scenario shows proper intermediate mastery of SAP ABAP?",
+        "options": [
+          "Working in isolation without validating assumptions",
+          "Applying Open SQL, ALV grid reports, BAPIs, and User Exits/BADIs while upholding never placing database SELECT statements inside nested LOOP blocks",
+          "Copying unverified templates without adapting them to requirements",
+          "Optimizing vanity outputs while ignoring core stakeholder needs"
+        ],
+        "correct_answer": "Applying Open SQL, ALV grid reports, BAPIs, and User Exits/BADIs while upholding never placing database SELECT statements inside nested LOOP blocks",
+        "explanation": "Intermediate proficiency combines Open SQL, ALV grid reports, BAPIs, and User Exits/BADIs with never placing database SELECT statements inside nested LOOP blocks.",
+        "keywords": [
+          "abap",
+          "mastery"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_ABAP_MED_07",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "When scaling SAP ABAP across a growing team, what becomes most critical?",
+        "options": [
+          "Allowing every team member to invent incompatible conventions",
+          "Hiding {metric} results from contributors",
+          "Removing all automated or peer verification steps",
+          "Clear standards around Data Dictionary objects, internal tables, and modularization (subroutines/methods) and never placing database SELECT statements inside nested LOOP blocks"
+        ],
+        "correct_answer": "Clear standards around Data Dictionary objects, internal tables, and modularization (subroutines/methods) and never placing database SELECT statements inside nested LOOP blocks",
+        "explanation": "Scaling SAP ABAP depends on shared standards for Data Dictionary objects, internal tables, and modularization (subroutines/methods) and never placing database SELECT statements inside nested LOOP blocks.",
+        "keywords": [
+          "abap",
+          "scaling"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_ABAP_MED_08",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "During a review of SAP ABAP deliverables, which question is most important to ask?",
+        "options": [
+          "How can we avoid documenting the rationale behind key choices?",
+          "Which verification steps can be skipped permanently?",
+          "Can we ship this without checking edge cases or requirements?",
+          "Does this satisfy never placing database SELECT statements inside nested LOOP blocks and measurably improve SAP dialog response time?"
+        ],
+        "correct_answer": "Does this satisfy never placing database SELECT statements inside nested LOOP blocks and measurably improve SAP dialog response time?",
+        "explanation": "Effective reviews verify adherence to never placing database SELECT statements inside nested LOOP blocks and impact on SAP dialog response time.",
+        "keywords": [
+          "abap",
+          "review"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_ABAP_MED_09",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which trade-off must practitioners manage regularly in SAP ABAP?",
+        "options": [
+          "Deciding whether to track any requirements at all",
+          "Balancing delivery speed against never placing database SELECT statements inside nested LOOP blocks and SAP dialog response time",
+          "Avoiding all collaboration with adjacent roles",
+          "Choosing between accurate results and complete guesswork"
+        ],
+        "correct_answer": "Balancing delivery speed against never placing database SELECT statements inside nested LOOP blocks and SAP dialog response time",
+        "explanation": "Real-world SAP ABAP requires balancing speed with never placing database SELECT statements inside nested LOOP blocks and strong SAP dialog response time.",
+        "keywords": [
+          "abap",
+          "tradeoffs"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_ABAP_MED_10",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What distinguishes an intermediate SAP ABAP practitioner from a beginner?",
+        "options": [
+          "Fluency with Open SQL, ALV grid reports, BAPIs, and User Exits/BADIs and proactive handling of edge cases",
+          "Memorizing buzzwords without applying them to real workflows",
+          "Applying one rigid template regardless of context",
+          "Avoiding feedback so work appears complete faster"
+        ],
+        "correct_answer": "Fluency with Open SQL, ALV grid reports, BAPIs, and User Exits/BADIs and proactive handling of edge cases",
+        "explanation": "Intermediate practitioners apply Open SQL, ALV grid reports, BAPIs, and User Exits/BADIs thoughtfully to handle real-world edge cases.",
+        "keywords": [
+          "abap",
+          "proficiency"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ],
+    "advanced": [
+      {
+        "id": "TECH_ABAP_ADV_01",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "Which complex challenge is characteristic of senior-level SAP ABAP?",
+        "options": [
+          "Minimizing layout thrashing, repaint/reflow cost, and specificity wars",
+          "Managing breaking changes, backward compatibility, and distributed gateway policies",
+          "Preventing cumulative layout shift and optimizing touch targets across devices",
+          "Optimizing select queries inside loops (for all entries) and avoiding s/4hana deprecation issues"
+        ],
+        "correct_answer": "Optimizing select queries inside loops (for all entries) and avoiding s/4hana deprecation issues",
+        "explanation": "At an advanced level, SAP ABAP involves resolving optimizing SELECT queries inside loops (FOR ALL ENTRIES) and avoiding S/4HANA deprecation issues.",
+        "keywords": [
+          "abap",
+          "advanced",
+          "challenge"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_ABAP_ADV_02",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "When confronted with optimizing SELECT queries inside loops (FOR ALL ENTRIES) and avoiding S/4HANA deprecation issues in SAP ABAP, what is the strongest architectural or strategic response?",
+        "options": [
+          "Address root causes systematically using never placing database SELECT statements inside nested LOOP blocks and verify via SAP dialog response time",
+          "Add unmonitored complexity without clear ownership",
+          "Ignore the warning signs until a major failure forces an emergency halt",
+          "Apply temporary surface patches without measuring downstream effects"
+        ],
+        "correct_answer": "Address root causes systematically using never placing database SELECT statements inside nested LOOP blocks and verify via SAP dialog response time",
+        "explanation": "Senior execution resolves optimizing SELECT queries inside loops (FOR ALL ENTRIES) and avoiding S/4HANA deprecation issues at the root while measuring SAP dialog response time.",
+        "keywords": [
+          "abap",
+          "strategy"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_ABAP_ADV_03",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "How does optimizing SELECT queries inside loops (FOR ALL ENTRIES) and avoiding S/4HANA deprecation issues impact overall outcomes if left unaddressed in SAP ABAP?",
+        "options": [
+          "It only affects cosmetic details with zero operational risk",
+          "It automatically improves reliability over time",
+          "It degrades SAP dialog response time and undermines developing custom reports, interfaces, and business logic inside SAP ERP systems",
+          "It simplifies maintenance by removing guardrails"
+        ],
+        "correct_answer": "It degrades SAP dialog response time and undermines developing custom reports, interfaces, and business logic inside SAP ERP systems",
+        "explanation": "Unresolved optimizing SELECT queries inside loops (FOR ALL ENTRIES) and avoiding S/4HANA deprecation issues directly harms SAP dialog response time and compromises developing custom reports, interfaces, and business logic inside SAP ERP systems.",
+        "keywords": [
+          "abap",
+          "risk"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_ABAP_ADV_04",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "In high-stakes environments, how should a lead practitioner govern SAP ABAP?",
+        "options": [
+          "Optimize exclusively for short-term speed regardless of failure risk",
+          "Eliminate retrospectives to save meeting time",
+          "Establish measurable guardrails around SAP dialog response time and audit never placing database SELECT statements inside nested LOOP blocks",
+          "Mandate manual sign-offs for every minor change without automation"
+        ],
+        "correct_answer": "Establish measurable guardrails around SAP dialog response time and audit never placing database SELECT statements inside nested LOOP blocks",
+        "explanation": "Strong governance pairs never placing database SELECT statements inside nested LOOP blocks with continuous tracking of SAP dialog response time.",
+        "keywords": [
+          "abap",
+          "governance"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_ABAP_ADV_05",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "Which advanced integration pattern elevates SAP ABAP across an organization?",
+        "options": [
+          "Deferring all quality checks until after customer impact",
+          "Combining Open SQL, ALV grid reports, BAPIs, and User Exits/BADIs with automated feedback loops on SAP dialog response time",
+          "Replacing structured standards with ad-hoc tribal knowledge",
+          "Siloing {name} knowledge with a single individual"
+        ],
+        "correct_answer": "Combining Open SQL, ALV grid reports, BAPIs, and User Exits/BADIs with automated feedback loops on SAP dialog response time",
+        "explanation": "High-maturity organizations connect Open SQL, ALV grid reports, BAPIs, and User Exits/BADIs to continuous SAP dialog response time feedback.",
+        "keywords": [
+          "abap",
+          "maturity"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_ABAP_ADV_06",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "When mentoring a team on SAP ABAP, which principle should you emphasize most?",
+        "options": [
+          "Avoiding cross-functional reviews to move faster",
+          "Never placing database select statements inside nested loop blocks as the safeguard against optimizing SELECT queries inside loops (FOR ALL ENTRIES) and avoiding S/4HANA deprecation issues",
+          "Never questioning legacy conventions even when requirements change",
+          "Treating symptoms quickly instead of investigating root causes"
+        ],
+        "correct_answer": "Never placing database select statements inside nested loop blocks as the safeguard against optimizing SELECT queries inside loops (FOR ALL ENTRIES) and avoiding S/4HANA deprecation issues",
+        "explanation": "Emphasizing never placing database SELECT statements inside nested LOOP blocks equips teams to prevent optimizing SELECT queries inside loops (FOR ALL ENTRIES) and avoiding S/4HANA deprecation issues.",
+        "keywords": [
+          "abap",
+          "mentoring"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_ABAP_ADV_07",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "If two senior proposals for SAP ABAP conflict, how should you decide between them?",
+        "options": [
+          "Select whichever proposal has the longest slide deck",
+          "Evaluate both objectively against SAP dialog response time, risks of optimizing SELECT queries inside loops (FOR ALL ENTRIES) and avoiding S/4HANA deprecation issues, and developing custom reports, interfaces, and business logic inside SAP ERP systems",
+          "Choose the newest trend without checking fit or risk",
+          "Avoid deciding and run both incompatible approaches simultaneously"
+        ],
+        "correct_answer": "Evaluate both objectively against SAP dialog response time, risks of optimizing SELECT queries inside loops (FOR ALL ENTRIES) and avoiding S/4HANA deprecation issues, and developing custom reports, interfaces, and business logic inside SAP ERP systems",
+        "explanation": "Objective evaluation weighs SAP dialog response time, optimizing SELECT queries inside loops (FOR ALL ENTRIES) and avoiding S/4HANA deprecation issues risk, and alignment with developing custom reports, interfaces, and business logic inside SAP ERP systems.",
+        "keywords": [
+          "abap",
+          "decision-making"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_ABAP_ADV_08",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "What is the subtle risk of over-engineering SAP ABAP?",
+        "options": [
+          "Making workflows too simple and easy to maintain",
+          "Introducing unnecessary friction while failing to improve SAP dialog response time or developing custom reports, interfaces, and business logic inside SAP ERP systems",
+          "Reducing error rates faster than planned",
+          "Achieving excessively clear documentation for new team members"
+        ],
+        "correct_answer": "Introducing unnecessary friction while failing to improve SAP dialog response time or developing custom reports, interfaces, and business logic inside SAP ERP systems",
+        "explanation": "Over-engineering adds complexity without proportional gains in SAP dialog response time or developing custom reports, interfaces, and business logic inside SAP ERP systems.",
+        "keywords": [
+          "abap",
+          "over-engineering"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_ABAP_ADV_09",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "After an incident involving optimizing SELECT queries inside loops (FOR ALL ENTRIES) and avoiding S/4HANA deprecation issues in SAP ABAP, what should happen next?",
+        "options": [
+          "Conduct a blameless root-cause review and strengthen never placing database SELECT statements inside nested LOOP blocks",
+          "Hide the incident metrics so dashboards look unchanged",
+          "Blame a single contributor without improving the underlying workflow",
+          "Stop using {tools} altogether without a replacement plan"
+        ],
+        "correct_answer": "Conduct a blameless root-cause review and strengthen never placing database SELECT statements inside nested LOOP blocks",
+        "explanation": "Blameless postmortems turn optimizing SELECT queries inside loops (FOR ALL ENTRIES) and avoiding S/4HANA deprecation issues incidents into durable improvements in never placing database SELECT statements inside nested LOOP blocks.",
+        "keywords": [
+          "abap",
+          "postmortem"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_ABAP_ADV_10",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "Which outcome best demonstrates senior mastery of SAP ABAP?",
+        "options": [
+          "Sustaining high SAP dialog response time at scale while proactively preventing optimizing SELECT queries inside loops (FOR ALL ENTRIES) and avoiding S/4HANA deprecation issues",
+          "Delivering one-off results that cannot be repeated by the rest of the team",
+          "Ignoring evolving requirements once initial setup is finished",
+          "Requiring constant heroic firefighting to keep basic workflows alive"
+        ],
+        "correct_answer": "Sustaining high SAP dialog response time at scale while proactively preventing optimizing SELECT queries inside loops (FOR ALL ENTRIES) and avoiding S/4HANA deprecation issues",
+        "explanation": "Senior mastery means repeatable excellence in SAP dialog response time and resilience against optimizing SELECT queries inside loops (FOR ALL ENTRIES) and avoiding S/4HANA deprecation issues.",
+        "keywords": [
+          "abap",
+          "senior-mastery"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ]
+  }
+}

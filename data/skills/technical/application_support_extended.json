@@ -1,1705 +1,209 @@
 {
-  "skill_name": "Application Support Extended",
-  "skill_id": "application_support_extended",
-  "description": "Comprehensive Application Support concepts and applications with extensive question coverage",
+  "skill_name": "Application Support",
+  "skill_id": "application_support",
+  "track": "technical",
+  "description": "Technical assessment questions for Application Support",
   "questions": {
     "easy": [
       {
-        "id": "APPL_EASY_001",
+        "id": "TECH_APPLICATION_SUPPORT_EASY_01",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What are the basic components of Application Support? Question #1",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What is the primary purpose of Application Support?",
         "options": [
-          "Option A for question 1",
-          "Option B for question 1",
-          "Option C for question 1",
-          "Option D for question 1"
+          "Connecting physical sensor devices securely to cloud analytics and control",
+          "Integrating mechanical mechanisms, electronics, and embedded control software",
+          "Keeping production business applications healthy, monitored, and supported for users",
+          "Tracking system health, metrics, logs, and traces to detect and resolve incidents fast"
         ],
-        "correct_answer": "Option A for question 1",
-        "explanation": "This is the explanation for question 1."
-      },
-      {
-        "id": "APPL_EASY_002",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Application Support? Question #2",
+        "correct_answer": "Keeping production business applications healthy, monitored, and supported for users",
+        "explanation": "Application Support focuses on keeping production business applications healthy, monitored, and supported for users.",
         "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
+          "application_support",
+          "fundamentals",
+          "purpose"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "APPL_EASY_003",
+        "id": "TECH_APPLICATION_SUPPORT_EASY_02",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Application Support? Question #3",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which tools, elements, or concepts are most directly associated with Application Support?",
         "options": [
-          "Option A for question 3",
-          "Option B for question 3",
-          "Option C for question 3",
-          "Option D for question 3"
+          "Ansible, Chef, Puppet, and versioned config",
+          "ADC resolution, Calibration, Thermistors, and IMUs",
+          "Logs, SLAs, Runbooks, and Incident Escalation",
+          "Requirements analysis, Risk matrices, and Test conditions"
         ],
-        "correct_answer": "Option A for question 3",
-        "explanation": "This is the explanation for question 3."
-      },
-      {
-        "id": "APPL_EASY_004",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Application Support? Question #4",
+        "correct_answer": "Logs, SLAs, Runbooks, and Incident Escalation",
+        "explanation": "Application Support commonly relies on Logs, SLAs, Runbooks, and Incident Escalation.",
         "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
+          "application_support",
+          "tools",
+          "basics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "APPL_EASY_005",
+        "id": "TECH_APPLICATION_SUPPORT_EASY_03",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of these is a common use case for Application Support? Question #5",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which foundational concept is central to understanding Application Support?",
         "options": [
-          "Option A for question 5",
-          "Option B for question 5",
-          "Option C for question 5",
-          "Option D for question 5"
+          "Dynamic message passing at runtime on top of c",
+          "Triaging user-reported errors using application logs and status dashboards",
+          "Variables, scope, control structures, and modular decomposition",
+          "Subscriptions, resource groups, and role-based access control (rbac)"
         ],
-        "correct_answer": "Option A for question 5",
-        "explanation": "This is the explanation for question 5."
-      },
-      {
-        "id": "APPL_EASY_006",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Application Support benefit software development? Question #6",
+        "correct_answer": "Triaging user-reported errors using application logs and status dashboards",
+        "explanation": "A core foundation of Application Support is triaging user-reported errors using application logs and status dashboards.",
         "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
+          "application_support",
+          "core",
+          "concept"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "APPL_EASY_007",
+        "id": "TECH_APPLICATION_SUPPORT_EASY_04",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the main advantage of using Application Support? Question #7",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which practice is recommended as a standard best practice in Application Support?",
         "options": [
-          "Option A for question 7",
-          "Option B for question 7",
-          "Option C for question 7",
-          "Option D for question 7"
+          "Combining behavioral analytics with qualitative interviews to explain the 'why'",
+          "Documenting known issues and workarounds clearly in runbooks for faster l1 resolution",
+          "Using standard sap configuration before writing custom abap extensions",
+          "Validating required environment variables on app startup and never committing secrets"
         ],
-        "correct_answer": "Option A for question 7",
-        "explanation": "This is the explanation for question 7."
-      },
-      {
-        "id": "APPL_EASY_008",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Application Support? Question #8",
+        "correct_answer": "Documenting known issues and workarounds clearly in runbooks for faster l1 resolution",
+        "explanation": "In Application Support, documenting known issues and workarounds clearly in runbooks for faster L1 resolution helps ensure consistent, reliable outcomes.",
         "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
+          "application_support",
+          "best-practice"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "APPL_EASY_009",
+        "id": "TECH_APPLICATION_SUPPORT_EASY_05",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Application Support? Question #9",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which metric or standard is commonly tracked to evaluate success in Application Support?",
         "options": [
-          "Option A for question 9",
-          "Option B for question 9",
-          "Option C for question 9",
-          "Option D for question 9"
+          "Drc zero errors and signal integrity",
+          "On-time in-full (otif) delivery rate",
+          "Sla adherence and mttr",
+          "Formula audit accuracy and workbook refresh speed"
         ],
-        "correct_answer": "Option A for question 9",
-        "explanation": "This is the explanation for question 9."
-      },
-      {
-        "id": "APPL_EASY_010",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Application Support? Question #10",
+        "correct_answer": "Sla adherence and mttr",
+        "explanation": "Sla adherence and mttr is a standard indicator used to assess Application Support.",
         "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
+          "application_support",
+          "metrics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "APPL_EASY_011",
+        "id": "TECH_APPLICATION_SUPPORT_EASY_06",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of these is a common use case for Application Support? Question #11",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When starting a task involving Application Support, what should you prioritize first?",
         "options": [
-          "Option A for question 11",
-          "Option B for question 11",
-          "Option C for question 11",
-          "Option D for question 11"
+          "Applying random changes without checking requirements or inputs",
+          "Understanding triaging user-reported errors using application logs and status dashboards and applying documenting known issues and workarounds clearly in runbooks for faster L1 resolution",
+          "Replacing Logs, SLAs, Runbooks, and Incident Escalation with unverified manual guesswork",
+          "Skipping validation and ignoring SLA adherence and MTTR"
         ],
-        "correct_answer": "Option A for question 11",
-        "explanation": "This is the explanation for question 11."
-      },
-      {
-        "id": "APPL_EASY_012",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Application Support? Question #12",
+        "correct_answer": "Understanding triaging user-reported errors using application logs and status dashboards and applying documenting known issues and workarounds clearly in runbooks for faster L1 resolution",
+        "explanation": "Effective work in Application Support starts with understanding triaging user-reported errors using application logs and status dashboards and following documenting known issues and workarounds clearly in runbooks for faster L1 resolution.",
         "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
+          "application_support",
+          "getting-started"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "APPL_EASY_013",
+        "id": "TECH_APPLICATION_SUPPORT_EASY_07",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the main advantage of using Application Support? Question #13",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "In a team setting, why is Application Support valuable?",
         "options": [
-          "Option A for question 13",
-          "Option B for question 13",
-          "Option C for question 13",
-          "Option D for question 13"
+          "It guarantees zero planning is ever required on a project",
+          "It eliminates the need for any communication or documentation",
+          "It directly supports keeping production business applications healthy, monitored, and supported for users",
+          "It replaces all testing, verification, and peer review"
         ],
-        "correct_answer": "Option A for question 13",
-        "explanation": "This is the explanation for question 13."
-      },
-      {
-        "id": "APPL_EASY_014",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Application Support? Question #14",
+        "correct_answer": "It directly supports keeping production business applications healthy, monitored, and supported for users",
+        "explanation": "Teams rely on Application Support specifically because it enables keeping production business applications healthy, monitored, and supported for users.",
         "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
+          "application_support",
+          "team-value"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "APPL_EASY_015",
+        "id": "TECH_APPLICATION_SUPPORT_EASY_08",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the primary purpose of Application Support? Question #15",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which statement accurately describes a basic building block of Application Support?",
         "options": [
-          "Option A for question 15",
-          "Option B for question 15",
-          "Option C for question 15",
-          "Option D for question 15"
+          "It avoids Logs, SLAs, Runbooks, and Incident Escalation completely in favor of undocumented shortcuts",
+          "It is only useful when SLA adherence and MTTR is completely ignored",
+          "It operates without any structured rules, inputs, or feedback",
+          "It combines Logs, SLAs, Runbooks, and Incident Escalation to achieve keeping production business applications healthy, monitored, and supported for users"
         ],
-        "correct_answer": "Option A for question 15",
-        "explanation": "This is the explanation for question 15."
-      },
-      {
-        "id": "APPL_EASY_016",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Application Support? Question #16",
+        "correct_answer": "It combines Logs, SLAs, Runbooks, and Incident Escalation to achieve keeping production business applications healthy, monitored, and supported for users",
+        "explanation": "Application Support uses Logs, SLAs, Runbooks, and Incident Escalation in a structured way to achieve keeping production business applications healthy, monitored, and supported for users.",
         "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
+          "application_support",
+          "building-blocks"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "APPL_EASY_017",
+        "id": "TECH_APPLICATION_SUPPORT_EASY_09",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "How does Application Support benefit software development? Question #17",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What indicates a healthy baseline implementation of Application Support?",
         "options": [
-          "Option A for question 17",
-          "Option B for question 17",
-          "Option C for question 17",
-          "Option D for question 17"
+          "Consistent use of documenting known issues and workarounds clearly in runbooks for faster L1 resolution with positive SLA adherence and MTTR",
+          "Leaving configurations and expectations undocumented",
+          "Bypassing quality checks to rush initial delivery",
+          "Frequent ad-hoc fixes without tracking root causes"
         ],
-        "correct_answer": "Option A for question 17",
-        "explanation": "This is the explanation for question 17."
-      },
-      {
-        "id": "APPL_EASY_018",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Application Support? Question #18",
+        "correct_answer": "Consistent use of documenting known issues and workarounds clearly in runbooks for faster L1 resolution with positive SLA adherence and MTTR",
+        "explanation": "A strong baseline in Application Support demonstrates documenting known issues and workarounds clearly in runbooks for faster L1 resolution and healthy SLA adherence and MTTR.",
         "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
+          "application_support",
+          "baseline"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "APPL_EASY_019",
+        "id": "TECH_APPLICATION_SUPPORT_EASY_10",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "In which scenario would you typically use Application Support? Question #19",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which of the following would be considered a common beginner mistake in Application Support?",
         "options": [
-          "Option A for question 19",
-          "Option B for question 19",
-          "Option C for question 19",
-          "Option D for question 19"
-        ],
-        "correct_answer": "Option A for question 19",
-        "explanation": "This is the explanation for question 19."
-      },
-      {
-        "id": "APPL_EASY_020",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Application Support benefit software development? Question #20",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_EASY_021",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Application Support? Question #21",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 21",
-          "Option B for question 21",
-          "Option C for question 21",
-          "Option D for question 21"
-        ],
-        "correct_answer": "Option A for question 21",
-        "explanation": "This is the explanation for question 21."
-      },
-      {
-        "id": "APPL_EASY_022",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Application Support stand for? Question #22",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_EASY_023",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Application Support? Question #23",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 23",
-          "Option B for question 23",
-          "Option C for question 23",
-          "Option D for question 23"
-        ],
-        "correct_answer": "Option A for question 23",
-        "explanation": "This is the explanation for question 23."
-      },
-      {
-        "id": "APPL_EASY_024",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Application Support benefit software development? Question #24",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_EASY_025",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Application Support? Question #25",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 25",
-          "Option B for question 25",
-          "Option C for question 25",
-          "Option D for question 25"
-        ],
-        "correct_answer": "Option A for question 25",
-        "explanation": "This is the explanation for question 25."
-      },
-      {
-        "id": "APPL_EASY_026",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Application Support? Question #26",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_EASY_027",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Application Support? Question #27",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 27",
-          "Option B for question 27",
-          "Option C for question 27",
-          "Option D for question 27"
-        ],
-        "correct_answer": "Option A for question 27",
-        "explanation": "This is the explanation for question 27."
-      },
-      {
-        "id": "APPL_EASY_028",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Application Support? Question #28",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_EASY_029",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Application Support stand for? Question #29",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 29",
-          "Option B for question 29",
-          "Option C for question 29",
-          "Option D for question 29"
-        ],
-        "correct_answer": "Option A for question 29",
-        "explanation": "This is the explanation for question 29."
-      },
-      {
-        "id": "APPL_EASY_030",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Application Support? Question #30",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_EASY_031",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Application Support stand for? Question #31",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 31",
-          "Option B for question 31",
-          "Option C for question 31",
-          "Option D for question 31"
-        ],
-        "correct_answer": "Option A for question 31",
-        "explanation": "This is the explanation for question 31."
-      },
-      {
-        "id": "APPL_EASY_032",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Application Support? Question #32",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_EASY_033",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Application Support? Question #33",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 33",
-          "Option B for question 33",
-          "Option C for question 33",
-          "Option D for question 33"
-        ],
-        "correct_answer": "Option A for question 33",
-        "explanation": "This is the explanation for question 33."
-      },
-      {
-        "id": "APPL_EASY_034",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Application Support? Question #34",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_EASY_035",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Application Support? Question #35",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 35",
-          "Option B for question 35",
-          "Option C for question 35",
-          "Option D for question 35"
-        ],
-        "correct_answer": "Option A for question 35",
-        "explanation": "This is the explanation for question 35."
-      },
-      {
-        "id": "APPL_EASY_036",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Application Support? Question #36",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_EASY_037",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Application Support benefit software development? Question #37",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 37",
-          "Option B for question 37",
-          "Option C for question 37",
-          "Option D for question 37"
-        ],
-        "correct_answer": "Option A for question 37",
-        "explanation": "This is the explanation for question 37."
-      },
-      {
-        "id": "APPL_EASY_038",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Application Support? Question #38",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_EASY_039",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Application Support? Question #39",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 39",
-          "Option B for question 39",
-          "Option C for question 39",
-          "Option D for question 39"
-        ],
-        "correct_answer": "Option A for question 39",
-        "explanation": "This is the explanation for question 39."
-      },
-      {
-        "id": "APPL_EASY_040",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Application Support? Question #40",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_EASY_041",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Application Support? Question #41",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 41",
-          "Option B for question 41",
-          "Option C for question 41",
-          "Option D for question 41"
-        ],
-        "correct_answer": "Option A for question 41",
-        "explanation": "This is the explanation for question 41."
-      },
-      {
-        "id": "APPL_EASY_042",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Application Support? Question #42",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_EASY_043",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Application Support? Question #43",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 43",
-          "Option B for question 43",
-          "Option C for question 43",
-          "Option D for question 43"
-        ],
-        "correct_answer": "Option A for question 43",
-        "explanation": "This is the explanation for question 43."
-      },
-      {
-        "id": "APPL_EASY_044",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Application Support? Question #44",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_EASY_045",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Application Support? Question #45",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 45",
-          "Option B for question 45",
-          "Option C for question 45",
-          "Option D for question 45"
-        ],
-        "correct_answer": "Option A for question 45",
-        "explanation": "This is the explanation for question 45."
-      },
-      {
-        "id": "APPL_EASY_046",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Application Support? Question #46",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_EASY_047",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Application Support? Question #47",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 47",
-          "Option B for question 47",
-          "Option C for question 47",
-          "Option D for question 47"
-        ],
-        "correct_answer": "Option A for question 47",
-        "explanation": "This is the explanation for question 47."
-      },
-      {
-        "id": "APPL_EASY_048",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Application Support? Question #48",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_EASY_049",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Application Support? Question #49",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 49",
-          "Option B for question 49",
-          "Option C for question 49",
-          "Option D for question 49"
-        ],
-        "correct_answer": "Option A for question 49",
-        "explanation": "This is the explanation for question 49."
-      },
-      {
-        "id": "APPL_EASY_050",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Application Support? Question #50",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_EASY_051",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Application Support stand for? Question #51",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 51",
-          "Option B for question 51",
-          "Option C for question 51",
-          "Option D for question 51"
-        ],
-        "correct_answer": "Option A for question 51",
-        "explanation": "This is the explanation for question 51."
-      },
-      {
-        "id": "APPL_EASY_052",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Application Support benefit software development? Question #52",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_EASY_053",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Application Support? Question #53",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 53",
-          "Option B for question 53",
-          "Option C for question 53",
-          "Option D for question 53"
-        ],
-        "correct_answer": "Option A for question 53",
-        "explanation": "This is the explanation for question 53."
-      },
-      {
-        "id": "APPL_EASY_054",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Application Support? Question #54",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_EASY_055",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Application Support? Question #55",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 55",
-          "Option B for question 55",
-          "Option C for question 55",
-          "Option D for question 55"
-        ],
-        "correct_answer": "Option A for question 55",
-        "explanation": "This is the explanation for question 55."
-      },
-      {
-        "id": "APPL_EASY_056",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Application Support? Question #56",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_EASY_057",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Application Support? Question #57",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 57",
-          "Option B for question 57",
-          "Option C for question 57",
-          "Option D for question 57"
-        ],
-        "correct_answer": "Option A for question 57",
-        "explanation": "This is the explanation for question 57."
-      },
-      {
-        "id": "APPL_EASY_058",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Application Support? Question #58",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_EASY_059",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Application Support? Question #59",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 59",
-          "Option B for question 59",
-          "Option C for question 59",
-          "Option D for question 59"
-        ],
-        "correct_answer": "Option A for question 59",
-        "explanation": "This is the explanation for question 59."
-      },
-      {
-        "id": "APPL_EASY_060",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Application Support? Question #60",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_EASY_061",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Application Support? Question #61",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 61",
-          "Option B for question 61",
-          "Option C for question 61",
-          "Option D for question 61"
-        ],
-        "correct_answer": "Option A for question 61",
-        "explanation": "This is the explanation for question 61."
-      },
-      {
-        "id": "APPL_EASY_062",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Application Support benefit software development? Question #62",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_EASY_063",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Application Support? Question #63",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 63",
-          "Option B for question 63",
-          "Option C for question 63",
-          "Option D for question 63"
-        ],
-        "correct_answer": "Option A for question 63",
-        "explanation": "This is the explanation for question 63."
-      },
-      {
-        "id": "APPL_EASY_064",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Application Support? Question #64",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_EASY_065",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Application Support stand for? Question #65",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 65",
-          "Option B for question 65",
-          "Option C for question 65",
-          "Option D for question 65"
-        ],
-        "correct_answer": "Option A for question 65",
-        "explanation": "This is the explanation for question 65."
-      },
-      {
-        "id": "APPL_EASY_066",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Application Support? Question #66",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_EASY_067",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Application Support stand for? Question #67",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 67",
-          "Option B for question 67",
-          "Option C for question 67",
-          "Option D for question 67"
-        ],
-        "correct_answer": "Option A for question 67",
-        "explanation": "This is the explanation for question 67."
-      },
-      {
-        "id": "APPL_EASY_068",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Application Support? Question #68",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_EASY_069",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Application Support stand for? Question #69",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 69",
-          "Option B for question 69",
-          "Option C for question 69",
-          "Option D for question 69"
-        ],
-        "correct_answer": "Option A for question 69",
-        "explanation": "This is the explanation for question 69."
-      },
-      {
-        "id": "APPL_EASY_070",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Application Support? Question #70",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_EASY_071",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Application Support? Question #71",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 71",
-          "Option B for question 71",
-          "Option C for question 71",
-          "Option D for question 71"
-        ],
-        "correct_answer": "Option A for question 71",
-        "explanation": "This is the explanation for question 71."
-      },
-      {
-        "id": "APPL_EASY_072",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Application Support stand for? Question #72",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_EASY_073",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Application Support? Question #73",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 73",
-          "Option B for question 73",
-          "Option C for question 73",
-          "Option D for question 73"
-        ],
-        "correct_answer": "Option A for question 73",
-        "explanation": "This is the explanation for question 73."
-      },
-      {
-        "id": "APPL_EASY_074",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Application Support? Question #74",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_EASY_075",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Application Support? Question #75",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 75",
-          "Option B for question 75",
-          "Option C for question 75",
-          "Option D for question 75"
-        ],
-        "correct_answer": "Option A for question 75",
-        "explanation": "This is the explanation for question 75."
-      },
-      {
-        "id": "APPL_EASY_076",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Application Support? Question #76",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_EASY_077",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Application Support? Question #77",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 77",
-          "Option B for question 77",
-          "Option C for question 77",
-          "Option D for question 77"
-        ],
-        "correct_answer": "Option A for question 77",
-        "explanation": "This is the explanation for question 77."
-      },
-      {
-        "id": "APPL_EASY_078",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Application Support? Question #78",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_EASY_079",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Application Support benefit software development? Question #79",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 79",
-          "Option B for question 79",
-          "Option C for question 79",
-          "Option D for question 79"
-        ],
-        "correct_answer": "Option A for question 79",
-        "explanation": "This is the explanation for question 79."
-      },
-      {
-        "id": "APPL_EASY_080",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Application Support? Question #80",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_EASY_081",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Application Support benefit software development? Question #81",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 81",
-          "Option B for question 81",
-          "Option C for question 81",
-          "Option D for question 81"
-        ],
-        "correct_answer": "Option A for question 81",
-        "explanation": "This is the explanation for question 81."
-      },
-      {
-        "id": "APPL_EASY_082",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Application Support? Question #82",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_EASY_083",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Application Support? Question #83",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 83",
-          "Option B for question 83",
-          "Option C for question 83",
-          "Option D for question 83"
-        ],
-        "correct_answer": "Option A for question 83",
-        "explanation": "This is the explanation for question 83."
-      },
-      {
-        "id": "APPL_EASY_084",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Application Support benefit software development? Question #84",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_EASY_085",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Application Support stand for? Question #85",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 85",
-          "Option B for question 85",
-          "Option C for question 85",
-          "Option D for question 85"
-        ],
-        "correct_answer": "Option A for question 85",
-        "explanation": "This is the explanation for question 85."
-      },
-      {
-        "id": "APPL_EASY_086",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Application Support? Question #86",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_EASY_087",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Application Support? Question #87",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 87",
-          "Option B for question 87",
-          "Option C for question 87",
-          "Option D for question 87"
-        ],
-        "correct_answer": "Option A for question 87",
-        "explanation": "This is the explanation for question 87."
-      },
-      {
-        "id": "APPL_EASY_088",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Application Support? Question #88",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_EASY_089",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Application Support? Question #89",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 89",
-          "Option B for question 89",
-          "Option C for question 89",
-          "Option D for question 89"
-        ],
-        "correct_answer": "Option A for question 89",
-        "explanation": "This is the explanation for question 89."
-      },
-      {
-        "id": "APPL_EASY_090",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Application Support? Question #90",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_EASY_091",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Application Support? Question #91",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 91",
-          "Option B for question 91",
-          "Option C for question 91",
-          "Option D for question 91"
-        ],
-        "correct_answer": "Option A for question 91",
-        "explanation": "This is the explanation for question 91."
-      },
-      {
-        "id": "APPL_EASY_092",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Application Support? Question #92",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_EASY_093",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Application Support? Question #93",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 93",
-          "Option B for question 93",
-          "Option C for question 93",
-          "Option D for question 93"
-        ],
-        "correct_answer": "Option A for question 93",
-        "explanation": "This is the explanation for question 93."
-      },
-      {
-        "id": "APPL_EASY_094",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Application Support? Question #94",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_EASY_095",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Application Support? Question #95",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 95",
-          "Option B for question 95",
-          "Option C for question 95",
-          "Option D for question 95"
-        ],
-        "correct_answer": "Option A for question 95",
-        "explanation": "This is the explanation for question 95."
-      },
-      {
-        "id": "APPL_EASY_096",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Application Support? Question #96",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_EASY_097",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Application Support? Question #97",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 97",
-          "Option B for question 97",
-          "Option C for question 97",
-          "Option D for question 97"
-        ],
-        "correct_answer": "Option A for question 97",
-        "explanation": "This is the explanation for question 97."
-      },
-      {
-        "id": "APPL_EASY_098",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Application Support? Question #98",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_EASY_099",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Application Support stand for? Question #99",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 99",
-          "Option B for question 99",
-          "Option C for question 99",
-          "Option D for question 99"
-        ],
-        "correct_answer": "Option A for question 99",
-        "explanation": "This is the explanation for question 99."
-      },
-      {
-        "id": "APPL_EASY_100",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Application Support? Question #100",
-        "keywords": [
-          "application support",
-          "basic",
-          "fundamental"
+          "Monitoring SLA adherence and MTTR to confirm outcomes",
+          "Carefully utilizing Logs, SLAs, Runbooks, and Incident Escalation according to established standards",
+          "Aligning deliverables with keeping production business applications healthy, monitored, and supported for users",
+          "Neglecting triaging user-reported errors using application logs and status dashboards and failing to apply documenting known issues and workarounds clearly in runbooks for faster L1 resolution"
+        ],
+        "correct_answer": "Neglecting triaging user-reported errors using application logs and status dashboards and failing to apply documenting known issues and workarounds clearly in runbooks for faster L1 resolution",
+        "explanation": "Beginners often overlook triaging user-reported errors using application logs and status dashboards or skip documenting known issues and workarounds clearly in runbooks for faster L1 resolution, causing preventable errors.",
+        "keywords": [
+          "application_support",
+          "mistakes"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -1707,1701 +211,202 @@
     ],
     "medium": [
       {
-        "id": "APPL_MEDIUM_001",
+        "id": "TECH_APPLICATION_SUPPORT_MED_01",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What best practices should be followed for Application Support? Question #1",
+        "question": "Which intermediate technique or mechanism is essential for effective Application Support?",
+        "options": [
+          "Preventing sqli, xss, csrf, and securing jwt/session cookies",
+          "Reproducing bugs in staging, running database health checks, and following runbooks",
+          "Abc classification, eoq (economic order quantity), and cycle counting",
+          "Error handling (try/catch), cursors vs set-based operations, and triggers"
+        ],
+        "correct_answer": "Reproducing bugs in staging, running database health checks, and following runbooks",
+        "explanation": "At an intermediate level, Application Support requires mastering reproducing bugs in staging, running database health checks, and following runbooks.",
         "keywords": [
-          "application support",
+          "application_support",
           "intermediate",
-          "application"
+          "technique"
         ],
         "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 1",
-          "Option B for medium question 1",
-          "Option C for medium question 1",
-          "Option D for medium question 1"
-        ],
-        "correct_answer": "Option B for medium question 1",
-        "explanation": "This is the explanation for medium question 1."
+        "round_type": "mcq"
       },
       {
-        "id": "APPL_MEDIUM_002",
-        "type": "open",
+        "id": "TECH_APPLICATION_SUPPORT_MED_02",
+        "type": "mcq",
         "difficulty": "medium",
-        "question": "When should you use Application Support in a project? Question #2",
+        "question": "When applying Application Support to a real project, how does reproducing bugs in staging help?",
+        "options": [
+          "It prevents other team members from reviewing your work",
+          "It removes the need to measure SLA adherence and MTTR",
+          "It improves reliability and supports keeping production business applications healthy, monitored, and supported for users",
+          "It intentionally increases complexity with no measurable benefit"
+        ],
+        "correct_answer": "It improves reliability and supports keeping production business applications healthy, monitored, and supported for users",
+        "explanation": "Using reproducing bugs in staging strengthens execution and directly supports keeping production business applications healthy, monitored, and supported for users.",
         "keywords": [
-          "application support",
-          "intermediate",
+          "application_support",
           "application"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "APPL_MEDIUM_003",
+        "id": "TECH_APPLICATION_SUPPORT_MED_03",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Application Support integrate with other technologies? Question #3",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "If quality drops during a Application Support workflow, what is the most effective diagnostic step?",
         "options": [
-          "Option A for medium question 3",
-          "Option B for medium question 3",
-          "Option C for medium question 3",
-          "Option D for medium question 3"
+          "Disable logging and metrics to speed up execution",
+          "Proceed to final delivery without investigating the cause",
+          "Ignore edge cases since they rarely occur in testing",
+          "Review how Logs, SLAs, Runbooks, and Incident Escalation are applied and verify SLA adherence and MTTR"
         ],
-        "correct_answer": "Option B for medium question 3",
-        "explanation": "This is the explanation for medium question 3."
-      },
-      {
-        "id": "APPL_MEDIUM_004",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Application Support compare to alternative approaches? Question #4",
+        "correct_answer": "Review how Logs, SLAs, Runbooks, and Incident Escalation are applied and verify SLA adherence and MTTR",
+        "explanation": "Checking Logs, SLAs, Runbooks, and Incident Escalation usage and SLA adherence and MTTR quickly isolates where Application Support is failing.",
         "keywords": [
-          "application support",
-          "intermediate",
-          "application"
+          "application_support",
+          "diagnostics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "APPL_MEDIUM_005",
+        "id": "TECH_APPLICATION_SUPPORT_MED_04",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "In what situations should Application Support be avoided? Question #5",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "How do Logs, SLAs, Runbooks, and Incident Escalation relate to reproducing bugs in staging in Application Support?",
         "options": [
-          "Option A for medium question 5",
-          "Option B for medium question 5",
-          "Option C for medium question 5",
-          "Option D for medium question 5"
+          "Logs, SLAs, Runbooks, and Incident Escalation provide the concrete foundation for executing reproducing bugs in staging",
+          "They are mutually exclusive and cannot be used together",
+          "Neither has any impact on project outcomes",
+          "Logs, SLAs, Runbooks, and Incident Escalation only apply after reproducing bugs in staging is removed"
         ],
-        "correct_answer": "Option B for medium question 5",
-        "explanation": "This is the explanation for medium question 5."
-      },
-      {
-        "id": "APPL_MEDIUM_006",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Application Support integrate with other technologies? Question #6",
+        "correct_answer": "Logs, SLAs, Runbooks, and Incident Escalation provide the concrete foundation for executing reproducing bugs in staging",
+        "explanation": "Practitioners use Logs, SLAs, Runbooks, and Incident Escalation to implement reproducing bugs in staging effectively.",
         "keywords": [
-          "application support",
-          "intermediate",
-          "application"
+          "application_support",
+          "integration"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "APPL_MEDIUM_007",
+        "id": "TECH_APPLICATION_SUPPORT_MED_05",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How would you implement Application Support in a real-world scenario? Question #7",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which approach best prevents recurring mistakes in Application Support?",
         "options": [
-          "Option A for medium question 7",
-          "Option B for medium question 7",
-          "Option C for medium question 7",
-          "Option D for medium question 7"
+          "Making undocumented changes directly in final deliverables",
+          "Skipping peer review whenever timelines are tight",
+          "Standardizing documenting known issues and workarounds clearly in runbooks for faster L1 resolution and tracking SLA adherence and MTTR consistently",
+          "Relying solely on memory during high-pressure deadlines"
         ],
-        "correct_answer": "Option B for medium question 7",
-        "explanation": "This is the explanation for medium question 7."
-      },
-      {
-        "id": "APPL_MEDIUM_008",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Application Support integrate with other technologies? Question #8",
+        "correct_answer": "Standardizing documenting known issues and workarounds clearly in runbooks for faster L1 resolution and tracking SLA adherence and MTTR consistently",
+        "explanation": "Consistent documenting known issues and workarounds clearly in runbooks for faster L1 resolution paired with SLA adherence and MTTR tracking prevents repeat defects.",
         "keywords": [
-          "application support",
-          "intermediate",
-          "application"
+          "application_support",
+          "quality"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "APPL_MEDIUM_009",
+        "id": "TECH_APPLICATION_SUPPORT_MED_06",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How can you optimize Application Support for better results? Question #9",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which scenario shows proper intermediate mastery of Application Support?",
         "options": [
-          "Option A for medium question 9",
-          "Option B for medium question 9",
-          "Option C for medium question 9",
-          "Option D for medium question 9"
+          "Copying unverified templates without adapting them to requirements",
+          "Working in isolation without validating assumptions",
+          "Applying reproducing bugs in staging, running database health checks, and following runbooks while upholding documenting known issues and workarounds clearly in runbooks for faster L1 resolution",
+          "Optimizing vanity outputs while ignoring core stakeholder needs"
         ],
-        "correct_answer": "Option B for medium question 9",
-        "explanation": "This is the explanation for medium question 9."
-      },
-      {
-        "id": "APPL_MEDIUM_010",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Application Support? Question #10",
+        "correct_answer": "Applying reproducing bugs in staging, running database health checks, and following runbooks while upholding documenting known issues and workarounds clearly in runbooks for faster L1 resolution",
+        "explanation": "Intermediate proficiency combines reproducing bugs in staging, running database health checks, and following runbooks with documenting known issues and workarounds clearly in runbooks for faster L1 resolution.",
         "keywords": [
-          "application support",
-          "intermediate",
-          "application"
+          "application_support",
+          "mastery"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "APPL_MEDIUM_011",
+        "id": "TECH_APPLICATION_SUPPORT_MED_07",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the key challenges when working with Application Support? Question #11",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When scaling Application Support across a growing team, what becomes most critical?",
         "options": [
-          "Option A for medium question 11",
-          "Option B for medium question 11",
-          "Option C for medium question 11",
-          "Option D for medium question 11"
+          "Allowing every team member to invent incompatible conventions",
+          "Clear standards around triaging user-reported errors using application logs and status dashboards and documenting known issues and workarounds clearly in runbooks for faster L1 resolution",
+          "Removing all automated or peer verification steps",
+          "Hiding {metric} results from contributors"
         ],
-        "correct_answer": "Option B for medium question 11",
-        "explanation": "This is the explanation for medium question 11."
-      },
-      {
-        "id": "APPL_MEDIUM_012",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Application Support in a real-world scenario? Question #12",
+        "correct_answer": "Clear standards around triaging user-reported errors using application logs and status dashboards and documenting known issues and workarounds clearly in runbooks for faster L1 resolution",
+        "explanation": "Scaling Application Support depends on shared standards for triaging user-reported errors using application logs and status dashboards and documenting known issues and workarounds clearly in runbooks for faster L1 resolution.",
         "keywords": [
-          "application support",
-          "intermediate",
-          "application"
+          "application_support",
+          "scaling"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "APPL_MEDIUM_013",
+        "id": "TECH_APPLICATION_SUPPORT_MED_08",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the performance considerations for Application Support? Question #13",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "During a review of Application Support deliverables, which question is most important to ask?",
         "options": [
-          "Option A for medium question 13",
-          "Option B for medium question 13",
-          "Option C for medium question 13",
-          "Option D for medium question 13"
+          "Does this satisfy documenting known issues and workarounds clearly in runbooks for faster L1 resolution and measurably improve SLA adherence and MTTR?",
+          "Which verification steps can be skipped permanently?",
+          "How can we avoid documenting the rationale behind key choices?",
+          "Can we ship this without checking edge cases or requirements?"
         ],
-        "correct_answer": "Option B for medium question 13",
-        "explanation": "This is the explanation for medium question 13."
-      },
-      {
-        "id": "APPL_MEDIUM_014",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Application Support? Question #14",
+        "correct_answer": "Does this satisfy documenting known issues and workarounds clearly in runbooks for faster L1 resolution and measurably improve SLA adherence and MTTR?",
+        "explanation": "Effective reviews verify adherence to documenting known issues and workarounds clearly in runbooks for faster L1 resolution and impact on SLA adherence and MTTR.",
         "keywords": [
-          "application support",
-          "intermediate",
-          "application"
+          "application_support",
+          "review"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "APPL_MEDIUM_015",
+        "id": "TECH_APPLICATION_SUPPORT_MED_09",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How would you implement Application Support in a real-world scenario? Question #15",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which trade-off must practitioners manage regularly in Application Support?",
         "options": [
-          "Option A for medium question 15",
-          "Option B for medium question 15",
-          "Option C for medium question 15",
-          "Option D for medium question 15"
+          "Deciding whether to track any requirements at all",
+          "Balancing delivery speed against documenting known issues and workarounds clearly in runbooks for faster L1 resolution and SLA adherence and MTTR",
+          "Choosing between accurate results and complete guesswork",
+          "Avoiding all collaboration with adjacent roles"
         ],
-        "correct_answer": "Option B for medium question 15",
-        "explanation": "This is the explanation for medium question 15."
-      },
-      {
-        "id": "APPL_MEDIUM_016",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Application Support? Question #16",
+        "correct_answer": "Balancing delivery speed against documenting known issues and workarounds clearly in runbooks for faster L1 resolution and SLA adherence and MTTR",
+        "explanation": "Real-world Application Support requires balancing speed with documenting known issues and workarounds clearly in runbooks for faster L1 resolution and strong SLA adherence and MTTR.",
         "keywords": [
-          "application support",
-          "intermediate",
-          "application"
+          "application_support",
+          "tradeoffs"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "APPL_MEDIUM_017",
+        "id": "TECH_APPLICATION_SUPPORT_MED_10",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Application Support compare to alternative approaches? Question #17",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What distinguishes an intermediate Application Support practitioner from a beginner?",
         "options": [
-          "Option A for medium question 17",
-          "Option B for medium question 17",
-          "Option C for medium question 17",
-          "Option D for medium question 17"
-        ],
-        "correct_answer": "Option B for medium question 17",
-        "explanation": "This is the explanation for medium question 17."
-      },
-      {
-        "id": "APPL_MEDIUM_018",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Application Support integrate with other technologies? Question #18",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_MEDIUM_019",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Application Support be avoided? Question #19",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 19",
-          "Option B for medium question 19",
-          "Option C for medium question 19",
-          "Option D for medium question 19"
-        ],
-        "correct_answer": "Option B for medium question 19",
-        "explanation": "This is the explanation for medium question 19."
-      },
-      {
-        "id": "APPL_MEDIUM_020",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Application Support for better results? Question #20",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_MEDIUM_021",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Application Support integrate with other technologies? Question #21",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 21",
-          "Option B for medium question 21",
-          "Option C for medium question 21",
-          "Option D for medium question 21"
-        ],
-        "correct_answer": "Option B for medium question 21",
-        "explanation": "This is the explanation for medium question 21."
-      },
-      {
-        "id": "APPL_MEDIUM_022",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Application Support in a project? Question #22",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_MEDIUM_023",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Application Support in a project? Question #23",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 23",
-          "Option B for medium question 23",
-          "Option C for medium question 23",
-          "Option D for medium question 23"
-        ],
-        "correct_answer": "Option B for medium question 23",
-        "explanation": "This is the explanation for medium question 23."
-      },
-      {
-        "id": "APPL_MEDIUM_024",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Application Support? Question #24",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_MEDIUM_025",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Application Support for better results? Question #25",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 25",
-          "Option B for medium question 25",
-          "Option C for medium question 25",
-          "Option D for medium question 25"
-        ],
-        "correct_answer": "Option B for medium question 25",
-        "explanation": "This is the explanation for medium question 25."
-      },
-      {
-        "id": "APPL_MEDIUM_026",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Application Support? Question #26",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_MEDIUM_027",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Application Support? Question #27",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 27",
-          "Option B for medium question 27",
-          "Option C for medium question 27",
-          "Option D for medium question 27"
-        ],
-        "correct_answer": "Option B for medium question 27",
-        "explanation": "This is the explanation for medium question 27."
-      },
-      {
-        "id": "APPL_MEDIUM_028",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Application Support compare to alternative approaches? Question #28",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_MEDIUM_029",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Application Support in a real-world scenario? Question #29",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 29",
-          "Option B for medium question 29",
-          "Option C for medium question 29",
-          "Option D for medium question 29"
-        ],
-        "correct_answer": "Option B for medium question 29",
-        "explanation": "This is the explanation for medium question 29."
-      },
-      {
-        "id": "APPL_MEDIUM_030",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Application Support in a project? Question #30",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_MEDIUM_031",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Application Support be avoided? Question #31",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 31",
-          "Option B for medium question 31",
-          "Option C for medium question 31",
-          "Option D for medium question 31"
-        ],
-        "correct_answer": "Option B for medium question 31",
-        "explanation": "This is the explanation for medium question 31."
-      },
-      {
-        "id": "APPL_MEDIUM_032",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Application Support in a real-world scenario? Question #32",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_MEDIUM_033",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Application Support be avoided? Question #33",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 33",
-          "Option B for medium question 33",
-          "Option C for medium question 33",
-          "Option D for medium question 33"
-        ],
-        "correct_answer": "Option B for medium question 33",
-        "explanation": "This is the explanation for medium question 33."
-      },
-      {
-        "id": "APPL_MEDIUM_034",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Application Support? Question #34",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_MEDIUM_035",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Application Support be avoided? Question #35",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 35",
-          "Option B for medium question 35",
-          "Option C for medium question 35",
-          "Option D for medium question 35"
-        ],
-        "correct_answer": "Option B for medium question 35",
-        "explanation": "This is the explanation for medium question 35."
-      },
-      {
-        "id": "APPL_MEDIUM_036",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Application Support? Question #36",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_MEDIUM_037",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Application Support be avoided? Question #37",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 37",
-          "Option B for medium question 37",
-          "Option C for medium question 37",
-          "Option D for medium question 37"
-        ],
-        "correct_answer": "Option B for medium question 37",
-        "explanation": "This is the explanation for medium question 37."
-      },
-      {
-        "id": "APPL_MEDIUM_038",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Application Support for better results? Question #38",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_MEDIUM_039",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Application Support compare to alternative approaches? Question #39",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 39",
-          "Option B for medium question 39",
-          "Option C for medium question 39",
-          "Option D for medium question 39"
-        ],
-        "correct_answer": "Option B for medium question 39",
-        "explanation": "This is the explanation for medium question 39."
-      },
-      {
-        "id": "APPL_MEDIUM_040",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Application Support be avoided? Question #40",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_MEDIUM_041",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Application Support? Question #41",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 41",
-          "Option B for medium question 41",
-          "Option C for medium question 41",
-          "Option D for medium question 41"
-        ],
-        "correct_answer": "Option B for medium question 41",
-        "explanation": "This is the explanation for medium question 41."
-      },
-      {
-        "id": "APPL_MEDIUM_042",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Application Support in a project? Question #42",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_MEDIUM_043",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Application Support in a project? Question #43",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 43",
-          "Option B for medium question 43",
-          "Option C for medium question 43",
-          "Option D for medium question 43"
-        ],
-        "correct_answer": "Option B for medium question 43",
-        "explanation": "This is the explanation for medium question 43."
-      },
-      {
-        "id": "APPL_MEDIUM_044",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Application Support be avoided? Question #44",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_MEDIUM_045",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Application Support? Question #45",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 45",
-          "Option B for medium question 45",
-          "Option C for medium question 45",
-          "Option D for medium question 45"
-        ],
-        "correct_answer": "Option B for medium question 45",
-        "explanation": "This is the explanation for medium question 45."
-      },
-      {
-        "id": "APPL_MEDIUM_046",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Application Support? Question #46",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_MEDIUM_047",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Application Support be avoided? Question #47",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 47",
-          "Option B for medium question 47",
-          "Option C for medium question 47",
-          "Option D for medium question 47"
-        ],
-        "correct_answer": "Option B for medium question 47",
-        "explanation": "This is the explanation for medium question 47."
-      },
-      {
-        "id": "APPL_MEDIUM_048",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Application Support for better results? Question #48",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_MEDIUM_049",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Application Support in a project? Question #49",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 49",
-          "Option B for medium question 49",
-          "Option C for medium question 49",
-          "Option D for medium question 49"
-        ],
-        "correct_answer": "Option B for medium question 49",
-        "explanation": "This is the explanation for medium question 49."
-      },
-      {
-        "id": "APPL_MEDIUM_050",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Application Support be avoided? Question #50",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_MEDIUM_051",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Application Support? Question #51",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 51",
-          "Option B for medium question 51",
-          "Option C for medium question 51",
-          "Option D for medium question 51"
-        ],
-        "correct_answer": "Option B for medium question 51",
-        "explanation": "This is the explanation for medium question 51."
-      },
-      {
-        "id": "APPL_MEDIUM_052",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Application Support compare to alternative approaches? Question #52",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_MEDIUM_053",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Application Support? Question #53",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 53",
-          "Option B for medium question 53",
-          "Option C for medium question 53",
-          "Option D for medium question 53"
-        ],
-        "correct_answer": "Option B for medium question 53",
-        "explanation": "This is the explanation for medium question 53."
-      },
-      {
-        "id": "APPL_MEDIUM_054",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Application Support be avoided? Question #54",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_MEDIUM_055",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Application Support integrate with other technologies? Question #55",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 55",
-          "Option B for medium question 55",
-          "Option C for medium question 55",
-          "Option D for medium question 55"
-        ],
-        "correct_answer": "Option B for medium question 55",
-        "explanation": "This is the explanation for medium question 55."
-      },
-      {
-        "id": "APPL_MEDIUM_056",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Application Support? Question #56",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_MEDIUM_057",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Application Support? Question #57",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 57",
-          "Option B for medium question 57",
-          "Option C for medium question 57",
-          "Option D for medium question 57"
-        ],
-        "correct_answer": "Option B for medium question 57",
-        "explanation": "This is the explanation for medium question 57."
-      },
-      {
-        "id": "APPL_MEDIUM_058",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Application Support? Question #58",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_MEDIUM_059",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Application Support? Question #59",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 59",
-          "Option B for medium question 59",
-          "Option C for medium question 59",
-          "Option D for medium question 59"
-        ],
-        "correct_answer": "Option B for medium question 59",
-        "explanation": "This is the explanation for medium question 59."
-      },
-      {
-        "id": "APPL_MEDIUM_060",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Application Support? Question #60",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_MEDIUM_061",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Application Support in a project? Question #61",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 61",
-          "Option B for medium question 61",
-          "Option C for medium question 61",
-          "Option D for medium question 61"
-        ],
-        "correct_answer": "Option B for medium question 61",
-        "explanation": "This is the explanation for medium question 61."
-      },
-      {
-        "id": "APPL_MEDIUM_062",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Application Support compare to alternative approaches? Question #62",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_MEDIUM_063",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Application Support integrate with other technologies? Question #63",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 63",
-          "Option B for medium question 63",
-          "Option C for medium question 63",
-          "Option D for medium question 63"
-        ],
-        "correct_answer": "Option B for medium question 63",
-        "explanation": "This is the explanation for medium question 63."
-      },
-      {
-        "id": "APPL_MEDIUM_064",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Application Support in a real-world scenario? Question #64",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_MEDIUM_065",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Application Support? Question #65",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 65",
-          "Option B for medium question 65",
-          "Option C for medium question 65",
-          "Option D for medium question 65"
-        ],
-        "correct_answer": "Option B for medium question 65",
-        "explanation": "This is the explanation for medium question 65."
-      },
-      {
-        "id": "APPL_MEDIUM_066",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Application Support? Question #66",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_MEDIUM_067",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Application Support? Question #67",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 67",
-          "Option B for medium question 67",
-          "Option C for medium question 67",
-          "Option D for medium question 67"
-        ],
-        "correct_answer": "Option B for medium question 67",
-        "explanation": "This is the explanation for medium question 67."
-      },
-      {
-        "id": "APPL_MEDIUM_068",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Application Support? Question #68",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_MEDIUM_069",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Application Support? Question #69",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 69",
-          "Option B for medium question 69",
-          "Option C for medium question 69",
-          "Option D for medium question 69"
-        ],
-        "correct_answer": "Option B for medium question 69",
-        "explanation": "This is the explanation for medium question 69."
-      },
-      {
-        "id": "APPL_MEDIUM_070",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Application Support integrate with other technologies? Question #70",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_MEDIUM_071",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Application Support for better results? Question #71",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 71",
-          "Option B for medium question 71",
-          "Option C for medium question 71",
-          "Option D for medium question 71"
-        ],
-        "correct_answer": "Option B for medium question 71",
-        "explanation": "This is the explanation for medium question 71."
-      },
-      {
-        "id": "APPL_MEDIUM_072",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Application Support in a real-world scenario? Question #72",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_MEDIUM_073",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Application Support compare to alternative approaches? Question #73",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 73",
-          "Option B for medium question 73",
-          "Option C for medium question 73",
-          "Option D for medium question 73"
-        ],
-        "correct_answer": "Option B for medium question 73",
-        "explanation": "This is the explanation for medium question 73."
-      },
-      {
-        "id": "APPL_MEDIUM_074",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Application Support integrate with other technologies? Question #74",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_MEDIUM_075",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Application Support for better results? Question #75",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 75",
-          "Option B for medium question 75",
-          "Option C for medium question 75",
-          "Option D for medium question 75"
-        ],
-        "correct_answer": "Option B for medium question 75",
-        "explanation": "This is the explanation for medium question 75."
-      },
-      {
-        "id": "APPL_MEDIUM_076",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Application Support for better results? Question #76",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_MEDIUM_077",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Application Support? Question #77",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 77",
-          "Option B for medium question 77",
-          "Option C for medium question 77",
-          "Option D for medium question 77"
-        ],
-        "correct_answer": "Option B for medium question 77",
-        "explanation": "This is the explanation for medium question 77."
-      },
-      {
-        "id": "APPL_MEDIUM_078",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Application Support? Question #78",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_MEDIUM_079",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Application Support? Question #79",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 79",
-          "Option B for medium question 79",
-          "Option C for medium question 79",
-          "Option D for medium question 79"
-        ],
-        "correct_answer": "Option B for medium question 79",
-        "explanation": "This is the explanation for medium question 79."
-      },
-      {
-        "id": "APPL_MEDIUM_080",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Application Support? Question #80",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_MEDIUM_081",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Application Support? Question #81",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 81",
-          "Option B for medium question 81",
-          "Option C for medium question 81",
-          "Option D for medium question 81"
-        ],
-        "correct_answer": "Option B for medium question 81",
-        "explanation": "This is the explanation for medium question 81."
-      },
-      {
-        "id": "APPL_MEDIUM_082",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Application Support in a project? Question #82",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_MEDIUM_083",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Application Support compare to alternative approaches? Question #83",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 83",
-          "Option B for medium question 83",
-          "Option C for medium question 83",
-          "Option D for medium question 83"
-        ],
-        "correct_answer": "Option B for medium question 83",
-        "explanation": "This is the explanation for medium question 83."
-      },
-      {
-        "id": "APPL_MEDIUM_084",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Application Support? Question #84",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_MEDIUM_085",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Application Support in a project? Question #85",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 85",
-          "Option B for medium question 85",
-          "Option C for medium question 85",
-          "Option D for medium question 85"
-        ],
-        "correct_answer": "Option B for medium question 85",
-        "explanation": "This is the explanation for medium question 85."
-      },
-      {
-        "id": "APPL_MEDIUM_086",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Application Support? Question #86",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_MEDIUM_087",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Application Support in a real-world scenario? Question #87",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 87",
-          "Option B for medium question 87",
-          "Option C for medium question 87",
-          "Option D for medium question 87"
-        ],
-        "correct_answer": "Option B for medium question 87",
-        "explanation": "This is the explanation for medium question 87."
-      },
-      {
-        "id": "APPL_MEDIUM_088",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Application Support for better results? Question #88",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_MEDIUM_089",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Application Support? Question #89",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 89",
-          "Option B for medium question 89",
-          "Option C for medium question 89",
-          "Option D for medium question 89"
-        ],
-        "correct_answer": "Option B for medium question 89",
-        "explanation": "This is the explanation for medium question 89."
-      },
-      {
-        "id": "APPL_MEDIUM_090",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Application Support be avoided? Question #90",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_MEDIUM_091",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Application Support in a project? Question #91",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 91",
-          "Option B for medium question 91",
-          "Option C for medium question 91",
-          "Option D for medium question 91"
-        ],
-        "correct_answer": "Option B for medium question 91",
-        "explanation": "This is the explanation for medium question 91."
-      },
-      {
-        "id": "APPL_MEDIUM_092",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Application Support integrate with other technologies? Question #92",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_MEDIUM_093",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Application Support integrate with other technologies? Question #93",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 93",
-          "Option B for medium question 93",
-          "Option C for medium question 93",
-          "Option D for medium question 93"
-        ],
-        "correct_answer": "Option B for medium question 93",
-        "explanation": "This is the explanation for medium question 93."
-      },
-      {
-        "id": "APPL_MEDIUM_094",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Application Support in a project? Question #94",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_MEDIUM_095",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Application Support be avoided? Question #95",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 95",
-          "Option B for medium question 95",
-          "Option C for medium question 95",
-          "Option D for medium question 95"
-        ],
-        "correct_answer": "Option B for medium question 95",
-        "explanation": "This is the explanation for medium question 95."
-      },
-      {
-        "id": "APPL_MEDIUM_096",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Application Support? Question #96",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_MEDIUM_097",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Application Support? Question #97",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 97",
-          "Option B for medium question 97",
-          "Option C for medium question 97",
-          "Option D for medium question 97"
-        ],
-        "correct_answer": "Option B for medium question 97",
-        "explanation": "This is the explanation for medium question 97."
-      },
-      {
-        "id": "APPL_MEDIUM_098",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Application Support integrate with other technologies? Question #98",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_MEDIUM_099",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Application Support in a real-world scenario? Question #99",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 99",
-          "Option B for medium question 99",
-          "Option C for medium question 99",
-          "Option D for medium question 99"
-        ],
-        "correct_answer": "Option B for medium question 99",
-        "explanation": "This is the explanation for medium question 99."
-      },
-      {
-        "id": "APPL_MEDIUM_100",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Application Support? Question #100",
-        "keywords": [
-          "application support",
-          "intermediate",
-          "application"
+          "Memorizing buzzwords without applying them to real workflows",
+          "Fluency with reproducing bugs in staging, running database health checks, and following runbooks and proactive handling of edge cases",
+          "Applying one rigid template regardless of context",
+          "Avoiding feedback so work appears complete faster"
+        ],
+        "correct_answer": "Fluency with reproducing bugs in staging, running database health checks, and following runbooks and proactive handling of edge cases",
+        "explanation": "Intermediate practitioners apply reproducing bugs in staging, running database health checks, and following runbooks thoughtfully to handle real-world edge cases.",
+        "keywords": [
+          "application_support",
+          "proficiency"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -3409,1401 +414,202 @@
     ],
     "advanced": [
       {
-        "id": "APPL_ADVANCED_001",
-        "type": "open",
+        "id": "TECH_APPLICATION_SUPPORT_ADV_01",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Application Support in high-volume applications. Question #1",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_002",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Application Support and their trade-offs. Question #2",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_003",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Application Support and related technologies. Question #3",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_004",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Application Support in production systems. Question #4",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_005",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Application Support and their trade-offs. Question #5",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_006",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Application Support in an organization. Question #6",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_007",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Application Support in high-volume applications. Question #7",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_008",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Application Support. Question #8",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_009",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Application Support and related technologies. Question #9",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_010",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Application Support in an organization. Question #10",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_011",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Application Support technology. Question #11",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_012",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Application Support in production systems. Question #12",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_013",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Application Support contributes to organizational success in complex scenarios. Question #13",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_014",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Application Support and related technologies. Question #14",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_015",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Application Support in high-volume applications. Question #15",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_016",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Application Support in production systems. Question #16",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_017",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Application Support in production systems. Question #17",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_018",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Application Support in high-volume applications. Question #18",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_019",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Application Support contributes to organizational success in complex scenarios. Question #19",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_020",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Application Support in high-volume applications. Question #20",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_021",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Application Support in enterprise environments. Question #21",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_022",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Application Support in enterprise environments. Question #22",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_023",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Application Support contributes to organizational success in complex scenarios. Question #23",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_024",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Application Support in production systems. Question #24",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_025",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Application Support and their trade-offs. Question #25",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_026",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Application Support. Question #26",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_027",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Application Support in enterprise environments. Question #27",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_028",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Application Support in production systems. Question #28",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_029",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Application Support. Question #29",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_030",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Application Support in enterprise environments. Question #30",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_031",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Application Support implementations. Question #31",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_032",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Application Support technology. Question #32",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_033",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Application Support and related technologies. Question #33",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_034",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Application Support technology. Question #34",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_035",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Application Support technology. Question #35",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_036",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Application Support implementations. Question #36",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_037",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Application Support in enterprise environments. Question #37",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_038",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Application Support and their trade-offs. Question #38",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_039",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Application Support. Question #39",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_040",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Application Support in high-volume applications. Question #40",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_041",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Application Support technology. Question #41",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_042",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Application Support in an organization. Question #42",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_043",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Application Support in production systems. Question #43",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_044",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Application Support in enterprise environments. Question #44",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_045",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Application Support and their trade-offs. Question #45",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_046",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Application Support in an organization. Question #46",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_047",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Application Support in enterprise environments. Question #47",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_048",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Application Support in an organization. Question #48",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_049",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Application Support in production systems. Question #49",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_050",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Application Support and related technologies. Question #50",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_051",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Application Support contributes to organizational success in complex scenarios. Question #51",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_052",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Application Support technology. Question #52",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_053",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Application Support implementations. Question #53",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_054",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Application Support in enterprise environments. Question #54",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_055",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Application Support implementations. Question #55",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_056",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Application Support in high-volume applications. Question #56",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_057",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Application Support and their trade-offs. Question #57",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_058",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Application Support technology. Question #58",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_059",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Application Support and related technologies. Question #59",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_060",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Application Support in high-volume applications. Question #60",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_061",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Application Support and their trade-offs. Question #61",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_062",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Application Support in enterprise environments. Question #62",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_063",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Application Support. Question #63",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_064",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Application Support in production systems. Question #64",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_065",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Application Support and related technologies. Question #65",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_066",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Application Support in high-volume applications. Question #66",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_067",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Application Support implementations. Question #67",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_068",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Application Support in high-volume applications. Question #68",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_069",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Application Support in enterprise environments. Question #69",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_070",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Application Support. Question #70",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_071",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Application Support in enterprise environments. Question #71",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_072",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Application Support technology. Question #72",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_073",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Application Support and related technologies. Question #73",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_074",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Application Support implementations. Question #74",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_075",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Application Support in high-volume applications. Question #75",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_076",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Application Support technology. Question #76",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_077",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Application Support and their trade-offs. Question #77",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_078",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Application Support in an organization. Question #78",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_079",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Application Support technology. Question #79",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_080",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Application Support. Question #80",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_081",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Application Support contributes to organizational success in complex scenarios. Question #81",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which complex challenge is characteristic of senior-level Application Support?",
+        "options": [
+          "Preventing event loop blocking on cpu tasks and diagnosing memory leaks",
+          "Optimizing ultra-low-power battery budgets and deterministic interrupt priorities",
+          "Avoiding hotspotting with sequential object names and configuring dual-region replication",
+          "Identifying recurring failure patterns and automating self-healing remediation"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_082",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Application Support technology. Question #82",
+        "correct_answer": "Identifying recurring failure patterns and automating self-healing remediation",
+        "explanation": "At an advanced level, Application Support involves resolving identifying recurring failure patterns and automating self-healing remediation.",
         "keywords": [
-          "application support",
+          "application_support",
           "advanced",
-          "strategic",
-          "complex"
+          "challenge"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "APPL_ADVANCED_083",
-        "type": "open",
+        "id": "TECH_APPLICATION_SUPPORT_ADV_02",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Explain the complex interactions between Application Support and related technologies. Question #83",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When confronted with identifying recurring failure patterns and automating self-healing remediation in Application Support, what is the strongest architectural or strategic response?",
+        "options": [
+          "Address root causes systematically using documenting known issues and workarounds clearly in runbooks for faster L1 resolution and verify via SLA adherence and MTTR",
+          "Ignore the warning signs until a major failure forces an emergency halt",
+          "Apply temporary surface patches without measuring downstream effects",
+          "Add unmonitored complexity without clear ownership"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_084",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Application Support implementations. Question #84",
+        "correct_answer": "Address root causes systematically using documenting known issues and workarounds clearly in runbooks for faster L1 resolution and verify via SLA adherence and MTTR",
+        "explanation": "Senior execution resolves identifying recurring failure patterns and automating self-healing remediation at the root while measuring SLA adherence and MTTR.",
         "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
+          "application_support",
+          "strategy"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "APPL_ADVANCED_085",
-        "type": "open",
+        "id": "TECH_APPLICATION_SUPPORT_ADV_03",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Assess the security implications of using Application Support in production systems. Question #85",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "How does identifying recurring failure patterns and automating self-healing remediation impact overall outcomes if left unaddressed in Application Support?",
+        "options": [
+          "It degrades SLA adherence and MTTR and undermines keeping production business applications healthy, monitored, and supported for users",
+          "It only affects cosmetic details with zero operational risk",
+          "It simplifies maintenance by removing guardrails",
+          "It automatically improves reliability over time"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_086",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Application Support in production systems. Question #86",
+        "correct_answer": "It degrades SLA adherence and MTTR and undermines keeping production business applications healthy, monitored, and supported for users",
+        "explanation": "Unresolved identifying recurring failure patterns and automating self-healing remediation directly harms SLA adherence and MTTR and compromises keeping production business applications healthy, monitored, and supported for users.",
         "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
+          "application_support",
+          "risk"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "APPL_ADVANCED_087",
-        "type": "open",
+        "id": "TECH_APPLICATION_SUPPORT_ADV_04",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Application Support in enterprise environments. Question #87",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "In high-stakes environments, how should a lead practitioner govern Application Support?",
+        "options": [
+          "Establish measurable guardrails around SLA adherence and MTTR and audit documenting known issues and workarounds clearly in runbooks for faster L1 resolution",
+          "Mandate manual sign-offs for every minor change without automation",
+          "Eliminate retrospectives to save meeting time",
+          "Optimize exclusively for short-term speed regardless of failure risk"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_088",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Application Support implementations. Question #88",
+        "correct_answer": "Establish measurable guardrails around SLA adherence and MTTR and audit documenting known issues and workarounds clearly in runbooks for faster L1 resolution",
+        "explanation": "Strong governance pairs documenting known issues and workarounds clearly in runbooks for faster L1 resolution with continuous tracking of SLA adherence and MTTR.",
         "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
+          "application_support",
+          "governance"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "APPL_ADVANCED_089",
-        "type": "open",
+        "id": "TECH_APPLICATION_SUPPORT_ADV_05",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Application Support in high-volume applications. Question #89",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which advanced integration pattern elevates Application Support across an organization?",
+        "options": [
+          "Deferring all quality checks until after customer impact",
+          "Replacing structured standards with ad-hoc tribal knowledge",
+          "Combining reproducing bugs in staging, running database health checks, and following runbooks with automated feedback loops on SLA adherence and MTTR",
+          "Siloing {name} knowledge with a single individual"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_090",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Application Support contributes to organizational success in complex scenarios. Question #90",
+        "correct_answer": "Combining reproducing bugs in staging, running database health checks, and following runbooks with automated feedback loops on SLA adherence and MTTR",
+        "explanation": "High-maturity organizations connect reproducing bugs in staging, running database health checks, and following runbooks to continuous SLA adherence and MTTR feedback.",
         "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
+          "application_support",
+          "maturity"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "APPL_ADVANCED_091",
-        "type": "open",
+        "id": "TECH_APPLICATION_SUPPORT_ADV_06",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Application Support and their trade-offs. Question #91",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When mentoring a team on Application Support, which principle should you emphasize most?",
+        "options": [
+          "Never questioning legacy conventions even when requirements change",
+          "Documenting known issues and workarounds clearly in runbooks for faster l1 resolution as the safeguard against identifying recurring failure patterns and automating self-healing remediation",
+          "Avoiding cross-functional reviews to move faster",
+          "Treating symptoms quickly instead of investigating root causes"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_092",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Application Support in enterprise environments. Question #92",
+        "correct_answer": "Documenting known issues and workarounds clearly in runbooks for faster l1 resolution as the safeguard against identifying recurring failure patterns and automating self-healing remediation",
+        "explanation": "Emphasizing documenting known issues and workarounds clearly in runbooks for faster L1 resolution equips teams to prevent identifying recurring failure patterns and automating self-healing remediation.",
         "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
+          "application_support",
+          "mentoring"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "APPL_ADVANCED_093",
-        "type": "open",
+        "id": "TECH_APPLICATION_SUPPORT_ADV_07",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Application Support technology. Question #93",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "If two senior proposals for Application Support conflict, how should you decide between them?",
+        "options": [
+          "Choose the newest trend without checking fit or risk",
+          "Avoid deciding and run both incompatible approaches simultaneously",
+          "Evaluate both objectively against SLA adherence and MTTR, risks of identifying recurring failure patterns and automating self-healing remediation, and keeping production business applications healthy, monitored, and supported for users",
+          "Select whichever proposal has the longest slide deck"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_094",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Application Support in an organization. Question #94",
+        "correct_answer": "Evaluate both objectively against SLA adherence and MTTR, risks of identifying recurring failure patterns and automating self-healing remediation, and keeping production business applications healthy, monitored, and supported for users",
+        "explanation": "Objective evaluation weighs SLA adherence and MTTR, identifying recurring failure patterns and automating self-healing remediation risk, and alignment with keeping production business applications healthy, monitored, and supported for users.",
         "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
+          "application_support",
+          "decision-making"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "APPL_ADVANCED_095",
-        "type": "open",
+        "id": "TECH_APPLICATION_SUPPORT_ADV_08",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Application Support and their trade-offs. Question #95",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "What is the subtle risk of over-engineering Application Support?",
+        "options": [
+          "Introducing unnecessary friction while failing to improve SLA adherence and MTTR or keeping production business applications healthy, monitored, and supported for users",
+          "Making workflows too simple and easy to maintain",
+          "Achieving excessively clear documentation for new team members",
+          "Reducing error rates faster than planned"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_096",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Application Support in high-volume applications. Question #96",
+        "correct_answer": "Introducing unnecessary friction while failing to improve SLA adherence and MTTR or keeping production business applications healthy, monitored, and supported for users",
+        "explanation": "Over-engineering adds complexity without proportional gains in SLA adherence and MTTR or keeping production business applications healthy, monitored, and supported for users.",
         "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
+          "application_support",
+          "over-engineering"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "APPL_ADVANCED_097",
-        "type": "open",
+        "id": "TECH_APPLICATION_SUPPORT_ADV_09",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Application Support in an organization. Question #97",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "After an incident involving identifying recurring failure patterns and automating self-healing remediation in Application Support, what should happen next?",
+        "options": [
+          "Hide the incident metrics so dashboards look unchanged",
+          "Stop using {tools} altogether without a replacement plan",
+          "Conduct a blameless root-cause review and strengthen documenting known issues and workarounds clearly in runbooks for faster L1 resolution",
+          "Blame a single contributor without improving the underlying workflow"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_098",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Application Support and their trade-offs. Question #98",
+        "correct_answer": "Conduct a blameless root-cause review and strengthen documenting known issues and workarounds clearly in runbooks for faster L1 resolution",
+        "explanation": "Blameless postmortems turn identifying recurring failure patterns and automating self-healing remediation incidents into durable improvements in documenting known issues and workarounds clearly in runbooks for faster L1 resolution.",
         "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
+          "application_support",
+          "postmortem"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "APPL_ADVANCED_099",
-        "type": "open",
+        "id": "TECH_APPLICATION_SUPPORT_ADV_10",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Application Support in an organization. Question #99",
-        "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which outcome best demonstrates senior mastery of Application Support?",
+        "options": [
+          "Requiring constant heroic firefighting to keep basic workflows alive",
+          "Ignoring evolving requirements once initial setup is finished",
+          "Sustaining high SLA adherence and MTTR at scale while proactively preventing identifying recurring failure patterns and automating self-healing remediation",
+          "Delivering one-off results that cannot be repeated by the rest of the team"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "APPL_ADVANCED_100",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Application Support. Question #100",
+        "correct_answer": "Sustaining high SLA adherence and MTTR at scale while proactively preventing identifying recurring failure patterns and automating self-healing remediation",
+        "explanation": "Senior mastery means repeatable excellence in SLA adherence and MTTR and resilience against identifying recurring failure patterns and automating self-healing remediation.",
         "keywords": [
-          "application support",
-          "advanced",
-          "strategic",
-          "complex"
+          "application_support",
+          "senior-mastery"
         ],
         "track": "technical",
         "round_type": "mcq"

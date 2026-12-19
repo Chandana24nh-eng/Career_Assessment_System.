@@ -13,12 +13,12 @@ const SkillChip = ({ skill, isSelected, onClick, showProgress = false, proficien
       }}
       onMouseEnter={(e) => {
         if (!isSelected) {
-          e.target.style.backgroundColor = '#E2E2E6';
+          e.currentTarget.style.backgroundColor = '#E2E2E6';
         }
       }}
       onMouseLeave={(e) => {
         if (!isSelected) {
-          e.target.style.backgroundColor = '#F0F0F0';
+          e.currentTarget.style.backgroundColor = '#F0F0F0';
         }
       }}
     >

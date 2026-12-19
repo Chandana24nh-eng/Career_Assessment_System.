@@ -1,1705 +1,209 @@
 {
-  "skill_name": "Networking Extended",
-  "skill_id": "networking_extended",
-  "description": "Comprehensive Networking concepts and applications with extensive question coverage",
+  "skill_name": "Computer Networking",
+  "skill_id": "networking",
+  "track": "technical",
+  "description": "Technical assessment questions for Computer Networking",
   "questions": {
     "easy": [
       {
-        "id": "NETW_EASY_001",
+        "id": "TECH_NETWORKING_EASY_01",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the basic concept of Networking? Question #1",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What is the primary purpose of Computer Networking?",
         "options": [
-          "Option A for question 1",
-          "Option B for question 1",
-          "Option C for question 1",
-          "Option D for question 1"
+          "Scheduling deterministic tasks with strict timing deadlines on embedded devices",
+          "Modeling software around encapsulated objects, clear abstractions, and reusable hierarchies",
+          "Styling layout, typography, colors, and responsive behavior of web pages",
+          "Connecting devices and services reliably using layered communication protocols"
         ],
-        "correct_answer": "Option A for question 1",
-        "explanation": "This is the explanation for question 1."
-      },
-      {
-        "id": "NETW_EASY_002",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Networking? Question #2",
+        "correct_answer": "Connecting devices and services reliably using layered communication protocols",
+        "explanation": "Computer Networking focuses on connecting devices and services reliably using layered communication protocols.",
         "keywords": [
           "networking",
-          "basic",
-          "fundamental"
+          "fundamentals",
+          "purpose"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "NETW_EASY_003",
+        "id": "TECH_NETWORKING_EASY_02",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the primary purpose of Networking? Question #3",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which tools, elements, or concepts are most directly associated with Computer Networking?",
         "options": [
-          "Option A for question 3",
-          "Option B for question 3",
-          "Option C for question 3",
-          "Option D for question 3"
+          "EC2, S3, IAM, VPC, and RDS",
+          "DBMS tools, backup/restore, and access control",
+          "OpenAPI/Swagger specifications",
+          "TCP/IP, DNS, HTTP, Subnets, and Routers"
         ],
-        "correct_answer": "Option A for question 3",
-        "explanation": "This is the explanation for question 3."
-      },
-      {
-        "id": "NETW_EASY_004",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Networking? Question #4",
+        "correct_answer": "TCP/IP, DNS, HTTP, Subnets, and Routers",
+        "explanation": "Computer Networking commonly relies on TCP/IP, DNS, HTTP, Subnets, and Routers.",
         "keywords": [
           "networking",
-          "basic",
-          "fundamental"
+          "tools",
+          "basics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "NETW_EASY_005",
+        "id": "TECH_NETWORKING_EASY_03",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the main advantage of using Networking? Question #5",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which foundational concept is central to understanding Computer Networking?",
         "options": [
-          "Option A for question 5",
-          "Option B for question 5",
-          "Option C for question 5",
-          "Option D for question 5"
+          "Verifying inputs, business rules, state changes, and expected outputs",
+          "Osi 7-layer model, ip addressing/cidr, and tcp vs udp",
+          "Asymptotic big-o analysis, binary search, and divide-and-conquer",
+          "Recording milestone timestamps and maintaining real-time status visibility"
         ],
-        "correct_answer": "Option A for question 5",
-        "explanation": "This is the explanation for question 5."
-      },
-      {
-        "id": "NETW_EASY_006",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Networking? Question #6",
+        "correct_answer": "Osi 7-layer model, ip addressing/cidr, and tcp vs udp",
+        "explanation": "A core foundation of Computer Networking is OSI 7-layer model, IP addressing/CIDR, and TCP vs UDP.",
         "keywords": [
           "networking",
-          "basic",
-          "fundamental"
+          "core",
+          "concept"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "NETW_EASY_007",
+        "id": "TECH_NETWORKING_EASY_04",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the main advantage of using Networking? Question #7",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which practice is recommended as a standard best practice in Computer Networking?",
         "options": [
-          "Option A for question 7",
-          "Option B for question 7",
-          "Option C for question 7",
-          "Option D for question 7"
+          "Measuring real-user metrics (rum) and optimizing critical rendering path",
+          "Segmenting networks into isolated vlans/subnets with explicit firewall rules",
+          "Combining behavioral analytics with qualitative interviews to explain the 'why'",
+          "Failing fast on unit tests and never hardcoding secrets in pipeline yaml"
         ],
-        "correct_answer": "Option A for question 7",
-        "explanation": "This is the explanation for question 7."
-      },
-      {
-        "id": "NETW_EASY_008",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Networking? Question #8",
+        "correct_answer": "Segmenting networks into isolated vlans/subnets with explicit firewall rules",
+        "explanation": "In Computer Networking, segmenting networks into isolated VLANs/subnets with explicit firewall rules helps ensure consistent, reliable outcomes.",
         "keywords": [
           "networking",
-          "basic",
-          "fundamental"
+          "best-practice"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "NETW_EASY_009",
+        "id": "TECH_NETWORKING_EASY_05",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the primary purpose of Networking? Question #9",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which metric or standard is commonly tracked to evaluate success in Computer Networking?",
         "options": [
-          "Option A for question 9",
-          "Option B for question 9",
-          "Option C for question 9",
-          "Option D for question 9"
+          "Defect escape rate and test reliability",
+          "Equipment uptime and safety incidents",
+          "Developer productivity and defect catch rate",
+          "Packet loss % and round-trip latency"
         ],
-        "correct_answer": "Option A for question 9",
-        "explanation": "This is the explanation for question 9."
-      },
-      {
-        "id": "NETW_EASY_010",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Networking? Question #10",
+        "correct_answer": "Packet loss % and round-trip latency",
+        "explanation": "Packet loss % and round-trip latency is a standard indicator used to assess Computer Networking.",
         "keywords": [
           "networking",
-          "basic",
-          "fundamental"
+          "metrics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "NETW_EASY_011",
+        "id": "TECH_NETWORKING_EASY_06",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the basic concept of Networking? Question #11",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When starting a task involving Computer Networking, what should you prioritize first?",
         "options": [
-          "Option A for question 11",
-          "Option B for question 11",
-          "Option C for question 11",
-          "Option D for question 11"
+          "Replacing TCP/IP, DNS, HTTP, Subnets, and Routers with unverified manual guesswork",
+          "Understanding OSI 7-layer model, IP addressing/CIDR, and TCP vs UDP and applying segmenting networks into isolated VLANs/subnets with explicit firewall rules",
+          "Applying random changes without checking requirements or inputs",
+          "Skipping validation and ignoring packet loss % and round-trip latency"
         ],
-        "correct_answer": "Option A for question 11",
-        "explanation": "This is the explanation for question 11."
-      },
-      {
-        "id": "NETW_EASY_012",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Networking? Question #12",
+        "correct_answer": "Understanding OSI 7-layer model, IP addressing/CIDR, and TCP vs UDP and applying segmenting networks into isolated VLANs/subnets with explicit firewall rules",
+        "explanation": "Effective work in Computer Networking starts with understanding OSI 7-layer model, IP addressing/CIDR, and TCP vs UDP and following segmenting networks into isolated VLANs/subnets with explicit firewall rules.",
         "keywords": [
           "networking",
-          "basic",
-          "fundamental"
+          "getting-started"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "NETW_EASY_013",
+        "id": "TECH_NETWORKING_EASY_07",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What are the basic components of Networking? Question #13",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "In a team setting, why is Computer Networking valuable?",
         "options": [
-          "Option A for question 13",
-          "Option B for question 13",
-          "Option C for question 13",
-          "Option D for question 13"
+          "It directly supports connecting devices and services reliably using layered communication protocols",
+          "It guarantees zero planning is ever required on a project",
+          "It replaces all testing, verification, and peer review",
+          "It eliminates the need for any communication or documentation"
         ],
-        "correct_answer": "Option A for question 13",
-        "explanation": "This is the explanation for question 13."
-      },
-      {
-        "id": "NETW_EASY_014",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Networking? Question #14",
+        "correct_answer": "It directly supports connecting devices and services reliably using layered communication protocols",
+        "explanation": "Teams rely on Computer Networking specifically because it enables connecting devices and services reliably using layered communication protocols.",
         "keywords": [
           "networking",
-          "basic",
-          "fundamental"
+          "team-value"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "NETW_EASY_015",
+        "id": "TECH_NETWORKING_EASY_08",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the basic concept of Networking? Question #15",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which statement accurately describes a basic building block of Computer Networking?",
         "options": [
-          "Option A for question 15",
-          "Option B for question 15",
-          "Option C for question 15",
-          "Option D for question 15"
+          "It is only useful when packet loss % and round-trip latency is completely ignored",
+          "It combines TCP/IP, DNS, HTTP, Subnets, and Routers to achieve connecting devices and services reliably using layered communication protocols",
+          "It operates without any structured rules, inputs, or feedback",
+          "It avoids TCP/IP, DNS, HTTP, Subnets, and Routers completely in favor of undocumented shortcuts"
         ],
-        "correct_answer": "Option A for question 15",
-        "explanation": "This is the explanation for question 15."
-      },
-      {
-        "id": "NETW_EASY_016",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Networking? Question #16",
+        "correct_answer": "It combines TCP/IP, DNS, HTTP, Subnets, and Routers to achieve connecting devices and services reliably using layered communication protocols",
+        "explanation": "Computer Networking uses TCP/IP, DNS, HTTP, Subnets, and Routers in a structured way to achieve connecting devices and services reliably using layered communication protocols.",
         "keywords": [
           "networking",
-          "basic",
-          "fundamental"
+          "building-blocks"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "NETW_EASY_017",
+        "id": "TECH_NETWORKING_EASY_09",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the main advantage of using Networking? Question #17",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What indicates a healthy baseline implementation of Computer Networking?",
         "options": [
-          "Option A for question 17",
-          "Option B for question 17",
-          "Option C for question 17",
-          "Option D for question 17"
+          "Bypassing quality checks to rush initial delivery",
+          "Leaving configurations and expectations undocumented",
+          "Frequent ad-hoc fixes without tracking root causes",
+          "Consistent use of segmenting networks into isolated VLANs/subnets with explicit firewall rules with positive packet loss % and round-trip latency"
         ],
-        "correct_answer": "Option A for question 17",
-        "explanation": "This is the explanation for question 17."
-      },
-      {
-        "id": "NETW_EASY_018",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Networking? Question #18",
+        "correct_answer": "Consistent use of segmenting networks into isolated VLANs/subnets with explicit firewall rules with positive packet loss % and round-trip latency",
+        "explanation": "A strong baseline in Computer Networking demonstrates segmenting networks into isolated VLANs/subnets with explicit firewall rules and healthy packet loss % and round-trip latency.",
         "keywords": [
           "networking",
-          "basic",
-          "fundamental"
+          "baseline"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "NETW_EASY_019",
+        "id": "TECH_NETWORKING_EASY_10",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the basic concept of Networking? Question #19",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which of the following would be considered a common beginner mistake in Computer Networking?",
         "options": [
-          "Option A for question 19",
-          "Option B for question 19",
-          "Option C for question 19",
-          "Option D for question 19"
+          "Aligning deliverables with connecting devices and services reliably using layered communication protocols",
+          "Neglecting OSI 7-layer model, IP addressing/CIDR, and TCP vs UDP and failing to apply segmenting networks into isolated VLANs/subnets with explicit firewall rules",
+          "Monitoring packet loss % and round-trip latency to confirm outcomes",
+          "Carefully utilizing TCP/IP, DNS, HTTP, Subnets, and Routers according to established standards"
         ],
-        "correct_answer": "Option A for question 19",
-        "explanation": "This is the explanation for question 19."
-      },
-      {
-        "id": "NETW_EASY_020",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Networking stand for? Question #20",
+        "correct_answer": "Neglecting OSI 7-layer model, IP addressing/CIDR, and TCP vs UDP and failing to apply segmenting networks into isolated VLANs/subnets with explicit firewall rules",
+        "explanation": "Beginners often overlook OSI 7-layer model, IP addressing/CIDR, and TCP vs UDP or skip segmenting networks into isolated VLANs/subnets with explicit firewall rules, causing preventable errors.",
         "keywords": [
           "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_EASY_021",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Networking? Question #21",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 21",
-          "Option B for question 21",
-          "Option C for question 21",
-          "Option D for question 21"
-        ],
-        "correct_answer": "Option A for question 21",
-        "explanation": "This is the explanation for question 21."
-      },
-      {
-        "id": "NETW_EASY_022",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Networking? Question #22",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_EASY_023",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Networking? Question #23",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 23",
-          "Option B for question 23",
-          "Option C for question 23",
-          "Option D for question 23"
-        ],
-        "correct_answer": "Option A for question 23",
-        "explanation": "This is the explanation for question 23."
-      },
-      {
-        "id": "NETW_EASY_024",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Networking? Question #24",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_EASY_025",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Networking stand for? Question #25",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 25",
-          "Option B for question 25",
-          "Option C for question 25",
-          "Option D for question 25"
-        ],
-        "correct_answer": "Option A for question 25",
-        "explanation": "This is the explanation for question 25."
-      },
-      {
-        "id": "NETW_EASY_026",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Networking? Question #26",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_EASY_027",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Networking? Question #27",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 27",
-          "Option B for question 27",
-          "Option C for question 27",
-          "Option D for question 27"
-        ],
-        "correct_answer": "Option A for question 27",
-        "explanation": "This is the explanation for question 27."
-      },
-      {
-        "id": "NETW_EASY_028",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Networking? Question #28",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_EASY_029",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Networking? Question #29",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 29",
-          "Option B for question 29",
-          "Option C for question 29",
-          "Option D for question 29"
-        ],
-        "correct_answer": "Option A for question 29",
-        "explanation": "This is the explanation for question 29."
-      },
-      {
-        "id": "NETW_EASY_030",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Networking? Question #30",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_EASY_031",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Networking? Question #31",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 31",
-          "Option B for question 31",
-          "Option C for question 31",
-          "Option D for question 31"
-        ],
-        "correct_answer": "Option A for question 31",
-        "explanation": "This is the explanation for question 31."
-      },
-      {
-        "id": "NETW_EASY_032",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Networking? Question #32",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_EASY_033",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Networking? Question #33",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 33",
-          "Option B for question 33",
-          "Option C for question 33",
-          "Option D for question 33"
-        ],
-        "correct_answer": "Option A for question 33",
-        "explanation": "This is the explanation for question 33."
-      },
-      {
-        "id": "NETW_EASY_034",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Networking? Question #34",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_EASY_035",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Networking benefit software development? Question #35",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 35",
-          "Option B for question 35",
-          "Option C for question 35",
-          "Option D for question 35"
-        ],
-        "correct_answer": "Option A for question 35",
-        "explanation": "This is the explanation for question 35."
-      },
-      {
-        "id": "NETW_EASY_036",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Networking? Question #36",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_EASY_037",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Networking? Question #37",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 37",
-          "Option B for question 37",
-          "Option C for question 37",
-          "Option D for question 37"
-        ],
-        "correct_answer": "Option A for question 37",
-        "explanation": "This is the explanation for question 37."
-      },
-      {
-        "id": "NETW_EASY_038",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Networking? Question #38",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_EASY_039",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Networking? Question #39",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 39",
-          "Option B for question 39",
-          "Option C for question 39",
-          "Option D for question 39"
-        ],
-        "correct_answer": "Option A for question 39",
-        "explanation": "This is the explanation for question 39."
-      },
-      {
-        "id": "NETW_EASY_040",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Networking? Question #40",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_EASY_041",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Networking benefit software development? Question #41",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 41",
-          "Option B for question 41",
-          "Option C for question 41",
-          "Option D for question 41"
-        ],
-        "correct_answer": "Option A for question 41",
-        "explanation": "This is the explanation for question 41."
-      },
-      {
-        "id": "NETW_EASY_042",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Networking? Question #42",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_EASY_043",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Networking? Question #43",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 43",
-          "Option B for question 43",
-          "Option C for question 43",
-          "Option D for question 43"
-        ],
-        "correct_answer": "Option A for question 43",
-        "explanation": "This is the explanation for question 43."
-      },
-      {
-        "id": "NETW_EASY_044",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Networking? Question #44",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_EASY_045",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Networking stand for? Question #45",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 45",
-          "Option B for question 45",
-          "Option C for question 45",
-          "Option D for question 45"
-        ],
-        "correct_answer": "Option A for question 45",
-        "explanation": "This is the explanation for question 45."
-      },
-      {
-        "id": "NETW_EASY_046",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Networking? Question #46",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_EASY_047",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Networking? Question #47",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 47",
-          "Option B for question 47",
-          "Option C for question 47",
-          "Option D for question 47"
-        ],
-        "correct_answer": "Option A for question 47",
-        "explanation": "This is the explanation for question 47."
-      },
-      {
-        "id": "NETW_EASY_048",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Networking? Question #48",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_EASY_049",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Networking stand for? Question #49",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 49",
-          "Option B for question 49",
-          "Option C for question 49",
-          "Option D for question 49"
-        ],
-        "correct_answer": "Option A for question 49",
-        "explanation": "This is the explanation for question 49."
-      },
-      {
-        "id": "NETW_EASY_050",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Networking? Question #50",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_EASY_051",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Networking? Question #51",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 51",
-          "Option B for question 51",
-          "Option C for question 51",
-          "Option D for question 51"
-        ],
-        "correct_answer": "Option A for question 51",
-        "explanation": "This is the explanation for question 51."
-      },
-      {
-        "id": "NETW_EASY_052",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Networking? Question #52",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_EASY_053",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Networking? Question #53",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 53",
-          "Option B for question 53",
-          "Option C for question 53",
-          "Option D for question 53"
-        ],
-        "correct_answer": "Option A for question 53",
-        "explanation": "This is the explanation for question 53."
-      },
-      {
-        "id": "NETW_EASY_054",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Networking stand for? Question #54",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_EASY_055",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Networking? Question #55",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 55",
-          "Option B for question 55",
-          "Option C for question 55",
-          "Option D for question 55"
-        ],
-        "correct_answer": "Option A for question 55",
-        "explanation": "This is the explanation for question 55."
-      },
-      {
-        "id": "NETW_EASY_056",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Networking? Question #56",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_EASY_057",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Networking? Question #57",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 57",
-          "Option B for question 57",
-          "Option C for question 57",
-          "Option D for question 57"
-        ],
-        "correct_answer": "Option A for question 57",
-        "explanation": "This is the explanation for question 57."
-      },
-      {
-        "id": "NETW_EASY_058",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Networking? Question #58",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_EASY_059",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Networking benefit software development? Question #59",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 59",
-          "Option B for question 59",
-          "Option C for question 59",
-          "Option D for question 59"
-        ],
-        "correct_answer": "Option A for question 59",
-        "explanation": "This is the explanation for question 59."
-      },
-      {
-        "id": "NETW_EASY_060",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Networking benefit software development? Question #60",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_EASY_061",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Networking stand for? Question #61",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 61",
-          "Option B for question 61",
-          "Option C for question 61",
-          "Option D for question 61"
-        ],
-        "correct_answer": "Option A for question 61",
-        "explanation": "This is the explanation for question 61."
-      },
-      {
-        "id": "NETW_EASY_062",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Networking? Question #62",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_EASY_063",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Networking? Question #63",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 63",
-          "Option B for question 63",
-          "Option C for question 63",
-          "Option D for question 63"
-        ],
-        "correct_answer": "Option A for question 63",
-        "explanation": "This is the explanation for question 63."
-      },
-      {
-        "id": "NETW_EASY_064",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Networking? Question #64",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_EASY_065",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Networking? Question #65",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 65",
-          "Option B for question 65",
-          "Option C for question 65",
-          "Option D for question 65"
-        ],
-        "correct_answer": "Option A for question 65",
-        "explanation": "This is the explanation for question 65."
-      },
-      {
-        "id": "NETW_EASY_066",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Networking stand for? Question #66",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_EASY_067",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Networking? Question #67",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 67",
-          "Option B for question 67",
-          "Option C for question 67",
-          "Option D for question 67"
-        ],
-        "correct_answer": "Option A for question 67",
-        "explanation": "This is the explanation for question 67."
-      },
-      {
-        "id": "NETW_EASY_068",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Networking? Question #68",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_EASY_069",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Networking? Question #69",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 69",
-          "Option B for question 69",
-          "Option C for question 69",
-          "Option D for question 69"
-        ],
-        "correct_answer": "Option A for question 69",
-        "explanation": "This is the explanation for question 69."
-      },
-      {
-        "id": "NETW_EASY_070",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Networking? Question #70",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_EASY_071",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Networking? Question #71",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 71",
-          "Option B for question 71",
-          "Option C for question 71",
-          "Option D for question 71"
-        ],
-        "correct_answer": "Option A for question 71",
-        "explanation": "This is the explanation for question 71."
-      },
-      {
-        "id": "NETW_EASY_072",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Networking benefit software development? Question #72",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_EASY_073",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Networking stand for? Question #73",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 73",
-          "Option B for question 73",
-          "Option C for question 73",
-          "Option D for question 73"
-        ],
-        "correct_answer": "Option A for question 73",
-        "explanation": "This is the explanation for question 73."
-      },
-      {
-        "id": "NETW_EASY_074",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Networking? Question #74",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_EASY_075",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Networking? Question #75",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 75",
-          "Option B for question 75",
-          "Option C for question 75",
-          "Option D for question 75"
-        ],
-        "correct_answer": "Option A for question 75",
-        "explanation": "This is the explanation for question 75."
-      },
-      {
-        "id": "NETW_EASY_076",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Networking stand for? Question #76",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_EASY_077",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Networking? Question #77",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 77",
-          "Option B for question 77",
-          "Option C for question 77",
-          "Option D for question 77"
-        ],
-        "correct_answer": "Option A for question 77",
-        "explanation": "This is the explanation for question 77."
-      },
-      {
-        "id": "NETW_EASY_078",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Networking? Question #78",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_EASY_079",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Networking? Question #79",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 79",
-          "Option B for question 79",
-          "Option C for question 79",
-          "Option D for question 79"
-        ],
-        "correct_answer": "Option A for question 79",
-        "explanation": "This is the explanation for question 79."
-      },
-      {
-        "id": "NETW_EASY_080",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Networking? Question #80",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_EASY_081",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Networking? Question #81",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 81",
-          "Option B for question 81",
-          "Option C for question 81",
-          "Option D for question 81"
-        ],
-        "correct_answer": "Option A for question 81",
-        "explanation": "This is the explanation for question 81."
-      },
-      {
-        "id": "NETW_EASY_082",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Networking? Question #82",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_EASY_083",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Networking? Question #83",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 83",
-          "Option B for question 83",
-          "Option C for question 83",
-          "Option D for question 83"
-        ],
-        "correct_answer": "Option A for question 83",
-        "explanation": "This is the explanation for question 83."
-      },
-      {
-        "id": "NETW_EASY_084",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Networking? Question #84",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_EASY_085",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Networking? Question #85",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 85",
-          "Option B for question 85",
-          "Option C for question 85",
-          "Option D for question 85"
-        ],
-        "correct_answer": "Option A for question 85",
-        "explanation": "This is the explanation for question 85."
-      },
-      {
-        "id": "NETW_EASY_086",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Networking? Question #86",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_EASY_087",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Networking stand for? Question #87",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 87",
-          "Option B for question 87",
-          "Option C for question 87",
-          "Option D for question 87"
-        ],
-        "correct_answer": "Option A for question 87",
-        "explanation": "This is the explanation for question 87."
-      },
-      {
-        "id": "NETW_EASY_088",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Networking? Question #88",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_EASY_089",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Networking? Question #89",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 89",
-          "Option B for question 89",
-          "Option C for question 89",
-          "Option D for question 89"
-        ],
-        "correct_answer": "Option A for question 89",
-        "explanation": "This is the explanation for question 89."
-      },
-      {
-        "id": "NETW_EASY_090",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Networking? Question #90",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_EASY_091",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Networking? Question #91",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 91",
-          "Option B for question 91",
-          "Option C for question 91",
-          "Option D for question 91"
-        ],
-        "correct_answer": "Option A for question 91",
-        "explanation": "This is the explanation for question 91."
-      },
-      {
-        "id": "NETW_EASY_092",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Networking stand for? Question #92",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_EASY_093",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Networking benefit software development? Question #93",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 93",
-          "Option B for question 93",
-          "Option C for question 93",
-          "Option D for question 93"
-        ],
-        "correct_answer": "Option A for question 93",
-        "explanation": "This is the explanation for question 93."
-      },
-      {
-        "id": "NETW_EASY_094",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Networking? Question #94",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_EASY_095",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Networking? Question #95",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 95",
-          "Option B for question 95",
-          "Option C for question 95",
-          "Option D for question 95"
-        ],
-        "correct_answer": "Option A for question 95",
-        "explanation": "This is the explanation for question 95."
-      },
-      {
-        "id": "NETW_EASY_096",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Networking? Question #96",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_EASY_097",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Networking? Question #97",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 97",
-          "Option B for question 97",
-          "Option C for question 97",
-          "Option D for question 97"
-        ],
-        "correct_answer": "Option A for question 97",
-        "explanation": "This is the explanation for question 97."
-      },
-      {
-        "id": "NETW_EASY_098",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Networking? Question #98",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_EASY_099",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Networking? Question #99",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 99",
-          "Option B for question 99",
-          "Option C for question 99",
-          "Option D for question 99"
-        ],
-        "correct_answer": "Option A for question 99",
-        "explanation": "This is the explanation for question 99."
-      },
-      {
-        "id": "NETW_EASY_100",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Networking benefit software development? Question #100",
-        "keywords": [
-          "networking",
-          "basic",
-          "fundamental"
+          "mistakes"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -1707,1701 +211,202 @@
     ],
     "medium": [
       {
-        "id": "NETW_MEDIUM_001",
+        "id": "TECH_NETWORKING_MED_01",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "In what situations should Networking be avoided? Question #1",
+        "question": "Which intermediate technique or mechanism is essential for effective Computer Networking?",
+        "options": [
+          "Batch normalization, dropout, adam optimization, and transfer learning",
+          "Adaptive layouts for notches/foldables, dark mode, and platform conventions",
+          "Multi-stage builds, .dockerignore, bridge networks, and non-root container users",
+          "Dns resolution, nat, dhcp, tls handshakes, and traceroute/tcpdump diagnostics"
+        ],
+        "correct_answer": "Dns resolution, nat, dhcp, tls handshakes, and traceroute/tcpdump diagnostics",
+        "explanation": "At an intermediate level, Computer Networking requires mastering DNS resolution, NAT, DHCP, TLS handshakes, and traceroute/tcpdump diagnostics.",
         "keywords": [
           "networking",
           "intermediate",
-          "application"
+          "technique"
         ],
         "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 1",
-          "Option B for medium question 1",
-          "Option C for medium question 1",
-          "Option D for medium question 1"
-        ],
-        "correct_answer": "Option B for medium question 1",
-        "explanation": "This is the explanation for medium question 1."
+        "round_type": "mcq"
       },
       {
-        "id": "NETW_MEDIUM_002",
-        "type": "open",
+        "id": "TECH_NETWORKING_MED_02",
+        "type": "mcq",
         "difficulty": "medium",
-        "question": "How can you optimize Networking for better results? Question #2",
+        "question": "When applying Computer Networking to a real project, how does DNS resolution help?",
+        "options": [
+          "It removes the need to measure packet loss % and round-trip latency",
+          "It prevents other team members from reviewing your work",
+          "It intentionally increases complexity with no measurable benefit",
+          "It improves reliability and supports connecting devices and services reliably using layered communication protocols"
+        ],
+        "correct_answer": "It improves reliability and supports connecting devices and services reliably using layered communication protocols",
+        "explanation": "Using DNS resolution strengthens execution and directly supports connecting devices and services reliably using layered communication protocols.",
         "keywords": [
           "networking",
-          "intermediate",
           "application"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "NETW_MEDIUM_003",
+        "id": "TECH_NETWORKING_MED_03",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the key challenges when working with Networking? Question #3",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "If quality drops during a Computer Networking workflow, what is the most effective diagnostic step?",
         "options": [
-          "Option A for medium question 3",
-          "Option B for medium question 3",
-          "Option C for medium question 3",
-          "Option D for medium question 3"
+          "Disable logging and metrics to speed up execution",
+          "Proceed to final delivery without investigating the cause",
+          "Ignore edge cases since they rarely occur in testing",
+          "Review how TCP/IP, DNS, HTTP, Subnets, and Routers are applied and verify packet loss % and round-trip latency"
         ],
-        "correct_answer": "Option B for medium question 3",
-        "explanation": "This is the explanation for medium question 3."
-      },
-      {
-        "id": "NETW_MEDIUM_004",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Networking integrate with other technologies? Question #4",
+        "correct_answer": "Review how TCP/IP, DNS, HTTP, Subnets, and Routers are applied and verify packet loss % and round-trip latency",
+        "explanation": "Checking TCP/IP, DNS, HTTP, Subnets, and Routers usage and packet loss % and round-trip latency quickly isolates where Computer Networking is failing.",
         "keywords": [
           "networking",
-          "intermediate",
-          "application"
+          "diagnostics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "NETW_MEDIUM_005",
+        "id": "TECH_NETWORKING_MED_04",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Networking compare to alternative approaches? Question #5",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "How do TCP/IP, DNS, HTTP, Subnets, and Routers relate to DNS resolution in Computer Networking?",
         "options": [
-          "Option A for medium question 5",
-          "Option B for medium question 5",
-          "Option C for medium question 5",
-          "Option D for medium question 5"
+          "They are mutually exclusive and cannot be used together",
+          "Neither has any impact on project outcomes",
+          "TCP/IP, DNS, HTTP, Subnets, and Routers provide the concrete foundation for executing DNS resolution",
+          "TCP/IP, DNS, HTTP, Subnets, and Routers only apply after DNS resolution is removed"
         ],
-        "correct_answer": "Option B for medium question 5",
-        "explanation": "This is the explanation for medium question 5."
-      },
-      {
-        "id": "NETW_MEDIUM_006",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Networking? Question #6",
+        "correct_answer": "TCP/IP, DNS, HTTP, Subnets, and Routers provide the concrete foundation for executing DNS resolution",
+        "explanation": "Practitioners use TCP/IP, DNS, HTTP, Subnets, and Routers to implement DNS resolution effectively.",
         "keywords": [
           "networking",
-          "intermediate",
-          "application"
+          "integration"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "NETW_MEDIUM_007",
+        "id": "TECH_NETWORKING_MED_05",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What best practices should be followed for Networking? Question #7",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which approach best prevents recurring mistakes in Computer Networking?",
         "options": [
-          "Option A for medium question 7",
-          "Option B for medium question 7",
-          "Option C for medium question 7",
-          "Option D for medium question 7"
+          "Skipping peer review whenever timelines are tight",
+          "Making undocumented changes directly in final deliverables",
+          "Standardizing segmenting networks into isolated VLANs/subnets with explicit firewall rules and tracking packet loss % and round-trip latency consistently",
+          "Relying solely on memory during high-pressure deadlines"
         ],
-        "correct_answer": "Option B for medium question 7",
-        "explanation": "This is the explanation for medium question 7."
-      },
-      {
-        "id": "NETW_MEDIUM_008",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Networking be avoided? Question #8",
+        "correct_answer": "Standardizing segmenting networks into isolated VLANs/subnets with explicit firewall rules and tracking packet loss % and round-trip latency consistently",
+        "explanation": "Consistent segmenting networks into isolated VLANs/subnets with explicit firewall rules paired with packet loss % and round-trip latency tracking prevents repeat defects.",
         "keywords": [
           "networking",
-          "intermediate",
-          "application"
+          "quality"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "NETW_MEDIUM_009",
+        "id": "TECH_NETWORKING_MED_06",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What best practices should be followed for Networking? Question #9",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which scenario shows proper intermediate mastery of Computer Networking?",
         "options": [
-          "Option A for medium question 9",
-          "Option B for medium question 9",
-          "Option C for medium question 9",
-          "Option D for medium question 9"
+          "Applying DNS resolution, NAT, DHCP, TLS handshakes, and traceroute/tcpdump diagnostics while upholding segmenting networks into isolated VLANs/subnets with explicit firewall rules",
+          "Copying unverified templates without adapting them to requirements",
+          "Working in isolation without validating assumptions",
+          "Optimizing vanity outputs while ignoring core stakeholder needs"
         ],
-        "correct_answer": "Option B for medium question 9",
-        "explanation": "This is the explanation for medium question 9."
-      },
-      {
-        "id": "NETW_MEDIUM_010",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Networking integrate with other technologies? Question #10",
+        "correct_answer": "Applying DNS resolution, NAT, DHCP, TLS handshakes, and traceroute/tcpdump diagnostics while upholding segmenting networks into isolated VLANs/subnets with explicit firewall rules",
+        "explanation": "Intermediate proficiency combines DNS resolution, NAT, DHCP, TLS handshakes, and traceroute/tcpdump diagnostics with segmenting networks into isolated VLANs/subnets with explicit firewall rules.",
         "keywords": [
           "networking",
-          "intermediate",
-          "application"
+          "mastery"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "NETW_MEDIUM_011",
+        "id": "TECH_NETWORKING_MED_07",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are common pitfalls when using Networking? Question #11",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When scaling Computer Networking across a growing team, what becomes most critical?",
         "options": [
-          "Option A for medium question 11",
-          "Option B for medium question 11",
-          "Option C for medium question 11",
-          "Option D for medium question 11"
+          "Allowing every team member to invent incompatible conventions",
+          "Hiding {metric} results from contributors",
+          "Removing all automated or peer verification steps",
+          "Clear standards around OSI 7-layer model, IP addressing/CIDR, and TCP vs UDP and segmenting networks into isolated VLANs/subnets with explicit firewall rules"
         ],
-        "correct_answer": "Option B for medium question 11",
-        "explanation": "This is the explanation for medium question 11."
-      },
-      {
-        "id": "NETW_MEDIUM_012",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Networking in a project? Question #12",
+        "correct_answer": "Clear standards around OSI 7-layer model, IP addressing/CIDR, and TCP vs UDP and segmenting networks into isolated VLANs/subnets with explicit firewall rules",
+        "explanation": "Scaling Computer Networking depends on shared standards for OSI 7-layer model, IP addressing/CIDR, and TCP vs UDP and segmenting networks into isolated VLANs/subnets with explicit firewall rules.",
         "keywords": [
           "networking",
-          "intermediate",
-          "application"
+          "scaling"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "NETW_MEDIUM_013",
+        "id": "TECH_NETWORKING_MED_08",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Networking compare to alternative approaches? Question #13",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "During a review of Computer Networking deliverables, which question is most important to ask?",
         "options": [
-          "Option A for medium question 13",
-          "Option B for medium question 13",
-          "Option C for medium question 13",
-          "Option D for medium question 13"
+          "Can we ship this without checking edge cases or requirements?",
+          "Does this satisfy segmenting networks into isolated VLANs/subnets with explicit firewall rules and measurably improve packet loss % and round-trip latency?",
+          "Which verification steps can be skipped permanently?",
+          "How can we avoid documenting the rationale behind key choices?"
         ],
-        "correct_answer": "Option B for medium question 13",
-        "explanation": "This is the explanation for medium question 13."
-      },
-      {
-        "id": "NETW_MEDIUM_014",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Networking be avoided? Question #14",
+        "correct_answer": "Does this satisfy segmenting networks into isolated VLANs/subnets with explicit firewall rules and measurably improve packet loss % and round-trip latency?",
+        "explanation": "Effective reviews verify adherence to segmenting networks into isolated VLANs/subnets with explicit firewall rules and impact on packet loss % and round-trip latency.",
         "keywords": [
           "networking",
-          "intermediate",
-          "application"
+          "review"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "NETW_MEDIUM_015",
+        "id": "TECH_NETWORKING_MED_09",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the key challenges when working with Networking? Question #15",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which trade-off must practitioners manage regularly in Computer Networking?",
         "options": [
-          "Option A for medium question 15",
-          "Option B for medium question 15",
-          "Option C for medium question 15",
-          "Option D for medium question 15"
+          "Deciding whether to track any requirements at all",
+          "Choosing between accurate results and complete guesswork",
+          "Balancing delivery speed against segmenting networks into isolated VLANs/subnets with explicit firewall rules and packet loss % and round-trip latency",
+          "Avoiding all collaboration with adjacent roles"
         ],
-        "correct_answer": "Option B for medium question 15",
-        "explanation": "This is the explanation for medium question 15."
-      },
-      {
-        "id": "NETW_MEDIUM_016",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Networking be avoided? Question #16",
+        "correct_answer": "Balancing delivery speed against segmenting networks into isolated VLANs/subnets with explicit firewall rules and packet loss % and round-trip latency",
+        "explanation": "Real-world Computer Networking requires balancing speed with segmenting networks into isolated VLANs/subnets with explicit firewall rules and strong packet loss % and round-trip latency.",
         "keywords": [
           "networking",
-          "intermediate",
-          "application"
+          "tradeoffs"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "NETW_MEDIUM_017",
+        "id": "TECH_NETWORKING_MED_10",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Networking integrate with other technologies? Question #17",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What distinguishes an intermediate Computer Networking practitioner from a beginner?",
         "options": [
-          "Option A for medium question 17",
-          "Option B for medium question 17",
-          "Option C for medium question 17",
-          "Option D for medium question 17"
+          "Applying one rigid template regardless of context",
+          "Memorizing buzzwords without applying them to real workflows",
+          "Fluency with DNS resolution, NAT, DHCP, TLS handshakes, and traceroute/tcpdump diagnostics and proactive handling of edge cases",
+          "Avoiding feedback so work appears complete faster"
         ],
-        "correct_answer": "Option B for medium question 17",
-        "explanation": "This is the explanation for medium question 17."
-      },
-      {
-        "id": "NETW_MEDIUM_018",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Networking in a real-world scenario? Question #18",
+        "correct_answer": "Fluency with DNS resolution, NAT, DHCP, TLS handshakes, and traceroute/tcpdump diagnostics and proactive handling of edge cases",
+        "explanation": "Intermediate practitioners apply DNS resolution, NAT, DHCP, TLS handshakes, and traceroute/tcpdump diagnostics thoughtfully to handle real-world edge cases.",
         "keywords": [
           "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_MEDIUM_019",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Networking in a project? Question #19",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 19",
-          "Option B for medium question 19",
-          "Option C for medium question 19",
-          "Option D for medium question 19"
-        ],
-        "correct_answer": "Option B for medium question 19",
-        "explanation": "This is the explanation for medium question 19."
-      },
-      {
-        "id": "NETW_MEDIUM_020",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Networking compare to alternative approaches? Question #20",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_MEDIUM_021",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Networking? Question #21",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 21",
-          "Option B for medium question 21",
-          "Option C for medium question 21",
-          "Option D for medium question 21"
-        ],
-        "correct_answer": "Option B for medium question 21",
-        "explanation": "This is the explanation for medium question 21."
-      },
-      {
-        "id": "NETW_MEDIUM_022",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Networking? Question #22",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_MEDIUM_023",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Networking? Question #23",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 23",
-          "Option B for medium question 23",
-          "Option C for medium question 23",
-          "Option D for medium question 23"
-        ],
-        "correct_answer": "Option B for medium question 23",
-        "explanation": "This is the explanation for medium question 23."
-      },
-      {
-        "id": "NETW_MEDIUM_024",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Networking in a real-world scenario? Question #24",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_MEDIUM_025",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Networking? Question #25",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 25",
-          "Option B for medium question 25",
-          "Option C for medium question 25",
-          "Option D for medium question 25"
-        ],
-        "correct_answer": "Option B for medium question 25",
-        "explanation": "This is the explanation for medium question 25."
-      },
-      {
-        "id": "NETW_MEDIUM_026",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Networking? Question #26",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_MEDIUM_027",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Networking in a project? Question #27",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 27",
-          "Option B for medium question 27",
-          "Option C for medium question 27",
-          "Option D for medium question 27"
-        ],
-        "correct_answer": "Option B for medium question 27",
-        "explanation": "This is the explanation for medium question 27."
-      },
-      {
-        "id": "NETW_MEDIUM_028",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Networking for better results? Question #28",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_MEDIUM_029",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Networking? Question #29",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 29",
-          "Option B for medium question 29",
-          "Option C for medium question 29",
-          "Option D for medium question 29"
-        ],
-        "correct_answer": "Option B for medium question 29",
-        "explanation": "This is the explanation for medium question 29."
-      },
-      {
-        "id": "NETW_MEDIUM_030",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Networking be avoided? Question #30",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_MEDIUM_031",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Networking in a real-world scenario? Question #31",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 31",
-          "Option B for medium question 31",
-          "Option C for medium question 31",
-          "Option D for medium question 31"
-        ],
-        "correct_answer": "Option B for medium question 31",
-        "explanation": "This is the explanation for medium question 31."
-      },
-      {
-        "id": "NETW_MEDIUM_032",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Networking be avoided? Question #32",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_MEDIUM_033",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Networking integrate with other technologies? Question #33",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 33",
-          "Option B for medium question 33",
-          "Option C for medium question 33",
-          "Option D for medium question 33"
-        ],
-        "correct_answer": "Option B for medium question 33",
-        "explanation": "This is the explanation for medium question 33."
-      },
-      {
-        "id": "NETW_MEDIUM_034",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Networking integrate with other technologies? Question #34",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_MEDIUM_035",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Networking in a real-world scenario? Question #35",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 35",
-          "Option B for medium question 35",
-          "Option C for medium question 35",
-          "Option D for medium question 35"
-        ],
-        "correct_answer": "Option B for medium question 35",
-        "explanation": "This is the explanation for medium question 35."
-      },
-      {
-        "id": "NETW_MEDIUM_036",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Networking be avoided? Question #36",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_MEDIUM_037",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Networking for better results? Question #37",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 37",
-          "Option B for medium question 37",
-          "Option C for medium question 37",
-          "Option D for medium question 37"
-        ],
-        "correct_answer": "Option B for medium question 37",
-        "explanation": "This is the explanation for medium question 37."
-      },
-      {
-        "id": "NETW_MEDIUM_038",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Networking compare to alternative approaches? Question #38",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_MEDIUM_039",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Networking for better results? Question #39",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 39",
-          "Option B for medium question 39",
-          "Option C for medium question 39",
-          "Option D for medium question 39"
-        ],
-        "correct_answer": "Option B for medium question 39",
-        "explanation": "This is the explanation for medium question 39."
-      },
-      {
-        "id": "NETW_MEDIUM_040",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Networking integrate with other technologies? Question #40",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_MEDIUM_041",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Networking? Question #41",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 41",
-          "Option B for medium question 41",
-          "Option C for medium question 41",
-          "Option D for medium question 41"
-        ],
-        "correct_answer": "Option B for medium question 41",
-        "explanation": "This is the explanation for medium question 41."
-      },
-      {
-        "id": "NETW_MEDIUM_042",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Networking? Question #42",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_MEDIUM_043",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Networking be avoided? Question #43",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 43",
-          "Option B for medium question 43",
-          "Option C for medium question 43",
-          "Option D for medium question 43"
-        ],
-        "correct_answer": "Option B for medium question 43",
-        "explanation": "This is the explanation for medium question 43."
-      },
-      {
-        "id": "NETW_MEDIUM_044",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Networking? Question #44",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_MEDIUM_045",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Networking integrate with other technologies? Question #45",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 45",
-          "Option B for medium question 45",
-          "Option C for medium question 45",
-          "Option D for medium question 45"
-        ],
-        "correct_answer": "Option B for medium question 45",
-        "explanation": "This is the explanation for medium question 45."
-      },
-      {
-        "id": "NETW_MEDIUM_046",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Networking? Question #46",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_MEDIUM_047",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Networking compare to alternative approaches? Question #47",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 47",
-          "Option B for medium question 47",
-          "Option C for medium question 47",
-          "Option D for medium question 47"
-        ],
-        "correct_answer": "Option B for medium question 47",
-        "explanation": "This is the explanation for medium question 47."
-      },
-      {
-        "id": "NETW_MEDIUM_048",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Networking? Question #48",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_MEDIUM_049",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Networking in a real-world scenario? Question #49",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 49",
-          "Option B for medium question 49",
-          "Option C for medium question 49",
-          "Option D for medium question 49"
-        ],
-        "correct_answer": "Option B for medium question 49",
-        "explanation": "This is the explanation for medium question 49."
-      },
-      {
-        "id": "NETW_MEDIUM_050",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Networking be avoided? Question #50",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_MEDIUM_051",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Networking in a project? Question #51",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 51",
-          "Option B for medium question 51",
-          "Option C for medium question 51",
-          "Option D for medium question 51"
-        ],
-        "correct_answer": "Option B for medium question 51",
-        "explanation": "This is the explanation for medium question 51."
-      },
-      {
-        "id": "NETW_MEDIUM_052",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Networking? Question #52",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_MEDIUM_053",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Networking be avoided? Question #53",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 53",
-          "Option B for medium question 53",
-          "Option C for medium question 53",
-          "Option D for medium question 53"
-        ],
-        "correct_answer": "Option B for medium question 53",
-        "explanation": "This is the explanation for medium question 53."
-      },
-      {
-        "id": "NETW_MEDIUM_054",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Networking in a project? Question #54",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_MEDIUM_055",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Networking in a real-world scenario? Question #55",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 55",
-          "Option B for medium question 55",
-          "Option C for medium question 55",
-          "Option D for medium question 55"
-        ],
-        "correct_answer": "Option B for medium question 55",
-        "explanation": "This is the explanation for medium question 55."
-      },
-      {
-        "id": "NETW_MEDIUM_056",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Networking? Question #56",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_MEDIUM_057",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Networking? Question #57",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 57",
-          "Option B for medium question 57",
-          "Option C for medium question 57",
-          "Option D for medium question 57"
-        ],
-        "correct_answer": "Option B for medium question 57",
-        "explanation": "This is the explanation for medium question 57."
-      },
-      {
-        "id": "NETW_MEDIUM_058",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Networking for better results? Question #58",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_MEDIUM_059",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Networking? Question #59",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 59",
-          "Option B for medium question 59",
-          "Option C for medium question 59",
-          "Option D for medium question 59"
-        ],
-        "correct_answer": "Option B for medium question 59",
-        "explanation": "This is the explanation for medium question 59."
-      },
-      {
-        "id": "NETW_MEDIUM_060",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Networking in a real-world scenario? Question #60",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_MEDIUM_061",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Networking? Question #61",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 61",
-          "Option B for medium question 61",
-          "Option C for medium question 61",
-          "Option D for medium question 61"
-        ],
-        "correct_answer": "Option B for medium question 61",
-        "explanation": "This is the explanation for medium question 61."
-      },
-      {
-        "id": "NETW_MEDIUM_062",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Networking? Question #62",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_MEDIUM_063",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Networking integrate with other technologies? Question #63",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 63",
-          "Option B for medium question 63",
-          "Option C for medium question 63",
-          "Option D for medium question 63"
-        ],
-        "correct_answer": "Option B for medium question 63",
-        "explanation": "This is the explanation for medium question 63."
-      },
-      {
-        "id": "NETW_MEDIUM_064",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Networking compare to alternative approaches? Question #64",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_MEDIUM_065",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Networking integrate with other technologies? Question #65",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 65",
-          "Option B for medium question 65",
-          "Option C for medium question 65",
-          "Option D for medium question 65"
-        ],
-        "correct_answer": "Option B for medium question 65",
-        "explanation": "This is the explanation for medium question 65."
-      },
-      {
-        "id": "NETW_MEDIUM_066",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Networking? Question #66",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_MEDIUM_067",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Networking? Question #67",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 67",
-          "Option B for medium question 67",
-          "Option C for medium question 67",
-          "Option D for medium question 67"
-        ],
-        "correct_answer": "Option B for medium question 67",
-        "explanation": "This is the explanation for medium question 67."
-      },
-      {
-        "id": "NETW_MEDIUM_068",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Networking in a project? Question #68",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_MEDIUM_069",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Networking in a project? Question #69",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 69",
-          "Option B for medium question 69",
-          "Option C for medium question 69",
-          "Option D for medium question 69"
-        ],
-        "correct_answer": "Option B for medium question 69",
-        "explanation": "This is the explanation for medium question 69."
-      },
-      {
-        "id": "NETW_MEDIUM_070",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Networking compare to alternative approaches? Question #70",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_MEDIUM_071",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Networking integrate with other technologies? Question #71",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 71",
-          "Option B for medium question 71",
-          "Option C for medium question 71",
-          "Option D for medium question 71"
-        ],
-        "correct_answer": "Option B for medium question 71",
-        "explanation": "This is the explanation for medium question 71."
-      },
-      {
-        "id": "NETW_MEDIUM_072",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Networking for better results? Question #72",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_MEDIUM_073",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Networking in a real-world scenario? Question #73",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 73",
-          "Option B for medium question 73",
-          "Option C for medium question 73",
-          "Option D for medium question 73"
-        ],
-        "correct_answer": "Option B for medium question 73",
-        "explanation": "This is the explanation for medium question 73."
-      },
-      {
-        "id": "NETW_MEDIUM_074",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Networking? Question #74",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_MEDIUM_075",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Networking? Question #75",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 75",
-          "Option B for medium question 75",
-          "Option C for medium question 75",
-          "Option D for medium question 75"
-        ],
-        "correct_answer": "Option B for medium question 75",
-        "explanation": "This is the explanation for medium question 75."
-      },
-      {
-        "id": "NETW_MEDIUM_076",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Networking? Question #76",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_MEDIUM_077",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Networking in a real-world scenario? Question #77",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 77",
-          "Option B for medium question 77",
-          "Option C for medium question 77",
-          "Option D for medium question 77"
-        ],
-        "correct_answer": "Option B for medium question 77",
-        "explanation": "This is the explanation for medium question 77."
-      },
-      {
-        "id": "NETW_MEDIUM_078",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Networking compare to alternative approaches? Question #78",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_MEDIUM_079",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Networking? Question #79",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 79",
-          "Option B for medium question 79",
-          "Option C for medium question 79",
-          "Option D for medium question 79"
-        ],
-        "correct_answer": "Option B for medium question 79",
-        "explanation": "This is the explanation for medium question 79."
-      },
-      {
-        "id": "NETW_MEDIUM_080",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Networking in a real-world scenario? Question #80",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_MEDIUM_081",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Networking integrate with other technologies? Question #81",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 81",
-          "Option B for medium question 81",
-          "Option C for medium question 81",
-          "Option D for medium question 81"
-        ],
-        "correct_answer": "Option B for medium question 81",
-        "explanation": "This is the explanation for medium question 81."
-      },
-      {
-        "id": "NETW_MEDIUM_082",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Networking? Question #82",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_MEDIUM_083",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Networking be avoided? Question #83",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 83",
-          "Option B for medium question 83",
-          "Option C for medium question 83",
-          "Option D for medium question 83"
-        ],
-        "correct_answer": "Option B for medium question 83",
-        "explanation": "This is the explanation for medium question 83."
-      },
-      {
-        "id": "NETW_MEDIUM_084",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Networking? Question #84",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_MEDIUM_085",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Networking? Question #85",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 85",
-          "Option B for medium question 85",
-          "Option C for medium question 85",
-          "Option D for medium question 85"
-        ],
-        "correct_answer": "Option B for medium question 85",
-        "explanation": "This is the explanation for medium question 85."
-      },
-      {
-        "id": "NETW_MEDIUM_086",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Networking? Question #86",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_MEDIUM_087",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Networking? Question #87",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 87",
-          "Option B for medium question 87",
-          "Option C for medium question 87",
-          "Option D for medium question 87"
-        ],
-        "correct_answer": "Option B for medium question 87",
-        "explanation": "This is the explanation for medium question 87."
-      },
-      {
-        "id": "NETW_MEDIUM_088",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Networking? Question #88",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_MEDIUM_089",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Networking? Question #89",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 89",
-          "Option B for medium question 89",
-          "Option C for medium question 89",
-          "Option D for medium question 89"
-        ],
-        "correct_answer": "Option B for medium question 89",
-        "explanation": "This is the explanation for medium question 89."
-      },
-      {
-        "id": "NETW_MEDIUM_090",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Networking integrate with other technologies? Question #90",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_MEDIUM_091",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Networking in a real-world scenario? Question #91",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 91",
-          "Option B for medium question 91",
-          "Option C for medium question 91",
-          "Option D for medium question 91"
-        ],
-        "correct_answer": "Option B for medium question 91",
-        "explanation": "This is the explanation for medium question 91."
-      },
-      {
-        "id": "NETW_MEDIUM_092",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Networking? Question #92",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_MEDIUM_093",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Networking integrate with other technologies? Question #93",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 93",
-          "Option B for medium question 93",
-          "Option C for medium question 93",
-          "Option D for medium question 93"
-        ],
-        "correct_answer": "Option B for medium question 93",
-        "explanation": "This is the explanation for medium question 93."
-      },
-      {
-        "id": "NETW_MEDIUM_094",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Networking? Question #94",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_MEDIUM_095",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Networking compare to alternative approaches? Question #95",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 95",
-          "Option B for medium question 95",
-          "Option C for medium question 95",
-          "Option D for medium question 95"
-        ],
-        "correct_answer": "Option B for medium question 95",
-        "explanation": "This is the explanation for medium question 95."
-      },
-      {
-        "id": "NETW_MEDIUM_096",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Networking be avoided? Question #96",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_MEDIUM_097",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Networking? Question #97",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 97",
-          "Option B for medium question 97",
-          "Option C for medium question 97",
-          "Option D for medium question 97"
-        ],
-        "correct_answer": "Option B for medium question 97",
-        "explanation": "This is the explanation for medium question 97."
-      },
-      {
-        "id": "NETW_MEDIUM_098",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Networking? Question #98",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_MEDIUM_099",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Networking integrate with other technologies? Question #99",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 99",
-          "Option B for medium question 99",
-          "Option C for medium question 99",
-          "Option D for medium question 99"
-        ],
-        "correct_answer": "Option B for medium question 99",
-        "explanation": "This is the explanation for medium question 99."
-      },
-      {
-        "id": "NETW_MEDIUM_100",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Networking? Question #100",
-        "keywords": [
-          "networking",
-          "intermediate",
-          "application"
+          "proficiency"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -3409,1401 +414,202 @@
     ],
     "advanced": [
       {
-        "id": "NETW_ADVANCED_001",
-        "type": "open",
+        "id": "TECH_NETWORKING_ADV_01",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Explain the complex interactions between Networking and related technologies. Question #1",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_002",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Networking in production systems. Question #2",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_003",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Networking in an organization. Question #3",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_004",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Networking and their trade-offs. Question #4",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_005",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Networking implementations. Question #5",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_006",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Networking and their trade-offs. Question #6",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_007",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Networking technology. Question #7",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_008",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Networking implementations. Question #8",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_009",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Networking and their trade-offs. Question #9",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_010",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Networking and their trade-offs. Question #10",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_011",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Networking technology. Question #11",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_012",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Networking contributes to organizational success in complex scenarios. Question #12",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_013",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Networking implementations. Question #13",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_014",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Networking technology. Question #14",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_015",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Networking in high-volume applications. Question #15",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_016",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Networking in production systems. Question #16",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_017",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Networking and their trade-offs. Question #17",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_018",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Networking contributes to organizational success in complex scenarios. Question #18",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_019",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Networking in production systems. Question #19",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_020",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Networking in an organization. Question #20",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_021",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Networking. Question #21",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_022",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Networking in an organization. Question #22",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_023",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Networking contributes to organizational success in complex scenarios. Question #23",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_024",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Networking technology. Question #24",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_025",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Networking in enterprise environments. Question #25",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_026",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Networking in enterprise environments. Question #26",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_027",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Networking. Question #27",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_028",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Networking in production systems. Question #28",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_029",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Networking and related technologies. Question #29",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_030",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Networking in an organization. Question #30",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_031",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Networking in an organization. Question #31",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_032",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Networking in an organization. Question #32",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_033",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Networking in production systems. Question #33",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_034",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Networking in an organization. Question #34",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_035",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Networking technology. Question #35",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_036",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Networking contributes to organizational success in complex scenarios. Question #36",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_037",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Networking implementations. Question #37",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_038",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Networking. Question #38",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_039",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Networking in production systems. Question #39",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_040",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Networking in an organization. Question #40",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_041",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Networking in high-volume applications. Question #41",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_042",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Networking in enterprise environments. Question #42",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_043",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Networking in an organization. Question #43",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_044",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Networking technology. Question #44",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_045",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Networking. Question #45",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_046",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Networking and related technologies. Question #46",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_047",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Networking implementations. Question #47",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_048",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Networking in an organization. Question #48",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_049",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Networking in high-volume applications. Question #49",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_050",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Networking and their trade-offs. Question #50",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_051",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Networking. Question #51",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_052",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Networking in enterprise environments. Question #52",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_053",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Networking in production systems. Question #53",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_054",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Networking in enterprise environments. Question #54",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_055",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Networking in production systems. Question #55",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_056",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Networking contributes to organizational success in complex scenarios. Question #56",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_057",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Networking technology. Question #57",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_058",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Networking in high-volume applications. Question #58",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_059",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Networking and their trade-offs. Question #59",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_060",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Networking in an organization. Question #60",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_061",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Networking and related technologies. Question #61",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_062",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Networking and related technologies. Question #62",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which complex challenge is characteristic of senior-level Computer Networking?",
+        "options": [
+          "Detecting goroutine leaks and tuning gomaxprocs under heavy i/o",
+          "Debugging bgp/ospf routing flaps, mtu fragmentation, and tcp congestion control",
+          "Preventing data leakage, handling class imbalance, and monitoring model drift",
+          "Optimizing placement groups, imdsv2 security, and ebs iops bottlenecks"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_063",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Networking and related technologies. Question #63",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_064",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Networking contributes to organizational success in complex scenarios. Question #64",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_065",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Networking in enterprise environments. Question #65",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_066",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Networking contributes to organizational success in complex scenarios. Question #66",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_067",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Networking in an organization. Question #67",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_068",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Networking and their trade-offs. Question #68",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_069",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Networking technology. Question #69",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_070",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Networking and related technologies. Question #70",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_071",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Networking. Question #71",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_072",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Networking in high-volume applications. Question #72",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_073",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Networking in production systems. Question #73",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_074",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Networking contributes to organizational success in complex scenarios. Question #74",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_075",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Networking in enterprise environments. Question #75",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_076",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Networking in an organization. Question #76",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_077",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Networking implementations. Question #77",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_078",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Networking. Question #78",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_079",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Networking implementations. Question #79",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_080",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Networking in enterprise environments. Question #80",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_081",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Networking in high-volume applications. Question #81",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_082",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Networking implementations. Question #82",
+        "correct_answer": "Debugging bgp/ospf routing flaps, mtu fragmentation, and tcp congestion control",
+        "explanation": "At an advanced level, Computer Networking involves resolving debugging BGP/OSPF routing flaps, MTU fragmentation, and TCP congestion control.",
         "keywords": [
           "networking",
           "advanced",
-          "strategic",
-          "complex"
+          "challenge"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "NETW_ADVANCED_083",
-        "type": "open",
+        "id": "TECH_NETWORKING_ADV_02",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Networking in enterprise environments. Question #83",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When confronted with debugging BGP/OSPF routing flaps, MTU fragmentation, and TCP congestion control in Computer Networking, what is the strongest architectural or strategic response?",
+        "options": [
+          "Ignore the warning signs until a major failure forces an emergency halt",
+          "Address root causes systematically using segmenting networks into isolated VLANs/subnets with explicit firewall rules and verify via packet loss % and round-trip latency",
+          "Add unmonitored complexity without clear ownership",
+          "Apply temporary surface patches without measuring downstream effects"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_084",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Networking in enterprise environments. Question #84",
+        "correct_answer": "Address root causes systematically using segmenting networks into isolated VLANs/subnets with explicit firewall rules and verify via packet loss % and round-trip latency",
+        "explanation": "Senior execution resolves debugging BGP/OSPF routing flaps, MTU fragmentation, and TCP congestion control at the root while measuring packet loss % and round-trip latency.",
         "keywords": [
           "networking",
-          "advanced",
-          "strategic",
-          "complex"
+          "strategy"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "NETW_ADVANCED_085",
-        "type": "open",
+        "id": "TECH_NETWORKING_ADV_03",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Networking in high-volume applications. Question #85",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "How does debugging BGP/OSPF routing flaps, MTU fragmentation, and TCP congestion control impact overall outcomes if left unaddressed in Computer Networking?",
+        "options": [
+          "It degrades packet loss % and round-trip latency and undermines connecting devices and services reliably using layered communication protocols",
+          "It automatically improves reliability over time",
+          "It simplifies maintenance by removing guardrails",
+          "It only affects cosmetic details with zero operational risk"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_086",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Networking implementations. Question #86",
+        "correct_answer": "It degrades packet loss % and round-trip latency and undermines connecting devices and services reliably using layered communication protocols",
+        "explanation": "Unresolved debugging BGP/OSPF routing flaps, MTU fragmentation, and TCP congestion control directly harms packet loss % and round-trip latency and compromises connecting devices and services reliably using layered communication protocols.",
         "keywords": [
           "networking",
-          "advanced",
-          "strategic",
-          "complex"
+          "risk"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "NETW_ADVANCED_087",
-        "type": "open",
+        "id": "TECH_NETWORKING_ADV_04",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Networking in enterprise environments. Question #87",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "In high-stakes environments, how should a lead practitioner govern Computer Networking?",
+        "options": [
+          "Mandate manual sign-offs for every minor change without automation",
+          "Establish measurable guardrails around packet loss % and round-trip latency and audit segmenting networks into isolated VLANs/subnets with explicit firewall rules",
+          "Optimize exclusively for short-term speed regardless of failure risk",
+          "Eliminate retrospectives to save meeting time"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_088",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Networking in enterprise environments. Question #88",
+        "correct_answer": "Establish measurable guardrails around packet loss % and round-trip latency and audit segmenting networks into isolated VLANs/subnets with explicit firewall rules",
+        "explanation": "Strong governance pairs segmenting networks into isolated VLANs/subnets with explicit firewall rules with continuous tracking of packet loss % and round-trip latency.",
         "keywords": [
           "networking",
-          "advanced",
-          "strategic",
-          "complex"
+          "governance"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "NETW_ADVANCED_089",
-        "type": "open",
+        "id": "TECH_NETWORKING_ADV_05",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Networking in an organization. Question #89",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which advanced integration pattern elevates Computer Networking across an organization?",
+        "options": [
+          "Combining DNS resolution, NAT, DHCP, TLS handshakes, and traceroute/tcpdump diagnostics with automated feedback loops on packet loss % and round-trip latency",
+          "Deferring all quality checks until after customer impact",
+          "Replacing structured standards with ad-hoc tribal knowledge",
+          "Siloing {name} knowledge with a single individual"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_090",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Networking in an organization. Question #90",
+        "correct_answer": "Combining DNS resolution, NAT, DHCP, TLS handshakes, and traceroute/tcpdump diagnostics with automated feedback loops on packet loss % and round-trip latency",
+        "explanation": "High-maturity organizations connect DNS resolution, NAT, DHCP, TLS handshakes, and traceroute/tcpdump diagnostics to continuous packet loss % and round-trip latency feedback.",
         "keywords": [
           "networking",
-          "advanced",
-          "strategic",
-          "complex"
+          "maturity"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "NETW_ADVANCED_091",
-        "type": "open",
+        "id": "TECH_NETWORKING_ADV_06",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Networking in high-volume applications. Question #91",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When mentoring a team on Computer Networking, which principle should you emphasize most?",
+        "options": [
+          "Avoiding cross-functional reviews to move faster",
+          "Never questioning legacy conventions even when requirements change",
+          "Treating symptoms quickly instead of investigating root causes",
+          "Segmenting networks into isolated vlans/subnets with explicit firewall rules as the safeguard against debugging BGP/OSPF routing flaps, MTU fragmentation, and TCP congestion control"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_092",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Networking and related technologies. Question #92",
+        "correct_answer": "Segmenting networks into isolated vlans/subnets with explicit firewall rules as the safeguard against debugging BGP/OSPF routing flaps, MTU fragmentation, and TCP congestion control",
+        "explanation": "Emphasizing segmenting networks into isolated VLANs/subnets with explicit firewall rules equips teams to prevent debugging BGP/OSPF routing flaps, MTU fragmentation, and TCP congestion control.",
         "keywords": [
           "networking",
-          "advanced",
-          "strategic",
-          "complex"
+          "mentoring"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "NETW_ADVANCED_093",
-        "type": "open",
+        "id": "TECH_NETWORKING_ADV_07",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Networking in high-volume applications. Question #93",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "If two senior proposals for Computer Networking conflict, how should you decide between them?",
+        "options": [
+          "Evaluate both objectively against packet loss % and round-trip latency, risks of debugging BGP/OSPF routing flaps, MTU fragmentation, and TCP congestion control, and connecting devices and services reliably using layered communication protocols",
+          "Choose the newest trend without checking fit or risk",
+          "Select whichever proposal has the longest slide deck",
+          "Avoid deciding and run both incompatible approaches simultaneously"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_094",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Networking in production systems. Question #94",
+        "correct_answer": "Evaluate both objectively against packet loss % and round-trip latency, risks of debugging BGP/OSPF routing flaps, MTU fragmentation, and TCP congestion control, and connecting devices and services reliably using layered communication protocols",
+        "explanation": "Objective evaluation weighs packet loss % and round-trip latency, debugging BGP/OSPF routing flaps, MTU fragmentation, and TCP congestion control risk, and alignment with connecting devices and services reliably using layered communication protocols.",
         "keywords": [
           "networking",
-          "advanced",
-          "strategic",
-          "complex"
+          "decision-making"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "NETW_ADVANCED_095",
-        "type": "open",
+        "id": "TECH_NETWORKING_ADV_08",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Networking and their trade-offs. Question #95",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "What is the subtle risk of over-engineering Computer Networking?",
+        "options": [
+          "Reducing error rates faster than planned",
+          "Achieving excessively clear documentation for new team members",
+          "Introducing unnecessary friction while failing to improve packet loss % and round-trip latency or connecting devices and services reliably using layered communication protocols",
+          "Making workflows too simple and easy to maintain"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_096",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Networking. Question #96",
+        "correct_answer": "Introducing unnecessary friction while failing to improve packet loss % and round-trip latency or connecting devices and services reliably using layered communication protocols",
+        "explanation": "Over-engineering adds complexity without proportional gains in packet loss % and round-trip latency or connecting devices and services reliably using layered communication protocols.",
         "keywords": [
           "networking",
-          "advanced",
-          "strategic",
-          "complex"
+          "over-engineering"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "NETW_ADVANCED_097",
-        "type": "open",
+        "id": "TECH_NETWORKING_ADV_09",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Explain the complex interactions between Networking and related technologies. Question #97",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "After an incident involving debugging BGP/OSPF routing flaps, MTU fragmentation, and TCP congestion control in Computer Networking, what should happen next?",
+        "options": [
+          "Hide the incident metrics so dashboards look unchanged",
+          "Conduct a blameless root-cause review and strengthen segmenting networks into isolated VLANs/subnets with explicit firewall rules",
+          "Blame a single contributor without improving the underlying workflow",
+          "Stop using {tools} altogether without a replacement plan"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_098",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Networking and related technologies. Question #98",
+        "correct_answer": "Conduct a blameless root-cause review and strengthen segmenting networks into isolated VLANs/subnets with explicit firewall rules",
+        "explanation": "Blameless postmortems turn debugging BGP/OSPF routing flaps, MTU fragmentation, and TCP congestion control incidents into durable improvements in segmenting networks into isolated VLANs/subnets with explicit firewall rules.",
         "keywords": [
           "networking",
-          "advanced",
-          "strategic",
-          "complex"
+          "postmortem"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "NETW_ADVANCED_099",
-        "type": "open",
+        "id": "TECH_NETWORKING_ADV_10",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Networking technology. Question #99",
-        "keywords": [
-          "networking",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which outcome best demonstrates senior mastery of Computer Networking?",
+        "options": [
+          "Ignoring evolving requirements once initial setup is finished",
+          "Sustaining high packet loss % and round-trip latency at scale while proactively preventing debugging BGP/OSPF routing flaps, MTU fragmentation, and TCP congestion control",
+          "Delivering one-off results that cannot be repeated by the rest of the team",
+          "Requiring constant heroic firefighting to keep basic workflows alive"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NETW_ADVANCED_100",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Networking technology. Question #100",
+        "correct_answer": "Sustaining high packet loss % and round-trip latency at scale while proactively preventing debugging BGP/OSPF routing flaps, MTU fragmentation, and TCP congestion control",
+        "explanation": "Senior mastery means repeatable excellence in packet loss % and round-trip latency and resilience against debugging BGP/OSPF routing flaps, MTU fragmentation, and TCP congestion control.",
         "keywords": [
           "networking",
-          "advanced",
-          "strategic",
-          "complex"
+          "senior-mastery"
         ],
         "track": "technical",
         "round_type": "mcq"

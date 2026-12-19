@@ -17,7 +17,12 @@
         ],
         "correct_answer": "A JavaScript runtime built on Chrome's V8 engine",
         "explanation": "Node.js is a JavaScript runtime built on Chrome's V8 JavaScript engine that allows JavaScript to run on the server-side.",
-        "keywords": ["nodejs", "runtime", "v8", "javascript"],
+        "keywords": [
+          "nodejs",
+          "runtime",
+          "v8",
+          "javascript"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -34,7 +39,12 @@
         ],
         "correct_answer": "Ryan Dahl",
         "explanation": "Node.js was created by Ryan Dahl in 2009.",
-        "keywords": ["nodejs", "creator", "ryan dahl", "history"],
+        "keywords": [
+          "nodejs",
+          "creator",
+          "ryan dahl",
+          "history"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -51,7 +61,12 @@
         ],
         "correct_answer": "A package manager for Node.js",
         "explanation": "npm (Node Package Manager) is the default package manager for Node.js that allows you to install and manage packages.",
-        "keywords": ["nodejs", "npm", "package manager", "dependencies"],
+        "keywords": [
+          "nodejs",
+          "npm",
+          "package manager",
+          "dependencies"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -68,7 +83,12 @@
         ],
         "correct_answer": "npm init",
         "explanation": "The npm init command initializes a new Node.js project and creates a package.json file.",
-        "keywords": ["nodejs", "npm init", "project", "package.json"],
+        "keywords": [
+          "nodejs",
+          "npm init",
+          "project",
+          "package.json"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -85,7 +105,12 @@
         ],
         "correct_answer": "To store project metadata and dependencies",
         "explanation": "package.json stores project metadata, dependencies, scripts, and other configuration information.",
-        "keywords": ["nodejs", "package.json", "metadata", "dependencies"],
+        "keywords": [
+          "nodejs",
+          "package.json",
+          "metadata",
+          "dependencies"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -102,7 +127,12 @@
         ],
         "correct_answer": "npm install package-name",
         "explanation": "The npm install command is used to install packages in a Node.js project.",
-        "keywords": ["nodejs", "npm install", "packages", "dependencies"],
+        "keywords": [
+          "nodejs",
+          "npm install",
+          "packages",
+          "dependencies"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -119,7 +149,14 @@
         ],
         "correct_answer": "require() is CommonJS, import is ES6 module syntax",
         "explanation": "require() is the CommonJS module syntax used in Node.js, while import is the newer ES6 module syntax.",
-        "keywords": ["nodejs", "require", "import", "modules", "commonjs", "es6"],
+        "keywords": [
+          "nodejs",
+          "require",
+          "import",
+          "modules",
+          "commonjs",
+          "es6"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -136,7 +173,12 @@
         ],
         "correct_answer": "A mechanism that handles asynchronous callbacks",
         "explanation": "The event loop is what allows Node.js to perform non-blocking I/O operations by offloading operations to the system kernel.",
-        "keywords": ["nodejs", "event loop", "asynchronous", "callbacks"],
+        "keywords": [
+          "nodejs",
+          "event loop",
+          "asynchronous",
+          "callbacks"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -153,7 +195,12 @@
         ],
         "correct_answer": "node filename.js",
         "explanation": "The node command followed by the filename is used to run a Node.js application.",
-        "keywords": ["nodejs", "node", "run", "application"],
+        "keywords": [
+          "nodejs",
+          "node",
+          "run",
+          "application"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -170,7 +217,12 @@
         ],
         "correct_answer": "A web framework for Node.js",
         "explanation": "Express.js is a fast, unopinionated, minimalist web framework for Node.js.",
-        "keywords": ["nodejs", "express", "web framework", "middleware"],
+        "keywords": [
+          "nodejs",
+          "express",
+          "web framework",
+          "middleware"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -187,7 +239,13 @@
         ],
         "correct_answer": "Using callbacks, promises, or async/await",
         "explanation": "Node.js supports multiple ways to handle asynchronous operations including callbacks, promises, and async/await.",
-        "keywords": ["nodejs", "asynchronous", "callbacks", "promises", "async/await"],
+        "keywords": [
+          "nodejs",
+          "asynchronous",
+          "callbacks",
+          "promises",
+          "async/await"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -204,7 +262,12 @@
         ],
         "correct_answer": "To access environment variables",
         "explanation": "process.env is an object that contains the user environment variables.",
-        "keywords": ["nodejs", "process.env", "environment", "variables"],
+        "keywords": [
+          "nodejs",
+          "process.env",
+          "environment",
+          "variables"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -221,7 +284,12 @@
         ],
         "correct_answer": "http.createServer()",
         "explanation": "The http.createServer() method is used to create an HTTP server in Node.js.",
-        "keywords": ["nodejs", "http", "server", "createServer"],
+        "keywords": [
+          "nodejs",
+          "http",
+          "server",
+          "createServer"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -238,7 +306,12 @@
         ],
         "correct_answer": "global",
         "explanation": "In Node.js, the global object is 'global', unlike in browsers where it's 'window'.",
-        "keywords": ["nodejs", "global", "object", "browser"],
+        "keywords": [
+          "nodejs",
+          "global",
+          "object",
+          "browser"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -255,7 +328,12 @@
         ],
         "correct_answer": "To handle file system operations",
         "explanation": "The fs module provides an API for interacting with the file system in Node.js.",
-        "keywords": ["nodejs", "fs", "file system", "files"],
+        "keywords": [
+          "nodejs",
+          "fs",
+          "file system",
+          "files"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -272,7 +350,12 @@
         ],
         "correct_answer": "fs.readFileSync()",
         "explanation": "fs.readFileSync() is the synchronous method to read a file in Node.js.",
-        "keywords": ["nodejs", "fs", "readFileSync", "synchronous"],
+        "keywords": [
+          "nodejs",
+          "fs",
+          "readFileSync",
+          "synchronous"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -289,7 +372,12 @@
         ],
         "correct_answer": "A function passed as an argument to another function to be executed later",
         "explanation": "A callback is a function passed as an argument to another function and executed after the completion of an operation.",
-        "keywords": ["nodejs", "callback", "function", "asynchronous"],
+        "keywords": [
+          "nodejs",
+          "callback",
+          "function",
+          "asynchronous"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -306,7 +394,12 @@
         ],
         "correct_answer": "Operations that don't block the execution thread",
         "explanation": "Non-blocking means that operations don't block the execution thread, allowing other operations to run concurrently.",
-        "keywords": ["nodejs", "non-blocking", "thread", "performance"],
+        "keywords": [
+          "nodejs",
+          "non-blocking",
+          "thread",
+          "performance"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -323,7 +416,12 @@
         ],
         "correct_answer": "With the first parameter of the callback function",
         "explanation": "In Node.js, error-first callbacks have the error as the first parameter of the callback function.",
-        "keywords": ["nodejs", "error handling", "callbacks", "error-first"],
+        "keywords": [
+          "nodejs",
+          "error handling",
+          "callbacks",
+          "error-first"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -340,7 +438,12 @@
         ],
         "correct_answer": "To handle file paths",
         "explanation": "The path module provides utilities for working with file and directory paths in Node.js.",
-        "keywords": ["nodejs", "path", "file paths", "directories"],
+        "keywords": [
+          "nodejs",
+          "path",
+          "file paths",
+          "directories"
+        ],
         "track": "technical",
         "round_type": "mcq"
       }
@@ -359,7 +462,13 @@
         ],
         "correct_answer": "process.nextTick() runs before I/O events, setImmediate() runs after I/O events",
         "explanation": "process.nextTick() fires immediately on the same phase, while setImmediate() fires on the following iteration or 'tick' of the event loop.",
-        "keywords": ["nodejs", "process.nextTick", "setImmediate", "event loop", "timing"],
+        "keywords": [
+          "nodejs",
+          "process.nextTick",
+          "setImmediate",
+          "event loop",
+          "timing"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -376,7 +485,13 @@
         ],
         "correct_answer": "Using multiple Node.js processes with the cluster module",
         "explanation": "Node.js uses the cluster module to create multiple processes that can share server ports and utilize multiple CPU cores.",
-        "keywords": ["nodejs", "multi-core", "cluster", "processes", "performance"],
+        "keywords": [
+          "nodejs",
+          "multi-core",
+          "cluster",
+          "processes",
+          "performance"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -393,7 +508,13 @@
         ],
         "correct_answer": "Objects that let you read data from a source or write data to a destination in continuous fashion",
         "explanation": "Streams are objects that let you read data from a source or write data to a destination continuously, making them memory-efficient.",
-        "keywords": ["nodejs", "streams", "data", "memory efficiency", "continuous"],
+        "keywords": [
+          "nodejs",
+          "streams",
+          "data",
+          "memory efficiency",
+          "continuous"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -410,7 +531,12 @@
         ],
         "correct_answer": "To handle binary data",
         "explanation": "Buffer class is used to handle binary data in Node.js, which is essential for working with files, network protocols, and other binary data sources.",
-        "keywords": ["nodejs", "buffer", "binary data", "data handling"],
+        "keywords": [
+          "nodejs",
+          "buffer",
+          "binary data",
+          "data handling"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -427,7 +553,13 @@
         ],
         "correct_answer": "Modules are cached after the first time they are loaded",
         "explanation": "When a module is required for the first time, it gets cached in the module system, so subsequent requires return the cached module.",
-        "keywords": ["nodejs", "modules", "caching", "require", "performance"],
+        "keywords": [
+          "nodejs",
+          "modules",
+          "caching",
+          "require",
+          "performance"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -444,7 +576,13 @@
         ],
         "correct_answer": "setTimeout runs once, setInterval runs repeatedly",
         "explanation": "setTimeout executes a function after a specified delay once, while setInterval executes a function repeatedly with a specified delay between executions.",
-        "keywords": ["nodejs", "setTimeout", "setInterval", "timers", "execution"],
+        "keywords": [
+          "nodejs",
+          "setTimeout",
+          "setInterval",
+          "timers",
+          "execution"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -461,7 +599,13 @@
         ],
         "correct_answer": "To handle events using publish-subscribe pattern",
         "explanation": "EventEmitter is a class that allows objects to emit custom events and register listeners for those events.",
-        "keywords": ["nodejs", "event emitter", "events", "publish-subscribe", "pattern"],
+        "keywords": [
+          "nodejs",
+          "event emitter",
+          "events",
+          "publish-subscribe",
+          "pattern"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -478,7 +622,13 @@
         ],
         "correct_answer": "By monitoring global variables, closures, event listeners, and using profiling tools",
         "explanation": "Memory leaks in Node.js can be prevented by monitoring global variables, closures, event listeners, and using tools like heap snapshots.",
-        "keywords": ["nodejs", "memory leaks", "performance", "profiling", "debugging"],
+        "keywords": [
+          "nodejs",
+          "memory leaks",
+          "performance",
+          "profiling",
+          "debugging"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -495,7 +645,13 @@
         ],
         "correct_answer": "Synchronous operations block the event loop, asynchronous operations don't",
         "explanation": "Synchronous operations block the event loop until they complete, while asynchronous operations allow other code to run during I/O operations.",
-        "keywords": ["nodejs", "synchronous", "asynchronous", "event loop", "blocking"],
+        "keywords": [
+          "nodejs",
+          "synchronous",
+          "asynchronous",
+          "event loop",
+          "blocking"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -512,7 +668,14 @@
         ],
         "correct_answer": "With error-first callbacks, Promises with .catch(), or async/await with try/catch",
         "explanation": "Different asynchronous patterns in Node.js require different error handling approaches depending on the method used.",
-        "keywords": ["nodejs", "error handling", "asynchronous", "callbacks", "promises", "async/await"],
+        "keywords": [
+          "nodejs",
+          "error handling",
+          "asynchronous",
+          "callbacks",
+          "promises",
+          "async/await"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -529,7 +692,13 @@
         ],
         "correct_answer": "To spawn and control child processes",
         "explanation": "The child_process module allows you to spawn child processes and communicate with them, enabling parallel execution of operations.",
-        "keywords": ["nodejs", "child_process", "processes", "parallel", "spawning"],
+        "keywords": [
+          "nodejs",
+          "child_process",
+          "processes",
+          "parallel",
+          "spawning"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -546,7 +715,13 @@
         ],
         "correct_answer": "Using the built-in dns module, which is asynchronous",
         "explanation": "Node.js provides a built-in dns module that performs DNS lookups asynchronously to avoid blocking the event loop.",
-        "keywords": ["nodejs", "dns", "lookups", "asynchronous", "networking"],
+        "keywords": [
+          "nodejs",
+          "dns",
+          "lookups",
+          "asynchronous",
+          "networking"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -563,7 +738,13 @@
         ],
         "correct_answer": "To intercept and modify request and response objects",
         "explanation": "Middleware functions in Express.js can modify req and res objects, end the request-response cycle, or call the next middleware.",
-        "keywords": ["nodejs", "express", "middleware", "request", "response"],
+        "keywords": [
+          "nodejs",
+          "express",
+          "middleware",
+          "request",
+          "response"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -580,7 +761,13 @@
         ],
         "correct_answer": "Cross-Origin Resource Sharing, handled with cors middleware",
         "explanation": "CORS (Cross-Origin Resource Sharing) is a security feature that restricts how resources can be shared across domains, handled in Node.js with the cors middleware.",
-        "keywords": ["nodejs", "cors", "security", "middleware", "cross-origin"],
+        "keywords": [
+          "nodejs",
+          "cors",
+          "security",
+          "middleware",
+          "cross-origin"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -597,7 +784,13 @@
         ],
         "correct_answer": "Using JWT tokens, sessions, OAuth, or other authentication strategies",
         "explanation": "Node.js supports various authentication methods including JWT tokens, sessions, OAuth, Passport.js, and others.",
-        "keywords": ["nodejs", "authentication", "jwt", "sessions", "passport"],
+        "keywords": [
+          "nodejs",
+          "authentication",
+          "jwt",
+          "sessions",
+          "passport"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -614,7 +807,13 @@
         ],
         "correct_answer": "To provide cryptographic functionality",
         "explanation": "The crypto module provides cryptographic functionality including hashing, HMAC, cipher, decipher, sign, and verify functions.",
-        "keywords": ["nodejs", "crypto", "cryptography", "security", "hashing"],
+        "keywords": [
+          "nodejs",
+          "crypto",
+          "cryptography",
+          "security",
+          "hashing"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -631,7 +830,13 @@
         ],
         "correct_answer": "Using libraries like Multer, Busboy, or Formidable",
         "explanation": "File uploads in Node.js are typically handled using specialized libraries that parse multipart form data.",
-        "keywords": ["nodejs", "file upload", "multer", "busboy", "formidable"],
+        "keywords": [
+          "nodejs",
+          "file upload",
+          "multer",
+          "busboy",
+          "formidable"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -648,7 +853,13 @@
         ],
         "correct_answer": "To create multiple worker processes to utilize multiple CPU cores",
         "explanation": "Clustering allows Node.js to create multiple worker processes that can share server ports and utilize multiple CPU cores effectively.",
-        "keywords": ["nodejs", "cluster", "performance", "multi-core", "scaling"],
+        "keywords": [
+          "nodejs",
+          "cluster",
+          "performance",
+          "multi-core",
+          "scaling"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -665,7 +876,14 @@
         ],
         "correct_answer": "Using database-specific drivers or ORMs like Mongoose for MongoDB or mysql2 for MySQL",
         "explanation": "Node.js connects to databases using specific drivers or Object-Relational Mapping (ORM) libraries.",
-        "keywords": ["nodejs", "database", "drivers", "orm", "mongoose", "mysql2"],
+        "keywords": [
+          "nodejs",
+          "database",
+          "drivers",
+          "orm",
+          "mongoose",
+          "mysql2"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -682,189 +900,216 @@
         ],
         "correct_answer": "To provide utility functions for debugging and object inspection",
         "explanation": "The util module provides utility functions for debugging, object inspection, and other common tasks in Node.js applications.",
-        "keywords": ["nodejs", "util", "utilities", "debugging", "inspection"],
+        "keywords": [
+          "nodejs",
+          "util",
+          "utilities",
+          "debugging",
+          "inspection"
+        ],
         "track": "technical",
         "round_type": "mcq"
       }
     ],
     "advanced": [
       {
-        "id": "NODE_ADVANCED_001",
-        "type": "open",
+        "id": "TECH_NODEJS_ADV_01",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Explain the internals of Node.js event loop phases. How do timers, pending callbacks, idle/prepare, poll, check, and close callbacks work together?",
-        "keywords": ["nodejs", "event loop", "internals", "phases", "performance", "asynchronous"],
+        "question": "Which complex challenge is characteristic of senior-level Node.js?",
+        "options": [
+          "Preventing 51% attacks, sybil attacks, and scaling throughput via layer 2 rollups",
+          "Preventing event loop blocking on cpu tasks and diagnosing memory leaks",
+          "Optimizing large matrix memory preallocation and profiling mex bottlenecks",
+          "Managing vendor lock-in, exit plans, and sla breach remedies constructively"
+        ],
+        "correct_answer": "Preventing event loop blocking on cpu tasks and diagnosing memory leaks",
+        "explanation": "At an advanced level, Node.js involves resolving preventing event loop blocking on CPU tasks and diagnosing memory leaks.",
+        "keywords": [
+          "nodejs",
+          "advanced",
+          "challenge"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "NODE_ADVANCED_002",
-        "type": "open",
+        "id": "TECH_NODEJS_ADV_02",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Describe the architecture of Node.js and how the V8 engine integrates with libuv. How does this architecture contribute to Node.js performance characteristics?",
-        "keywords": ["nodejs", "architecture", "v8", "libuv", "performance", "integration"],
+        "question": "When confronted with preventing event loop blocking on CPU tasks and diagnosing memory leaks in Node.js, what is the strongest architectural or strategic response?",
+        "options": [
+          "Apply temporary surface patches without measuring downstream effects",
+          "Address root causes systematically using handling async errors cleanly and avoiding synchronous fs calls in request handlers and verify via event loop utilization and requests per second",
+          "Ignore the warning signs until a major failure forces an emergency halt",
+          "Add unmonitored complexity without clear ownership"
+        ],
+        "correct_answer": "Address root causes systematically using handling async errors cleanly and avoiding synchronous fs calls in request handlers and verify via event loop utilization and requests per second",
+        "explanation": "Senior execution resolves preventing event loop blocking on CPU tasks and diagnosing memory leaks at the root while measuring event loop utilization and requests per second.",
+        "keywords": [
+          "nodejs",
+          "strategy"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "NODE_ADVANCED_003",
-        "type": "open",
+        "id": "TECH_NODEJS_ADV_03",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the memory management in Node.js. How does V8's garbage collection work, and what are the strategies for optimizing memory usage in Node.js applications?",
-        "keywords": ["nodejs", "memory management", "garbage collection", "v8", "optimization", "performance"],
+        "question": "How does preventing event loop blocking on CPU tasks and diagnosing memory leaks impact overall outcomes if left unaddressed in Node.js?",
+        "options": [
+          "It automatically improves reliability over time",
+          "It only affects cosmetic details with zero operational risk",
+          "It simplifies maintenance by removing guardrails",
+          "It degrades event loop utilization and requests per second and undermines running server-side JavaScript on Chrome's V8 engine for scalable I/O APIs"
+        ],
+        "correct_answer": "It degrades event loop utilization and requests per second and undermines running server-side JavaScript on Chrome's V8 engine for scalable I/O APIs",
+        "explanation": "Unresolved preventing event loop blocking on CPU tasks and diagnosing memory leaks directly harms event loop utilization and requests per second and compromises running server-side JavaScript on Chrome's V8 engine for scalable I/O APIs.",
+        "keywords": [
+          "nodejs",
+          "risk"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "NODE_ADVANCED_004",
-        "type": "open",
+        "id": "TECH_NODEJS_ADV_04",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Explain how to properly structure a large-scale Node.js application. What are the architectural patterns, dependency injection, and testing strategies involved?",
-        "keywords": ["nodejs", "architecture", "large-scale", "patterns", "dependency injection", "testing"],
+        "question": "In high-stakes environments, how should a lead practitioner govern Node.js?",
+        "options": [
+          "Establish measurable guardrails around event loop utilization and requests per second and audit handling async errors cleanly and avoiding synchronous fs calls in request handlers",
+          "Mandate manual sign-offs for every minor change without automation",
+          "Optimize exclusively for short-term speed regardless of failure risk",
+          "Eliminate retrospectives to save meeting time"
+        ],
+        "correct_answer": "Establish measurable guardrails around event loop utilization and requests per second and audit handling async errors cleanly and avoiding synchronous fs calls in request handlers",
+        "explanation": "Strong governance pairs handling async errors cleanly and avoiding synchronous fs calls in request handlers with continuous tracking of event loop utilization and requests per second.",
+        "keywords": [
+          "nodejs",
+          "governance"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "NODE_ADVANCED_005",
-        "type": "open",
+        "id": "TECH_NODEJS_ADV_05",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Describe the implementation of Node.js streams and their different types (Readable, Writable, Duplex, Transform). How do you properly handle backpressure?",
-        "keywords": ["nodejs", "streams", "readable", "writable", "backpressure", "implementation"],
+        "question": "Which advanced integration pattern elevates Node.js across an organization?",
+        "options": [
+          "Deferring all quality checks until after customer impact",
+          "Siloing {name} knowledge with a single individual",
+          "Combining streams, middleware pipelines, and cluster/worker threads with automated feedback loops on event loop utilization and requests per second",
+          "Replacing structured standards with ad-hoc tribal knowledge"
+        ],
+        "correct_answer": "Combining streams, middleware pipelines, and cluster/worker threads with automated feedback loops on event loop utilization and requests per second",
+        "explanation": "High-maturity organizations connect streams, middleware pipelines, and cluster/worker threads to continuous event loop utilization and requests per second feedback.",
+        "keywords": [
+          "nodejs",
+          "maturity"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "NODE_ADVANCED_006",
-        "type": "open",
+        "id": "TECH_NODEJS_ADV_06",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "How does Node.js clustering work internally? Explain the master-worker pattern, IPC communication, and load balancing mechanisms.",
-        "keywords": ["nodejs", "clustering", "master-worker", "ipc", "load balancing", "scaling"],
+        "question": "When mentoring a team on Node.js, which principle should you emphasize most?",
+        "options": [
+          "Treating symptoms quickly instead of investigating root causes",
+          "Handling async errors cleanly and avoiding synchronous fs calls in request handlers as the safeguard against preventing event loop blocking on CPU tasks and diagnosing memory leaks",
+          "Never questioning legacy conventions even when requirements change",
+          "Avoiding cross-functional reviews to move faster"
+        ],
+        "correct_answer": "Handling async errors cleanly and avoiding synchronous fs calls in request handlers as the safeguard against preventing event loop blocking on CPU tasks and diagnosing memory leaks",
+        "explanation": "Emphasizing handling async errors cleanly and avoiding synchronous fs calls in request handlers equips teams to prevent preventing event loop blocking on CPU tasks and diagnosing memory leaks.",
+        "keywords": [
+          "nodejs",
+          "mentoring"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "NODE_ADVANCED_007",
-        "type": "open",
+        "id": "TECH_NODEJS_ADV_07",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the security considerations in Node.js applications. What are the common vulnerabilities, and how do you implement proper security measures?",
-        "keywords": ["nodejs", "security", "vulnerabilities", "authentication", "authorization", "best practices"],
+        "question": "If two senior proposals for Node.js conflict, how should you decide between them?",
+        "options": [
+          "Evaluate both objectively against event loop utilization and requests per second, risks of preventing event loop blocking on CPU tasks and diagnosing memory leaks, and running server-side JavaScript on Chrome's V8 engine for scalable I/O APIs",
+          "Choose the newest trend without checking fit or risk",
+          "Avoid deciding and run both incompatible approaches simultaneously",
+          "Select whichever proposal has the longest slide deck"
+        ],
+        "correct_answer": "Evaluate both objectively against event loop utilization and requests per second, risks of preventing event loop blocking on CPU tasks and diagnosing memory leaks, and running server-side JavaScript on Chrome's V8 engine for scalable I/O APIs",
+        "explanation": "Objective evaluation weighs event loop utilization and requests per second, preventing event loop blocking on CPU tasks and diagnosing memory leaks risk, and alignment with running server-side JavaScript on Chrome's V8 engine for scalable I/O APIs.",
+        "keywords": [
+          "nodejs",
+          "decision-making"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "NODE_ADVANCED_008",
-        "type": "open",
+        "id": "TECH_NODEJS_ADV_08",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Explain how to implement microservices architecture with Node.js. What are the challenges, communication patterns, and service discovery mechanisms?",
-        "keywords": ["nodejs", "microservices", "architecture", "communication", "service discovery", "patterns"],
+        "question": "What is the subtle risk of over-engineering Node.js?",
+        "options": [
+          "Introducing unnecessary friction while failing to improve event loop utilization and requests per second or running server-side JavaScript on Chrome's V8 engine for scalable I/O APIs",
+          "Making workflows too simple and easy to maintain",
+          "Achieving excessively clear documentation for new team members",
+          "Reducing error rates faster than planned"
+        ],
+        "correct_answer": "Introducing unnecessary friction while failing to improve event loop utilization and requests per second or running server-side JavaScript on Chrome's V8 engine for scalable I/O APIs",
+        "explanation": "Over-engineering adds complexity without proportional gains in event loop utilization and requests per second or running server-side JavaScript on Chrome's V8 engine for scalable I/O APIs.",
+        "keywords": [
+          "nodejs",
+          "over-engineering"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "NODE_ADVANCED_009",
-        "type": "open",
+        "id": "TECH_NODEJS_ADV_09",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Describe the performance profiling and debugging techniques for Node.js applications. How do you identify bottlenecks and optimize performance?",
-        "keywords": ["nodejs", "performance", "profiling", "debugging", "optimization", "bottlenecks"],
+        "question": "After an incident involving preventing event loop blocking on CPU tasks and diagnosing memory leaks in Node.js, what should happen next?",
+        "options": [
+          "Hide the incident metrics so dashboards look unchanged",
+          "Conduct a blameless root-cause review and strengthen handling async errors cleanly and avoiding synchronous fs calls in request handlers",
+          "Blame a single contributor without improving the underlying workflow",
+          "Stop using {tools} altogether without a replacement plan"
+        ],
+        "correct_answer": "Conduct a blameless root-cause review and strengthen handling async errors cleanly and avoiding synchronous fs calls in request handlers",
+        "explanation": "Blameless postmortems turn preventing event loop blocking on CPU tasks and diagnosing memory leaks incidents into durable improvements in handling async errors cleanly and avoiding synchronous fs calls in request handlers.",
+        "keywords": [
+          "nodejs",
+          "postmortem"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "NODE_ADVANCED_010",
-        "type": "open",
+        "id": "TECH_NODEJS_ADV_10",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "How do you implement real-time applications with Node.js? Discuss WebSocket, Socket.IO, and handling millions of concurrent connections.",
-        "keywords": ["nodejs", "real-time", "websocket", "socket.io", "concurrency", "connections"],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NODE_ADVANCED_0011",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the module resolution algorithm in Node.js. How does it resolve require paths and handle different file extensions?",
-        "keywords": ["nodejs", "module resolution", "require", "algorithm", "paths", "extensions"],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NODE_ADVANCED_0012",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how to implement and optimize REST APIs with Node.js. What are the best practices for rate limiting, caching, and error handling?",
-        "keywords": ["nodejs", "rest api", "optimization", "rate limiting", "caching", "error handling"],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NODE_ADVANCED_0013",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the differences between CommonJS and ES Modules in Node.js. How do you handle interop between them?",
-        "keywords": ["nodejs", "commonjs", "es modules", "interop", "modules", "import"],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NODE_ADVANCED_0014",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain how to implement distributed tracing and monitoring in Node.js applications. What tools and techniques are available?",
-        "keywords": ["nodejs", "distributed tracing", "monitoring", "observability", "tools", "telemetry"],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NODE_ADVANCED_0015",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how to implement proper error handling and resilience patterns in Node.js applications. What are circuit breakers, retries, and fallbacks?",
-        "keywords": ["nodejs", "error handling", "resilience", "circuit breaker", "retry", "fallback"],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NODE_ADVANCED_0016",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "How do you handle database scaling and connection pooling in Node.js applications? What are the strategies for read/write separation?",
-        "keywords": ["nodejs", "database", "scaling", "connection pooling", "read/write", "separation"],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NODE_ADVANCED_0017",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the implementation of Node.js worker threads and how they differ from the cluster module. When should you use each?",
-        "keywords": ["nodejs", "worker threads", "cluster", "threads", "processes", "parallelism"],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NODE_ADVANCED_0018",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how to implement CI/CD pipelines for Node.js applications. What are the testing, deployment, and containerization strategies?",
-        "keywords": ["nodejs", "ci/cd", "pipeline", "testing", "deployment", "containerization"],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NODE_ADVANCED_0019",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the performance implications of different Node.js frameworks (Express, Koa, Fastify, NestJS). When would you choose each one?",
-        "keywords": ["nodejs", "frameworks", "express", "koa", "fastify", "nestjs", "performance"],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "NODE_ADVANCED_0020",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "How do you architect a Node.js application for horizontal scaling? Discuss load balancing, state management, and distributed caching strategies.",
-        "keywords": ["nodejs", "horizontal scaling", "load balancing", "state management", "caching", "distributed"],
+        "question": "Which outcome best demonstrates senior mastery of Node.js?",
+        "options": [
+          "Sustaining high event loop utilization and requests per second at scale while proactively preventing preventing event loop blocking on CPU tasks and diagnosing memory leaks",
+          "Ignoring evolving requirements once initial setup is finished",
+          "Delivering one-off results that cannot be repeated by the rest of the team",
+          "Requiring constant heroic firefighting to keep basic workflows alive"
+        ],
+        "correct_answer": "Sustaining high event loop utilization and requests per second at scale while proactively preventing preventing event loop blocking on CPU tasks and diagnosing memory leaks",
+        "explanation": "Senior mastery means repeatable excellence in event loop utilization and requests per second and resilience against preventing event loop blocking on CPU tasks and diagnosing memory leaks.",
+        "keywords": [
+          "nodejs",
+          "senior-mastery"
+        ],
         "track": "technical",
         "round_type": "mcq"
       }

@@ -1,1705 +1,209 @@
 {
-  "skill_name": "Virtual Machines Extended",
-  "skill_id": "virtual_machines_extended",
-  "description": "Comprehensive Virtual Machines concepts and applications with extensive question coverage",
+  "skill_name": "Virtual Machines",
+  "skill_id": "virtual_machines",
+  "track": "technical",
+  "description": "Technical assessment questions for Virtual Machines",
   "questions": {
     "easy": [
       {
-        "id": "VIRT_EASY_001",
+        "id": "TECH_VIRTUAL_MACHINES_EASY_01",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What does Virtual Machines stand for? Question #1",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What is the primary purpose of Virtual Machines?",
         "options": [
-          "Option A for question 1",
-          "Option B for question 1",
-          "Option C for question 1",
-          "Option D for question 1"
+          "Running isolated guest operating systems on virtualized compute hardware",
+          "Monitoring task, asset, or shipment progress accurately to spot delays early",
+          "Connecting physical sensor devices securely to cloud analytics and control",
+          "Organizing logistics, vendors, budgets, and timelines for seamless events"
         ],
-        "correct_answer": "Option A for question 1",
-        "explanation": "This is the explanation for question 1."
-      },
-      {
-        "id": "VIRT_EASY_002",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Virtual Machines? Question #2",
+        "correct_answer": "Running isolated guest operating systems on virtualized compute hardware",
+        "explanation": "Virtual Machines focuses on running isolated guest operating systems on virtualized compute hardware.",
         "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
+          "virtual_machines",
+          "fundamentals",
+          "purpose"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VIRT_EASY_003",
+        "id": "TECH_VIRTUAL_MACHINES_EASY_02",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "In which scenario would you typically use Virtual Machines? Question #3",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which tools, elements, or concepts are most directly associated with Virtual Machines?",
         "options": [
-          "Option A for question 3",
-          "Option B for question 3",
-          "Option C for question 3",
-          "Option D for question 3"
+          "Logs, Ping/Traceroute, Profiling, and Divide-and-Conquer",
+          "Reconnaissance, Scanning, Exploitation, and Reporting",
+          "Hypervisors, vCPU/RAM allocation, Snapshots, and Virtual NICs",
+          "Projects, IAM, Compute Engine, Cloud Storage, and BigQuery"
         ],
-        "correct_answer": "Option A for question 3",
-        "explanation": "This is the explanation for question 3."
-      },
-      {
-        "id": "VIRT_EASY_004",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Virtual Machines stand for? Question #4",
+        "correct_answer": "Hypervisors, vCPU/RAM allocation, Snapshots, and Virtual NICs",
+        "explanation": "Virtual Machines commonly relies on Hypervisors, vCPU/RAM allocation, Snapshots, and Virtual NICs.",
         "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
+          "virtual_machines",
+          "tools",
+          "basics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VIRT_EASY_005",
+        "id": "TECH_VIRTUAL_MACHINES_EASY_03",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of these is a common use case for Virtual Machines? Question #5",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which foundational concept is central to understanding Virtual Machines?",
         "options": [
-          "Option A for question 5",
-          "Option B for question 5",
-          "Option C for question 5",
-          "Option D for question 5"
+          "Type-1 vs type-2 hypervisors and vm isolation vs lightweight containers",
+          "Accounts (eoa vs contract), gas fees, and evm bytecode execution",
+          "Machine families, zones/regions, and ssh/firewall access configuration",
+          "Cell referencing (relative vs absolute $a$1) and structured tables"
         ],
-        "correct_answer": "Option A for question 5",
-        "explanation": "This is the explanation for question 5."
-      },
-      {
-        "id": "VIRT_EASY_006",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Virtual Machines? Question #6",
+        "correct_answer": "Type-1 vs type-2 hypervisors and vm isolation vs lightweight containers",
+        "explanation": "A core foundation of Virtual Machines is Type-1 vs Type-2 hypervisors and VM isolation vs lightweight containers.",
         "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
+          "virtual_machines",
+          "core",
+          "concept"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VIRT_EASY_007",
+        "id": "TECH_VIRTUAL_MACHINES_EASY_04",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What are the basic components of Virtual Machines? Question #7",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which practice is recommended as a standard best practice in Virtual Machines?",
         "options": [
-          "Option A for question 7",
-          "Option B for question 7",
-          "Option C for question 7",
-          "Option D for question 7"
+          "Checking nil receivers safely and managing weak delegate properties",
+          "Taking consistent snapshots before major os upgrades and patching hypervisors",
+          "Keeping a solid ground reference plane under high-speed signal traces",
+          "Storing sensitive tokens in keychain rather than userdefaults"
         ],
-        "correct_answer": "Option A for question 7",
-        "explanation": "This is the explanation for question 7."
-      },
-      {
-        "id": "VIRT_EASY_008",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Virtual Machines? Question #8",
+        "correct_answer": "Taking consistent snapshots before major os upgrades and patching hypervisors",
+        "explanation": "In Virtual Machines, taking consistent snapshots before major OS upgrades and patching hypervisors helps ensure consistent, reliable outcomes.",
         "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
+          "virtual_machines",
+          "best-practice"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VIRT_EASY_009",
+        "id": "TECH_VIRTUAL_MACHINES_EASY_05",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the primary purpose of Virtual Machines? Question #9",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which metric or standard is commonly tracked to evaluate success in Virtual Machines?",
         "options": [
-          "Option A for question 9",
-          "Option B for question 9",
-          "Option C for question 9",
-          "Option D for question 9"
+          "Task turnaround time and stakeholder satisfaction",
+          "Cpu steal % and vm uptime",
+          "Dashboard load time and extract refresh latency",
+          "Apk size and ui frame drop rate"
         ],
-        "correct_answer": "Option A for question 9",
-        "explanation": "This is the explanation for question 9."
-      },
-      {
-        "id": "VIRT_EASY_010",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Virtual Machines? Question #10",
+        "correct_answer": "Cpu steal % and vm uptime",
+        "explanation": "Cpu steal % and vm uptime is a standard indicator used to assess Virtual Machines.",
         "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
+          "virtual_machines",
+          "metrics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VIRT_EASY_011",
+        "id": "TECH_VIRTUAL_MACHINES_EASY_06",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which statement best describes Virtual Machines? Question #11",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When starting a task involving Virtual Machines, what should you prioritize first?",
         "options": [
-          "Option A for question 11",
-          "Option B for question 11",
-          "Option C for question 11",
-          "Option D for question 11"
+          "Skipping validation and ignoring CPU steal % and VM uptime",
+          "Understanding Type-1 vs Type-2 hypervisors and VM isolation vs lightweight containers and applying taking consistent snapshots before major OS upgrades and patching hypervisors",
+          "Replacing Hypervisors, vCPU/RAM allocation, Snapshots, and Virtual NICs with unverified manual guesswork",
+          "Applying random changes without checking requirements or inputs"
         ],
-        "correct_answer": "Option A for question 11",
-        "explanation": "This is the explanation for question 11."
-      },
-      {
-        "id": "VIRT_EASY_012",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Virtual Machines stand for? Question #12",
+        "correct_answer": "Understanding Type-1 vs Type-2 hypervisors and VM isolation vs lightweight containers and applying taking consistent snapshots before major OS upgrades and patching hypervisors",
+        "explanation": "Effective work in Virtual Machines starts with understanding Type-1 vs Type-2 hypervisors and VM isolation vs lightweight containers and following taking consistent snapshots before major OS upgrades and patching hypervisors.",
         "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
+          "virtual_machines",
+          "getting-started"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VIRT_EASY_013",
+        "id": "TECH_VIRTUAL_MACHINES_EASY_07",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which statement best describes Virtual Machines? Question #13",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "In a team setting, why is Virtual Machines valuable?",
         "options": [
-          "Option A for question 13",
-          "Option B for question 13",
-          "Option C for question 13",
-          "Option D for question 13"
+          "It guarantees zero planning is ever required on a project",
+          "It directly supports running isolated guest operating systems on virtualized compute hardware",
+          "It replaces all testing, verification, and peer review",
+          "It eliminates the need for any communication or documentation"
         ],
-        "correct_answer": "Option A for question 13",
-        "explanation": "This is the explanation for question 13."
-      },
-      {
-        "id": "VIRT_EASY_014",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Virtual Machines benefit software development? Question #14",
+        "correct_answer": "It directly supports running isolated guest operating systems on virtualized compute hardware",
+        "explanation": "Teams rely on Virtual Machines specifically because it enables running isolated guest operating systems on virtualized compute hardware.",
         "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
+          "virtual_machines",
+          "team-value"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VIRT_EASY_015",
+        "id": "TECH_VIRTUAL_MACHINES_EASY_08",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which statement best describes Virtual Machines? Question #15",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which statement accurately describes a basic building block of Virtual Machines?",
         "options": [
-          "Option A for question 15",
-          "Option B for question 15",
-          "Option C for question 15",
-          "Option D for question 15"
+          "It is only useful when CPU steal % and VM uptime is completely ignored",
+          "It operates without any structured rules, inputs, or feedback",
+          "It combines Hypervisors, vCPU/RAM allocation, Snapshots, and Virtual NICs to achieve running isolated guest operating systems on virtualized compute hardware",
+          "It avoids Hypervisors, vCPU/RAM allocation, Snapshots, and Virtual NICs completely in favor of undocumented shortcuts"
         ],
-        "correct_answer": "Option A for question 15",
-        "explanation": "This is the explanation for question 15."
-      },
-      {
-        "id": "VIRT_EASY_016",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Virtual Machines stand for? Question #16",
+        "correct_answer": "It combines Hypervisors, vCPU/RAM allocation, Snapshots, and Virtual NICs to achieve running isolated guest operating systems on virtualized compute hardware",
+        "explanation": "Virtual Machines uses Hypervisors, vCPU/RAM allocation, Snapshots, and Virtual NICs in a structured way to achieve running isolated guest operating systems on virtualized compute hardware.",
         "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
+          "virtual_machines",
+          "building-blocks"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VIRT_EASY_017",
+        "id": "TECH_VIRTUAL_MACHINES_EASY_09",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What are the basic components of Virtual Machines? Question #17",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What indicates a healthy baseline implementation of Virtual Machines?",
         "options": [
-          "Option A for question 17",
-          "Option B for question 17",
-          "Option C for question 17",
-          "Option D for question 17"
+          "Leaving configurations and expectations undocumented",
+          "Frequent ad-hoc fixes without tracking root causes",
+          "Consistent use of taking consistent snapshots before major OS upgrades and patching hypervisors with positive CPU steal % and VM uptime",
+          "Bypassing quality checks to rush initial delivery"
         ],
-        "correct_answer": "Option A for question 17",
-        "explanation": "This is the explanation for question 17."
-      },
-      {
-        "id": "VIRT_EASY_018",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Virtual Machines? Question #18",
+        "correct_answer": "Consistent use of taking consistent snapshots before major OS upgrades and patching hypervisors with positive CPU steal % and VM uptime",
+        "explanation": "A strong baseline in Virtual Machines demonstrates taking consistent snapshots before major OS upgrades and patching hypervisors and healthy CPU steal % and VM uptime.",
         "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
+          "virtual_machines",
+          "baseline"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VIRT_EASY_019",
+        "id": "TECH_VIRTUAL_MACHINES_EASY_10",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What does Virtual Machines stand for? Question #19",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which of the following would be considered a common beginner mistake in Virtual Machines?",
         "options": [
-          "Option A for question 19",
-          "Option B for question 19",
-          "Option C for question 19",
-          "Option D for question 19"
-        ],
-        "correct_answer": "Option A for question 19",
-        "explanation": "This is the explanation for question 19."
-      },
-      {
-        "id": "VIRT_EASY_020",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Virtual Machines? Question #20",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_EASY_021",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Virtual Machines benefit software development? Question #21",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 21",
-          "Option B for question 21",
-          "Option C for question 21",
-          "Option D for question 21"
-        ],
-        "correct_answer": "Option A for question 21",
-        "explanation": "This is the explanation for question 21."
-      },
-      {
-        "id": "VIRT_EASY_022",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Virtual Machines? Question #22",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_EASY_023",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Virtual Machines? Question #23",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 23",
-          "Option B for question 23",
-          "Option C for question 23",
-          "Option D for question 23"
-        ],
-        "correct_answer": "Option A for question 23",
-        "explanation": "This is the explanation for question 23."
-      },
-      {
-        "id": "VIRT_EASY_024",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Virtual Machines? Question #24",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_EASY_025",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Virtual Machines? Question #25",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 25",
-          "Option B for question 25",
-          "Option C for question 25",
-          "Option D for question 25"
-        ],
-        "correct_answer": "Option A for question 25",
-        "explanation": "This is the explanation for question 25."
-      },
-      {
-        "id": "VIRT_EASY_026",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Virtual Machines? Question #26",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_EASY_027",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Virtual Machines? Question #27",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 27",
-          "Option B for question 27",
-          "Option C for question 27",
-          "Option D for question 27"
-        ],
-        "correct_answer": "Option A for question 27",
-        "explanation": "This is the explanation for question 27."
-      },
-      {
-        "id": "VIRT_EASY_028",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Virtual Machines? Question #28",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_EASY_029",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Virtual Machines? Question #29",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 29",
-          "Option B for question 29",
-          "Option C for question 29",
-          "Option D for question 29"
-        ],
-        "correct_answer": "Option A for question 29",
-        "explanation": "This is the explanation for question 29."
-      },
-      {
-        "id": "VIRT_EASY_030",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Virtual Machines? Question #30",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_EASY_031",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Virtual Machines? Question #31",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 31",
-          "Option B for question 31",
-          "Option C for question 31",
-          "Option D for question 31"
-        ],
-        "correct_answer": "Option A for question 31",
-        "explanation": "This is the explanation for question 31."
-      },
-      {
-        "id": "VIRT_EASY_032",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Virtual Machines? Question #32",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_EASY_033",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Virtual Machines? Question #33",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 33",
-          "Option B for question 33",
-          "Option C for question 33",
-          "Option D for question 33"
-        ],
-        "correct_answer": "Option A for question 33",
-        "explanation": "This is the explanation for question 33."
-      },
-      {
-        "id": "VIRT_EASY_034",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Virtual Machines stand for? Question #34",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_EASY_035",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Virtual Machines? Question #35",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 35",
-          "Option B for question 35",
-          "Option C for question 35",
-          "Option D for question 35"
-        ],
-        "correct_answer": "Option A for question 35",
-        "explanation": "This is the explanation for question 35."
-      },
-      {
-        "id": "VIRT_EASY_036",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Virtual Machines? Question #36",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_EASY_037",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Virtual Machines benefit software development? Question #37",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 37",
-          "Option B for question 37",
-          "Option C for question 37",
-          "Option D for question 37"
-        ],
-        "correct_answer": "Option A for question 37",
-        "explanation": "This is the explanation for question 37."
-      },
-      {
-        "id": "VIRT_EASY_038",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Virtual Machines? Question #38",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_EASY_039",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Virtual Machines? Question #39",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 39",
-          "Option B for question 39",
-          "Option C for question 39",
-          "Option D for question 39"
-        ],
-        "correct_answer": "Option A for question 39",
-        "explanation": "This is the explanation for question 39."
-      },
-      {
-        "id": "VIRT_EASY_040",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Virtual Machines? Question #40",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_EASY_041",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Virtual Machines benefit software development? Question #41",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 41",
-          "Option B for question 41",
-          "Option C for question 41",
-          "Option D for question 41"
-        ],
-        "correct_answer": "Option A for question 41",
-        "explanation": "This is the explanation for question 41."
-      },
-      {
-        "id": "VIRT_EASY_042",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Virtual Machines? Question #42",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_EASY_043",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Virtual Machines? Question #43",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 43",
-          "Option B for question 43",
-          "Option C for question 43",
-          "Option D for question 43"
-        ],
-        "correct_answer": "Option A for question 43",
-        "explanation": "This is the explanation for question 43."
-      },
-      {
-        "id": "VIRT_EASY_044",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Virtual Machines stand for? Question #44",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_EASY_045",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Virtual Machines? Question #45",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 45",
-          "Option B for question 45",
-          "Option C for question 45",
-          "Option D for question 45"
-        ],
-        "correct_answer": "Option A for question 45",
-        "explanation": "This is the explanation for question 45."
-      },
-      {
-        "id": "VIRT_EASY_046",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Virtual Machines? Question #46",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_EASY_047",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Virtual Machines? Question #47",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 47",
-          "Option B for question 47",
-          "Option C for question 47",
-          "Option D for question 47"
-        ],
-        "correct_answer": "Option A for question 47",
-        "explanation": "This is the explanation for question 47."
-      },
-      {
-        "id": "VIRT_EASY_048",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Virtual Machines? Question #48",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_EASY_049",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Virtual Machines? Question #49",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 49",
-          "Option B for question 49",
-          "Option C for question 49",
-          "Option D for question 49"
-        ],
-        "correct_answer": "Option A for question 49",
-        "explanation": "This is the explanation for question 49."
-      },
-      {
-        "id": "VIRT_EASY_050",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Virtual Machines? Question #50",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_EASY_051",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Virtual Machines benefit software development? Question #51",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 51",
-          "Option B for question 51",
-          "Option C for question 51",
-          "Option D for question 51"
-        ],
-        "correct_answer": "Option A for question 51",
-        "explanation": "This is the explanation for question 51."
-      },
-      {
-        "id": "VIRT_EASY_052",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Virtual Machines? Question #52",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_EASY_053",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Virtual Machines? Question #53",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 53",
-          "Option B for question 53",
-          "Option C for question 53",
-          "Option D for question 53"
-        ],
-        "correct_answer": "Option A for question 53",
-        "explanation": "This is the explanation for question 53."
-      },
-      {
-        "id": "VIRT_EASY_054",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Virtual Machines? Question #54",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_EASY_055",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Virtual Machines? Question #55",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 55",
-          "Option B for question 55",
-          "Option C for question 55",
-          "Option D for question 55"
-        ],
-        "correct_answer": "Option A for question 55",
-        "explanation": "This is the explanation for question 55."
-      },
-      {
-        "id": "VIRT_EASY_056",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Virtual Machines? Question #56",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_EASY_057",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Virtual Machines stand for? Question #57",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 57",
-          "Option B for question 57",
-          "Option C for question 57",
-          "Option D for question 57"
-        ],
-        "correct_answer": "Option A for question 57",
-        "explanation": "This is the explanation for question 57."
-      },
-      {
-        "id": "VIRT_EASY_058",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Virtual Machines? Question #58",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_EASY_059",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Virtual Machines? Question #59",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 59",
-          "Option B for question 59",
-          "Option C for question 59",
-          "Option D for question 59"
-        ],
-        "correct_answer": "Option A for question 59",
-        "explanation": "This is the explanation for question 59."
-      },
-      {
-        "id": "VIRT_EASY_060",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Virtual Machines? Question #60",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_EASY_061",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Virtual Machines stand for? Question #61",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 61",
-          "Option B for question 61",
-          "Option C for question 61",
-          "Option D for question 61"
-        ],
-        "correct_answer": "Option A for question 61",
-        "explanation": "This is the explanation for question 61."
-      },
-      {
-        "id": "VIRT_EASY_062",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Virtual Machines benefit software development? Question #62",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_EASY_063",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Virtual Machines? Question #63",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 63",
-          "Option B for question 63",
-          "Option C for question 63",
-          "Option D for question 63"
-        ],
-        "correct_answer": "Option A for question 63",
-        "explanation": "This is the explanation for question 63."
-      },
-      {
-        "id": "VIRT_EASY_064",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Virtual Machines? Question #64",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_EASY_065",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Virtual Machines? Question #65",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 65",
-          "Option B for question 65",
-          "Option C for question 65",
-          "Option D for question 65"
-        ],
-        "correct_answer": "Option A for question 65",
-        "explanation": "This is the explanation for question 65."
-      },
-      {
-        "id": "VIRT_EASY_066",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Virtual Machines? Question #66",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_EASY_067",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Virtual Machines? Question #67",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 67",
-          "Option B for question 67",
-          "Option C for question 67",
-          "Option D for question 67"
-        ],
-        "correct_answer": "Option A for question 67",
-        "explanation": "This is the explanation for question 67."
-      },
-      {
-        "id": "VIRT_EASY_068",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Virtual Machines? Question #68",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_EASY_069",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Virtual Machines? Question #69",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 69",
-          "Option B for question 69",
-          "Option C for question 69",
-          "Option D for question 69"
-        ],
-        "correct_answer": "Option A for question 69",
-        "explanation": "This is the explanation for question 69."
-      },
-      {
-        "id": "VIRT_EASY_070",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Virtual Machines? Question #70",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_EASY_071",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Virtual Machines stand for? Question #71",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 71",
-          "Option B for question 71",
-          "Option C for question 71",
-          "Option D for question 71"
-        ],
-        "correct_answer": "Option A for question 71",
-        "explanation": "This is the explanation for question 71."
-      },
-      {
-        "id": "VIRT_EASY_072",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Virtual Machines stand for? Question #72",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_EASY_073",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Virtual Machines? Question #73",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 73",
-          "Option B for question 73",
-          "Option C for question 73",
-          "Option D for question 73"
-        ],
-        "correct_answer": "Option A for question 73",
-        "explanation": "This is the explanation for question 73."
-      },
-      {
-        "id": "VIRT_EASY_074",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Virtual Machines? Question #74",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_EASY_075",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Virtual Machines? Question #75",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 75",
-          "Option B for question 75",
-          "Option C for question 75",
-          "Option D for question 75"
-        ],
-        "correct_answer": "Option A for question 75",
-        "explanation": "This is the explanation for question 75."
-      },
-      {
-        "id": "VIRT_EASY_076",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Virtual Machines? Question #76",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_EASY_077",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Virtual Machines? Question #77",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 77",
-          "Option B for question 77",
-          "Option C for question 77",
-          "Option D for question 77"
-        ],
-        "correct_answer": "Option A for question 77",
-        "explanation": "This is the explanation for question 77."
-      },
-      {
-        "id": "VIRT_EASY_078",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Virtual Machines stand for? Question #78",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_EASY_079",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Virtual Machines? Question #79",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 79",
-          "Option B for question 79",
-          "Option C for question 79",
-          "Option D for question 79"
-        ],
-        "correct_answer": "Option A for question 79",
-        "explanation": "This is the explanation for question 79."
-      },
-      {
-        "id": "VIRT_EASY_080",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Virtual Machines? Question #80",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_EASY_081",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Virtual Machines stand for? Question #81",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 81",
-          "Option B for question 81",
-          "Option C for question 81",
-          "Option D for question 81"
-        ],
-        "correct_answer": "Option A for question 81",
-        "explanation": "This is the explanation for question 81."
-      },
-      {
-        "id": "VIRT_EASY_082",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Virtual Machines benefit software development? Question #82",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_EASY_083",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Virtual Machines benefit software development? Question #83",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 83",
-          "Option B for question 83",
-          "Option C for question 83",
-          "Option D for question 83"
-        ],
-        "correct_answer": "Option A for question 83",
-        "explanation": "This is the explanation for question 83."
-      },
-      {
-        "id": "VIRT_EASY_084",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Virtual Machines? Question #84",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_EASY_085",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Virtual Machines stand for? Question #85",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 85",
-          "Option B for question 85",
-          "Option C for question 85",
-          "Option D for question 85"
-        ],
-        "correct_answer": "Option A for question 85",
-        "explanation": "This is the explanation for question 85."
-      },
-      {
-        "id": "VIRT_EASY_086",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Virtual Machines? Question #86",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_EASY_087",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Virtual Machines? Question #87",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 87",
-          "Option B for question 87",
-          "Option C for question 87",
-          "Option D for question 87"
-        ],
-        "correct_answer": "Option A for question 87",
-        "explanation": "This is the explanation for question 87."
-      },
-      {
-        "id": "VIRT_EASY_088",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Virtual Machines? Question #88",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_EASY_089",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Virtual Machines? Question #89",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 89",
-          "Option B for question 89",
-          "Option C for question 89",
-          "Option D for question 89"
-        ],
-        "correct_answer": "Option A for question 89",
-        "explanation": "This is the explanation for question 89."
-      },
-      {
-        "id": "VIRT_EASY_090",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Virtual Machines stand for? Question #90",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_EASY_091",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Virtual Machines? Question #91",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 91",
-          "Option B for question 91",
-          "Option C for question 91",
-          "Option D for question 91"
-        ],
-        "correct_answer": "Option A for question 91",
-        "explanation": "This is the explanation for question 91."
-      },
-      {
-        "id": "VIRT_EASY_092",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Virtual Machines? Question #92",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_EASY_093",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Virtual Machines? Question #93",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 93",
-          "Option B for question 93",
-          "Option C for question 93",
-          "Option D for question 93"
-        ],
-        "correct_answer": "Option A for question 93",
-        "explanation": "This is the explanation for question 93."
-      },
-      {
-        "id": "VIRT_EASY_094",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Virtual Machines? Question #94",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_EASY_095",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Virtual Machines? Question #95",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 95",
-          "Option B for question 95",
-          "Option C for question 95",
-          "Option D for question 95"
-        ],
-        "correct_answer": "Option A for question 95",
-        "explanation": "This is the explanation for question 95."
-      },
-      {
-        "id": "VIRT_EASY_096",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Virtual Machines? Question #96",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_EASY_097",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Virtual Machines? Question #97",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 97",
-          "Option B for question 97",
-          "Option C for question 97",
-          "Option D for question 97"
-        ],
-        "correct_answer": "Option A for question 97",
-        "explanation": "This is the explanation for question 97."
-      },
-      {
-        "id": "VIRT_EASY_098",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Virtual Machines? Question #98",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_EASY_099",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Virtual Machines? Question #99",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 99",
-          "Option B for question 99",
-          "Option C for question 99",
-          "Option D for question 99"
-        ],
-        "correct_answer": "Option A for question 99",
-        "explanation": "This is the explanation for question 99."
-      },
-      {
-        "id": "VIRT_EASY_100",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Virtual Machines? Question #100",
-        "keywords": [
-          "virtual machines",
-          "basic",
-          "fundamental"
+          "Aligning deliverables with running isolated guest operating systems on virtualized compute hardware",
+          "Monitoring CPU steal % and VM uptime to confirm outcomes",
+          "Carefully utilizing Hypervisors, vCPU/RAM allocation, Snapshots, and Virtual NICs according to established standards",
+          "Neglecting Type-1 vs Type-2 hypervisors and VM isolation vs lightweight containers and failing to apply taking consistent snapshots before major OS upgrades and patching hypervisors"
+        ],
+        "correct_answer": "Neglecting Type-1 vs Type-2 hypervisors and VM isolation vs lightweight containers and failing to apply taking consistent snapshots before major OS upgrades and patching hypervisors",
+        "explanation": "Beginners often overlook Type-1 vs Type-2 hypervisors and VM isolation vs lightweight containers or skip taking consistent snapshots before major OS upgrades and patching hypervisors, causing preventable errors.",
+        "keywords": [
+          "virtual_machines",
+          "mistakes"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -1707,1701 +211,202 @@
     ],
     "medium": [
       {
-        "id": "VIRT_MEDIUM_001",
+        "id": "TECH_VIRTUAL_MACHINES_MED_01",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How can you optimize Virtual Machines for better results? Question #1",
+        "question": "Which intermediate technique or mechanism is essential for effective Virtual Machines?",
+        "options": [
+          "Conducting safety walkthroughs, near-miss reporting, and ergonomics checks",
+          "Batching similar tasks, automating templates, and measuring cycle times",
+          "Diagnosing post beep codes, thermal throttling, psu rails, and ecc memory faults",
+          "Live migration, disk snapshots, cloud-init provisioning, and right-sizing"
+        ],
+        "correct_answer": "Live migration, disk snapshots, cloud-init provisioning, and right-sizing",
+        "explanation": "At an intermediate level, Virtual Machines requires mastering live migration, disk snapshots, cloud-init provisioning, and right-sizing.",
         "keywords": [
-          "virtual machines",
+          "virtual_machines",
           "intermediate",
-          "application"
+          "technique"
         ],
         "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 1",
-          "Option B for medium question 1",
-          "Option C for medium question 1",
-          "Option D for medium question 1"
-        ],
-        "correct_answer": "Option B for medium question 1",
-        "explanation": "This is the explanation for medium question 1."
+        "round_type": "mcq"
       },
       {
-        "id": "VIRT_MEDIUM_002",
-        "type": "open",
+        "id": "TECH_VIRTUAL_MACHINES_MED_02",
+        "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Virtual Machines integrate with other technologies? Question #2",
+        "question": "When applying Virtual Machines to a real project, how does live migration help?",
+        "options": [
+          "It prevents other team members from reviewing your work",
+          "It intentionally increases complexity with no measurable benefit",
+          "It removes the need to measure CPU steal % and VM uptime",
+          "It improves reliability and supports running isolated guest operating systems on virtualized compute hardware"
+        ],
+        "correct_answer": "It improves reliability and supports running isolated guest operating systems on virtualized compute hardware",
+        "explanation": "Using live migration strengthens execution and directly supports running isolated guest operating systems on virtualized compute hardware.",
         "keywords": [
-          "virtual machines",
-          "intermediate",
+          "virtual_machines",
           "application"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VIRT_MEDIUM_003",
+        "id": "TECH_VIRTUAL_MACHINES_MED_03",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What best practices should be followed for Virtual Machines? Question #3",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "If quality drops during a Virtual Machines workflow, what is the most effective diagnostic step?",
         "options": [
-          "Option A for medium question 3",
-          "Option B for medium question 3",
-          "Option C for medium question 3",
-          "Option D for medium question 3"
+          "Ignore edge cases since they rarely occur in testing",
+          "Proceed to final delivery without investigating the cause",
+          "Review how Hypervisors, vCPU/RAM allocation, Snapshots, and Virtual NICs are applied and verify CPU steal % and VM uptime",
+          "Disable logging and metrics to speed up execution"
         ],
-        "correct_answer": "Option B for medium question 3",
-        "explanation": "This is the explanation for medium question 3."
-      },
-      {
-        "id": "VIRT_MEDIUM_004",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Virtual Machines? Question #4",
+        "correct_answer": "Review how Hypervisors, vCPU/RAM allocation, Snapshots, and Virtual NICs are applied and verify CPU steal % and VM uptime",
+        "explanation": "Checking Hypervisors, vCPU/RAM allocation, Snapshots, and Virtual NICs usage and CPU steal % and VM uptime quickly isolates where Virtual Machines is failing.",
         "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
+          "virtual_machines",
+          "diagnostics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VIRT_MEDIUM_005",
+        "id": "TECH_VIRTUAL_MACHINES_MED_04",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Virtual Machines compare to alternative approaches? Question #5",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "How do Hypervisors, vCPU/RAM allocation, Snapshots, and Virtual NICs relate to live migration in Virtual Machines?",
         "options": [
-          "Option A for medium question 5",
-          "Option B for medium question 5",
-          "Option C for medium question 5",
-          "Option D for medium question 5"
+          "They are mutually exclusive and cannot be used together",
+          "Neither has any impact on project outcomes",
+          "Hypervisors, vCPU/RAM allocation, Snapshots, and Virtual NICs only apply after live migration is removed",
+          "Hypervisors, vCPU/RAM allocation, Snapshots, and Virtual NICs provide the concrete foundation for executing live migration"
         ],
-        "correct_answer": "Option B for medium question 5",
-        "explanation": "This is the explanation for medium question 5."
-      },
-      {
-        "id": "VIRT_MEDIUM_006",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Virtual Machines? Question #6",
+        "correct_answer": "Hypervisors, vCPU/RAM allocation, Snapshots, and Virtual NICs provide the concrete foundation for executing live migration",
+        "explanation": "Practitioners use Hypervisors, vCPU/RAM allocation, Snapshots, and Virtual NICs to implement live migration effectively.",
         "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
+          "virtual_machines",
+          "integration"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VIRT_MEDIUM_007",
+        "id": "TECH_VIRTUAL_MACHINES_MED_05",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Virtual Machines compare to alternative approaches? Question #7",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which approach best prevents recurring mistakes in Virtual Machines?",
         "options": [
-          "Option A for medium question 7",
-          "Option B for medium question 7",
-          "Option C for medium question 7",
-          "Option D for medium question 7"
+          "Relying solely on memory during high-pressure deadlines",
+          "Making undocumented changes directly in final deliverables",
+          "Standardizing taking consistent snapshots before major OS upgrades and patching hypervisors and tracking CPU steal % and VM uptime consistently",
+          "Skipping peer review whenever timelines are tight"
         ],
-        "correct_answer": "Option B for medium question 7",
-        "explanation": "This is the explanation for medium question 7."
-      },
-      {
-        "id": "VIRT_MEDIUM_008",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Virtual Machines? Question #8",
+        "correct_answer": "Standardizing taking consistent snapshots before major OS upgrades and patching hypervisors and tracking CPU steal % and VM uptime consistently",
+        "explanation": "Consistent taking consistent snapshots before major OS upgrades and patching hypervisors paired with CPU steal % and VM uptime tracking prevents repeat defects.",
         "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
+          "virtual_machines",
+          "quality"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VIRT_MEDIUM_009",
+        "id": "TECH_VIRTUAL_MACHINES_MED_06",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How can you optimize Virtual Machines for better results? Question #9",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which scenario shows proper intermediate mastery of Virtual Machines?",
         "options": [
-          "Option A for medium question 9",
-          "Option B for medium question 9",
-          "Option C for medium question 9",
-          "Option D for medium question 9"
+          "Copying unverified templates without adapting them to requirements",
+          "Optimizing vanity outputs while ignoring core stakeholder needs",
+          "Working in isolation without validating assumptions",
+          "Applying live migration, disk snapshots, cloud-init provisioning, and right-sizing while upholding taking consistent snapshots before major OS upgrades and patching hypervisors"
         ],
-        "correct_answer": "Option B for medium question 9",
-        "explanation": "This is the explanation for medium question 9."
-      },
-      {
-        "id": "VIRT_MEDIUM_010",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Virtual Machines be avoided? Question #10",
+        "correct_answer": "Applying live migration, disk snapshots, cloud-init provisioning, and right-sizing while upholding taking consistent snapshots before major OS upgrades and patching hypervisors",
+        "explanation": "Intermediate proficiency combines live migration, disk snapshots, cloud-init provisioning, and right-sizing with taking consistent snapshots before major OS upgrades and patching hypervisors.",
         "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
+          "virtual_machines",
+          "mastery"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VIRT_MEDIUM_011",
+        "id": "TECH_VIRTUAL_MACHINES_MED_07",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the key challenges when working with Virtual Machines? Question #11",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When scaling Virtual Machines across a growing team, what becomes most critical?",
         "options": [
-          "Option A for medium question 11",
-          "Option B for medium question 11",
-          "Option C for medium question 11",
-          "Option D for medium question 11"
+          "Hiding {metric} results from contributors",
+          "Clear standards around Type-1 vs Type-2 hypervisors and VM isolation vs lightweight containers and taking consistent snapshots before major OS upgrades and patching hypervisors",
+          "Removing all automated or peer verification steps",
+          "Allowing every team member to invent incompatible conventions"
         ],
-        "correct_answer": "Option B for medium question 11",
-        "explanation": "This is the explanation for medium question 11."
-      },
-      {
-        "id": "VIRT_MEDIUM_012",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Virtual Machines compare to alternative approaches? Question #12",
+        "correct_answer": "Clear standards around Type-1 vs Type-2 hypervisors and VM isolation vs lightweight containers and taking consistent snapshots before major OS upgrades and patching hypervisors",
+        "explanation": "Scaling Virtual Machines depends on shared standards for Type-1 vs Type-2 hypervisors and VM isolation vs lightweight containers and taking consistent snapshots before major OS upgrades and patching hypervisors.",
         "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
+          "virtual_machines",
+          "scaling"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VIRT_MEDIUM_013",
+        "id": "TECH_VIRTUAL_MACHINES_MED_08",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How would you implement Virtual Machines in a real-world scenario? Question #13",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "During a review of Virtual Machines deliverables, which question is most important to ask?",
         "options": [
-          "Option A for medium question 13",
-          "Option B for medium question 13",
-          "Option C for medium question 13",
-          "Option D for medium question 13"
+          "How can we avoid documenting the rationale behind key choices?",
+          "Can we ship this without checking edge cases or requirements?",
+          "Does this satisfy taking consistent snapshots before major OS upgrades and patching hypervisors and measurably improve CPU steal % and VM uptime?",
+          "Which verification steps can be skipped permanently?"
         ],
-        "correct_answer": "Option B for medium question 13",
-        "explanation": "This is the explanation for medium question 13."
-      },
-      {
-        "id": "VIRT_MEDIUM_014",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Virtual Machines be avoided? Question #14",
+        "correct_answer": "Does this satisfy taking consistent snapshots before major OS upgrades and patching hypervisors and measurably improve CPU steal % and VM uptime?",
+        "explanation": "Effective reviews verify adherence to taking consistent snapshots before major OS upgrades and patching hypervisors and impact on CPU steal % and VM uptime.",
         "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
+          "virtual_machines",
+          "review"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VIRT_MEDIUM_015",
+        "id": "TECH_VIRTUAL_MACHINES_MED_09",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the key challenges when working with Virtual Machines? Question #15",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which trade-off must practitioners manage regularly in Virtual Machines?",
         "options": [
-          "Option A for medium question 15",
-          "Option B for medium question 15",
-          "Option C for medium question 15",
-          "Option D for medium question 15"
+          "Balancing delivery speed against taking consistent snapshots before major OS upgrades and patching hypervisors and CPU steal % and VM uptime",
+          "Choosing between accurate results and complete guesswork",
+          "Deciding whether to track any requirements at all",
+          "Avoiding all collaboration with adjacent roles"
         ],
-        "correct_answer": "Option B for medium question 15",
-        "explanation": "This is the explanation for medium question 15."
-      },
-      {
-        "id": "VIRT_MEDIUM_016",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Virtual Machines compare to alternative approaches? Question #16",
+        "correct_answer": "Balancing delivery speed against taking consistent snapshots before major OS upgrades and patching hypervisors and CPU steal % and VM uptime",
+        "explanation": "Real-world Virtual Machines requires balancing speed with taking consistent snapshots before major OS upgrades and patching hypervisors and strong CPU steal % and VM uptime.",
         "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
+          "virtual_machines",
+          "tradeoffs"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VIRT_MEDIUM_017",
+        "id": "TECH_VIRTUAL_MACHINES_MED_10",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How can you optimize Virtual Machines for better results? Question #17",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What distinguishes an intermediate Virtual Machines practitioner from a beginner?",
         "options": [
-          "Option A for medium question 17",
-          "Option B for medium question 17",
-          "Option C for medium question 17",
-          "Option D for medium question 17"
-        ],
-        "correct_answer": "Option B for medium question 17",
-        "explanation": "This is the explanation for medium question 17."
-      },
-      {
-        "id": "VIRT_MEDIUM_018",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Virtual Machines? Question #18",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_MEDIUM_019",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Virtual Machines in a project? Question #19",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 19",
-          "Option B for medium question 19",
-          "Option C for medium question 19",
-          "Option D for medium question 19"
-        ],
-        "correct_answer": "Option B for medium question 19",
-        "explanation": "This is the explanation for medium question 19."
-      },
-      {
-        "id": "VIRT_MEDIUM_020",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Virtual Machines integrate with other technologies? Question #20",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_MEDIUM_021",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Virtual Machines be avoided? Question #21",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 21",
-          "Option B for medium question 21",
-          "Option C for medium question 21",
-          "Option D for medium question 21"
-        ],
-        "correct_answer": "Option B for medium question 21",
-        "explanation": "This is the explanation for medium question 21."
-      },
-      {
-        "id": "VIRT_MEDIUM_022",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Virtual Machines? Question #22",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_MEDIUM_023",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Virtual Machines? Question #23",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 23",
-          "Option B for medium question 23",
-          "Option C for medium question 23",
-          "Option D for medium question 23"
-        ],
-        "correct_answer": "Option B for medium question 23",
-        "explanation": "This is the explanation for medium question 23."
-      },
-      {
-        "id": "VIRT_MEDIUM_024",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Virtual Machines in a real-world scenario? Question #24",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_MEDIUM_025",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Virtual Machines? Question #25",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 25",
-          "Option B for medium question 25",
-          "Option C for medium question 25",
-          "Option D for medium question 25"
-        ],
-        "correct_answer": "Option B for medium question 25",
-        "explanation": "This is the explanation for medium question 25."
-      },
-      {
-        "id": "VIRT_MEDIUM_026",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Virtual Machines in a project? Question #26",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_MEDIUM_027",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Virtual Machines? Question #27",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 27",
-          "Option B for medium question 27",
-          "Option C for medium question 27",
-          "Option D for medium question 27"
-        ],
-        "correct_answer": "Option B for medium question 27",
-        "explanation": "This is the explanation for medium question 27."
-      },
-      {
-        "id": "VIRT_MEDIUM_028",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Virtual Machines compare to alternative approaches? Question #28",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_MEDIUM_029",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Virtual Machines in a project? Question #29",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 29",
-          "Option B for medium question 29",
-          "Option C for medium question 29",
-          "Option D for medium question 29"
-        ],
-        "correct_answer": "Option B for medium question 29",
-        "explanation": "This is the explanation for medium question 29."
-      },
-      {
-        "id": "VIRT_MEDIUM_030",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Virtual Machines in a real-world scenario? Question #30",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_MEDIUM_031",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Virtual Machines? Question #31",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 31",
-          "Option B for medium question 31",
-          "Option C for medium question 31",
-          "Option D for medium question 31"
-        ],
-        "correct_answer": "Option B for medium question 31",
-        "explanation": "This is the explanation for medium question 31."
-      },
-      {
-        "id": "VIRT_MEDIUM_032",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Virtual Machines? Question #32",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_MEDIUM_033",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Virtual Machines? Question #33",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 33",
-          "Option B for medium question 33",
-          "Option C for medium question 33",
-          "Option D for medium question 33"
-        ],
-        "correct_answer": "Option B for medium question 33",
-        "explanation": "This is the explanation for medium question 33."
-      },
-      {
-        "id": "VIRT_MEDIUM_034",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Virtual Machines? Question #34",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_MEDIUM_035",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Virtual Machines in a project? Question #35",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 35",
-          "Option B for medium question 35",
-          "Option C for medium question 35",
-          "Option D for medium question 35"
-        ],
-        "correct_answer": "Option B for medium question 35",
-        "explanation": "This is the explanation for medium question 35."
-      },
-      {
-        "id": "VIRT_MEDIUM_036",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Virtual Machines? Question #36",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_MEDIUM_037",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Virtual Machines for better results? Question #37",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 37",
-          "Option B for medium question 37",
-          "Option C for medium question 37",
-          "Option D for medium question 37"
-        ],
-        "correct_answer": "Option B for medium question 37",
-        "explanation": "This is the explanation for medium question 37."
-      },
-      {
-        "id": "VIRT_MEDIUM_038",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Virtual Machines for better results? Question #38",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_MEDIUM_039",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Virtual Machines in a real-world scenario? Question #39",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 39",
-          "Option B for medium question 39",
-          "Option C for medium question 39",
-          "Option D for medium question 39"
-        ],
-        "correct_answer": "Option B for medium question 39",
-        "explanation": "This is the explanation for medium question 39."
-      },
-      {
-        "id": "VIRT_MEDIUM_040",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Virtual Machines be avoided? Question #40",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_MEDIUM_041",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Virtual Machines integrate with other technologies? Question #41",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 41",
-          "Option B for medium question 41",
-          "Option C for medium question 41",
-          "Option D for medium question 41"
-        ],
-        "correct_answer": "Option B for medium question 41",
-        "explanation": "This is the explanation for medium question 41."
-      },
-      {
-        "id": "VIRT_MEDIUM_042",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Virtual Machines? Question #42",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_MEDIUM_043",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Virtual Machines? Question #43",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 43",
-          "Option B for medium question 43",
-          "Option C for medium question 43",
-          "Option D for medium question 43"
-        ],
-        "correct_answer": "Option B for medium question 43",
-        "explanation": "This is the explanation for medium question 43."
-      },
-      {
-        "id": "VIRT_MEDIUM_044",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Virtual Machines in a project? Question #44",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_MEDIUM_045",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Virtual Machines in a real-world scenario? Question #45",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 45",
-          "Option B for medium question 45",
-          "Option C for medium question 45",
-          "Option D for medium question 45"
-        ],
-        "correct_answer": "Option B for medium question 45",
-        "explanation": "This is the explanation for medium question 45."
-      },
-      {
-        "id": "VIRT_MEDIUM_046",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Virtual Machines integrate with other technologies? Question #46",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_MEDIUM_047",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Virtual Machines? Question #47",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 47",
-          "Option B for medium question 47",
-          "Option C for medium question 47",
-          "Option D for medium question 47"
-        ],
-        "correct_answer": "Option B for medium question 47",
-        "explanation": "This is the explanation for medium question 47."
-      },
-      {
-        "id": "VIRT_MEDIUM_048",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Virtual Machines compare to alternative approaches? Question #48",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_MEDIUM_049",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Virtual Machines? Question #49",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 49",
-          "Option B for medium question 49",
-          "Option C for medium question 49",
-          "Option D for medium question 49"
-        ],
-        "correct_answer": "Option B for medium question 49",
-        "explanation": "This is the explanation for medium question 49."
-      },
-      {
-        "id": "VIRT_MEDIUM_050",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Virtual Machines be avoided? Question #50",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_MEDIUM_051",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Virtual Machines compare to alternative approaches? Question #51",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 51",
-          "Option B for medium question 51",
-          "Option C for medium question 51",
-          "Option D for medium question 51"
-        ],
-        "correct_answer": "Option B for medium question 51",
-        "explanation": "This is the explanation for medium question 51."
-      },
-      {
-        "id": "VIRT_MEDIUM_052",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Virtual Machines? Question #52",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_MEDIUM_053",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Virtual Machines? Question #53",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 53",
-          "Option B for medium question 53",
-          "Option C for medium question 53",
-          "Option D for medium question 53"
-        ],
-        "correct_answer": "Option B for medium question 53",
-        "explanation": "This is the explanation for medium question 53."
-      },
-      {
-        "id": "VIRT_MEDIUM_054",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Virtual Machines be avoided? Question #54",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_MEDIUM_055",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Virtual Machines? Question #55",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 55",
-          "Option B for medium question 55",
-          "Option C for medium question 55",
-          "Option D for medium question 55"
-        ],
-        "correct_answer": "Option B for medium question 55",
-        "explanation": "This is the explanation for medium question 55."
-      },
-      {
-        "id": "VIRT_MEDIUM_056",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Virtual Machines integrate with other technologies? Question #56",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_MEDIUM_057",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Virtual Machines be avoided? Question #57",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 57",
-          "Option B for medium question 57",
-          "Option C for medium question 57",
-          "Option D for medium question 57"
-        ],
-        "correct_answer": "Option B for medium question 57",
-        "explanation": "This is the explanation for medium question 57."
-      },
-      {
-        "id": "VIRT_MEDIUM_058",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Virtual Machines? Question #58",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_MEDIUM_059",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Virtual Machines compare to alternative approaches? Question #59",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 59",
-          "Option B for medium question 59",
-          "Option C for medium question 59",
-          "Option D for medium question 59"
-        ],
-        "correct_answer": "Option B for medium question 59",
-        "explanation": "This is the explanation for medium question 59."
-      },
-      {
-        "id": "VIRT_MEDIUM_060",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Virtual Machines integrate with other technologies? Question #60",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_MEDIUM_061",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Virtual Machines integrate with other technologies? Question #61",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 61",
-          "Option B for medium question 61",
-          "Option C for medium question 61",
-          "Option D for medium question 61"
-        ],
-        "correct_answer": "Option B for medium question 61",
-        "explanation": "This is the explanation for medium question 61."
-      },
-      {
-        "id": "VIRT_MEDIUM_062",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Virtual Machines compare to alternative approaches? Question #62",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_MEDIUM_063",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Virtual Machines in a real-world scenario? Question #63",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 63",
-          "Option B for medium question 63",
-          "Option C for medium question 63",
-          "Option D for medium question 63"
-        ],
-        "correct_answer": "Option B for medium question 63",
-        "explanation": "This is the explanation for medium question 63."
-      },
-      {
-        "id": "VIRT_MEDIUM_064",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Virtual Machines compare to alternative approaches? Question #64",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_MEDIUM_065",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Virtual Machines? Question #65",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 65",
-          "Option B for medium question 65",
-          "Option C for medium question 65",
-          "Option D for medium question 65"
-        ],
-        "correct_answer": "Option B for medium question 65",
-        "explanation": "This is the explanation for medium question 65."
-      },
-      {
-        "id": "VIRT_MEDIUM_066",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Virtual Machines in a real-world scenario? Question #66",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_MEDIUM_067",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Virtual Machines? Question #67",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 67",
-          "Option B for medium question 67",
-          "Option C for medium question 67",
-          "Option D for medium question 67"
-        ],
-        "correct_answer": "Option B for medium question 67",
-        "explanation": "This is the explanation for medium question 67."
-      },
-      {
-        "id": "VIRT_MEDIUM_068",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Virtual Machines integrate with other technologies? Question #68",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_MEDIUM_069",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Virtual Machines be avoided? Question #69",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 69",
-          "Option B for medium question 69",
-          "Option C for medium question 69",
-          "Option D for medium question 69"
-        ],
-        "correct_answer": "Option B for medium question 69",
-        "explanation": "This is the explanation for medium question 69."
-      },
-      {
-        "id": "VIRT_MEDIUM_070",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Virtual Machines? Question #70",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_MEDIUM_071",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Virtual Machines? Question #71",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 71",
-          "Option B for medium question 71",
-          "Option C for medium question 71",
-          "Option D for medium question 71"
-        ],
-        "correct_answer": "Option B for medium question 71",
-        "explanation": "This is the explanation for medium question 71."
-      },
-      {
-        "id": "VIRT_MEDIUM_072",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Virtual Machines compare to alternative approaches? Question #72",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_MEDIUM_073",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Virtual Machines? Question #73",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 73",
-          "Option B for medium question 73",
-          "Option C for medium question 73",
-          "Option D for medium question 73"
-        ],
-        "correct_answer": "Option B for medium question 73",
-        "explanation": "This is the explanation for medium question 73."
-      },
-      {
-        "id": "VIRT_MEDIUM_074",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Virtual Machines in a real-world scenario? Question #74",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_MEDIUM_075",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Virtual Machines for better results? Question #75",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 75",
-          "Option B for medium question 75",
-          "Option C for medium question 75",
-          "Option D for medium question 75"
-        ],
-        "correct_answer": "Option B for medium question 75",
-        "explanation": "This is the explanation for medium question 75."
-      },
-      {
-        "id": "VIRT_MEDIUM_076",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Virtual Machines? Question #76",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_MEDIUM_077",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Virtual Machines? Question #77",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 77",
-          "Option B for medium question 77",
-          "Option C for medium question 77",
-          "Option D for medium question 77"
-        ],
-        "correct_answer": "Option B for medium question 77",
-        "explanation": "This is the explanation for medium question 77."
-      },
-      {
-        "id": "VIRT_MEDIUM_078",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Virtual Machines? Question #78",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_MEDIUM_079",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Virtual Machines in a real-world scenario? Question #79",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 79",
-          "Option B for medium question 79",
-          "Option C for medium question 79",
-          "Option D for medium question 79"
-        ],
-        "correct_answer": "Option B for medium question 79",
-        "explanation": "This is the explanation for medium question 79."
-      },
-      {
-        "id": "VIRT_MEDIUM_080",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Virtual Machines integrate with other technologies? Question #80",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_MEDIUM_081",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Virtual Machines be avoided? Question #81",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 81",
-          "Option B for medium question 81",
-          "Option C for medium question 81",
-          "Option D for medium question 81"
-        ],
-        "correct_answer": "Option B for medium question 81",
-        "explanation": "This is the explanation for medium question 81."
-      },
-      {
-        "id": "VIRT_MEDIUM_082",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Virtual Machines? Question #82",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_MEDIUM_083",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Virtual Machines? Question #83",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 83",
-          "Option B for medium question 83",
-          "Option C for medium question 83",
-          "Option D for medium question 83"
-        ],
-        "correct_answer": "Option B for medium question 83",
-        "explanation": "This is the explanation for medium question 83."
-      },
-      {
-        "id": "VIRT_MEDIUM_084",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Virtual Machines be avoided? Question #84",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_MEDIUM_085",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Virtual Machines integrate with other technologies? Question #85",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 85",
-          "Option B for medium question 85",
-          "Option C for medium question 85",
-          "Option D for medium question 85"
-        ],
-        "correct_answer": "Option B for medium question 85",
-        "explanation": "This is the explanation for medium question 85."
-      },
-      {
-        "id": "VIRT_MEDIUM_086",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Virtual Machines? Question #86",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_MEDIUM_087",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Virtual Machines? Question #87",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 87",
-          "Option B for medium question 87",
-          "Option C for medium question 87",
-          "Option D for medium question 87"
-        ],
-        "correct_answer": "Option B for medium question 87",
-        "explanation": "This is the explanation for medium question 87."
-      },
-      {
-        "id": "VIRT_MEDIUM_088",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Virtual Machines be avoided? Question #88",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_MEDIUM_089",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Virtual Machines in a project? Question #89",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 89",
-          "Option B for medium question 89",
-          "Option C for medium question 89",
-          "Option D for medium question 89"
-        ],
-        "correct_answer": "Option B for medium question 89",
-        "explanation": "This is the explanation for medium question 89."
-      },
-      {
-        "id": "VIRT_MEDIUM_090",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Virtual Machines be avoided? Question #90",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_MEDIUM_091",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Virtual Machines? Question #91",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 91",
-          "Option B for medium question 91",
-          "Option C for medium question 91",
-          "Option D for medium question 91"
-        ],
-        "correct_answer": "Option B for medium question 91",
-        "explanation": "This is the explanation for medium question 91."
-      },
-      {
-        "id": "VIRT_MEDIUM_092",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Virtual Machines in a real-world scenario? Question #92",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_MEDIUM_093",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Virtual Machines for better results? Question #93",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 93",
-          "Option B for medium question 93",
-          "Option C for medium question 93",
-          "Option D for medium question 93"
-        ],
-        "correct_answer": "Option B for medium question 93",
-        "explanation": "This is the explanation for medium question 93."
-      },
-      {
-        "id": "VIRT_MEDIUM_094",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Virtual Machines compare to alternative approaches? Question #94",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_MEDIUM_095",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Virtual Machines in a real-world scenario? Question #95",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 95",
-          "Option B for medium question 95",
-          "Option C for medium question 95",
-          "Option D for medium question 95"
-        ],
-        "correct_answer": "Option B for medium question 95",
-        "explanation": "This is the explanation for medium question 95."
-      },
-      {
-        "id": "VIRT_MEDIUM_096",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Virtual Machines? Question #96",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_MEDIUM_097",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Virtual Machines for better results? Question #97",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 97",
-          "Option B for medium question 97",
-          "Option C for medium question 97",
-          "Option D for medium question 97"
-        ],
-        "correct_answer": "Option B for medium question 97",
-        "explanation": "This is the explanation for medium question 97."
-      },
-      {
-        "id": "VIRT_MEDIUM_098",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Virtual Machines for better results? Question #98",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_MEDIUM_099",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Virtual Machines? Question #99",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 99",
-          "Option B for medium question 99",
-          "Option C for medium question 99",
-          "Option D for medium question 99"
-        ],
-        "correct_answer": "Option B for medium question 99",
-        "explanation": "This is the explanation for medium question 99."
-      },
-      {
-        "id": "VIRT_MEDIUM_100",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Virtual Machines in a real-world scenario? Question #100",
-        "keywords": [
-          "virtual machines",
-          "intermediate",
-          "application"
+          "Memorizing buzzwords without applying them to real workflows",
+          "Fluency with live migration, disk snapshots, cloud-init provisioning, and right-sizing and proactive handling of edge cases",
+          "Applying one rigid template regardless of context",
+          "Avoiding feedback so work appears complete faster"
+        ],
+        "correct_answer": "Fluency with live migration, disk snapshots, cloud-init provisioning, and right-sizing and proactive handling of edge cases",
+        "explanation": "Intermediate practitioners apply live migration, disk snapshots, cloud-init provisioning, and right-sizing thoughtfully to handle real-world edge cases.",
+        "keywords": [
+          "virtual_machines",
+          "proficiency"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -3409,1401 +414,202 @@
     ],
     "advanced": [
       {
-        "id": "VIRT_ADVANCED_001",
-        "type": "open",
+        "id": "TECH_VIRTUAL_MACHINES_ADV_01",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Describe how Virtual Machines contributes to organizational success in complex scenarios. Question #1",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_002",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Virtual Machines implementations. Question #2",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_003",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Virtual Machines. Question #3",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_004",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Virtual Machines in enterprise environments. Question #4",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_005",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Virtual Machines. Question #5",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_006",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Virtual Machines. Question #6",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_007",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Virtual Machines and related technologies. Question #7",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_008",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Virtual Machines in production systems. Question #8",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_009",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Virtual Machines in production systems. Question #9",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_010",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Virtual Machines in enterprise environments. Question #10",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_011",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Virtual Machines implementations. Question #11",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_012",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Virtual Machines contributes to organizational success in complex scenarios. Question #12",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_013",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Virtual Machines technology. Question #13",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_014",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Virtual Machines in an organization. Question #14",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_015",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Virtual Machines in enterprise environments. Question #15",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_016",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Virtual Machines. Question #16",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_017",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Virtual Machines implementations. Question #17",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_018",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Virtual Machines and related technologies. Question #18",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_019",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Virtual Machines in enterprise environments. Question #19",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_020",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Virtual Machines implementations. Question #20",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_021",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Virtual Machines and related technologies. Question #21",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_022",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Virtual Machines and their trade-offs. Question #22",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_023",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Virtual Machines technology. Question #23",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_024",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Virtual Machines. Question #24",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_025",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Virtual Machines and related technologies. Question #25",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_026",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Virtual Machines and their trade-offs. Question #26",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_027",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Virtual Machines. Question #27",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_028",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Virtual Machines in high-volume applications. Question #28",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_029",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Virtual Machines in an organization. Question #29",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_030",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Virtual Machines. Question #30",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_031",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Virtual Machines in production systems. Question #31",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_032",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Virtual Machines in enterprise environments. Question #32",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_033",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Virtual Machines. Question #33",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_034",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Virtual Machines in enterprise environments. Question #34",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_035",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Virtual Machines implementations. Question #35",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_036",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Virtual Machines contributes to organizational success in complex scenarios. Question #36",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_037",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Virtual Machines in production systems. Question #37",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_038",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Virtual Machines in high-volume applications. Question #38",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_039",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Virtual Machines in enterprise environments. Question #39",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_040",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Virtual Machines contributes to organizational success in complex scenarios. Question #40",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_041",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Virtual Machines in high-volume applications. Question #41",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_042",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Virtual Machines contributes to organizational success in complex scenarios. Question #42",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_043",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Virtual Machines in enterprise environments. Question #43",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_044",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Virtual Machines and their trade-offs. Question #44",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_045",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Virtual Machines contributes to organizational success in complex scenarios. Question #45",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_046",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Virtual Machines. Question #46",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_047",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Virtual Machines technology. Question #47",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_048",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Virtual Machines and their trade-offs. Question #48",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_049",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Virtual Machines technology. Question #49",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_050",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Virtual Machines technology. Question #50",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_051",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Virtual Machines in enterprise environments. Question #51",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_052",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Virtual Machines and their trade-offs. Question #52",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_053",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Virtual Machines and related technologies. Question #53",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_054",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Virtual Machines implementations. Question #54",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_055",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Virtual Machines. Question #55",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_056",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Virtual Machines technology. Question #56",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_057",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Virtual Machines in high-volume applications. Question #57",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_058",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Virtual Machines and related technologies. Question #58",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_059",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Virtual Machines and related technologies. Question #59",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_060",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Virtual Machines in high-volume applications. Question #60",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_061",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Virtual Machines and their trade-offs. Question #61",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_062",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Virtual Machines in an organization. Question #62",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_063",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Virtual Machines contributes to organizational success in complex scenarios. Question #63",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_064",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Virtual Machines implementations. Question #64",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_065",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Virtual Machines. Question #65",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_066",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Virtual Machines in enterprise environments. Question #66",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_067",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Virtual Machines in high-volume applications. Question #67",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_068",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Virtual Machines implementations. Question #68",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_069",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Virtual Machines in enterprise environments. Question #69",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_070",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Virtual Machines implementations. Question #70",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_071",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Virtual Machines in high-volume applications. Question #71",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_072",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Virtual Machines and their trade-offs. Question #72",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_073",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Virtual Machines technology. Question #73",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_074",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Virtual Machines and their trade-offs. Question #74",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_075",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Virtual Machines in production systems. Question #75",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_076",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Virtual Machines in high-volume applications. Question #76",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_077",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Virtual Machines in production systems. Question #77",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_078",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Virtual Machines in production systems. Question #78",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_079",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Virtual Machines implementations. Question #79",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_080",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Virtual Machines contributes to organizational success in complex scenarios. Question #80",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_081",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Virtual Machines and related technologies. Question #81",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which complex challenge is characteristic of senior-level Virtual Machines?",
+        "options": [
+          "Eliminating noisy-neighbor cpu steal and storage i/o contention",
+          "Designing rate limiting, caching headers (etag/cache-control), and backward compatibility",
+          "Building resilient multi-tier supplier networks against geopolitical/weather disruptions",
+          "Troubleshooting codesigning/notarization failures and kernel extension deprecation"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_082",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Virtual Machines in production systems. Question #82",
+        "correct_answer": "Eliminating noisy-neighbor cpu steal and storage i/o contention",
+        "explanation": "At an advanced level, Virtual Machines involves resolving eliminating noisy-neighbor CPU steal and storage I/O contention.",
         "keywords": [
-          "virtual machines",
+          "virtual_machines",
           "advanced",
-          "strategic",
-          "complex"
+          "challenge"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VIRT_ADVANCED_083",
-        "type": "open",
+        "id": "TECH_VIRTUAL_MACHINES_ADV_02",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Virtual Machines in high-volume applications. Question #83",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When confronted with eliminating noisy-neighbor CPU steal and storage I/O contention in Virtual Machines, what is the strongest architectural or strategic response?",
+        "options": [
+          "Ignore the warning signs until a major failure forces an emergency halt",
+          "Address root causes systematically using taking consistent snapshots before major OS upgrades and patching hypervisors and verify via CPU steal % and VM uptime",
+          "Add unmonitored complexity without clear ownership",
+          "Apply temporary surface patches without measuring downstream effects"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_084",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Virtual Machines. Question #84",
+        "correct_answer": "Address root causes systematically using taking consistent snapshots before major OS upgrades and patching hypervisors and verify via CPU steal % and VM uptime",
+        "explanation": "Senior execution resolves eliminating noisy-neighbor CPU steal and storage I/O contention at the root while measuring CPU steal % and VM uptime.",
         "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
+          "virtual_machines",
+          "strategy"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VIRT_ADVANCED_085",
-        "type": "open",
+        "id": "TECH_VIRTUAL_MACHINES_ADV_03",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Virtual Machines technology. Question #85",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "How does eliminating noisy-neighbor CPU steal and storage I/O contention impact overall outcomes if left unaddressed in Virtual Machines?",
+        "options": [
+          "It simplifies maintenance by removing guardrails",
+          "It degrades CPU steal % and VM uptime and undermines running isolated guest operating systems on virtualized compute hardware",
+          "It automatically improves reliability over time",
+          "It only affects cosmetic details with zero operational risk"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_086",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Virtual Machines technology. Question #86",
+        "correct_answer": "It degrades CPU steal % and VM uptime and undermines running isolated guest operating systems on virtualized compute hardware",
+        "explanation": "Unresolved eliminating noisy-neighbor CPU steal and storage I/O contention directly harms CPU steal % and VM uptime and compromises running isolated guest operating systems on virtualized compute hardware.",
         "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
+          "virtual_machines",
+          "risk"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VIRT_ADVANCED_087",
-        "type": "open",
+        "id": "TECH_VIRTUAL_MACHINES_ADV_04",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Explain the complex interactions between Virtual Machines and related technologies. Question #87",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "In high-stakes environments, how should a lead practitioner govern Virtual Machines?",
+        "options": [
+          "Optimize exclusively for short-term speed regardless of failure risk",
+          "Establish measurable guardrails around CPU steal % and VM uptime and audit taking consistent snapshots before major OS upgrades and patching hypervisors",
+          "Mandate manual sign-offs for every minor change without automation",
+          "Eliminate retrospectives to save meeting time"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_088",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Virtual Machines in an organization. Question #88",
+        "correct_answer": "Establish measurable guardrails around CPU steal % and VM uptime and audit taking consistent snapshots before major OS upgrades and patching hypervisors",
+        "explanation": "Strong governance pairs taking consistent snapshots before major OS upgrades and patching hypervisors with continuous tracking of CPU steal % and VM uptime.",
         "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
+          "virtual_machines",
+          "governance"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VIRT_ADVANCED_089",
-        "type": "open",
+        "id": "TECH_VIRTUAL_MACHINES_ADV_05",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Virtual Machines and their trade-offs. Question #89",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which advanced integration pattern elevates Virtual Machines across an organization?",
+        "options": [
+          "Deferring all quality checks until after customer impact",
+          "Siloing {name} knowledge with a single individual",
+          "Replacing structured standards with ad-hoc tribal knowledge",
+          "Combining live migration, disk snapshots, cloud-init provisioning, and right-sizing with automated feedback loops on CPU steal % and VM uptime"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_090",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Virtual Machines and their trade-offs. Question #90",
+        "correct_answer": "Combining live migration, disk snapshots, cloud-init provisioning, and right-sizing with automated feedback loops on CPU steal % and VM uptime",
+        "explanation": "High-maturity organizations connect live migration, disk snapshots, cloud-init provisioning, and right-sizing to continuous CPU steal % and VM uptime feedback.",
         "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
+          "virtual_machines",
+          "maturity"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VIRT_ADVANCED_091",
-        "type": "open",
+        "id": "TECH_VIRTUAL_MACHINES_ADV_06",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Virtual Machines and their trade-offs. Question #91",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When mentoring a team on Virtual Machines, which principle should you emphasize most?",
+        "options": [
+          "Taking consistent snapshots before major os upgrades and patching hypervisors as the safeguard against eliminating noisy-neighbor CPU steal and storage I/O contention",
+          "Avoiding cross-functional reviews to move faster",
+          "Treating symptoms quickly instead of investigating root causes",
+          "Never questioning legacy conventions even when requirements change"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_092",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Virtual Machines in an organization. Question #92",
+        "correct_answer": "Taking consistent snapshots before major os upgrades and patching hypervisors as the safeguard against eliminating noisy-neighbor CPU steal and storage I/O contention",
+        "explanation": "Emphasizing taking consistent snapshots before major OS upgrades and patching hypervisors equips teams to prevent eliminating noisy-neighbor CPU steal and storage I/O contention.",
         "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
+          "virtual_machines",
+          "mentoring"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VIRT_ADVANCED_093",
-        "type": "open",
+        "id": "TECH_VIRTUAL_MACHINES_ADV_07",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Virtual Machines implementations. Question #93",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "If two senior proposals for Virtual Machines conflict, how should you decide between them?",
+        "options": [
+          "Evaluate both objectively against CPU steal % and VM uptime, risks of eliminating noisy-neighbor CPU steal and storage I/O contention, and running isolated guest operating systems on virtualized compute hardware",
+          "Select whichever proposal has the longest slide deck",
+          "Choose the newest trend without checking fit or risk",
+          "Avoid deciding and run both incompatible approaches simultaneously"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_094",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Virtual Machines contributes to organizational success in complex scenarios. Question #94",
+        "correct_answer": "Evaluate both objectively against CPU steal % and VM uptime, risks of eliminating noisy-neighbor CPU steal and storage I/O contention, and running isolated guest operating systems on virtualized compute hardware",
+        "explanation": "Objective evaluation weighs CPU steal % and VM uptime, eliminating noisy-neighbor CPU steal and storage I/O contention risk, and alignment with running isolated guest operating systems on virtualized compute hardware.",
         "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
+          "virtual_machines",
+          "decision-making"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VIRT_ADVANCED_095",
-        "type": "open",
+        "id": "TECH_VIRTUAL_MACHINES_ADV_08",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Assess the security implications of using Virtual Machines in production systems. Question #95",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "What is the subtle risk of over-engineering Virtual Machines?",
+        "options": [
+          "Introducing unnecessary friction while failing to improve CPU steal % and VM uptime or running isolated guest operating systems on virtualized compute hardware",
+          "Making workflows too simple and easy to maintain",
+          "Reducing error rates faster than planned",
+          "Achieving excessively clear documentation for new team members"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_096",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Virtual Machines and related technologies. Question #96",
+        "correct_answer": "Introducing unnecessary friction while failing to improve CPU steal % and VM uptime or running isolated guest operating systems on virtualized compute hardware",
+        "explanation": "Over-engineering adds complexity without proportional gains in CPU steal % and VM uptime or running isolated guest operating systems on virtualized compute hardware.",
         "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
+          "virtual_machines",
+          "over-engineering"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VIRT_ADVANCED_097",
-        "type": "open",
+        "id": "TECH_VIRTUAL_MACHINES_ADV_09",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Describe how Virtual Machines contributes to organizational success in complex scenarios. Question #97",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "After an incident involving eliminating noisy-neighbor CPU steal and storage I/O contention in Virtual Machines, what should happen next?",
+        "options": [
+          "Stop using {tools} altogether without a replacement plan",
+          "Hide the incident metrics so dashboards look unchanged",
+          "Blame a single contributor without improving the underlying workflow",
+          "Conduct a blameless root-cause review and strengthen taking consistent snapshots before major OS upgrades and patching hypervisors"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_098",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Virtual Machines implementations. Question #98",
+        "correct_answer": "Conduct a blameless root-cause review and strengthen taking consistent snapshots before major OS upgrades and patching hypervisors",
+        "explanation": "Blameless postmortems turn eliminating noisy-neighbor CPU steal and storage I/O contention incidents into durable improvements in taking consistent snapshots before major OS upgrades and patching hypervisors.",
         "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
+          "virtual_machines",
+          "postmortem"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VIRT_ADVANCED_099",
-        "type": "open",
+        "id": "TECH_VIRTUAL_MACHINES_ADV_10",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Virtual Machines in an organization. Question #99",
-        "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which outcome best demonstrates senior mastery of Virtual Machines?",
+        "options": [
+          "Delivering one-off results that cannot be repeated by the rest of the team",
+          "Sustaining high CPU steal % and VM uptime at scale while proactively preventing eliminating noisy-neighbor CPU steal and storage I/O contention",
+          "Ignoring evolving requirements once initial setup is finished",
+          "Requiring constant heroic firefighting to keep basic workflows alive"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VIRT_ADVANCED_100",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Virtual Machines in high-volume applications. Question #100",
+        "correct_answer": "Sustaining high CPU steal % and VM uptime at scale while proactively preventing eliminating noisy-neighbor CPU steal and storage I/O contention",
+        "explanation": "Senior mastery means repeatable excellence in CPU steal % and VM uptime and resilience against eliminating noisy-neighbor CPU steal and storage I/O contention.",
         "keywords": [
-          "virtual machines",
-          "advanced",
-          "strategic",
-          "complex"
+          "virtual_machines",
+          "senior-mastery"
         ],
         "track": "technical",
         "round_type": "mcq"

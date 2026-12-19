@@ -20,16 +20,140 @@ except Exception:
 
 bp = Blueprint("questions", __name__, url_prefix="/api/questions")
 
-# In-memory storage
+# In-memory cache backed by SQLite so assessments survive server reloads
 assessments = {}
+_ASSESSMENT_DB = os.path.join(
+    os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+    "instance",
+    "career_assessment.sqlite3",
+)
 print("Initialized assessments dictionary")
 
-# Supported coding skills
+
+def _assessment_conn():
+    os.makedirs(os.path.dirname(_ASSESSMENT_DB), exist_ok=True)
+    conn = sqlite3.connect(_ASSESSMENT_DB, timeout=10)
+    conn.execute(
+        """
+        CREATE TABLE IF NOT EXISTS assessments (
+            assessment_id TEXT PRIMARY KEY,
+            user_id TEXT NOT NULL,
+            data_json TEXT NOT NULL,
+            updated_at TEXT NOT NULL
+        )
+        """
+    )
+    return conn
+
+
+def save_assessment_record(assessment_id, assessment_data):
+    assessments[assessment_id] = assessment_data
+    serializable = copy.deepcopy(assessment_data)
+    if isinstance(serializable.get("used_question_ids"), set):
+        serializable["used_question_ids"] = list(serializable["used_question_ids"])
+    try:
+        with _assessment_conn() as conn:
+            conn.execute(
+                "INSERT OR REPLACE INTO assessments (assessment_id, user_id, data_json, updated_at) VALUES (?, ?, ?, ?)",
+                (
+                    assessment_id,
+                    str(assessment_data.get("userId", "anonymous")),
+                    json.dumps(serializable, ensure_ascii=False),
+                    datetime.utcnow().isoformat(),
+                ),
+            )
+    except Exception as e:
+        print(f"Warning: could not persist assessment {assessment_id} to SQLite: {e}")
+
+
+def get_assessment_record(assessment_id):
+    if assessment_id in assessments:
+        return assessments[assessment_id]
+    try:
+        with _assessment_conn() as conn:
+            row = conn.execute(
+                "SELECT data_json FROM assessments WHERE assessment_id = ?",
+                (assessment_id,),
+            ).fetchone()
+            if row:
+                loaded = json.loads(row[0])
+                if isinstance(loaded.get("used_question_ids"), list):
+                    loaded["used_question_ids"] = set(loaded["used_question_ids"])
+                assessments[assessment_id] = loaded
+                return loaded
+    except Exception as e:
+        print(f"Warning: could not load assessment {assessment_id} from SQLite: {e}")
+    return None
+
+
+# Supported coding skills & domain mappings to coding task banks
 CODING_SKILLS_LIST = [
-    "python", "java", "javascript", "c", "c++", "assembly language", "sql",
-    "objective-c", "ruby", "rust", "html", "css", "jsx", "mongodb",
-    "prolog", "absys", "datalog", "alma-0", "php", "pascal"
+    "python", "java", "javascript", "c", "c++", "csharp", "sql", "typescript",
+    "golang", "kotlin", "swift", "scala", "nodejs", "react", "html", "css",
+    "algorithms", "data_structures", "pandas", "rust", "php", "ruby"
 ]
+
+SKILL_TO_CODING_BANK = {
+    "python": ("python", "python"),
+    "java": ("java", "java"),
+    "javascript": ("javascript", "javascript"),
+    "c": ("c", "c"),
+    "c++": ("c++", "cpp"),
+    "cpp": ("c++", "cpp"),
+    "csharp": ("csharp", "csharp"),
+    "c#": ("csharp", "csharp"),
+    "sql": ("sql", "sql"),
+    "database_design": ("sql", "sql"),
+    "database_management": ("sql", "sql"),
+    "database_administration": ("sql", "sql"),
+    "stored_procedures": ("sql", "sql"),
+    "power_bi": ("sql", "sql"),
+    "tableau": ("sql", "sql"),
+    "typescript": ("typescript", "javascript"),
+    "golang": ("golang", "golang"),
+    "go": ("golang", "golang"),
+    "kotlin": ("kotlin", "kotlin"),
+    "android_sdk": ("kotlin", "kotlin"),
+    "swift": ("swift", "swift"),
+    "ios_sdk": ("swift", "swift"),
+    "scala": ("scala", "scala"),
+    "spark": ("scala", "scala"),
+    "nodejs": ("nodejs", "javascript"),
+    "restful_apis": ("nodejs", "javascript"),
+    "api_design": ("nodejs", "javascript"),
+    "graphql": ("nodejs", "javascript"),
+    "react": ("react", "javascript"),
+    "react_native": ("react", "javascript"),
+    "angular": ("typescript", "javascript"),
+    "ui_frameworks": ("react", "javascript"),
+    "html": ("html", "javascript"),
+    "css": ("css", "javascript"),
+    "responsive_design": ("css", "javascript"),
+    "web_performance": ("javascript", "javascript"),
+    "accessibility": ("html", "javascript"),
+    "algorithms": ("algorithms", "python"),
+    "data_structures": ("data_structures", "python"),
+    "programming_fundamentals": ("python", "python"),
+    "object_oriented_programming": ("java", "java"),
+    "pandas": ("pandas", "python"),
+    "data_analysis": ("pandas", "python"),
+    "data_cleaning": ("pandas", "python"),
+    "data_science": ("pandas", "python"),
+    "machine_learning": ("python", "python"),
+    "deep_learning": ("python", "python"),
+    "tensorflow": ("python", "python"),
+    "nlp": ("python", "python"),
+    "computer_vision": ("python", "python"),
+    "opencv": ("python", "python"),
+    "statistics": ("python", "python"),
+    "etl": ("python", "python"),
+    "embedded_systems": ("c", "c"),
+    "microcontrollers": ("c", "c"),
+    "rtos": ("c", "c"),
+    "operating_systems": ("c", "c"),
+    "unity": ("csharp", "csharp"),
+    "unreal_engine": ("c++", "cpp"),
+}
 
 
 # ------------------------- HELPERS ------------------------- #
@@ -69,9 +193,10 @@ def load_questions_for_skill(skill_name, track_type="technical"):
         for folder in folders:
             skill_dir = os.path.join(base_dir, "data", "skills", folder)
             candidates = [
-                os.path.join(skill_dir, f"{skill_formatted}.json"),
-                os.path.join(skill_dir, f"{skill_formatted}_extended.json"),
-            ]
+                 os.path.join(skill_dir, f"{skill_formatted}.json"),
+                 os.path.join(skill_dir, f"{skill_formatted}_extended.json"),
+                 os.path.join(skill_dir, f"{skill_formatted}_advanced.json"),
+]
             for skill_file in candidates:
                 if not os.path.isfile(skill_file):
                     continue
@@ -348,49 +473,48 @@ def load_hr_questions():
 
 
 def load_coding_tasks(skill_name):
-    """Load coding tasks for a specific skill"""
+    """Load coding tasks for a technical skill, falling back to its mapped domain bank or general_technical."""
     try:
-        base_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+        base_dir = os.path.abspath(
+            os.path.join(os.path.dirname(__file__), "..", "..")
+        )
         coding_tasks_dir = os.path.join(base_dir, "data", "coding_tasks")
 
-        filename = skill_name.lower().replace(" ", "_") + ".json"
-        file_path = os.path.join(coding_tasks_dir, filename)
+        skill_norm = str(skill_name).strip().lower().replace(" ", "_")
+        mapped_bank, mapped_lang = SKILL_TO_CODING_BANK.get(skill_norm, (skill_norm, "python"))
 
-        # If specific skill file doesn't exist, try fallbacks
-        if not os.path.exists(file_path):
-            language_files = ["python.json", "javascript.json", "java.json"]
-            for lang_file in language_files:
-                lang_path = os.path.join(coding_tasks_dir, lang_file)
-                if os.path.exists(lang_path):
-                    file_path = lang_path
-                    break
-
-        if not os.path.exists(file_path):
-            print(f"No coding task file found for {skill_name}; searched path: {file_path}")
+        candidates = [
+            os.path.join(coding_tasks_dir, f"{skill_norm}.json"),
+            os.path.join(coding_tasks_dir, f"{mapped_bank}.json"),
+            os.path.join(coding_tasks_dir, "general_technical.json"),
+        ]
+        file_path = next((p for p in candidates if os.path.isfile(p)), None)
+        if not file_path:
             return []
 
         data = load_json_file(file_path)
-        tasks = data.get("tasks", [])
-
-        # Ensure options are unique within each MCQ coding task question
+        tasks = data.get("tasks", []) if isinstance(data, dict) else []
+        cleaned_tasks = []
         for task in tasks:
-            if "options" in task:
-                # Remove duplicate options while preserving order
+            if not isinstance(task, dict):
+                continue
+            t = copy.deepcopy(task)
+            t.setdefault("language", mapped_lang)
+            t["codingSkill"] = skill_name
+            if "options" in t:
                 seen = set()
                 unique_options = []
-                for option in task["options"]:
+                for option in t["options"]:
                     if option not in seen:
                         seen.add(option)
                         unique_options.append(option)
-                task["options"] = unique_options
+                t["options"] = unique_options
+                if t.get("correct_answer") not in t["options"] and t["options"]:
+                    t["correct_answer"] = t["options"][0]
+            cleaned_tasks.append(t)
 
-                # If correct answer is in the removed duplicates, update it
-                if task.get("correct_answer") not in task["options"]:
-                    # Set the first option as correct if original correct answer was removed
-                    if task["options"]:
-                        task["correct_answer"] = task["options"][0]
+        return cleaned_tasks
 
-        return tasks
     except Exception as e:
         print(f"Error loading coding tasks for {skill_name}: {e}")
         return []
@@ -424,15 +548,22 @@ def pick_random(arr, count):
     return shuffled_arr[:count]
 
 
+
 def filter_questions_by_type(questions, level):
-    """Level-based filtering"""
-    if level == "easy":
-        return [q for q in questions if "options" in q]
-    elif level == "medium":
-        return [q for q in questions if "options" in q or "options" not in q]  # Include all for medium
-    elif level == "advanced":
-        return [q for q in questions if "options" not in q]
-    return questions
+    """Return valid MCQ questions with real options (no placeholders)."""
+    valid = []
+    for q in questions:
+        if not isinstance(q, dict):
+            continue
+        opts = q.get("options")
+        if not isinstance(opts, list) or len(opts) < 2:
+            continue
+        if any(str(o).strip().lower().startswith(("option a", "option b", "option c", "option d")) for o in opts):
+            continue
+        if "Question #" in str(q.get("question", "")):
+            continue
+        valid.append(q)
+    return valid
 
 
 def _generate_questions_logic(data):
@@ -451,27 +582,32 @@ def _generate_questions_logic(data):
         print("Missing required data for assessment generation")
         return {"error": "userId, jobRole, selectedSkills required"}, 400
 
+    # Parse job_role if a JSON object string was passed
+    if isinstance(job_role, str) and job_role.strip().startswith("{"):
+        try:
+            parsed_jr = json.loads(job_role)
+            if isinstance(parsed_jr, dict):
+                job_role = parsed_jr.get("job_role_name") or parsed_jr.get("name") or job_role
+        except Exception:
+            pass
+
     assessment_id = f"assessment_{uuid.uuid4()}"
     print(f"Generated assessment ID: {assessment_id}")
 
-    coding_selected = [s.lower() for s in selected_skills if s.lower() in CODING_SKILLS_LIST]
-
-    # Determine track based on assessment type if not explicitly provided
-    if not track or track == "both":
-        if assessment_type == "technical":
-            track = "technical"
-        elif assessment_type == "soft-skills":
-            track = "nonTechnical"
-        else:
-            track = "both"
-
-    # Category is authoritative: Technical must never include HR/voice HR.
-    if assessment_type == "technical":
+    # Authoritative track resolution
+    norm_track = str(track or "").strip().lower().replace("-", "").replace("_", "")
+    if assessment_type == "technical" or norm_track == "technical":
+        assessment_type = "technical"
         track = "technical"
-    elif assessment_type == "soft-skills":
+    elif assessment_type in ("soft-skills", "nontechnical") or norm_track == "nontechnical":
+        assessment_type = "soft-skills"
         track = "nonTechnical"
+    else:
+        track = "both"
 
-    # Ensure softSkills structure exists if needed
+    # For technical assessments, EVERY selected technical skill can source coding tasks (via mapped bank or fallback)
+    coding_selected = [str(s).strip().lower().replace(" ", "_") for s in selected_skills] if assessment_type in ("technical", "combined") else []
+
     need_soft = include_soft or (assessment_type in ["soft-skills", "combined"])
     previously_used = _recent_question_fingerprints(user_id)
 
@@ -483,12 +619,12 @@ def _generate_questions_logic(data):
         "codingSelected": coding_selected,
         "includeSoftSkills": include_soft,
         "assessmentType": assessment_type,
-        "track": track,  # Add track field
+        "track": track,
         "general": {"easy": [], "medium": [], "advanced": []},
         "coding": {"easy": [], "medium": [], "advanced": []},
         "softSkills": {"easy": [], "medium": [], "advanced": []} if need_soft else None,
-        "hr": {"easy": [], "medium": [], "advanced": []},  # Add HR questions
-        "voice_hr": {"easy": [], "medium": [], "advanced": []},  # Add voice HR questions
+        "hr": {"easy": [], "medium": [], "advanced": []},
+        "voice_hr": {"easy": [], "medium": [], "advanced": []},
         "timing": {
             "easy": {"start": None, "end": None, "duration": 0},
             "medium": {"start": None, "end": None, "duration": 0},
@@ -497,10 +633,10 @@ def _generate_questions_logic(data):
         "answers": {},
         "codingAnalysis": {},
         "softSkillsAnalysis": {},
-        "used_question_ids": set(),  # Track used questions to avoid repetition
+        "used_question_ids": set(),
     }
 
-    # Load skill-specific questions for each selected skill
+    # Load skill-specific questions strictly from the matching track folder
     skill_specific_questions = {}
     for skill in selected_skills:
         skill_questions = load_questions_for_skill(skill, track)
@@ -509,266 +645,239 @@ def _generate_questions_logic(data):
 
     # 1) GENERAL QUESTIONS
     general_questions = load_general_questions()
-    print(
-        f"Loaded general questions: easy={len(general_questions.get('easy', []))}, medium={len(general_questions.get('medium', []))}, advanced={len(general_questions.get('advanced', []))}"
-    )
 
-    # 2) CODING POOL (build full pool first) - only if technical or combined assessment
+    # 2) CODING POOL (build full pool across ALL selected technical skills so every level has coding tasks)
     all_coding_questions = {"easy": [], "medium": [], "advanced": []}
-
     if assessment_type in ["technical", "combined"]:
+        seen_task_titles = set()
         for skill in coding_selected:
             tasks = load_coding_tasks(skill)
             categorized_tasks = categorize_tasks_by_difficulty(tasks)
-            print(
-                f"Loaded coding tasks for {skill}: easy={len(categorized_tasks.get('easy', []))}, medium={len(categorized_tasks.get('medium', []))}, advanced={len(categorized_tasks.get('advanced', []))}"
-            )
-            for level in ["easy", "medium", "advanced"]:
-                all_coding_questions[level].extend(categorized_tasks.get(level, []))
+            for lvl in ["easy", "medium", "advanced"]:
+                for t in categorized_tasks.get(lvl, []):
+                    title_fp = str(t.get("title") or t.get("question") or "").strip().lower()
+                    if title_fp and title_fp not in seen_task_titles:
+                        seen_task_titles.add(title_fp)
+                        all_coding_questions[lvl].append(t)
 
-    # 3) SOFT SKILLS POOL - only if needed
+        # Ensure every difficulty level has coding tasks (fallback to general_technical if any level is thin)
+        for lvl in ["easy", "medium", "advanced"]:
+            if len(all_coding_questions[lvl]) < 3:
+                fallback_tasks = categorize_tasks_by_difficulty(load_coding_tasks("general_technical")).get(lvl, [])
+                for t in fallback_tasks:
+                    title_fp = str(t.get("title") or t.get("question") or "").strip().lower()
+                    if title_fp and title_fp not in seen_task_titles:
+                        seen_task_titles.add(title_fp)
+                        all_coding_questions[lvl].append(t)
+
+    # 3) SOFT SKILLS POOL - only for non-technical or combined
     soft_data = load_soft_skills_questions(job_role) if need_soft else {"easy": [], "medium": [], "advanced": []}
-    print(
-        f"Loaded soft skills questions: easy={len(soft_data.get('easy', []))}, medium={len(soft_data.get('medium', []))}, advanced={len(soft_data.get('advanced', []))}"
-    )
 
-    # 4) HR QUESTIONS POOL
-    hr_questions = load_hr_questions()  # Load HR questions
-    print(
-        f"Loaded HR questions: {len(hr_questions)} total"
-    )
+    # 4) HR QUESTIONS POOL - only for non-technical or combined
+    hr_questions = load_hr_questions() if assessment_type in ["soft-skills", "combined"] else []
 
     # ===== FINAL QUESTION ASSEMBLY PER LEVEL ===== #
     for level in ["easy", "medium", "advanced"]:
-        # SELECT QUESTIONS FROM SKILL-SPECIFIC DATA FIRST
-        skill_questions_pool = []
+        # SELECT QUESTIONS FROM SKILL-SPECIFIC DATA FIRST (only valid MCQs, balanced across selected skills)
+        per_skill_lists = []
         for skill in selected_skills:
-            skill_questions = skill_specific_questions.get(skill, {}).get(level, [])
-            # Add skill identifier to each question
-            for q in skill_questions:
-                q['skill'] = skill
-            skill_questions_pool.extend(skill_questions)
+            raw_skill_qs = skill_specific_questions.get(skill, {}).get(level, [])
+            valid_skill_qs = filter_questions_by_type(raw_skill_qs, level)
+            tagged = []
+            for q in valid_skill_qs:
+                q_copy = copy.deepcopy(q)
+                q_copy["skill"] = skill
+                q_copy["track"] = "technical" if track == "technical" else "non-technical"
+                tagged.append(q_copy)
+            random.shuffle(tagged)
+            per_skill_lists.append(tagged)
 
-        # GENERAL: select questions that match the chosen assessment track.
-        # Skill-specific questions are already loaded from the selected track folder.
+        # Interleave across selected skills so every selected skill gets fair representation
+        skill_questions_pool = []
+        max_len = max((len(lst) for lst in per_skill_lists), default=0)
+        for idx in range(max_len):
+            for lst in per_skill_lists:
+                if idx < len(lst):
+                    skill_questions_pool.append(lst[idx])
+
+        # GENERAL: strict track filtering (no 'both' leakage)
         general_pool = filter_questions_by_type(general_questions.get(level, []), level)
-
-        selected_track = (
-            str(track).strip().lower().replace("-", "").replace("_", "")
-        )
-
+        selected_track = str(track).strip().lower().replace("-", "").replace("_", "")
         if selected_track == "technical":
-            # Technical assessments must not receive non-technical questions.
             general_pool = [
                 q for q in general_pool
-                if str(q.get("track", "both")).strip().lower()
-                    .replace("-", "").replace("_", "") in ("technical", "both")
+                if str(q.get("track", "")).strip().lower().replace("-", "").replace("_", "") == "technical"
             ]
         elif selected_track == "nontechnical":
-            # Non-technical assessments must only receive non-technical questions.
             general_pool = [
                 q for q in general_pool
-                if str(q.get("track", "both")).strip().lower()
-                    .replace("-", "").replace("_", "") in ("nontechnical", "both")
+                if str(q.get("track", "")).strip().lower().replace("-", "").replace("_", "") == "nontechnical"
             ]
 
-        # Combine track-specific skill questions with the filtered general bank.
-        combined_pool = skill_questions_pool + general_pool
-
-        # Filter out questions already used in this assessment.
-        available_general = [
-            q for q in combined_pool
+        # Prioritize skill-specific questions first; supplement with track-filtered general pool only if needed
+        target_mcq_count = 10
+        fresh_skill = [
+            q for q in skill_questions_pool
+            if q.get("id") not in assessment_data["used_question_ids"]
+            and _question_fingerprint(q) not in previously_used
+        ]
+        fresh_general = [
+            q for q in general_pool
             if q.get("id") not in assessment_data["used_question_ids"]
             and _question_fingerprint(q) not in previously_used
         ]
 
+        chosen_mcqs = []
+        chosen_fps = set()
 
-        # JSON bank first; Groq is called only when fewer than 15 usable questions remain.
-        if len(available_general) < 15:
-            missing_count = 15 - len(available_general)
+        def _append_unique(source_list, limit):
+            for q in source_list:
+                if len(chosen_mcqs) >= limit:
+                    break
+                fp = _question_fingerprint(q)
+                if fp and fp not in chosen_fps:
+                    chosen_fps.add(fp)
+                    chosen_mcqs.append(q)
+
+        _append_unique(fresh_skill, target_mcq_count)
+        if len(chosen_mcqs) < target_mcq_count:
+            # Allow reusable skill questions before falling back to general pool
+            reusable_skill = [q for q in skill_questions_pool if q.get("id") not in assessment_data["used_question_ids"]]
+            _append_unique(reusable_skill, target_mcq_count)
+        if len(chosen_mcqs) < target_mcq_count:
+            _append_unique(fresh_general, target_mcq_count)
+        if len(chosen_mcqs) < target_mcq_count:
+            reusable_general = [q for q in general_pool if q.get("id") not in assessment_data["used_question_ids"]]
+            _append_unique(reusable_general, target_mcq_count)
+
+        # Optional Groq boost only if still short
+        if len(chosen_mcqs) < 6:
             groq_questions = _generate_groq_questions(
-                user_id, job_role, selected_skills, level, track, missing_count,
-                available_general
+                user_id, job_role, selected_skills, level, track, 6 - len(chosen_mcqs), chosen_mcqs
             )
-            available_general.extend(groq_questions)
-            print(f"Groq supplied {len(groq_questions)} additional questions for {level}")
+            _append_unique(groq_questions, 6)
 
-        g_take = min(random.randint(15, 20), len(available_general)) if available_general else 0
-        general_selected = pick_random(available_general, g_take)
-        print(f"Selected {len(general_selected)} general questions for {level} level from {len(available_general)} available after skill filtering")
-
-        for i, q in enumerate(general_selected):
+        print(f"Selected {len(chosen_mcqs)} MCQs for {level} level (track={track})")
+        for i, q in enumerate(chosen_mcqs):
             item = copy.deepcopy(q)
             if "id" not in item:
                 item["id"] = f"general-{level}-{i+1}"
+            item["type"] = "mcq"
+            item["difficulty"] = level
+            item["level"] = level
+            item["track"] = "technical" if track == "technical" else "non-technical"
             assessment_data["general"][level].append(item)
-            assessment_data['used_question_ids'].add(item['id'])
+            assessment_data["used_question_ids"].add(item["id"])
 
-        # CODING: Total of 15-20 coding tasks across all levels for technical assessments with programming skills
-        # Note: Coding questions are collected here but will be shown after all general questions are completed
-        if assessment_type in ["technical", "combined"] and coding_selected:
-            # For the first level (easy), select 5-7 coding tasks
-            # For the second level (medium), select 5-7 coding tasks
-            # For the third level (advanced), select 5-7 coding tasks
-            # This will give us a total of 15-21 coding tasks across all levels
+        # CODING: Always include 3 coding tasks per difficulty level for technical/combined assessments
+        if assessment_type in ["technical", "combined"]:
             coding_pool = all_coding_questions.get(level, [])
-            # Filter out already used questions
-            coding_pool = all_coding_questions.get(level, [])
-
-            # First, exclude questions already used in this assessment
-            # and questions used in the previous 90 days.
             available_coding = [
                 q for q in coding_pool
                 if q.get("id") not in assessment_data["used_question_ids"]
                 and _question_fingerprint(q) not in previously_used
             ]
-
-            # If fewer than 5 unused coding questions are available,
-            # allow previously used questions as a fallback.
-            if len(available_coding) < 5:
-                fallback_coding = [
+            if len(available_coding) < 3:
+                available_coding = [
                     q for q in coding_pool
                     if q.get("id") not in assessment_data["used_question_ids"]
                 ]
 
-                if len(fallback_coding) > len(available_coding):
-                    print(
-                        f"Coding history fallback for {level}: "
-                        f"{len(available_coding)} unused questions, "
-                        f"{len(fallback_coding)} reusable questions"
-                    )
-                    available_coding = fallback_coding
-
-            # Select available coding tasks for this difficulty level.
-            c_take = min(random.randint(5, 7), len(available_coding))
-            coding_selected_tasks = (
-                pick_random(available_coding, c_take)
-                if c_take > 0 else []
-            )
-
-            print(
-                f"Selected {len(coding_selected_tasks)} coding "
-                f"questions for {level} level"
-            )
+            c_take = min(3, len(available_coding))
+            coding_selected_tasks = pick_random(available_coding, c_take) if c_take > 0 else []
+            print(f"Selected {len(coding_selected_tasks)} coding questions for {level} level")
 
             for i, q in enumerate(coding_selected_tasks):
                 item = copy.deepcopy(q)
+                source_skill = item.get("codingSkill") or (selected_skills[0] if selected_skills else "python")
+                item["codingSkill"] = source_skill
                 item["skill"] = "coding"
-                # Determine language based on the skill that loaded this question
-                skill_language_map = {
-                    "python": "python",
-                    "java": "java",
-                    "javascript": "javascript",
-                    "c": "c",
-                    "cpp": "cpp"
-                }
-                # Set language based on the skill that was selected
-                item["language"] = "python"  # default
-                for skill in coding_selected:
-                    if skill in skill_language_map:
-                        item["language"] = skill_language_map[skill]
-                        break
-
-                # Ensure coding questions have required fields
+                item["type"] = "coding"
+                item["track"] = "technical"
+                if "language" not in item or not item["language"]:
+                    _, mapped_lang = SKILL_TO_CODING_BANK.get(str(source_skill).lower().replace(" ", "_"), ("python", "python"))
+                    item["language"] = mapped_lang
                 if "question" not in item and "title" in item:
                     item["question"] = item["title"]
-                if "inputFormat" not in item:
-                    item["inputFormat"] = "Standard input format"
-                if "outputFormat" not in item:
-                    item["outputFormat"] = "Standard output format"
-                if "constraints" not in item:
-                    item["constraints"] = "Time limit: 1s, Memory limit: 256MB"
-                if "sampleInput" not in item:
-                    item["sampleInput"] = "Sample input here"
-                if "sampleOutput" not in item:
-                    item["sampleOutput"] = "Sample output here"
-                if "expectedInputOutput" not in item:
-                    item["expectedInputOutput"] = "Provide a clear explanation of what the function should do with the given input and expected output."
-                if "testCases" not in item:
-                    item["testCases"] = {"visible": [], "hidden": []}
-                if "difficulty" not in item:
-                    item["difficulty"] = level
+                item.setdefault("inputFormat", "Standard input format")
+                item.setdefault("outputFormat", "Standard output format")
+                item.setdefault("constraints", "Time limit: 1s, Memory limit: 256MB")
+                item.setdefault("sampleInput", "Sample input")
+                item.setdefault("sampleOutput", "Sample output")
+                item.setdefault("expectedInputOutput", "Provide a clean, well-structured solution.")
+                item.setdefault("testCases", {"visible": [], "hidden": []})
+                item["difficulty"] = level
+                item["level"] = level
                 if "id" not in item:
                     item["id"] = f"coding-{level}-{i+1}"
+                else:
+                    # Ensure unique id per level/assessment even if reused from fallback
+                    if item["id"] in assessment_data["used_question_ids"]:
+                        item["id"] = f"{item['id']}-{level}-{i+1}"
                 assessment_data["coding"][level].append(item)
-                assessment_data['used_question_ids'].add(item['id'])
+                assessment_data["used_question_ids"].add(item["id"])
 
-        # SOFT SKILLS: for soft-skills assessments or combined
-        if assessment_type in ["soft-skills", "combined"] or include_soft:
+        # SOFT SKILLS: strictly for non-technical or combined assessments
+        if assessment_type in ["soft-skills", "combined"]:
             soft_pool = soft_data.get(level, [])
-            # Filter out already used questions
             available_soft = [q for q in soft_pool if q.get('id') not in assessment_data['used_question_ids'] and _question_fingerprint(q) not in previously_used]
             soft_selected_pool = [q for q in available_soft if "options" not in q]
 
             if len(soft_selected_pool) < 2:
                 mcq_questions = [q for q in available_soft if "options" in q]
-                converted_questions = []
                 for q in mcq_questions:
                     converted_q = copy.deepcopy(q)
                     converted_q.pop("options", None)
                     converted_q.pop("correct_answer", None)
-                    converted_q['id'] = converted_q.get('id', f"converted-soft-{level}-{len(converted_questions)+1}")
-                    converted_questions.append(converted_q)
-                soft_selected_pool.extend(converted_questions)
+                    converted_q['id'] = converted_q.get('id', f"converted-soft-{level}-{len(soft_selected_pool)+1}")
+                    soft_selected_pool.append(converted_q)
 
-            s_take = min(random.randint(1, 2), len(soft_selected_pool)) if soft_selected_pool else 0
+            s_take = min(2, len(soft_selected_pool)) if soft_selected_pool else 0
             soft_selected = pick_random(soft_selected_pool, s_take) if s_take > 0 else []
-            print(f"Selected {len(soft_selected)} soft skills questions for {level} level")
-
-            # ensure softSkills exists in assessment_data
             if assessment_data["softSkills"] is None:
                 assessment_data["softSkills"] = {"easy": [], "medium": [], "advanced": []}
 
             for i, q in enumerate(soft_selected):
                 item = copy.deepcopy(q)
                 item["skill"] = "soft-skills"
+                item["type"] = "open"
+                item["track"] = "non-technical"
                 if "id" not in item:
                     item["id"] = f"soft-{level}-{i+1}"
                 assessment_data["softSkills"][level].append(item)
-                assessment_data['used_question_ids'].add(item['id'])
+                assessment_data["used_question_ids"].add(item["id"])
 
-        # HR QUESTIONS: Add HR questions for both technical and non-technical assessments
-        if assessment_type in ["soft-skills", "combined"]:
-            hr_pool = hr_questions
-            # Filter out already used questions
-            available_hr = [q for q in hr_pool if q.get('id') not in assessment_data['used_question_ids'] and _question_fingerprint(q) not in previously_used]
-
-            # Select HR questions for this level
-            hr_take = min(3, len(available_hr)) if available_hr else 0
+            # HR QUESTIONS
+            available_hr = [q for q in hr_questions if q.get('id') not in assessment_data['used_question_ids'] and _question_fingerprint(q) not in previously_used]
+            if not available_hr:
+                available_hr = [q for q in hr_questions if q.get('id') not in assessment_data['used_question_ids']]
+            hr_take = min(2, len(available_hr)) if available_hr else 0
             hr_selected = pick_random(available_hr, hr_take) if hr_take > 0 else []
-            print(f"Selected {len(hr_selected)} HR questions for {level} level")
-
             for i, q in enumerate(hr_selected):
                 item = copy.deepcopy(q)
                 item["skill"] = "hr"
+                item["type"] = "hr"
+                item["track"] = "non-technical"
                 if "id" not in item:
                     item["id"] = f"hr-{level}-{i+1}"
                 assessment_data["hr"][level].append(item)
-                assessment_data['used_question_ids'].add(item['id'])
+                assessment_data["used_question_ids"].add(item["id"])
 
-        # VOICE HR QUESTIONS: Add voice HR questions for both technical and non-technical assessments
-        if assessment_type in ["soft-skills", "combined"]:
-            # Use the same HR pool for voice HR, but mark them as voice type
-            hr_pool = hr_questions
-            # Filter out already used questions (including regular HR questions)
+            # VOICE HR QUESTIONS
             used_for_voice = {q['id'] for q in assessment_data['hr'][level]}
-            available_for_voice = [q for q in hr_pool if q.get('id') not in assessment_data['used_question_ids'] and q.get('id') not in used_for_voice and _question_fingerprint(q) not in previously_used]
-
-            # Select voice HR questions for this level
-            voice_hr_take = min(3, len(available_for_voice)) if available_for_voice else 0
+            available_for_voice = [q for q in hr_questions if q.get('id') not in assessment_data['used_question_ids'] and q.get('id') not in used_for_voice]
+            voice_hr_take = min(2, len(available_for_voice)) if available_for_voice else 0
             voice_hr_selected = pick_random(available_for_voice, voice_hr_take) if voice_hr_take > 0 else []
-            print(f"Selected {len(voice_hr_selected)} voice HR questions for {level} level")
-
             for i, q in enumerate(voice_hr_selected):
                 item = copy.deepcopy(q)
                 item["skill"] = "voice_hr"
-                item["type"] = "voice"  # Mark as voice question
+                item["type"] = "voice"
+                item["track"] = "non-technical"
                 if "id" not in item:
                     item["id"] = f"voice-hr-{level}-{i+1}"
                 assessment_data["voice_hr"][level].append(item)
-                assessment_data['used_question_ids'].add(item['id'])
+                assessment_data["used_question_ids"].add(item["id"])
 
-    # Persist question use across assessments (90-day reuse cooldown).
     selected_for_history = []
     for section_name in ("general", "coding", "softSkills", "hr", "voice_hr"):
         section = assessment_data.get(section_name) or {}
@@ -776,54 +885,90 @@ def _generate_questions_logic(data):
             selected_for_history.extend(level_questions)
     _record_question_history(user_id, selected_for_history)
 
-    assessments[assessment_id] = assessment_data
+    save_assessment_record(assessment_id, assessment_data)
     print(f"Assessment created successfully with ID: {assessment_id}")
-    print(f"Current assessments in memory: {list(assessments.keys())}")
     return {"assessmentId": assessment_id}, 200
 
 
 def analyze_code_answer(answer, question, language="python"):
-    """Analyze a coding answer (simplified for demo)"""
+    """Analyze a coding answer deterministically based on structure, test cases, and logic."""
     if not isinstance(answer, str):
         answer = str(answer or "")
+    stripped = answer.strip()
+    template = str(question.get("template", "")).strip()
 
-    if "title" in question and "description" in question:
-        feedback = f"Good approach to solving the coding challenge in {language.title()}. Consider optimizing for better performance."
-        strengths = ["Problem understanding", "Logical approach"]
-        answer_lower = answer.lower()
+    if not stripped or stripped == template:
+        return {
+            "score": 15,
+            "feedback": "No custom solution code was written beyond the starter template.",
+            "improvementAreas": ["Implement the problem logic", "Handle sample and edge test cases"],
+            "strengths": [],
+        }
 
-        # Language-specific analysis
-        if language == "python":
-            if "def " in answer_lower or "def(" in answer_lower:
-                strengths.append("Function definition")
-            if "import " in answer_lower:
-                strengths.append("Import statements")
-        elif language in ["java", "cpp", "c"]:
-            if "class " in answer_lower:
-                strengths.append("Class structure")
-            if "public " in answer_lower or "private " in answer_lower:
-                strengths.append("Access modifiers")
-        elif language == "javascript":
-            if "function " in answer_lower or "=>" in answer_lower:
-                strengths.append("Function definition")
-            if "const " in answer_lower or "let " in answer_lower or "var " in answer_lower:
-                strengths.append("Variable declaration")
+    # Try running test cases via code_runner_service for runnable languages
+    test_cases = question.get("testCases")
+    if test_cases and language in ("python", "javascript"):
+        try:
+            from services.code_runner_service import code_runner_service
+            run_res = code_runner_service.run_code(stripped, language, test_cases)
+            tr = run_res.get("test_results")
+            if tr and tr.get("total_tests", 0) > 0:
+                passed = tr["passed_tests"]
+                total = tr["total_tests"]
+                pct = int(round((passed / total) * 100))
+                if pct == 100:
+                    return {
+                        "score": 100,
+                        "feedback": f"All {total}/{total} test cases passed in {language.title()}!",
+                        "improvementAreas": [],
+                        "strengths": ["Passes all test cases", "Correct logic & I/O handling"],
+                    }
+                elif pct > 0:
+                    return {
+                        "score": max(40, pct),
+                        "feedback": f"Passed {passed}/{total} test cases in {language.title()}. Review failing edge cases.",
+                        "improvementAreas": ["Edge case handling", "Check output formatting"],
+                        "strengths": ["Partial test cases passed", "Working syntax"],
+                    }
+        except Exception:
+            pass
 
-        if "test" in answer_lower or "case" in answer_lower:
-            strengths.append("Test case consideration")
-        improvement_areas = ["Code optimization", "Edge case handling"]
-        if "time" not in answer_lower and "complexity" not in answer_lower:
-            improvement_areas.append("Algorithmic complexity analysis")
-    else:
-        feedback = f"Good approach to solving the problem in {language.title()}. Consider optimizing for better performance."
-        strengths = ["Logical approach", "Clear structure"]
-        improvement_areas = ["Code optimization", "Edge case handling"]
+    answer_lower = stripped.lower()
+    lines = [ln for ln in stripped.splitlines() if ln.strip() and not ln.strip().startswith(("#", "//"))]
+    score = 35
+    strengths = []
+    improvement_areas = []
 
+    if len(lines) >= 3:
+        score += 15
+        strengths.append("Structured multi-line solution")
+    if any(kw in answer_lower for kw in ("def ", "function ", "=>", "public ", "static ", "select ", "create ", "func ")):
+        score += 15
+        strengths.append("Modular function/query structure")
+    if any(kw in answer_lower for kw in ("for ", "while ", "if ", "else", "where ", "join ", "group by", "return ")):
+        score += 15
+        strengths.append("Control flow and problem logic")
+    if any(kw in answer_lower for kw in ("input", "stdin", "print", "console.log", "system.out", "return", "from ")):
+        score += 10
+        strengths.append("Input/output handling")
+
+    if len(lines) < 3:
+        improvement_areas.append("Provide a complete implementation")
+    if "return" not in answer_lower and "print" not in answer_lower and "select" not in answer_lower:
+        improvement_areas.append("Ensure solution produces expected output")
+    if not improvement_areas:
+        improvement_areas.append("Verify edge cases and time/space complexity")
+
+    score = min(95, max(20, score))
+    feedback = (
+        f"Solid {language.title()} solution structure." if score >= 70
+        else f"Partial {language.title()} attempt; verify logic, edge cases, and output formatting."
+    )
     return {
-        "score": random.randint(70, 100),
+        "score": score,
         "feedback": feedback,
         "improvementAreas": improvement_areas,
-        "strengths": strengths,
+        "strengths": strengths if strengths else ["Attempted solution"],
     }
 
 
@@ -1206,87 +1351,70 @@ def generate_questions():
 
 @bp.route("/<assessment_id>/<level>", methods=["GET"])
 def get_questions_by_level(assessment_id, level):
-    print(f"Getting questions for assessment_id: {assessment_id}, level: {level}")
-    print(f"Available assessment IDs: {list(assessments.keys())}")
-
     if level not in ["easy", "medium", "advanced"]:
-        print(f"Invalid level: {level}")
         return jsonify({"error": "Invalid level"}), 400
 
-    if assessment_id not in assessments:
-        print(f"Assessment ID {assessment_id} not found in assessments")
+    asmt = get_assessment_record(assessment_id)
+    if not asmt:
         return jsonify({"error": "Not found"}), 404
-
-    asmt = assessments[assessment_id]
-    print(f"Found assessment: {assessment_id}")
 
     if asmt["timing"][level]["start"] is None:
         asmt["timing"][level]["start"] = datetime.now().isoformat()
+        save_assessment_record(assessment_id, asmt)
 
     assessment_type = asmt.get("assessmentType", "combined")
-    print(f"Assessment type: {assessment_type}")
     questions_data = {}
 
     if assessment_type == "technical":
         questions_data["general"] = asmt["general"].get(level, [])
         questions_data["coding"] = asmt["coding"].get(level, [])
-        print(f"Technical assessment - general questions: {len(questions_data['general'])}, coding questions: {len(questions_data['coding'])}")
     elif assessment_type == "soft-skills":
         questions_data["general"] = asmt["general"].get(level, [])
         questions_data["softSkills"] = (asmt.get("softSkills") or {}).get(level, [])
-        questions_data["hr"] = asmt["hr"].get(level, [])  # Add HR questions
-        questions_data["voice_hr"] = asmt["voice_hr"].get(level, [])  # Add voice HR questions
-        print(f"Soft-skills assessment - general questions: {len(questions_data['general'])}, soft skills questions: {len(questions_data['softSkills'])}, HR questions: {len(questions_data['hr'])}, Voice HR questions: {len(questions_data['voice_hr'])}")
-    elif assessment_type == "combined":
-        questions_data["general"] = asmt["general"].get(level, [])
-        questions_data["coding"] = asmt["coding"].get(level, [])
-        questions_data["softSkills"] = (asmt.get("softSkills") or {}).get(level, [])
-        questions_data["hr"] = asmt["hr"].get(level, [])  # Add HR questions
-        questions_data["voice_hr"] = asmt["voice_hr"].get(level, [])  # Add voice HR questions
-        print(f"Combined assessment - general: {len(questions_data['general'])}, coding: {len(questions_data['coding'])}, softSkills: {len(questions_data.get('softSkills', []))}, HR: {len(questions_data['hr'])}, Voice HR: {len(questions_data['voice_hr'])}")
+        questions_data["hr"] = asmt["hr"].get(level, [])
+        questions_data["voice_hr"] = asmt["voice_hr"].get(level, [])
     else:
         questions_data["general"] = asmt["general"].get(level, [])
+        questions_data["coding"] = asmt["coding"].get(level, [])
         questions_data["softSkills"] = (asmt.get("softSkills") or {}).get(level, [])
         questions_data["hr"] = asmt.get("hr", {}).get(level, [])
         questions_data["voice_hr"] = asmt.get("voice_hr", {}).get(level, [])
 
-    data = {
+    return jsonify({
         "assessmentId": assessment_id,
         "level": level,
         "assessmentType": assessment_type,
         "questions": questions_data,
         "timing": asmt["timing"][level],
-    }
-
-    print(f"Returning questions data: {data}")
-    return jsonify(data)
+    })
 
 
 @bp.route("/<assessment_id>/submit", methods=["POST"])
 def submit_answers(assessment_id):
     """Submit answers and get analysis"""
-    if assessment_id not in assessments:
+    asmt = get_assessment_record(assessment_id)
+    if not asmt:
         return jsonify({"error": "Assessment not found"}), 404
 
     data = request.get_json(force=True, silent=True) or {}
     answers = data.get("answers", {})
-
-    asmt = assessments[assessment_id]
-    asmt["answers"] = answers
+    existing_answers = asmt.get("answers", {})
+    existing_answers.update(answers)
+    asmt["answers"] = existing_answers
+    answers = existing_answers
 
     coding_analysis = {}
     soft_skills_analysis = {}
 
-    # Analyze coding answers (if any)
+    # Analyze coding answers
     for level in ["easy", "medium", "advanced"]:
         for question in asmt.get("coding", {}).get(level, []):
             qid = question.get("id")
             if qid and qid in answers:
-                # Extract language from question or default to python
                 language = question.get("language", "python")
                 coding_analysis[qid] = analyze_code_answer(answers[qid], question, language)
 
-    # Analyze soft skills answers (if any)
+    # Analyze soft skills answers
     for level in ["easy", "medium", "advanced"]:
         for question in (asmt.get("softSkills") or {}).get(level, []):
             qid = question.get("id")
@@ -1299,9 +1427,8 @@ def submit_answers(assessment_id):
         for question in asmt.get("hr", {}).get(level, []):
             qid = question.get("id")
             if qid and qid in answers:
-                answer = answers[qid]
-                hr_analysis[qid] = analyze_hr_answer(answer, question)
-                soft_skills_analysis[qid] = hr_analysis[qid]  # Also store in soft_skills_analysis for consistency
+                hr_analysis[qid] = analyze_hr_answer(answers[qid], question)
+                soft_skills_analysis[qid] = hr_analysis[qid]
 
     # Analyze voice HR questions
     voice_hr_analysis = {}
@@ -1309,11 +1436,10 @@ def submit_answers(assessment_id):
         for question in asmt.get("voice_hr", {}).get(level, []):
             qid = question.get("id")
             if qid and qid in answers:
-                answer = answers[qid]
-                voice_hr_analysis[qid] = analyze_voice_hr_answer(answer, question)
-                soft_skills_analysis[qid] = voice_hr_analysis[qid]  # Also store in soft_skills_analysis for consistency
+                voice_hr_analysis[qid] = analyze_voice_hr_answer(answers[qid], question)
+                soft_skills_analysis[qid] = voice_hr_analysis[qid]
 
-    # Analyze general questions (MCQs to coding_analysis; open-ended to soft_skills_analysis)
+    # Analyze general questions (MCQs vs open-ended)
     for level in ["easy", "medium", "advanced"]:
         for question in asmt.get("general", {}).get(level, []):
             qid = question.get("id")
@@ -1323,12 +1449,16 @@ def submit_answers(assessment_id):
             if "options" in question:
                 is_correct = answer == question.get("correct_answer")
                 score = 100 if is_correct else 0
-                feedback = "Correct answer!" if is_correct else "Incorrect. Review this concept."
+                explanation = question.get("explanation", "")
+                if is_correct:
+                    feedback = f"Correct answer! {explanation}".strip()
+                else:
+                    feedback = f"Incorrect. Correct answer: {question.get('correct_answer')}. {explanation}".strip()
                 coding_analysis[qid] = {
                     "score": score,
                     "feedback": feedback,
-                    "improvementAreas": [] if is_correct else ["Review this concept"],
-                    "strengths": ["Correct answer"] if is_correct else [],
+                    "improvementAreas": [] if is_correct else [f"Review {question.get('skill', 'this concept')}"],
+                    "strengths": [f"Strong grasp of {question.get('skill', 'concept')}"] if is_correct else [],
                 }
             else:
                 soft_skills_analysis[qid] = analyze_soft_skills_answer(answer, question)
@@ -1338,49 +1468,34 @@ def submit_answers(assessment_id):
     asmt["hrAnalysis"] = hr_analysis
     asmt["voiceHrAnalysis"] = voice_hr_analysis
 
-    total_coding_score = sum([analysis.get("score", 0) for analysis in coding_analysis.values()])
-    total_soft_skills_score = sum([analysis.get("score", 0) for analysis in soft_skills_analysis.values()])
-    total_hr_score = sum([analysis.get("score", 0) for analysis in hr_analysis.values()])
-    total_voice_hr_score = sum([analysis.get("score", 0) for analysis in voice_hr_analysis.values()])
-
-    coding_count = len(coding_analysis)
-    soft_skills_count = len(soft_skills_analysis)
-    hr_count = len(hr_analysis)
-    voice_hr_count = len(voice_hr_analysis)
-
-    overall_coding_score = total_coding_score / coding_count if coding_count > 0 else 0
-    overall_soft_skills_score = total_soft_skills_score / soft_skills_count if soft_skills_count > 0 else 0
-    overall_hr_score = total_hr_score / hr_count if hr_count > 0 else 0
-    overall_voice_hr_score = total_voice_hr_score / voice_hr_count if voice_hr_count > 0 else 0
+    total_coding_score = sum(a.get("score", 0) for a in coding_analysis.values())
+    total_soft_skills_score = sum(a.get("score", 0) for a in soft_skills_analysis.values())
+    total_hr_score = sum(a.get("score", 0) for a in hr_analysis.values())
+    total_voice_hr_score = sum(a.get("score", 0) for a in voice_hr_analysis.values())
 
     asmt["results"] = {
-        "overallCodingScore": overall_coding_score,
-        "overallSoftSkillsScore": overall_soft_skills_score,
-        "overallHrScore": overall_hr_score,
-        "overallVoiceHrScore": overall_voice_hr_score,
+        "overallCodingScore": total_coding_score / len(coding_analysis) if coding_analysis else 0,
+        "overallSoftSkillsScore": total_soft_skills_score / len(soft_skills_analysis) if soft_skills_analysis else 0,
+        "overallHrScore": total_hr_score / len(hr_analysis) if hr_analysis else 0,
+        "overallVoiceHrScore": total_voice_hr_score / len(voice_hr_analysis) if voice_hr_analysis else 0,
         "codingAnalysis": coding_analysis,
         "softSkillsAnalysis": soft_skills_analysis,
         "hrAnalysis": hr_analysis,
-        "voiceHrAnalysis": voice_hr_analysis
+        "voiceHrAnalysis": voice_hr_analysis,
     }
 
+    save_assessment_record(assessment_id, asmt)
     return jsonify({"message": "Assessment submitted successfully", "assessmentId": assessment_id})
 
 
 @bp.route("/<assessment_id>", methods=["GET"])
 def get_assessment_questions(assessment_id):
     """Get assessment questions by assessment ID"""
-    print(f"Getting assessment questions for ID: {assessment_id}")
-    print(f"Available assessment IDs: {list(assessments.keys())}")
-
-    if assessment_id not in assessments:
-        print(f"Assessment ID {assessment_id} not found")
+    asmt = get_assessment_record(assessment_id)
+    if not asmt:
         return jsonify({"error": "Assessment not found"}), 404
 
-    asmt = assessments[assessment_id]
     assessment_type = asmt.get("assessmentType", "combined")
-
-    # Return all questions for the assessment
     questions_data = {
         "assessmentId": assessment_id,
         "assessmentType": assessment_type,
@@ -1393,323 +1508,324 @@ def get_assessment_questions(assessment_id):
         questions_data["hr"] = asmt.get("hr", {})
         questions_data["voice_hr"] = asmt.get("voice_hr", {})
 
-    print(f"Returning assessment questions: {assessment_id}")
     return jsonify(questions_data)
+
+
+def _skill_resource_catalog(skill):
+    """Return curated learning resources & project ideas for a technical skill."""
+    sk = str(skill).strip().lower().replace(" ", "_")
+    pretty = sk.replace("_", " ").title()
+    catalog = {
+        "python": {
+            "resources": ["Official Python Documentation (docs.python.org)", "Real Python Tutorials & Patterns", "LeetCode Python Interview Track", "TestDriven.io — Clean Python & Pytest"],
+            "project": "Build a RESTful CLI/API Analytics Pipeline with FastAPI, Pytest, and SQLite",
+        },
+        "java": {
+            "resources": ["Oracle Java SE Tutorials", "Spring Boot Official Guides (spring.io/guides)", "Effective Java Concepts & Baeldung", "HackerRank Java Practice"],
+            "project": "Build a Spring Boot Order & Inventory Microservice with JUnit Integration Tests",
+        },
+        "javascript": {
+            "resources": ["MDN Web Docs — JavaScript Guide", "JavaScript.info Modern Tutorial", "Eloquent JavaScript (Free Online)", "Frontend Mentor Interactive Challenges"],
+            "project": "Build an Async Task & Real-Time Search Dashboard in Vanilla ES6+ / TypeScript",
+        },
+        "react": {
+            "resources": ["React Official Documentation (react.dev)", "Patterns.dev — Modern React Patterns", "Testing Library & Vitest Guides"],
+            "project": "Build an Interactive Role & Analytics Dashboard with Custom Hooks and State Management",
+        },
+        "nodejs": {
+            "resources": ["Node.js Official Docs & Event Loop Guide", "Express.js Best Practices Security & Performance", "Node.js Design Patterns"],
+            "project": "Build a Rate-Limited REST API Gateway with JWT Auth, Caching, and Logging",
+        },
+        "sql": {
+            "resources": ["SQLBolt Interactive Lessons", "Mode Analytics SQL Tutorial (Window Functions & CTEs)", "Use The Index, Luke! (Query Performance)"],
+            "project": "Design a Normalized E-Commerce Warehouse Schema with Window-Function KPI Queries",
+        },
+        "html": {
+            "resources": ["MDN HTML Semantic Reference", "web.dev Learn HTML & Accessibility", "W3C WAI-ARIA Authoring Practices"],
+            "project": "Create a WCAG-AA Accessible Multi-Step Registration & Assessment Portal",
+        },
+        "css": {
+            "resources": ["CSS-Tricks Complete Guide to Flexbox & Grid", "web.dev Learn CSS", "Josh W. Comeau CSS Layout Guides"],
+            "project": "Build a Responsive Design-System Component Library with CSS Variables & Grid",
+        },
+        "algorithms": {
+            "resources": ["NeetCode 150 Roadmap", "VisuAlgo — Visual Algorithm Animations", "GeeksforGeeks & CP-Algorithms"],
+            "project": "Implement a Route-Finding & Scheduling Engine using Graph BFS/Dijkstra and DP",
+        },
+        "data_structures": {
+            "resources": ["VisuAlgo Data Structure Visualizations", "MIT 6.006 OpenCourseWare Lectures", "LeetCode Data Structures Study Plan"],
+            "project": "Build an In-Memory LRU Cache, Trie Autocomplete, and Priority Job Scheduler",
+        },
+        "docker": {
+            "resources": ["Docker Official Get Started & Multi-Stage Docs", "Play with Docker Labs", "12-Factor App Container Best Practices"],
+            "project": "Containerize a Multi-Service React + Flask + PostgreSQL Stack with Docker Compose",
+        },
+        "kubernetes": {
+            "resources": ["Kubernetes Official Tutorials (kubernetes.io)", "CNCF Cloud Native Landscape & Labs", "Kubernetes Up & Running"],
+            "project": "Deploy an Auto-Scaling Microservice with Readiness Probes, Ingress, and ConfigMaps",
+        },
+        "aws": {
+            "resources": ["AWS Skill Builder Cloud Essentials", "AWS Well-Architected Framework Whitepapers", "freeCodeCamp AWS Cloud Practitioner Course"],
+            "project": "Deploy a Serverless S3 + Lambda + API Gateway Event Pipeline with Least-Privilege IAM",
+        },
+        "machine_learning": {
+            "resources": ["Scikit-Learn User Guide & Tutorials", "Andrew Ng Machine Learning Specialization (Coursera)", "Kaggle Learn Micro-Courses"],
+            "project": "Build an End-to-End Predictive Model with Cross-Validation, Feature Pipeline, and API",
+        },
+        "system_design": {
+            "resources": ["System Design Primer (GitHub)", "ByteByteGo Architecture Guides", "Designing Data-Intensive Applications Concepts"],
+            "project": "Architect a Scalable URL Shortener & Rate-Limited Notification Service Blueprint",
+        },
+        "cybersecurity": {
+            "resources": ["OWASP Top 10 & Cheat Sheet Series", "TryHackMe & PortSwigger Web Security Academy", "NIST Cybersecurity Framework"],
+            "project": "Perform an OWASP Security Audit & Automated Hardening Checklist for a Web API",
+        },
+    }
+    if sk in catalog:
+        return catalog[sk]
+    return {
+        "resources": [
+            f"{pretty} Official Documentation & Getting Started Guide",
+            f"Coursera / Udemy Structured {pretty} Specialization",
+            f"Hands-on {pretty} Practice Labs & GitHub Sample Projects",
+        ],
+        "project": f"Build a Portfolio {pretty} Capstone Applying Best Practices and Automated Tests",
+    }
 
 
 @bp.route("/<assessment_id>/results", methods=["GET"])
 def get_results(assessment_id):
-    """Get assessment results"""
-    if assessment_id not in assessments:
+    """Get assessment results with view-answers details, upskilling plan, and resources"""
+    asmt = get_assessment_record(assessment_id)
+    if not asmt:
         return jsonify({"error": "Assessment not found"}), 404
 
-    asmt = assessments[assessment_id]
+    assessment_type = asmt.get("assessmentType", "combined")
+    selected_skills = asmt.get("selectedSkills", [])
+    job_role = asmt.get("jobRole", "Selected Role")
+    answers = asmt.get("answers", {})
+    results_data = asmt.get("results", {})
+    coding_analysis = results_data.get("codingAnalysis", asmt.get("codingAnalysis", {}))
+    soft_skills_analysis = results_data.get("softSkillsAnalysis", asmt.get("softSkillsAnalysis", {}))
+    hr_analysis = results_data.get("hrAnalysis", asmt.get("hrAnalysis", {}))
+    voice_hr_analysis = results_data.get("voiceHrAnalysis", asmt.get("voiceHrAnalysis", {}))
 
-        # Collect all questions while preserving their difficulty levels
     all_questions = []
-
     for level in ["easy", "medium", "advanced"]:
-        general_questions = asmt.get("general", {}).get(level, [])
-        all_questions.extend([
-            {**q, "level": level} for q in general_questions
-        ])
+        for q in asmt.get("general", {}).get(level, []):
+            all_questions.append({**q, "level": level})
+        for q in asmt.get("coding", {}).get(level, []):
+            all_questions.append({**q, "level": level})
+        for q in (asmt.get("softSkills") or {}).get(level, []):
+            all_questions.append({**q, "level": level})
+        if assessment_type != "technical":
+            for q in asmt.get("hr", {}).get(level, []):
+                all_questions.append({**q, "level": level})
+            for q in asmt.get("voice_hr", {}).get(level, []):
+                all_questions.append({**q, "level": level})
 
-        coding_questions = asmt.get("coding", {}).get(level, [])
-        all_questions.extend([
-            {**q, "level": level} for q in coding_questions
-        ])
-
-        soft_skills_questions = (asmt.get("softSkills") or {}).get(level, [])
-        all_questions.extend([
-            {**q, "level": level} for q in soft_skills_questions
-        ])
-
-        if asmt.get("assessmentType") != "technical":
-            hr_questions = asmt.get("hr", {}).get(level, [])
-            all_questions.extend([
-                {**q, "level": level} for q in hr_questions
-            ])
-
-            voice_hr_questions = asmt.get("voice_hr", {}).get(level, [])
-            all_questions.extend([
-                {**q, "level": level} for q in voice_hr_questions
-            ])
-
-    # Count answered questions
     answered_questions = 0
     correct_answers = 0
+    questions_with_answers = []
+    skill_stats = {}  # skill -> {"correct": 0, "total": 0}
 
-    # Get answers
-    answers = asmt.get("answers", {})
-
-    # Process each question to determine if it was answered and if it was correct
     for question in all_questions:
         qid = question.get("id")
-        if qid and qid in answers:
+        raw_ans = answers.get(qid) if qid in answers else None
+        is_answered = qid in answers and raw_ans is not None and str(raw_ans).strip() != ""
+        is_correct = False
+
+        analysis = None
+        if qid in coding_analysis:
+            analysis = coding_analysis[qid]
+        elif qid in hr_analysis:
+            analysis = hr_analysis[qid]
+        elif qid in voice_hr_analysis:
+            analysis = voice_hr_analysis[qid]
+        elif qid in soft_skills_analysis:
+            analysis = soft_skills_analysis[qid]
+
+        if is_answered:
             answered_questions += 1
-            # For MCQ questions, check if answer is correct
             if "options" in question and "correct_answer" in question:
-                if answers[qid] == question["correct_answer"]:
-                    correct_answers += 1
-            # For HR and voice HR questions, score is determined by analysis
-            elif question.get("skill") in ["hr", "voice_hr"]:
-                # For HR and voice HR questions, we don't automatically mark as correct/incorrect
-                # The analysis will determine the score later
-                pass
-            # For coding and soft skills questions, we don't automatically mark them as correct
-            # The analysis will determine that later
+                is_correct = raw_ans == question["correct_answer"]
+            elif analysis is not None:
+                is_correct = analysis.get("score", 0) >= 60
 
-    # Calculate overall score
+            if is_correct:
+                correct_answers += 1
+
+        # Track per-skill performance (use codingSkill for coding tasks)
+        skill_key = question.get("codingSkill") or question.get("skill") or "general"
+        if skill_key not in ("hr", "voice_hr", "soft-skills"):
+            st = skill_stats.setdefault(skill_key, {"correct": 0, "total": 0})
+            st["total"] += 1
+            if is_correct:
+                st["correct"] += 1
+
+        question_data = {
+            "id": qid,
+            "question": question.get("question") or question.get("title") or question.get("description", ""),
+            "description": question.get("description", ""),
+            "type": question.get("type", "coding" if question.get("skill") == "coding" else "mcq" if "options" in question else "open"),
+            "track": question.get("track", "technical" if assessment_type == "technical" else "non-technical"),
+            "level": question.get("level", "medium"),
+            "skill": question.get("skill", "general"),
+            "codingSkill": question.get("codingSkill"),
+            "language": question.get("language"),
+            "options": question.get("options"),
+            "correct_answer": question.get("correct_answer"),
+            "explanation": question.get("explanation", ""),
+            "sampleInput": question.get("sampleInput"),
+            "sampleOutput": question.get("sampleOutput"),
+            "userAnswer": raw_ans,
+            "isCorrect": is_correct,
+            "isAnswered": is_answered,
+            "analysis": analysis,
+        }
+        questions_with_answers.append(question_data)
+
     total_questions = len(all_questions)
-    overall_score = 0
-    if total_questions > 0:
-        overall_score = int((correct_answers / total_questions) * 100)
+    overall_score = int(round((correct_answers / total_questions) * 100)) if total_questions > 0 else 0
 
-    # Prepare sections data
     sections = {}
     for level in ["easy", "medium", "advanced"]:
-        level_questions = [q for q in all_questions if q.get("level") == level]
-        level_total = len(level_questions)
-        level_correct = 0
-        level_answered = 0
-
-        for q in level_questions:
-            qid = q.get("id")
-            if qid and qid in answers:
-                level_answered += 1
-                if "options" in q and "correct_answer" in q:
-                    if answers[qid] == q["correct_answer"]:
-                        level_correct += 1
-
-        accuracy = 0
-        if level_total > 0:
-            accuracy = int((level_correct / level_total) * 100)
-
+        level_qs = [q for q in questions_with_answers if q.get("level") == level]
+        level_total = len(level_qs)
+        level_correct = sum(1 for q in level_qs if q["isCorrect"])
+        level_answered = sum(1 for q in level_qs if q["isAnswered"])
+        accuracy = int(round((level_correct / level_total) * 100)) if level_total > 0 else 0
         sections[level] = {
             "accuracy": accuracy,
             "correct": level_correct,
             "total": level_total,
-            "answered": level_answered
+            "answered": level_answered,
         }
 
-    # Prepare analysis data for technical track
+    # Build Technical Analysis (always populated cleanly for technical/combined assessments)
     technical_analysis = {
         "strengths": [],
         "weaknesses": [],
         "projects": [],
         "roadmap": [],
-        "resources": []
+        "resources": [],
     }
 
-    # Prepare analysis data for non-technical track
+    if assessment_type in ("technical", "combined"):
+        strong_skills = []
+        weak_skills = []
+        for sk, st in skill_stats.items():
+            pct = int(round((st["correct"] / st["total"]) * 100)) if st["total"] > 0 else 0
+            pretty = sk.replace("_", " ").title()
+            if pct >= 70:
+                strong_skills.append(f"{pretty} ({pct}%)")
+            else:
+                weak_skills.append(f"{pretty} ({pct}%)")
+
+        # Also incorporate coding feedback strengths/weaknesses
+        coding_ids = {q["id"] for q in questions_with_answers if q.get("type") == "coding"}
+        for qid in coding_ids:
+            an = coding_analysis.get(qid)
+            if an:
+                for s in an.get("strengths", []):
+                    if s not in strong_skills:
+                        strong_skills.append(s)
+                for w in an.get("improvementAreas", []):
+                    if w not in weak_skills:
+                        weak_skills.append(w)
+
+        technical_analysis["strengths"] = strong_skills
+        technical_analysis["weaknesses"] = weak_skills
+
+        # Curated Projects & Resources tailored to selectedSkills
+        skills_for_plan = selected_skills if selected_skills else ["python", "algorithms"]
+        projects = []
+        resources = []
+        for sk in skills_for_plan:
+            info = _skill_resource_catalog(sk)
+            if info["project"] not in projects:
+                projects.append(info["project"])
+            for r in info["resources"]:
+                if r not in resources:
+                    resources.append(r)
+
+        technical_analysis["projects"] = projects[:6]
+        technical_analysis["resources"] = resources[:10]
+
+        weak_focus = ", ".join(s.split(" (")[0] for s in weak_skills[:3]) or ", ".join(sk.replace("_", " ").title() for sk in skills_for_plan[:3])
+        all_focus = ", ".join(sk.replace("_", " ").title() for sk in skills_for_plan[:4])
+        technical_analysis["roadmap"] = [
+            f"Week 1-2 (Foundations): Review core concepts and missed MCQs in {weak_focus}.",
+            f"Week 3-4 (Coding Practice): Solve 10-15 easy and medium coding challenges using {all_focus}.",
+            f"Week 5-6 (Hands-On Build): Build '{projects[0] if projects else f'{job_role} Portfolio Project'}' with unit tests.",
+            f"Week 7-8 (Architecture & Quality): Practice debugging, edge-case handling, and clean system design for {job_role}.",
+            f"Week 9-10 (Advanced Challenges): Tackle timed advanced coding problems and code-optimization drills.",
+            f"Week 11-12 (Interview Readiness): Re-take the {job_role} assessment and review all explanations in View Answers.",
+        ]
+
+    # Build Non-Technical Analysis
     non_technical_analysis = {
         "strengths": [],
         "weaknesses": [],
         "projects": [],
         "roadmap": [],
-        "resources": []
+        "resources": [],
     }
+    if assessment_type in ("soft-skills", "combined"):
+        nt_strengths = []
+        nt_weaknesses = []
+        for sk, st in skill_stats.items():
+            pct = int(round((st["correct"] / st["total"]) * 100)) if st["total"] > 0 else 0
+            pretty = sk.replace("_", " ").title()
+            if pct >= 70:
+                nt_strengths.append(f"{pretty} ({pct}%)")
+            else:
+                nt_weaknesses.append(f"{pretty} ({pct}%)")
 
-        # Populate technical analysis using coding questions only
-    coding_analysis = asmt.get("results", {}).get("codingAnalysis", {})
+        for an in soft_skills_analysis.values():
+            for s in an.get("strengths", []):
+                if s not in nt_strengths:
+                    nt_strengths.append(s)
+            for w in an.get("improvementAreas", []):
+                if w not in nt_weaknesses:
+                    nt_weaknesses.append(w)
 
-    coding_question_ids = {
-        q.get("id")
-        for level in ["easy", "medium", "advanced"]
-        for q in asmt.get("coding", {}).get(level, [])
-        if q.get("id")
-    }
-
-    if coding_analysis and coding_question_ids:
-        for question_id, analysis in coding_analysis.items():
-
-            # Ignore MCQ analysis stored in codingAnalysis
-            if question_id not in coding_question_ids:
-                continue
-
-            strengths = analysis.get("strengths", [])
-            weaknesses = analysis.get("improvementAreas", [])
-
-            technical_analysis["strengths"].extend(strengths)
-            technical_analysis["weaknesses"].extend(weaknesses)
-
-            if any(skill in str(strengths).lower()
-                   for skill in ["python", "data", "algorithm"]):
-                technical_analysis["projects"].append(
-                    "Data Visualization Dashboard"
-                )
-
-            if any(skill in str(strengths).lower()
-                   for skill in ["web", "frontend", "react"]):
-                technical_analysis["projects"].append(
-                    "Portfolio Website"
-                )
-
-            if any(skill in str(strengths).lower()
-                   for skill in ["backend", "api", "server"]):
-                technical_analysis["projects"].append(
-                    "Task Management App"
-                )
-
-        # Remove duplicate recommendations
-        technical_analysis["strengths"] = list(
-            dict.fromkeys(technical_analysis["strengths"])
-        )
-        technical_analysis["weaknesses"] = list(
-            dict.fromkeys(technical_analysis["weaknesses"])
-        )
-        technical_analysis["projects"] = list(
-            dict.fromkeys(technical_analysis["projects"])
-        )
-
-        if coding_question_ids:
-            technical_analysis["roadmap"] = [
-                "Week 1-2: Review core programming concepts",
-                "Week 3-4: Practice data structures and algorithms",
-                "Week 5-6: Build a small project",
-                "Week 7-8: Learn system design basics",
-                "Week 9-10: Practice coding interviews",
-                "Week 11-12: Advanced topics and specialization"
-            ]
-
-            technical_analysis["resources"] = [
-                "Coursera",
-                "Udemy",
-                "freeCodeCamp",
-                "LeetCode",
-                "HackerRank"
-            ]
-    # Populate non-technical analysis if soft skills analysis exists
-    soft_skills_analysis = asmt.get("results", {}).get("softSkillsAnalysis", {})
-    if soft_skills_analysis:
-        # Extract strengths and weaknesses from soft skills analysis
-        for question_id, analysis in soft_skills_analysis.items():
-            score = analysis.get("score", 0)
-            strengths = analysis.get("strengths", [])
-            weaknesses = analysis.get("improvementAreas", [])
-
-            non_technical_analysis["strengths"].extend(strengths)
-            non_technical_analysis["weaknesses"].extend(weaknesses)
-
-            # Add sample projects based on skills
-            if any(skill in str(strengths).lower() for skill in ["team", "collaboration"]):
-                non_technical_analysis["projects"].append("Team Collaboration Case Study")
-            if any(skill in str(strengths).lower() for skill in ["problem", "solution"]):
-                non_technical_analysis["projects"].append("Problem-Solving Workshop")
-            if any(skill in str(strengths).lower() for skill in ["mentor", "guide"]):
-                non_technical_analysis["projects"].append("Mentorship Program")
-
-        # Add sample roadmap and resources
+        non_technical_analysis["strengths"] = nt_strengths
+        non_technical_analysis["weaknesses"] = nt_weaknesses
+        nt_focus = ", ".join(sk.replace("_", " ").title() for sk in selected_skills[:3]) or "Communication & Leadership"
+        non_technical_analysis["projects"] = [
+            f"Lead a Cross-Functional Mini-Project Applying {nt_focus}",
+            "STAR-Method Behavioral Story Portfolio (6 Real Scenarios)",
+            "Stakeholder Alignment & Conflict Resolution Case Study",
+        ]
         non_technical_analysis["roadmap"] = [
-            "Week 1-2: Communication skills development",
-            "Week 3-4: Leadership and team management",
-            "Week 5-6: Conflict resolution techniques",
-            "Week 7-8: Presentation and public speaking",
-            "Week 9-10: Strategic thinking and planning",
-            "Week 11-12: Emotional intelligence and networking"
+            f"Week 1-2: Strengthen fundamentals and review missed questions in {nt_focus}.",
+            "Week 3-4: Practice structured STAR responses (Situation, Task, Action, Result) with specific metrics.",
+            "Week 5-6: Run mock behavioral and HR interviews focusing on clarity and concise storytelling.",
+            "Week 7-8: Lead a team retro or stakeholder presentation and gather 360-degree peer feedback.",
         ]
-
         non_technical_analysis["resources"] = [
-            "Leadership courses",
-            "Communication workshops",
-            "Management training",
-            "Team Collaboration resources"
+            "Coursera — Improving Communication & Leadership Skills",
+            "Harvard Business Review — Conflict Resolution & Stakeholder Guides",
+            "STAR Behavioral Interview Preparation Workbook",
+            "Toastmasters / Presentation Practice Groups",
         ]
-    else:
-        # Fallback for non-technical assessments when no answers yet
-        if answered_questions == 0:
-            non_technical_analysis["strengths"] = []
-            non_technical_analysis["weaknesses"] = []
-            non_technical_analysis["projects"] = []
-            non_technical_analysis["roadmap"] = []
-            non_technical_analysis["resources"] = []
-        else:
-            # Default values when there are answers but no analysis yet
-            non_technical_analysis["strengths"] = ["Communication", "Teamwork", "Problem Solving"]
-            non_technical_analysis["weaknesses"] = ["Time Management", "Decision Making"]
-            non_technical_analysis["projects"] = ["Leadership Workshop", "Team Collaboration Project"]
-            non_technical_analysis["roadmap"] = [
-                "Week 1-2: Communication skills development",
-                "Week 3-4: Leadership and team management",
-                "Week 5-6: Conflict resolution techniques"
-            ]
-            non_technical_analysis["resources"] = [
-                "Leadership courses",
-                "Communication workshops",
-                "Management training"
-            ]
 
-    # Get analysis from assessment results
-    results_data = asmt.get("results", {})
-    coding_analysis = results_data.get("codingAnalysis", {})
-    soft_skills_analysis = results_data.get("softSkillsAnalysis", {})
-    hr_analysis = results_data.get("hrAnalysis", {})
-    voice_hr_analysis = results_data.get("voiceHrAnalysis", {})
-
-    # Get career recommendations
     try:
         from .recommendation_api import generate_career_recommendations
-        # Generate career recommendations directly
         career_data = generate_career_recommendations(asmt)
     except Exception as e:
         print(f"Error getting career recommendations: {e}")
-        career_data = {"recommendedRoles": [], "eligibilityReason": ""}
+        career_data = {"recommendedRoles": [], "skillsBasedRecommendations": [], "eligibilityReason": ""}
 
-    # Create detailed question data with user answers and correctness
-    questions_with_answers = []
-    for question in all_questions:
-        qid = question.get("id")
-        user_answer = answers.get(qid) if qid in answers else None
-        is_correct = False
-        is_answered = qid in answers  # Explicitly track if question was answered/attended
+    level_order = {"easy": 0, "medium": 1, "advanced": 2}
+    questions_with_answers.sort(key=lambda x: (level_order.get(x["level"], 9), 0 if x["type"] == "mcq" else 1, str(x["id"])))
 
-        # Determine if the answer is correct
-        if qid and is_answered:  # Only check correctness if answered
-            if "options" in question and "correct_answer" in question:
-                is_correct = answers[qid] == question["correct_answer"]
-            # For HR questions, correctness is determined by hr_analysis
-            elif question.get("skill") == "hr" and qid in hr_analysis:
-                is_correct = hr_analysis[qid].get("score", 0) >= 70
-            # For voice HR questions, correctness is determined by voice_hr_analysis
-            elif question.get("skill") == "voice_hr" and qid in voice_hr_analysis:
-                is_correct = voice_hr_analysis[qid].get("score", 0) >= 70
-            # For soft skills questions, correctness is determined by soft_skills_analysis
-            elif qid in soft_skills_analysis:
-                is_correct = soft_skills_analysis[qid].get("score", 0) >= 70
-            # For coding questions, correctness is determined by coding_analysis
-            elif qid in coding_analysis:
-                is_correct = coding_analysis[qid].get("score", 0) >= 70
-
-        # Get the appropriate analysis for this question
-        analysis = None
-        if qid in coding_analysis:
-            analysis = coding_analysis[qid]
-        elif qid in soft_skills_analysis:
-            analysis = soft_skills_analysis[qid]
-        elif qid in hr_analysis:
-            analysis = hr_analysis[qid]
-        elif qid in voice_hr_analysis:
-            analysis = voice_hr_analysis[qid]
-
-        question_data = {
-            "id": qid,
-            "question": question.get("question") or question.get("description") or question.get("title", ""),
-            "level": question.get("level", "medium"),
-            "skill": question.get("skill", "general"),
-            "userAnswer": user_answer,
-            "isCorrect": is_correct,
-            "isAnswered": is_answered,  # Explicit field to indicate if question was attended
-            "analysis": analysis
-        }
-        questions_with_answers.append(question_data)
-
-    # Sort questions to ensure consistent ordering
-    questions_with_answers.sort(key=lambda x: (x['level'], x['skill'], x['id']))
-
-    results = {
+    return jsonify({
         "assessmentId": assessment_id,
-        "jobRole": asmt.get("jobRole"),
-        "assessmentType": asmt.get("assessmentType"),
+        "jobRole": job_role,
+        "selectedSkills": selected_skills,
+        "assessmentType": assessment_type,
         "track": asmt.get("track", "both"),
         "overallScore": overall_score,
         "totalQuestions": total_questions,
@@ -1719,9 +1835,7 @@ def get_results(assessment_id):
         "sections": sections,
         "analysis": {
             "technical": technical_analysis,
-            "nonTechnical": non_technical_analysis
+            "nonTechnical": non_technical_analysis,
         },
-        "career": career_data
-    }
-
-    return jsonify(results)
+        "career": career_data,
+    })

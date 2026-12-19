@@ -1,1705 +1,209 @@
 {
-  "skill_name": "Restful Apis Extended",
-  "skill_id": "restful_apis_extended",
-  "description": "Comprehensive Restful Apis concepts and applications with extensive question coverage",
+  "skill_name": "RESTful APIs",
+  "skill_id": "restful_apis",
+  "track": "technical",
+  "description": "Technical assessment questions for RESTful APIs",
   "questions": {
     "easy": [
       {
-        "id": "REST_EASY_001",
+        "id": "TECH_RESTFUL_APIS_EASY_01",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What does Restful Apis stand for? Question #1",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What is the primary purpose of RESTful APIs?",
         "options": [
-          "Option A for question 1",
-          "Option B for question 1",
-          "Option C for question 1",
-          "Option D for question 1"
+          "Interfacing single-chip processors with sensors, timers, and peripherals",
+          "Creating clear, accurate, searchable guides and records that empower teams",
+          "Building native android applications using kotlin/java and android platform apis",
+          "Exposing stateless http resources for client-server communication"
         ],
-        "correct_answer": "Option A for question 1",
-        "explanation": "This is the explanation for question 1."
-      },
-      {
-        "id": "REST_EASY_002",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Restful Apis? Question #2",
+        "correct_answer": "Exposing stateless http resources for client-server communication",
+        "explanation": "RESTful APIs focuses on exposing stateless HTTP resources for client-server communication.",
         "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
+          "restful_apis",
+          "fundamentals",
+          "purpose"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "REST_EASY_003",
+        "id": "TECH_RESTFUL_APIS_EASY_02",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "In which scenario would you typically use Restful Apis? Question #3",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which tools, elements, or concepts are most directly associated with RESTful APIs?",
         "options": [
-          "Option A for question 3",
-          "Option B for question 3",
-          "Option C for question 3",
-          "Option D for question 3"
+          "HTTP methods (GET, POST, PUT, DELETE) and JSON",
+          "Jira, GitHub Issues, Status Workflows, and Metrics",
+          "Power Query, Star Schema, DAX measures, and Visualizations",
+          "ROS/ROS2, Kinematics, Sensors, and Actuators"
         ],
-        "correct_answer": "Option A for question 3",
-        "explanation": "This is the explanation for question 3."
-      },
-      {
-        "id": "REST_EASY_004",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Restful Apis? Question #4",
+        "correct_answer": "HTTP methods (GET, POST, PUT, DELETE) and JSON",
+        "explanation": "RESTful APIs commonly relies on HTTP methods (GET, POST, PUT, DELETE) and JSON.",
         "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
+          "restful_apis",
+          "tools",
+          "basics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "REST_EASY_005",
+        "id": "TECH_RESTFUL_APIS_EASY_03",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of these is a common use case for Restful Apis? Question #5",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which foundational concept is central to understanding RESTful APIs?",
         "options": [
-          "Option A for question 5",
-          "Option B for question 5",
-          "Option C for question 5",
-          "Option D for question 5"
+          "Greeting guests professionally, verifying appointments, and issuing visitor badges",
+          "Stateless resource-oriented uris with standard http status codes",
+          "Dynamic typing with indentation-based block structure",
+          "Scanning assets for known cves and outdated dependencies"
         ],
-        "correct_answer": "Option A for question 5",
-        "explanation": "This is the explanation for question 5."
-      },
-      {
-        "id": "REST_EASY_006",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Restful Apis? Question #6",
+        "correct_answer": "Stateless resource-oriented uris with standard http status codes",
+        "explanation": "A core foundation of RESTful APIs is stateless resource-oriented URIs with standard HTTP status codes.",
         "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
+          "restful_apis",
+          "core",
+          "concept"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "REST_EASY_007",
+        "id": "TECH_RESTFUL_APIS_EASY_04",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the main advantage of using Restful Apis? Question #7",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which practice is recommended as a standard best practice in RESTful APIs?",
         "options": [
-          "Option A for question 7",
-          "Option B for question 7",
-          "Option C for question 7",
-          "Option D for question 7"
+          "Returning accurate http status codes (200, 201, 400, 404, 500) consistently",
+          "Including exact steps, expected vs actual results, and logs in every bug report",
+          "Storing state remotely with locking enabled and running terraform plan before apply",
+          "Preferring value types and guard statements for early returns"
         ],
-        "correct_answer": "Option A for question 7",
-        "explanation": "This is the explanation for question 7."
-      },
-      {
-        "id": "REST_EASY_008",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Restful Apis? Question #8",
+        "correct_answer": "Returning accurate http status codes (200, 201, 400, 404, 500) consistently",
+        "explanation": "In RESTful APIs, returning accurate HTTP status codes (200, 201, 400, 404, 500) consistently helps ensure consistent, reliable outcomes.",
         "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
+          "restful_apis",
+          "best-practice"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "REST_EASY_009",
+        "id": "TECH_RESTFUL_APIS_EASY_05",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "In which scenario would you typically use Restful Apis? Question #9",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which metric or standard is commonly tracked to evaluate success in RESTful APIs?",
         "options": [
-          "Option A for question 9",
-          "Option B for question 9",
-          "Option C for question 9",
-          "Option D for question 9"
+          "Query execution time and index hit ratio",
+          "Sla adherence and mttr",
+          "P95 api latency and 5xx error rate",
+          "End-to-end sla adherence"
         ],
-        "correct_answer": "Option A for question 9",
-        "explanation": "This is the explanation for question 9."
-      },
-      {
-        "id": "REST_EASY_010",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Restful Apis? Question #10",
+        "correct_answer": "P95 api latency and 5xx error rate",
+        "explanation": "P95 api latency and 5xx error rate is a standard indicator used to assess RESTful APIs.",
         "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
+          "restful_apis",
+          "metrics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "REST_EASY_011",
+        "id": "TECH_RESTFUL_APIS_EASY_06",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which statement best describes Restful Apis? Question #11",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When starting a task involving RESTful APIs, what should you prioritize first?",
         "options": [
-          "Option A for question 11",
-          "Option B for question 11",
-          "Option C for question 11",
-          "Option D for question 11"
+          "Applying random changes without checking requirements or inputs",
+          "Replacing HTTP methods (GET, POST, PUT, DELETE) and JSON with unverified manual guesswork",
+          "Understanding stateless resource-oriented URIs with standard HTTP status codes and applying returning accurate HTTP status codes (200, 201, 400, 404, 500) consistently",
+          "Skipping validation and ignoring p95 API latency and 5xx error rate"
         ],
-        "correct_answer": "Option A for question 11",
-        "explanation": "This is the explanation for question 11."
-      },
-      {
-        "id": "REST_EASY_012",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Restful Apis? Question #12",
+        "correct_answer": "Understanding stateless resource-oriented URIs with standard HTTP status codes and applying returning accurate HTTP status codes (200, 201, 400, 404, 500) consistently",
+        "explanation": "Effective work in RESTful APIs starts with understanding stateless resource-oriented URIs with standard HTTP status codes and following returning accurate HTTP status codes (200, 201, 400, 404, 500) consistently.",
         "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
+          "restful_apis",
+          "getting-started"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "REST_EASY_013",
+        "id": "TECH_RESTFUL_APIS_EASY_07",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of these is a common use case for Restful Apis? Question #13",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "In a team setting, why is RESTful APIs valuable?",
         "options": [
-          "Option A for question 13",
-          "Option B for question 13",
-          "Option C for question 13",
-          "Option D for question 13"
+          "It eliminates the need for any communication or documentation",
+          "It guarantees zero planning is ever required on a project",
+          "It replaces all testing, verification, and peer review",
+          "It directly supports exposing stateless HTTP resources for client-server communication"
         ],
-        "correct_answer": "Option A for question 13",
-        "explanation": "This is the explanation for question 13."
-      },
-      {
-        "id": "REST_EASY_014",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Restful Apis? Question #14",
+        "correct_answer": "It directly supports exposing stateless HTTP resources for client-server communication",
+        "explanation": "Teams rely on RESTful APIs specifically because it enables exposing stateless HTTP resources for client-server communication.",
         "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
+          "restful_apis",
+          "team-value"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "REST_EASY_015",
+        "id": "TECH_RESTFUL_APIS_EASY_08",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What are the basic components of Restful Apis? Question #15",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which statement accurately describes a basic building block of RESTful APIs?",
         "options": [
-          "Option A for question 15",
-          "Option B for question 15",
-          "Option C for question 15",
-          "Option D for question 15"
+          "It operates without any structured rules, inputs, or feedback",
+          "It is only useful when p95 API latency and 5xx error rate is completely ignored",
+          "It combines HTTP methods (GET, POST, PUT, DELETE) and JSON to achieve exposing stateless HTTP resources for client-server communication",
+          "It avoids HTTP methods (GET, POST, PUT, DELETE) and JSON completely in favor of undocumented shortcuts"
         ],
-        "correct_answer": "Option A for question 15",
-        "explanation": "This is the explanation for question 15."
-      },
-      {
-        "id": "REST_EASY_016",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Restful Apis benefit software development? Question #16",
+        "correct_answer": "It combines HTTP methods (GET, POST, PUT, DELETE) and JSON to achieve exposing stateless HTTP resources for client-server communication",
+        "explanation": "RESTful APIs uses HTTP methods (GET, POST, PUT, DELETE) and JSON in a structured way to achieve exposing stateless HTTP resources for client-server communication.",
         "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
+          "restful_apis",
+          "building-blocks"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "REST_EASY_017",
+        "id": "TECH_RESTFUL_APIS_EASY_09",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the basic concept of Restful Apis? Question #17",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What indicates a healthy baseline implementation of RESTful APIs?",
         "options": [
-          "Option A for question 17",
-          "Option B for question 17",
-          "Option C for question 17",
-          "Option D for question 17"
+          "Bypassing quality checks to rush initial delivery",
+          "Consistent use of returning accurate HTTP status codes (200, 201, 400, 404, 500) consistently with positive p95 API latency and 5xx error rate",
+          "Frequent ad-hoc fixes without tracking root causes",
+          "Leaving configurations and expectations undocumented"
         ],
-        "correct_answer": "Option A for question 17",
-        "explanation": "This is the explanation for question 17."
-      },
-      {
-        "id": "REST_EASY_018",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Restful Apis? Question #18",
+        "correct_answer": "Consistent use of returning accurate HTTP status codes (200, 201, 400, 404, 500) consistently with positive p95 API latency and 5xx error rate",
+        "explanation": "A strong baseline in RESTful APIs demonstrates returning accurate HTTP status codes (200, 201, 400, 404, 500) consistently and healthy p95 API latency and 5xx error rate.",
         "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
+          "restful_apis",
+          "baseline"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "REST_EASY_019",
+        "id": "TECH_RESTFUL_APIS_EASY_10",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which statement best describes Restful Apis? Question #19",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which of the following would be considered a common beginner mistake in RESTful APIs?",
         "options": [
-          "Option A for question 19",
-          "Option B for question 19",
-          "Option C for question 19",
-          "Option D for question 19"
-        ],
-        "correct_answer": "Option A for question 19",
-        "explanation": "This is the explanation for question 19."
-      },
-      {
-        "id": "REST_EASY_020",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Restful Apis? Question #20",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_EASY_021",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Restful Apis? Question #21",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 21",
-          "Option B for question 21",
-          "Option C for question 21",
-          "Option D for question 21"
-        ],
-        "correct_answer": "Option A for question 21",
-        "explanation": "This is the explanation for question 21."
-      },
-      {
-        "id": "REST_EASY_022",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Restful Apis stand for? Question #22",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_EASY_023",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Restful Apis? Question #23",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 23",
-          "Option B for question 23",
-          "Option C for question 23",
-          "Option D for question 23"
-        ],
-        "correct_answer": "Option A for question 23",
-        "explanation": "This is the explanation for question 23."
-      },
-      {
-        "id": "REST_EASY_024",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Restful Apis? Question #24",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_EASY_025",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Restful Apis? Question #25",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 25",
-          "Option B for question 25",
-          "Option C for question 25",
-          "Option D for question 25"
-        ],
-        "correct_answer": "Option A for question 25",
-        "explanation": "This is the explanation for question 25."
-      },
-      {
-        "id": "REST_EASY_026",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Restful Apis benefit software development? Question #26",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_EASY_027",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Restful Apis? Question #27",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 27",
-          "Option B for question 27",
-          "Option C for question 27",
-          "Option D for question 27"
-        ],
-        "correct_answer": "Option A for question 27",
-        "explanation": "This is the explanation for question 27."
-      },
-      {
-        "id": "REST_EASY_028",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Restful Apis? Question #28",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_EASY_029",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Restful Apis? Question #29",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 29",
-          "Option B for question 29",
-          "Option C for question 29",
-          "Option D for question 29"
-        ],
-        "correct_answer": "Option A for question 29",
-        "explanation": "This is the explanation for question 29."
-      },
-      {
-        "id": "REST_EASY_030",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Restful Apis? Question #30",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_EASY_031",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Restful Apis? Question #31",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 31",
-          "Option B for question 31",
-          "Option C for question 31",
-          "Option D for question 31"
-        ],
-        "correct_answer": "Option A for question 31",
-        "explanation": "This is the explanation for question 31."
-      },
-      {
-        "id": "REST_EASY_032",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Restful Apis? Question #32",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_EASY_033",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Restful Apis? Question #33",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 33",
-          "Option B for question 33",
-          "Option C for question 33",
-          "Option D for question 33"
-        ],
-        "correct_answer": "Option A for question 33",
-        "explanation": "This is the explanation for question 33."
-      },
-      {
-        "id": "REST_EASY_034",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Restful Apis? Question #34",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_EASY_035",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Restful Apis? Question #35",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 35",
-          "Option B for question 35",
-          "Option C for question 35",
-          "Option D for question 35"
-        ],
-        "correct_answer": "Option A for question 35",
-        "explanation": "This is the explanation for question 35."
-      },
-      {
-        "id": "REST_EASY_036",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Restful Apis? Question #36",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_EASY_037",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Restful Apis? Question #37",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 37",
-          "Option B for question 37",
-          "Option C for question 37",
-          "Option D for question 37"
-        ],
-        "correct_answer": "Option A for question 37",
-        "explanation": "This is the explanation for question 37."
-      },
-      {
-        "id": "REST_EASY_038",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Restful Apis? Question #38",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_EASY_039",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Restful Apis? Question #39",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 39",
-          "Option B for question 39",
-          "Option C for question 39",
-          "Option D for question 39"
-        ],
-        "correct_answer": "Option A for question 39",
-        "explanation": "This is the explanation for question 39."
-      },
-      {
-        "id": "REST_EASY_040",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Restful Apis? Question #40",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_EASY_041",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Restful Apis stand for? Question #41",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 41",
-          "Option B for question 41",
-          "Option C for question 41",
-          "Option D for question 41"
-        ],
-        "correct_answer": "Option A for question 41",
-        "explanation": "This is the explanation for question 41."
-      },
-      {
-        "id": "REST_EASY_042",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Restful Apis? Question #42",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_EASY_043",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Restful Apis? Question #43",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 43",
-          "Option B for question 43",
-          "Option C for question 43",
-          "Option D for question 43"
-        ],
-        "correct_answer": "Option A for question 43",
-        "explanation": "This is the explanation for question 43."
-      },
-      {
-        "id": "REST_EASY_044",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Restful Apis? Question #44",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_EASY_045",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Restful Apis? Question #45",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 45",
-          "Option B for question 45",
-          "Option C for question 45",
-          "Option D for question 45"
-        ],
-        "correct_answer": "Option A for question 45",
-        "explanation": "This is the explanation for question 45."
-      },
-      {
-        "id": "REST_EASY_046",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Restful Apis benefit software development? Question #46",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_EASY_047",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Restful Apis stand for? Question #47",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 47",
-          "Option B for question 47",
-          "Option C for question 47",
-          "Option D for question 47"
-        ],
-        "correct_answer": "Option A for question 47",
-        "explanation": "This is the explanation for question 47."
-      },
-      {
-        "id": "REST_EASY_048",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Restful Apis? Question #48",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_EASY_049",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Restful Apis? Question #49",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 49",
-          "Option B for question 49",
-          "Option C for question 49",
-          "Option D for question 49"
-        ],
-        "correct_answer": "Option A for question 49",
-        "explanation": "This is the explanation for question 49."
-      },
-      {
-        "id": "REST_EASY_050",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Restful Apis? Question #50",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_EASY_051",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Restful Apis? Question #51",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 51",
-          "Option B for question 51",
-          "Option C for question 51",
-          "Option D for question 51"
-        ],
-        "correct_answer": "Option A for question 51",
-        "explanation": "This is the explanation for question 51."
-      },
-      {
-        "id": "REST_EASY_052",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Restful Apis? Question #52",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_EASY_053",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Restful Apis? Question #53",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 53",
-          "Option B for question 53",
-          "Option C for question 53",
-          "Option D for question 53"
-        ],
-        "correct_answer": "Option A for question 53",
-        "explanation": "This is the explanation for question 53."
-      },
-      {
-        "id": "REST_EASY_054",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Restful Apis? Question #54",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_EASY_055",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Restful Apis? Question #55",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 55",
-          "Option B for question 55",
-          "Option C for question 55",
-          "Option D for question 55"
-        ],
-        "correct_answer": "Option A for question 55",
-        "explanation": "This is the explanation for question 55."
-      },
-      {
-        "id": "REST_EASY_056",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Restful Apis stand for? Question #56",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_EASY_057",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Restful Apis? Question #57",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 57",
-          "Option B for question 57",
-          "Option C for question 57",
-          "Option D for question 57"
-        ],
-        "correct_answer": "Option A for question 57",
-        "explanation": "This is the explanation for question 57."
-      },
-      {
-        "id": "REST_EASY_058",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Restful Apis? Question #58",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_EASY_059",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Restful Apis? Question #59",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 59",
-          "Option B for question 59",
-          "Option C for question 59",
-          "Option D for question 59"
-        ],
-        "correct_answer": "Option A for question 59",
-        "explanation": "This is the explanation for question 59."
-      },
-      {
-        "id": "REST_EASY_060",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Restful Apis? Question #60",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_EASY_061",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Restful Apis? Question #61",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 61",
-          "Option B for question 61",
-          "Option C for question 61",
-          "Option D for question 61"
-        ],
-        "correct_answer": "Option A for question 61",
-        "explanation": "This is the explanation for question 61."
-      },
-      {
-        "id": "REST_EASY_062",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Restful Apis? Question #62",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_EASY_063",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Restful Apis benefit software development? Question #63",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 63",
-          "Option B for question 63",
-          "Option C for question 63",
-          "Option D for question 63"
-        ],
-        "correct_answer": "Option A for question 63",
-        "explanation": "This is the explanation for question 63."
-      },
-      {
-        "id": "REST_EASY_064",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Restful Apis? Question #64",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_EASY_065",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Restful Apis? Question #65",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 65",
-          "Option B for question 65",
-          "Option C for question 65",
-          "Option D for question 65"
-        ],
-        "correct_answer": "Option A for question 65",
-        "explanation": "This is the explanation for question 65."
-      },
-      {
-        "id": "REST_EASY_066",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Restful Apis stand for? Question #66",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_EASY_067",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Restful Apis benefit software development? Question #67",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 67",
-          "Option B for question 67",
-          "Option C for question 67",
-          "Option D for question 67"
-        ],
-        "correct_answer": "Option A for question 67",
-        "explanation": "This is the explanation for question 67."
-      },
-      {
-        "id": "REST_EASY_068",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Restful Apis? Question #68",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_EASY_069",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Restful Apis benefit software development? Question #69",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 69",
-          "Option B for question 69",
-          "Option C for question 69",
-          "Option D for question 69"
-        ],
-        "correct_answer": "Option A for question 69",
-        "explanation": "This is the explanation for question 69."
-      },
-      {
-        "id": "REST_EASY_070",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Restful Apis? Question #70",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_EASY_071",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Restful Apis? Question #71",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 71",
-          "Option B for question 71",
-          "Option C for question 71",
-          "Option D for question 71"
-        ],
-        "correct_answer": "Option A for question 71",
-        "explanation": "This is the explanation for question 71."
-      },
-      {
-        "id": "REST_EASY_072",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Restful Apis? Question #72",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_EASY_073",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Restful Apis? Question #73",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 73",
-          "Option B for question 73",
-          "Option C for question 73",
-          "Option D for question 73"
-        ],
-        "correct_answer": "Option A for question 73",
-        "explanation": "This is the explanation for question 73."
-      },
-      {
-        "id": "REST_EASY_074",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Restful Apis? Question #74",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_EASY_075",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Restful Apis? Question #75",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 75",
-          "Option B for question 75",
-          "Option C for question 75",
-          "Option D for question 75"
-        ],
-        "correct_answer": "Option A for question 75",
-        "explanation": "This is the explanation for question 75."
-      },
-      {
-        "id": "REST_EASY_076",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Restful Apis? Question #76",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_EASY_077",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Restful Apis? Question #77",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 77",
-          "Option B for question 77",
-          "Option C for question 77",
-          "Option D for question 77"
-        ],
-        "correct_answer": "Option A for question 77",
-        "explanation": "This is the explanation for question 77."
-      },
-      {
-        "id": "REST_EASY_078",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Restful Apis? Question #78",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_EASY_079",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Restful Apis? Question #79",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 79",
-          "Option B for question 79",
-          "Option C for question 79",
-          "Option D for question 79"
-        ],
-        "correct_answer": "Option A for question 79",
-        "explanation": "This is the explanation for question 79."
-      },
-      {
-        "id": "REST_EASY_080",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Restful Apis? Question #80",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_EASY_081",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Restful Apis? Question #81",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 81",
-          "Option B for question 81",
-          "Option C for question 81",
-          "Option D for question 81"
-        ],
-        "correct_answer": "Option A for question 81",
-        "explanation": "This is the explanation for question 81."
-      },
-      {
-        "id": "REST_EASY_082",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Restful Apis? Question #82",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_EASY_083",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Restful Apis? Question #83",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 83",
-          "Option B for question 83",
-          "Option C for question 83",
-          "Option D for question 83"
-        ],
-        "correct_answer": "Option A for question 83",
-        "explanation": "This is the explanation for question 83."
-      },
-      {
-        "id": "REST_EASY_084",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Restful Apis? Question #84",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_EASY_085",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Restful Apis? Question #85",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 85",
-          "Option B for question 85",
-          "Option C for question 85",
-          "Option D for question 85"
-        ],
-        "correct_answer": "Option A for question 85",
-        "explanation": "This is the explanation for question 85."
-      },
-      {
-        "id": "REST_EASY_086",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Restful Apis stand for? Question #86",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_EASY_087",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Restful Apis benefit software development? Question #87",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 87",
-          "Option B for question 87",
-          "Option C for question 87",
-          "Option D for question 87"
-        ],
-        "correct_answer": "Option A for question 87",
-        "explanation": "This is the explanation for question 87."
-      },
-      {
-        "id": "REST_EASY_088",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Restful Apis? Question #88",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_EASY_089",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Restful Apis? Question #89",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 89",
-          "Option B for question 89",
-          "Option C for question 89",
-          "Option D for question 89"
-        ],
-        "correct_answer": "Option A for question 89",
-        "explanation": "This is the explanation for question 89."
-      },
-      {
-        "id": "REST_EASY_090",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Restful Apis? Question #90",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_EASY_091",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Restful Apis stand for? Question #91",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 91",
-          "Option B for question 91",
-          "Option C for question 91",
-          "Option D for question 91"
-        ],
-        "correct_answer": "Option A for question 91",
-        "explanation": "This is the explanation for question 91."
-      },
-      {
-        "id": "REST_EASY_092",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Restful Apis? Question #92",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_EASY_093",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Restful Apis? Question #93",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 93",
-          "Option B for question 93",
-          "Option C for question 93",
-          "Option D for question 93"
-        ],
-        "correct_answer": "Option A for question 93",
-        "explanation": "This is the explanation for question 93."
-      },
-      {
-        "id": "REST_EASY_094",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Restful Apis? Question #94",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_EASY_095",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Restful Apis? Question #95",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 95",
-          "Option B for question 95",
-          "Option C for question 95",
-          "Option D for question 95"
-        ],
-        "correct_answer": "Option A for question 95",
-        "explanation": "This is the explanation for question 95."
-      },
-      {
-        "id": "REST_EASY_096",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Restful Apis? Question #96",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_EASY_097",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Restful Apis? Question #97",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 97",
-          "Option B for question 97",
-          "Option C for question 97",
-          "Option D for question 97"
-        ],
-        "correct_answer": "Option A for question 97",
-        "explanation": "This is the explanation for question 97."
-      },
-      {
-        "id": "REST_EASY_098",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Restful Apis benefit software development? Question #98",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_EASY_099",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Restful Apis? Question #99",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 99",
-          "Option B for question 99",
-          "Option C for question 99",
-          "Option D for question 99"
-        ],
-        "correct_answer": "Option A for question 99",
-        "explanation": "This is the explanation for question 99."
-      },
-      {
-        "id": "REST_EASY_100",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Restful Apis? Question #100",
-        "keywords": [
-          "restful apis",
-          "basic",
-          "fundamental"
+          "Monitoring p95 API latency and 5xx error rate to confirm outcomes",
+          "Carefully utilizing HTTP methods (GET, POST, PUT, DELETE) and JSON according to established standards",
+          "Aligning deliverables with exposing stateless HTTP resources for client-server communication",
+          "Neglecting stateless resource-oriented URIs with standard HTTP status codes and failing to apply returning accurate HTTP status codes (200, 201, 400, 404, 500) consistently"
+        ],
+        "correct_answer": "Neglecting stateless resource-oriented URIs with standard HTTP status codes and failing to apply returning accurate HTTP status codes (200, 201, 400, 404, 500) consistently",
+        "explanation": "Beginners often overlook stateless resource-oriented URIs with standard HTTP status codes or skip returning accurate HTTP status codes (200, 201, 400, 404, 500) consistently, causing preventable errors.",
+        "keywords": [
+          "restful_apis",
+          "mistakes"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -1707,1701 +211,202 @@
     ],
     "medium": [
       {
-        "id": "REST_MEDIUM_001",
+        "id": "TECH_RESTFUL_APIS_MED_01",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "When should you use Restful Apis in a project? Question #1",
+        "question": "Which intermediate technique or mechanism is essential for effective RESTful APIs?",
+        "options": [
+          "Versioning, lifecycle rules, server-side encryption (sse), and presigned urls",
+          "Boundary value analysis, equivalence partitioning, and test mocking/stubbing",
+          "Error handling (try/catch), cursors vs set-based operations, and triggers",
+          "Idempotency, pagination, filtering, and versioned endpoints"
+        ],
+        "correct_answer": "Idempotency, pagination, filtering, and versioned endpoints",
+        "explanation": "At an intermediate level, RESTful APIs requires mastering idempotency, pagination, filtering, and versioned endpoints.",
         "keywords": [
-          "restful apis",
+          "restful_apis",
           "intermediate",
-          "application"
+          "technique"
         ],
         "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 1",
-          "Option B for medium question 1",
-          "Option C for medium question 1",
-          "Option D for medium question 1"
-        ],
-        "correct_answer": "Option B for medium question 1",
-        "explanation": "This is the explanation for medium question 1."
+        "round_type": "mcq"
       },
       {
-        "id": "REST_MEDIUM_002",
-        "type": "open",
+        "id": "TECH_RESTFUL_APIS_MED_02",
+        "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Restful Apis integrate with other technologies? Question #2",
+        "question": "When applying RESTful APIs to a real project, how does idempotency help?",
+        "options": [
+          "It prevents other team members from reviewing your work",
+          "It improves reliability and supports exposing stateless HTTP resources for client-server communication",
+          "It removes the need to measure p95 API latency and 5xx error rate",
+          "It intentionally increases complexity with no measurable benefit"
+        ],
+        "correct_answer": "It improves reliability and supports exposing stateless HTTP resources for client-server communication",
+        "explanation": "Using idempotency strengthens execution and directly supports exposing stateless HTTP resources for client-server communication.",
         "keywords": [
-          "restful apis",
-          "intermediate",
+          "restful_apis",
           "application"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "REST_MEDIUM_003",
+        "id": "TECH_RESTFUL_APIS_MED_03",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "In what situations should Restful Apis be avoided? Question #3",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "If quality drops during a RESTful APIs workflow, what is the most effective diagnostic step?",
         "options": [
-          "Option A for medium question 3",
-          "Option B for medium question 3",
-          "Option C for medium question 3",
-          "Option D for medium question 3"
+          "Proceed to final delivery without investigating the cause",
+          "Ignore edge cases since they rarely occur in testing",
+          "Review how HTTP methods (GET, POST, PUT, DELETE) and JSON are applied and verify p95 API latency and 5xx error rate",
+          "Disable logging and metrics to speed up execution"
         ],
-        "correct_answer": "Option B for medium question 3",
-        "explanation": "This is the explanation for medium question 3."
-      },
-      {
-        "id": "REST_MEDIUM_004",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Restful Apis in a project? Question #4",
+        "correct_answer": "Review how HTTP methods (GET, POST, PUT, DELETE) and JSON are applied and verify p95 API latency and 5xx error rate",
+        "explanation": "Checking HTTP methods (GET, POST, PUT, DELETE) and JSON usage and p95 API latency and 5xx error rate quickly isolates where RESTful APIs is failing.",
         "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
+          "restful_apis",
+          "diagnostics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "REST_MEDIUM_005",
+        "id": "TECH_RESTFUL_APIS_MED_04",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the performance considerations for Restful Apis? Question #5",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "How do HTTP methods (GET, POST, PUT, DELETE) and JSON relate to idempotency in RESTful APIs?",
         "options": [
-          "Option A for medium question 5",
-          "Option B for medium question 5",
-          "Option C for medium question 5",
-          "Option D for medium question 5"
+          "They are mutually exclusive and cannot be used together",
+          "HTTP methods (GET, POST, PUT, DELETE) and JSON only apply after idempotency is removed",
+          "HTTP methods (GET, POST, PUT, DELETE) and JSON provide the concrete foundation for executing idempotency",
+          "Neither has any impact on project outcomes"
         ],
-        "correct_answer": "Option B for medium question 5",
-        "explanation": "This is the explanation for medium question 5."
-      },
-      {
-        "id": "REST_MEDIUM_006",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Restful Apis be avoided? Question #6",
+        "correct_answer": "HTTP methods (GET, POST, PUT, DELETE) and JSON provide the concrete foundation for executing idempotency",
+        "explanation": "Practitioners use HTTP methods (GET, POST, PUT, DELETE) and JSON to implement idempotency effectively.",
         "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
+          "restful_apis",
+          "integration"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "REST_MEDIUM_007",
+        "id": "TECH_RESTFUL_APIS_MED_05",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Restful Apis compare to alternative approaches? Question #7",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which approach best prevents recurring mistakes in RESTful APIs?",
         "options": [
-          "Option A for medium question 7",
-          "Option B for medium question 7",
-          "Option C for medium question 7",
-          "Option D for medium question 7"
+          "Making undocumented changes directly in final deliverables",
+          "Skipping peer review whenever timelines are tight",
+          "Relying solely on memory during high-pressure deadlines",
+          "Standardizing returning accurate HTTP status codes (200, 201, 400, 404, 500) consistently and tracking p95 API latency and 5xx error rate consistently"
         ],
-        "correct_answer": "Option B for medium question 7",
-        "explanation": "This is the explanation for medium question 7."
-      },
-      {
-        "id": "REST_MEDIUM_008",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Restful Apis in a project? Question #8",
+        "correct_answer": "Standardizing returning accurate HTTP status codes (200, 201, 400, 404, 500) consistently and tracking p95 API latency and 5xx error rate consistently",
+        "explanation": "Consistent returning accurate HTTP status codes (200, 201, 400, 404, 500) consistently paired with p95 API latency and 5xx error rate tracking prevents repeat defects.",
         "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
+          "restful_apis",
+          "quality"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "REST_MEDIUM_009",
+        "id": "TECH_RESTFUL_APIS_MED_06",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "In what situations should Restful Apis be avoided? Question #9",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which scenario shows proper intermediate mastery of RESTful APIs?",
         "options": [
-          "Option A for medium question 9",
-          "Option B for medium question 9",
-          "Option C for medium question 9",
-          "Option D for medium question 9"
+          "Applying idempotency, pagination, filtering, and versioned endpoints while upholding returning accurate HTTP status codes (200, 201, 400, 404, 500) consistently",
+          "Working in isolation without validating assumptions",
+          "Copying unverified templates without adapting them to requirements",
+          "Optimizing vanity outputs while ignoring core stakeholder needs"
         ],
-        "correct_answer": "Option B for medium question 9",
-        "explanation": "This is the explanation for medium question 9."
-      },
-      {
-        "id": "REST_MEDIUM_010",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Restful Apis? Question #10",
+        "correct_answer": "Applying idempotency, pagination, filtering, and versioned endpoints while upholding returning accurate HTTP status codes (200, 201, 400, 404, 500) consistently",
+        "explanation": "Intermediate proficiency combines idempotency, pagination, filtering, and versioned endpoints with returning accurate HTTP status codes (200, 201, 400, 404, 500) consistently.",
         "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
+          "restful_apis",
+          "mastery"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "REST_MEDIUM_011",
+        "id": "TECH_RESTFUL_APIS_MED_07",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Restful Apis compare to alternative approaches? Question #11",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When scaling RESTful APIs across a growing team, what becomes most critical?",
         "options": [
-          "Option A for medium question 11",
-          "Option B for medium question 11",
-          "Option C for medium question 11",
-          "Option D for medium question 11"
+          "Hiding {metric} results from contributors",
+          "Allowing every team member to invent incompatible conventions",
+          "Clear standards around stateless resource-oriented URIs with standard HTTP status codes and returning accurate HTTP status codes (200, 201, 400, 404, 500) consistently",
+          "Removing all automated or peer verification steps"
         ],
-        "correct_answer": "Option B for medium question 11",
-        "explanation": "This is the explanation for medium question 11."
-      },
-      {
-        "id": "REST_MEDIUM_012",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Restful Apis in a project? Question #12",
+        "correct_answer": "Clear standards around stateless resource-oriented URIs with standard HTTP status codes and returning accurate HTTP status codes (200, 201, 400, 404, 500) consistently",
+        "explanation": "Scaling RESTful APIs depends on shared standards for stateless resource-oriented URIs with standard HTTP status codes and returning accurate HTTP status codes (200, 201, 400, 404, 500) consistently.",
         "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
+          "restful_apis",
+          "scaling"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "REST_MEDIUM_013",
+        "id": "TECH_RESTFUL_APIS_MED_08",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the performance considerations for Restful Apis? Question #13",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "During a review of RESTful APIs deliverables, which question is most important to ask?",
         "options": [
-          "Option A for medium question 13",
-          "Option B for medium question 13",
-          "Option C for medium question 13",
-          "Option D for medium question 13"
+          "Does this satisfy returning accurate HTTP status codes (200, 201, 400, 404, 500) consistently and measurably improve p95 API latency and 5xx error rate?",
+          "Which verification steps can be skipped permanently?",
+          "Can we ship this without checking edge cases or requirements?",
+          "How can we avoid documenting the rationale behind key choices?"
         ],
-        "correct_answer": "Option B for medium question 13",
-        "explanation": "This is the explanation for medium question 13."
-      },
-      {
-        "id": "REST_MEDIUM_014",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Restful Apis in a real-world scenario? Question #14",
+        "correct_answer": "Does this satisfy returning accurate HTTP status codes (200, 201, 400, 404, 500) consistently and measurably improve p95 API latency and 5xx error rate?",
+        "explanation": "Effective reviews verify adherence to returning accurate HTTP status codes (200, 201, 400, 404, 500) consistently and impact on p95 API latency and 5xx error rate.",
         "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
+          "restful_apis",
+          "review"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "REST_MEDIUM_015",
+        "id": "TECH_RESTFUL_APIS_MED_09",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How can you optimize Restful Apis for better results? Question #15",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which trade-off must practitioners manage regularly in RESTful APIs?",
         "options": [
-          "Option A for medium question 15",
-          "Option B for medium question 15",
-          "Option C for medium question 15",
-          "Option D for medium question 15"
+          "Avoiding all collaboration with adjacent roles",
+          "Deciding whether to track any requirements at all",
+          "Choosing between accurate results and complete guesswork",
+          "Balancing delivery speed against returning accurate HTTP status codes (200, 201, 400, 404, 500) consistently and p95 API latency and 5xx error rate"
         ],
-        "correct_answer": "Option B for medium question 15",
-        "explanation": "This is the explanation for medium question 15."
-      },
-      {
-        "id": "REST_MEDIUM_016",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Restful Apis compare to alternative approaches? Question #16",
+        "correct_answer": "Balancing delivery speed against returning accurate HTTP status codes (200, 201, 400, 404, 500) consistently and p95 API latency and 5xx error rate",
+        "explanation": "Real-world RESTful APIs requires balancing speed with returning accurate HTTP status codes (200, 201, 400, 404, 500) consistently and strong p95 API latency and 5xx error rate.",
         "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
+          "restful_apis",
+          "tradeoffs"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "REST_MEDIUM_017",
+        "id": "TECH_RESTFUL_APIS_MED_10",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How can you optimize Restful Apis for better results? Question #17",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What distinguishes an intermediate RESTful APIs practitioner from a beginner?",
         "options": [
-          "Option A for medium question 17",
-          "Option B for medium question 17",
-          "Option C for medium question 17",
-          "Option D for medium question 17"
-        ],
-        "correct_answer": "Option B for medium question 17",
-        "explanation": "This is the explanation for medium question 17."
-      },
-      {
-        "id": "REST_MEDIUM_018",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Restful Apis? Question #18",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_MEDIUM_019",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Restful Apis for better results? Question #19",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 19",
-          "Option B for medium question 19",
-          "Option C for medium question 19",
-          "Option D for medium question 19"
-        ],
-        "correct_answer": "Option B for medium question 19",
-        "explanation": "This is the explanation for medium question 19."
-      },
-      {
-        "id": "REST_MEDIUM_020",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Restful Apis in a project? Question #20",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_MEDIUM_021",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Restful Apis? Question #21",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 21",
-          "Option B for medium question 21",
-          "Option C for medium question 21",
-          "Option D for medium question 21"
-        ],
-        "correct_answer": "Option B for medium question 21",
-        "explanation": "This is the explanation for medium question 21."
-      },
-      {
-        "id": "REST_MEDIUM_022",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Restful Apis for better results? Question #22",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_MEDIUM_023",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Restful Apis? Question #23",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 23",
-          "Option B for medium question 23",
-          "Option C for medium question 23",
-          "Option D for medium question 23"
-        ],
-        "correct_answer": "Option B for medium question 23",
-        "explanation": "This is the explanation for medium question 23."
-      },
-      {
-        "id": "REST_MEDIUM_024",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Restful Apis compare to alternative approaches? Question #24",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_MEDIUM_025",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Restful Apis? Question #25",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 25",
-          "Option B for medium question 25",
-          "Option C for medium question 25",
-          "Option D for medium question 25"
-        ],
-        "correct_answer": "Option B for medium question 25",
-        "explanation": "This is the explanation for medium question 25."
-      },
-      {
-        "id": "REST_MEDIUM_026",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Restful Apis compare to alternative approaches? Question #26",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_MEDIUM_027",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Restful Apis for better results? Question #27",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 27",
-          "Option B for medium question 27",
-          "Option C for medium question 27",
-          "Option D for medium question 27"
-        ],
-        "correct_answer": "Option B for medium question 27",
-        "explanation": "This is the explanation for medium question 27."
-      },
-      {
-        "id": "REST_MEDIUM_028",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Restful Apis? Question #28",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_MEDIUM_029",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Restful Apis in a project? Question #29",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 29",
-          "Option B for medium question 29",
-          "Option C for medium question 29",
-          "Option D for medium question 29"
-        ],
-        "correct_answer": "Option B for medium question 29",
-        "explanation": "This is the explanation for medium question 29."
-      },
-      {
-        "id": "REST_MEDIUM_030",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Restful Apis? Question #30",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_MEDIUM_031",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Restful Apis? Question #31",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 31",
-          "Option B for medium question 31",
-          "Option C for medium question 31",
-          "Option D for medium question 31"
-        ],
-        "correct_answer": "Option B for medium question 31",
-        "explanation": "This is the explanation for medium question 31."
-      },
-      {
-        "id": "REST_MEDIUM_032",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Restful Apis? Question #32",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_MEDIUM_033",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Restful Apis? Question #33",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 33",
-          "Option B for medium question 33",
-          "Option C for medium question 33",
-          "Option D for medium question 33"
-        ],
-        "correct_answer": "Option B for medium question 33",
-        "explanation": "This is the explanation for medium question 33."
-      },
-      {
-        "id": "REST_MEDIUM_034",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Restful Apis? Question #34",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_MEDIUM_035",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Restful Apis for better results? Question #35",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 35",
-          "Option B for medium question 35",
-          "Option C for medium question 35",
-          "Option D for medium question 35"
-        ],
-        "correct_answer": "Option B for medium question 35",
-        "explanation": "This is the explanation for medium question 35."
-      },
-      {
-        "id": "REST_MEDIUM_036",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Restful Apis integrate with other technologies? Question #36",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_MEDIUM_037",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Restful Apis? Question #37",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 37",
-          "Option B for medium question 37",
-          "Option C for medium question 37",
-          "Option D for medium question 37"
-        ],
-        "correct_answer": "Option B for medium question 37",
-        "explanation": "This is the explanation for medium question 37."
-      },
-      {
-        "id": "REST_MEDIUM_038",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Restful Apis? Question #38",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_MEDIUM_039",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Restful Apis? Question #39",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 39",
-          "Option B for medium question 39",
-          "Option C for medium question 39",
-          "Option D for medium question 39"
-        ],
-        "correct_answer": "Option B for medium question 39",
-        "explanation": "This is the explanation for medium question 39."
-      },
-      {
-        "id": "REST_MEDIUM_040",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Restful Apis in a project? Question #40",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_MEDIUM_041",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Restful Apis? Question #41",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 41",
-          "Option B for medium question 41",
-          "Option C for medium question 41",
-          "Option D for medium question 41"
-        ],
-        "correct_answer": "Option B for medium question 41",
-        "explanation": "This is the explanation for medium question 41."
-      },
-      {
-        "id": "REST_MEDIUM_042",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Restful Apis compare to alternative approaches? Question #42",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_MEDIUM_043",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Restful Apis in a project? Question #43",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 43",
-          "Option B for medium question 43",
-          "Option C for medium question 43",
-          "Option D for medium question 43"
-        ],
-        "correct_answer": "Option B for medium question 43",
-        "explanation": "This is the explanation for medium question 43."
-      },
-      {
-        "id": "REST_MEDIUM_044",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Restful Apis in a real-world scenario? Question #44",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_MEDIUM_045",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Restful Apis? Question #45",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 45",
-          "Option B for medium question 45",
-          "Option C for medium question 45",
-          "Option D for medium question 45"
-        ],
-        "correct_answer": "Option B for medium question 45",
-        "explanation": "This is the explanation for medium question 45."
-      },
-      {
-        "id": "REST_MEDIUM_046",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Restful Apis for better results? Question #46",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_MEDIUM_047",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Restful Apis be avoided? Question #47",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 47",
-          "Option B for medium question 47",
-          "Option C for medium question 47",
-          "Option D for medium question 47"
-        ],
-        "correct_answer": "Option B for medium question 47",
-        "explanation": "This is the explanation for medium question 47."
-      },
-      {
-        "id": "REST_MEDIUM_048",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Restful Apis in a real-world scenario? Question #48",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_MEDIUM_049",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Restful Apis in a project? Question #49",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 49",
-          "Option B for medium question 49",
-          "Option C for medium question 49",
-          "Option D for medium question 49"
-        ],
-        "correct_answer": "Option B for medium question 49",
-        "explanation": "This is the explanation for medium question 49."
-      },
-      {
-        "id": "REST_MEDIUM_050",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Restful Apis? Question #50",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_MEDIUM_051",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Restful Apis? Question #51",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 51",
-          "Option B for medium question 51",
-          "Option C for medium question 51",
-          "Option D for medium question 51"
-        ],
-        "correct_answer": "Option B for medium question 51",
-        "explanation": "This is the explanation for medium question 51."
-      },
-      {
-        "id": "REST_MEDIUM_052",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Restful Apis integrate with other technologies? Question #52",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_MEDIUM_053",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Restful Apis? Question #53",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 53",
-          "Option B for medium question 53",
-          "Option C for medium question 53",
-          "Option D for medium question 53"
-        ],
-        "correct_answer": "Option B for medium question 53",
-        "explanation": "This is the explanation for medium question 53."
-      },
-      {
-        "id": "REST_MEDIUM_054",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Restful Apis be avoided? Question #54",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_MEDIUM_055",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Restful Apis for better results? Question #55",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 55",
-          "Option B for medium question 55",
-          "Option C for medium question 55",
-          "Option D for medium question 55"
-        ],
-        "correct_answer": "Option B for medium question 55",
-        "explanation": "This is the explanation for medium question 55."
-      },
-      {
-        "id": "REST_MEDIUM_056",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Restful Apis compare to alternative approaches? Question #56",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_MEDIUM_057",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Restful Apis? Question #57",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 57",
-          "Option B for medium question 57",
-          "Option C for medium question 57",
-          "Option D for medium question 57"
-        ],
-        "correct_answer": "Option B for medium question 57",
-        "explanation": "This is the explanation for medium question 57."
-      },
-      {
-        "id": "REST_MEDIUM_058",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Restful Apis in a real-world scenario? Question #58",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_MEDIUM_059",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Restful Apis integrate with other technologies? Question #59",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 59",
-          "Option B for medium question 59",
-          "Option C for medium question 59",
-          "Option D for medium question 59"
-        ],
-        "correct_answer": "Option B for medium question 59",
-        "explanation": "This is the explanation for medium question 59."
-      },
-      {
-        "id": "REST_MEDIUM_060",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Restful Apis? Question #60",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_MEDIUM_061",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Restful Apis? Question #61",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 61",
-          "Option B for medium question 61",
-          "Option C for medium question 61",
-          "Option D for medium question 61"
-        ],
-        "correct_answer": "Option B for medium question 61",
-        "explanation": "This is the explanation for medium question 61."
-      },
-      {
-        "id": "REST_MEDIUM_062",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Restful Apis for better results? Question #62",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_MEDIUM_063",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Restful Apis compare to alternative approaches? Question #63",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 63",
-          "Option B for medium question 63",
-          "Option C for medium question 63",
-          "Option D for medium question 63"
-        ],
-        "correct_answer": "Option B for medium question 63",
-        "explanation": "This is the explanation for medium question 63."
-      },
-      {
-        "id": "REST_MEDIUM_064",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Restful Apis? Question #64",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_MEDIUM_065",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Restful Apis in a project? Question #65",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 65",
-          "Option B for medium question 65",
-          "Option C for medium question 65",
-          "Option D for medium question 65"
-        ],
-        "correct_answer": "Option B for medium question 65",
-        "explanation": "This is the explanation for medium question 65."
-      },
-      {
-        "id": "REST_MEDIUM_066",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Restful Apis integrate with other technologies? Question #66",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_MEDIUM_067",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Restful Apis? Question #67",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 67",
-          "Option B for medium question 67",
-          "Option C for medium question 67",
-          "Option D for medium question 67"
-        ],
-        "correct_answer": "Option B for medium question 67",
-        "explanation": "This is the explanation for medium question 67."
-      },
-      {
-        "id": "REST_MEDIUM_068",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Restful Apis? Question #68",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_MEDIUM_069",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Restful Apis? Question #69",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 69",
-          "Option B for medium question 69",
-          "Option C for medium question 69",
-          "Option D for medium question 69"
-        ],
-        "correct_answer": "Option B for medium question 69",
-        "explanation": "This is the explanation for medium question 69."
-      },
-      {
-        "id": "REST_MEDIUM_070",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Restful Apis? Question #70",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_MEDIUM_071",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Restful Apis integrate with other technologies? Question #71",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 71",
-          "Option B for medium question 71",
-          "Option C for medium question 71",
-          "Option D for medium question 71"
-        ],
-        "correct_answer": "Option B for medium question 71",
-        "explanation": "This is the explanation for medium question 71."
-      },
-      {
-        "id": "REST_MEDIUM_072",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Restful Apis? Question #72",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_MEDIUM_073",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Restful Apis? Question #73",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 73",
-          "Option B for medium question 73",
-          "Option C for medium question 73",
-          "Option D for medium question 73"
-        ],
-        "correct_answer": "Option B for medium question 73",
-        "explanation": "This is the explanation for medium question 73."
-      },
-      {
-        "id": "REST_MEDIUM_074",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Restful Apis? Question #74",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_MEDIUM_075",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Restful Apis? Question #75",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 75",
-          "Option B for medium question 75",
-          "Option C for medium question 75",
-          "Option D for medium question 75"
-        ],
-        "correct_answer": "Option B for medium question 75",
-        "explanation": "This is the explanation for medium question 75."
-      },
-      {
-        "id": "REST_MEDIUM_076",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Restful Apis? Question #76",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_MEDIUM_077",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Restful Apis? Question #77",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 77",
-          "Option B for medium question 77",
-          "Option C for medium question 77",
-          "Option D for medium question 77"
-        ],
-        "correct_answer": "Option B for medium question 77",
-        "explanation": "This is the explanation for medium question 77."
-      },
-      {
-        "id": "REST_MEDIUM_078",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Restful Apis compare to alternative approaches? Question #78",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_MEDIUM_079",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Restful Apis compare to alternative approaches? Question #79",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 79",
-          "Option B for medium question 79",
-          "Option C for medium question 79",
-          "Option D for medium question 79"
-        ],
-        "correct_answer": "Option B for medium question 79",
-        "explanation": "This is the explanation for medium question 79."
-      },
-      {
-        "id": "REST_MEDIUM_080",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Restful Apis in a real-world scenario? Question #80",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_MEDIUM_081",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Restful Apis? Question #81",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 81",
-          "Option B for medium question 81",
-          "Option C for medium question 81",
-          "Option D for medium question 81"
-        ],
-        "correct_answer": "Option B for medium question 81",
-        "explanation": "This is the explanation for medium question 81."
-      },
-      {
-        "id": "REST_MEDIUM_082",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Restful Apis in a project? Question #82",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_MEDIUM_083",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Restful Apis? Question #83",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 83",
-          "Option B for medium question 83",
-          "Option C for medium question 83",
-          "Option D for medium question 83"
-        ],
-        "correct_answer": "Option B for medium question 83",
-        "explanation": "This is the explanation for medium question 83."
-      },
-      {
-        "id": "REST_MEDIUM_084",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Restful Apis in a project? Question #84",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_MEDIUM_085",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Restful Apis? Question #85",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 85",
-          "Option B for medium question 85",
-          "Option C for medium question 85",
-          "Option D for medium question 85"
-        ],
-        "correct_answer": "Option B for medium question 85",
-        "explanation": "This is the explanation for medium question 85."
-      },
-      {
-        "id": "REST_MEDIUM_086",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Restful Apis? Question #86",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_MEDIUM_087",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Restful Apis be avoided? Question #87",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 87",
-          "Option B for medium question 87",
-          "Option C for medium question 87",
-          "Option D for medium question 87"
-        ],
-        "correct_answer": "Option B for medium question 87",
-        "explanation": "This is the explanation for medium question 87."
-      },
-      {
-        "id": "REST_MEDIUM_088",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Restful Apis compare to alternative approaches? Question #88",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_MEDIUM_089",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Restful Apis for better results? Question #89",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 89",
-          "Option B for medium question 89",
-          "Option C for medium question 89",
-          "Option D for medium question 89"
-        ],
-        "correct_answer": "Option B for medium question 89",
-        "explanation": "This is the explanation for medium question 89."
-      },
-      {
-        "id": "REST_MEDIUM_090",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Restful Apis integrate with other technologies? Question #90",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_MEDIUM_091",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Restful Apis? Question #91",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 91",
-          "Option B for medium question 91",
-          "Option C for medium question 91",
-          "Option D for medium question 91"
-        ],
-        "correct_answer": "Option B for medium question 91",
-        "explanation": "This is the explanation for medium question 91."
-      },
-      {
-        "id": "REST_MEDIUM_092",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Restful Apis? Question #92",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_MEDIUM_093",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Restful Apis integrate with other technologies? Question #93",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 93",
-          "Option B for medium question 93",
-          "Option C for medium question 93",
-          "Option D for medium question 93"
-        ],
-        "correct_answer": "Option B for medium question 93",
-        "explanation": "This is the explanation for medium question 93."
-      },
-      {
-        "id": "REST_MEDIUM_094",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Restful Apis compare to alternative approaches? Question #94",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_MEDIUM_095",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Restful Apis in a project? Question #95",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 95",
-          "Option B for medium question 95",
-          "Option C for medium question 95",
-          "Option D for medium question 95"
-        ],
-        "correct_answer": "Option B for medium question 95",
-        "explanation": "This is the explanation for medium question 95."
-      },
-      {
-        "id": "REST_MEDIUM_096",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Restful Apis for better results? Question #96",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_MEDIUM_097",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Restful Apis for better results? Question #97",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 97",
-          "Option B for medium question 97",
-          "Option C for medium question 97",
-          "Option D for medium question 97"
-        ],
-        "correct_answer": "Option B for medium question 97",
-        "explanation": "This is the explanation for medium question 97."
-      },
-      {
-        "id": "REST_MEDIUM_098",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Restful Apis? Question #98",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_MEDIUM_099",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Restful Apis? Question #99",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 99",
-          "Option B for medium question 99",
-          "Option C for medium question 99",
-          "Option D for medium question 99"
-        ],
-        "correct_answer": "Option B for medium question 99",
-        "explanation": "This is the explanation for medium question 99."
-      },
-      {
-        "id": "REST_MEDIUM_100",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Restful Apis? Question #100",
-        "keywords": [
-          "restful apis",
-          "intermediate",
-          "application"
+          "Fluency with idempotency, pagination, filtering, and versioned endpoints and proactive handling of edge cases",
+          "Avoiding feedback so work appears complete faster",
+          "Memorizing buzzwords without applying them to real workflows",
+          "Applying one rigid template regardless of context"
+        ],
+        "correct_answer": "Fluency with idempotency, pagination, filtering, and versioned endpoints and proactive handling of edge cases",
+        "explanation": "Intermediate practitioners apply idempotency, pagination, filtering, and versioned endpoints thoughtfully to handle real-world edge cases.",
+        "keywords": [
+          "restful_apis",
+          "proficiency"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -3409,1401 +414,202 @@
     ],
     "advanced": [
       {
-        "id": "REST_ADVANCED_001",
-        "type": "open",
+        "id": "TECH_RESTFUL_APIS_ADV_01",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Restful Apis in an organization. Question #1",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_002",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Restful Apis implementations. Question #2",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_003",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Restful Apis in an organization. Question #3",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_004",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Restful Apis in enterprise environments. Question #4",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_005",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Restful Apis implementations. Question #5",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_006",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Restful Apis in high-volume applications. Question #6",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_007",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Restful Apis contributes to organizational success in complex scenarios. Question #7",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_008",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Restful Apis contributes to organizational success in complex scenarios. Question #8",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_009",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Restful Apis in high-volume applications. Question #9",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_010",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Restful Apis contributes to organizational success in complex scenarios. Question #10",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_011",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Restful Apis technology. Question #11",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_012",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Restful Apis technology. Question #12",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_013",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Restful Apis technology. Question #13",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_014",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Restful Apis in high-volume applications. Question #14",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_015",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Restful Apis in high-volume applications. Question #15",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_016",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Restful Apis in enterprise environments. Question #16",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_017",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Restful Apis in an organization. Question #17",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_018",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Restful Apis contributes to organizational success in complex scenarios. Question #18",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_019",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Restful Apis and their trade-offs. Question #19",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_020",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Restful Apis in high-volume applications. Question #20",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_021",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Restful Apis and their trade-offs. Question #21",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_022",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Restful Apis and their trade-offs. Question #22",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_023",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Restful Apis in enterprise environments. Question #23",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_024",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Restful Apis. Question #24",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_025",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Restful Apis in enterprise environments. Question #25",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_026",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Restful Apis technology. Question #26",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_027",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Restful Apis and their trade-offs. Question #27",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_028",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Restful Apis and related technologies. Question #28",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_029",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Restful Apis implementations. Question #29",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_030",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Restful Apis and their trade-offs. Question #30",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_031",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Restful Apis. Question #31",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_032",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Restful Apis contributes to organizational success in complex scenarios. Question #32",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_033",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Restful Apis in enterprise environments. Question #33",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_034",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Restful Apis in high-volume applications. Question #34",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_035",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Restful Apis contributes to organizational success in complex scenarios. Question #35",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_036",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Restful Apis implementations. Question #36",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_037",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Restful Apis contributes to organizational success in complex scenarios. Question #37",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_038",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Restful Apis in an organization. Question #38",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_039",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Restful Apis in enterprise environments. Question #39",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_040",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Restful Apis implementations. Question #40",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_041",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Restful Apis and their trade-offs. Question #41",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_042",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Restful Apis and related technologies. Question #42",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_043",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Restful Apis and their trade-offs. Question #43",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_044",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Restful Apis technology. Question #44",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_045",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Restful Apis contributes to organizational success in complex scenarios. Question #45",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_046",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Restful Apis technology. Question #46",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_047",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Restful Apis contributes to organizational success in complex scenarios. Question #47",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_048",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Restful Apis implementations. Question #48",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_049",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Restful Apis. Question #49",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_050",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Restful Apis technology. Question #50",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_051",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Restful Apis in an organization. Question #51",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_052",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Restful Apis in production systems. Question #52",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_053",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Restful Apis in enterprise environments. Question #53",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_054",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Restful Apis technology. Question #54",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_055",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Restful Apis in enterprise environments. Question #55",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_056",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Restful Apis implementations. Question #56",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_057",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Restful Apis in high-volume applications. Question #57",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_058",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Restful Apis technology. Question #58",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_059",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Restful Apis and related technologies. Question #59",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_060",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Restful Apis technology. Question #60",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_061",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Restful Apis in an organization. Question #61",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_062",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Restful Apis contributes to organizational success in complex scenarios. Question #62",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_063",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Restful Apis. Question #63",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_064",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Restful Apis in enterprise environments. Question #64",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_065",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Restful Apis and their trade-offs. Question #65",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_066",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Restful Apis and related technologies. Question #66",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_067",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Restful Apis in enterprise environments. Question #67",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_068",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Restful Apis implementations. Question #68",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_069",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Restful Apis in an organization. Question #69",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_070",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Restful Apis in production systems. Question #70",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_071",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Restful Apis technology. Question #71",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_072",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Restful Apis in production systems. Question #72",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_073",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Restful Apis in production systems. Question #73",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_074",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Restful Apis implementations. Question #74",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_075",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Restful Apis in an organization. Question #75",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_076",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Restful Apis in an organization. Question #76",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_077",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Restful Apis in production systems. Question #77",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_078",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Restful Apis and related technologies. Question #78",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_079",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Restful Apis. Question #79",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_080",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Restful Apis in high-volume applications. Question #80",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_081",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Restful Apis. Question #81",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which complex challenge is characteristic of senior-level RESTful APIs?",
+        "options": [
+          "Preventing cumulative layout shift and optimizing touch targets across devices",
+          "Designing multi-region consistency, consistent hashing, circuit breakers, and backpressure",
+          "Preventing stress concentrations, thermal expansion binding, and assembly stack-up errors",
+          "Designing rate limiting, caching headers (etag/cache-control), and backward compatibility"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_082",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Restful Apis implementations. Question #82",
+        "correct_answer": "Designing rate limiting, caching headers (etag/cache-control), and backward compatibility",
+        "explanation": "At an advanced level, RESTful APIs involves resolving designing rate limiting, caching headers (ETag/Cache-Control), and backward compatibility.",
         "keywords": [
-          "restful apis",
+          "restful_apis",
           "advanced",
-          "strategic",
-          "complex"
+          "challenge"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "REST_ADVANCED_083",
-        "type": "open",
+        "id": "TECH_RESTFUL_APIS_ADV_02",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Restful Apis in enterprise environments. Question #83",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When confronted with designing rate limiting, caching headers (ETag/Cache-Control), and backward compatibility in RESTful APIs, what is the strongest architectural or strategic response?",
+        "options": [
+          "Apply temporary surface patches without measuring downstream effects",
+          "Ignore the warning signs until a major failure forces an emergency halt",
+          "Address root causes systematically using returning accurate HTTP status codes (200, 201, 400, 404, 500) consistently and verify via p95 API latency and 5xx error rate",
+          "Add unmonitored complexity without clear ownership"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_084",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Restful Apis technology. Question #84",
+        "correct_answer": "Address root causes systematically using returning accurate HTTP status codes (200, 201, 400, 404, 500) consistently and verify via p95 API latency and 5xx error rate",
+        "explanation": "Senior execution resolves designing rate limiting, caching headers (ETag/Cache-Control), and backward compatibility at the root while measuring p95 API latency and 5xx error rate.",
         "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
+          "restful_apis",
+          "strategy"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "REST_ADVANCED_085",
-        "type": "open",
+        "id": "TECH_RESTFUL_APIS_ADV_03",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Restful Apis and their trade-offs. Question #85",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "How does designing rate limiting, caching headers (ETag/Cache-Control), and backward compatibility impact overall outcomes if left unaddressed in RESTful APIs?",
+        "options": [
+          "It automatically improves reliability over time",
+          "It degrades p95 API latency and 5xx error rate and undermines exposing stateless HTTP resources for client-server communication",
+          "It only affects cosmetic details with zero operational risk",
+          "It simplifies maintenance by removing guardrails"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_086",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Restful Apis technology. Question #86",
+        "correct_answer": "It degrades p95 API latency and 5xx error rate and undermines exposing stateless HTTP resources for client-server communication",
+        "explanation": "Unresolved designing rate limiting, caching headers (ETag/Cache-Control), and backward compatibility directly harms p95 API latency and 5xx error rate and compromises exposing stateless HTTP resources for client-server communication.",
         "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
+          "restful_apis",
+          "risk"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "REST_ADVANCED_087",
-        "type": "open",
+        "id": "TECH_RESTFUL_APIS_ADV_04",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Restful Apis implementations. Question #87",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "In high-stakes environments, how should a lead practitioner govern RESTful APIs?",
+        "options": [
+          "Optimize exclusively for short-term speed regardless of failure risk",
+          "Mandate manual sign-offs for every minor change without automation",
+          "Eliminate retrospectives to save meeting time",
+          "Establish measurable guardrails around p95 API latency and 5xx error rate and audit returning accurate HTTP status codes (200, 201, 400, 404, 500) consistently"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_088",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Restful Apis and related technologies. Question #88",
+        "correct_answer": "Establish measurable guardrails around p95 API latency and 5xx error rate and audit returning accurate HTTP status codes (200, 201, 400, 404, 500) consistently",
+        "explanation": "Strong governance pairs returning accurate HTTP status codes (200, 201, 400, 404, 500) consistently with continuous tracking of p95 API latency and 5xx error rate.",
         "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
+          "restful_apis",
+          "governance"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "REST_ADVANCED_089",
-        "type": "open",
+        "id": "TECH_RESTFUL_APIS_ADV_05",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Describe how Restful Apis contributes to organizational success in complex scenarios. Question #89",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which advanced integration pattern elevates RESTful APIs across an organization?",
+        "options": [
+          "Deferring all quality checks until after customer impact",
+          "Combining idempotency, pagination, filtering, and versioned endpoints with automated feedback loops on p95 API latency and 5xx error rate",
+          "Siloing {name} knowledge with a single individual",
+          "Replacing structured standards with ad-hoc tribal knowledge"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_090",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Restful Apis. Question #90",
+        "correct_answer": "Combining idempotency, pagination, filtering, and versioned endpoints with automated feedback loops on p95 API latency and 5xx error rate",
+        "explanation": "High-maturity organizations connect idempotency, pagination, filtering, and versioned endpoints to continuous p95 API latency and 5xx error rate feedback.",
         "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
+          "restful_apis",
+          "maturity"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "REST_ADVANCED_091",
-        "type": "open",
+        "id": "TECH_RESTFUL_APIS_ADV_06",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Restful Apis in an organization. Question #91",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When mentoring a team on RESTful APIs, which principle should you emphasize most?",
+        "options": [
+          "Treating symptoms quickly instead of investigating root causes",
+          "Avoiding cross-functional reviews to move faster",
+          "Returning accurate http status codes (200, 201, 400, 404, 500) consistently as the safeguard against designing rate limiting, caching headers (ETag/Cache-Control), and backward compatibility",
+          "Never questioning legacy conventions even when requirements change"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_092",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Restful Apis and their trade-offs. Question #92",
+        "correct_answer": "Returning accurate http status codes (200, 201, 400, 404, 500) consistently as the safeguard against designing rate limiting, caching headers (ETag/Cache-Control), and backward compatibility",
+        "explanation": "Emphasizing returning accurate HTTP status codes (200, 201, 400, 404, 500) consistently equips teams to prevent designing rate limiting, caching headers (ETag/Cache-Control), and backward compatibility.",
         "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
+          "restful_apis",
+          "mentoring"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "REST_ADVANCED_093",
-        "type": "open",
+        "id": "TECH_RESTFUL_APIS_ADV_07",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Restful Apis technology. Question #93",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "If two senior proposals for RESTful APIs conflict, how should you decide between them?",
+        "options": [
+          "Select whichever proposal has the longest slide deck",
+          "Choose the newest trend without checking fit or risk",
+          "Evaluate both objectively against p95 API latency and 5xx error rate, risks of designing rate limiting, caching headers (ETag/Cache-Control), and backward compatibility, and exposing stateless HTTP resources for client-server communication",
+          "Avoid deciding and run both incompatible approaches simultaneously"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_094",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Restful Apis contributes to organizational success in complex scenarios. Question #94",
+        "correct_answer": "Evaluate both objectively against p95 API latency and 5xx error rate, risks of designing rate limiting, caching headers (ETag/Cache-Control), and backward compatibility, and exposing stateless HTTP resources for client-server communication",
+        "explanation": "Objective evaluation weighs p95 API latency and 5xx error rate, designing rate limiting, caching headers (ETag/Cache-Control), and backward compatibility risk, and alignment with exposing stateless HTTP resources for client-server communication.",
         "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
+          "restful_apis",
+          "decision-making"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "REST_ADVANCED_095",
-        "type": "open",
+        "id": "TECH_RESTFUL_APIS_ADV_08",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Assess the security implications of using Restful Apis in production systems. Question #95",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "What is the subtle risk of over-engineering RESTful APIs?",
+        "options": [
+          "Achieving excessively clear documentation for new team members",
+          "Making workflows too simple and easy to maintain",
+          "Reducing error rates faster than planned",
+          "Introducing unnecessary friction while failing to improve p95 API latency and 5xx error rate or exposing stateless HTTP resources for client-server communication"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_096",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Restful Apis in production systems. Question #96",
+        "correct_answer": "Introducing unnecessary friction while failing to improve p95 API latency and 5xx error rate or exposing stateless HTTP resources for client-server communication",
+        "explanation": "Over-engineering adds complexity without proportional gains in p95 API latency and 5xx error rate or exposing stateless HTTP resources for client-server communication.",
         "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
+          "restful_apis",
+          "over-engineering"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "REST_ADVANCED_097",
-        "type": "open",
+        "id": "TECH_RESTFUL_APIS_ADV_09",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Explain the complex interactions between Restful Apis and related technologies. Question #97",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "After an incident involving designing rate limiting, caching headers (ETag/Cache-Control), and backward compatibility in RESTful APIs, what should happen next?",
+        "options": [
+          "Conduct a blameless root-cause review and strengthen returning accurate HTTP status codes (200, 201, 400, 404, 500) consistently",
+          "Stop using {tools} altogether without a replacement plan",
+          "Blame a single contributor without improving the underlying workflow",
+          "Hide the incident metrics so dashboards look unchanged"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_098",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Restful Apis technology. Question #98",
+        "correct_answer": "Conduct a blameless root-cause review and strengthen returning accurate HTTP status codes (200, 201, 400, 404, 500) consistently",
+        "explanation": "Blameless postmortems turn designing rate limiting, caching headers (ETag/Cache-Control), and backward compatibility incidents into durable improvements in returning accurate HTTP status codes (200, 201, 400, 404, 500) consistently.",
         "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
+          "restful_apis",
+          "postmortem"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "REST_ADVANCED_099",
-        "type": "open",
+        "id": "TECH_RESTFUL_APIS_ADV_10",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Restful Apis in an organization. Question #99",
-        "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which outcome best demonstrates senior mastery of RESTful APIs?",
+        "options": [
+          "Delivering one-off results that cannot be repeated by the rest of the team",
+          "Requiring constant heroic firefighting to keep basic workflows alive",
+          "Sustaining high p95 API latency and 5xx error rate at scale while proactively preventing designing rate limiting, caching headers (ETag/Cache-Control), and backward compatibility",
+          "Ignoring evolving requirements once initial setup is finished"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "REST_ADVANCED_100",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Restful Apis in production systems. Question #100",
+        "correct_answer": "Sustaining high p95 API latency and 5xx error rate at scale while proactively preventing designing rate limiting, caching headers (ETag/Cache-Control), and backward compatibility",
+        "explanation": "Senior mastery means repeatable excellence in p95 API latency and 5xx error rate and resilience against designing rate limiting, caching headers (ETag/Cache-Control), and backward compatibility.",
         "keywords": [
-          "restful apis",
-          "advanced",
-          "strategic",
-          "complex"
+          "restful_apis",
+          "senior-mastery"
         ],
         "track": "technical",
         "round_type": "mcq"

@@ -1,0 +1,408 @@
+{
+  "tasks": [
+    {
+      "id": "GOLANG_TASK_001",
+      "title": "[Go] Sum and Average of Array",
+      "question": "[Go] Sum and Average of Array",
+      "description": "Using Go: Read N integers and print their sum and integer average (floor division) separated by a space.",
+      "difficulty": "easy",
+      "language": "golang",
+      "template": "package main\n\nimport \"fmt\"\n\nfunc main() {\n    // Write your solution here\n    _ = fmt.Sprint()\n}\n",
+      "inputFormat": "Line 1: N; Line 2: N space-separated integers",
+      "outputFormat": "Two integers: sum average",
+      "constraints": "1 <= N <= 1000",
+      "sampleInput": "4\n10 20 30 40",
+      "sampleOutput": "100 25",
+      "expectedInputOutput": "Reads N integers and outputs total sum and floor average.",
+      "testCases": {
+        "visible": [
+          {
+            "input": "4\n10 20 30 40",
+            "output": "100 25"
+          },
+          {
+            "input": "3\n5 10 15",
+            "output": "30 10"
+          }
+        ],
+        "hidden": [
+          {
+            "input": "1\n7",
+            "output": "7 7"
+          },
+          {
+            "input": "5\n2 4 6 8 10",
+            "output": "30 6"
+          }
+        ]
+      }
+    },
+    {
+      "id": "GOLANG_TASK_002",
+      "title": "[Go] Count Vowels in String",
+      "question": "[Go] Count Vowels in String",
+      "description": "Using Go: Given a string, count and print the number of vowels (a, e, i, o, u, case-insensitive).",
+      "difficulty": "easy",
+      "language": "golang",
+      "template": "package main\n\nimport \"fmt\"\n\nfunc main() {\n    // Write your solution here\n    _ = fmt.Sprint()\n}\n",
+      "inputFormat": "A single line string",
+      "outputFormat": "Single integer count of vowels",
+      "constraints": "1 <= len(s) <= 1000",
+      "sampleInput": "Hello World",
+      "sampleOutput": "3",
+      "expectedInputOutput": "Counts all English vowels ignoring letter case.",
+      "testCases": {
+        "visible": [
+          {
+            "input": "Hello World",
+            "output": "3"
+          },
+          {
+            "input": "Programming",
+            "output": "3"
+          }
+        ],
+        "hidden": [
+          {
+            "input": "AEIOU",
+            "output": "5"
+          },
+          {
+            "input": "rhythm",
+            "output": "0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "GOLANG_TASK_003",
+      "title": "[Go] Find Maximum and Minimum",
+      "question": "[Go] Find Maximum and Minimum",
+      "description": "Using Go: Given N integers, output the maximum and minimum values separated by a space.",
+      "difficulty": "easy",
+      "language": "golang",
+      "template": "package main\n\nimport \"fmt\"\n\nfunc main() {\n    // Write your solution here\n    _ = fmt.Sprint()\n}\n",
+      "inputFormat": "Line 1: N; Line 2: N space-separated integers",
+      "outputFormat": "Two integers: max min",
+      "constraints": "1 <= N <= 1000",
+      "sampleInput": "5\n3 9 1 7 4",
+      "sampleOutput": "9 1",
+      "expectedInputOutput": "Outputs max followed by min.",
+      "testCases": {
+        "visible": [
+          {
+            "input": "5\n3 9 1 7 4",
+            "output": "9 1"
+          },
+          {
+            "input": "3\n-5 -2 -9",
+            "output": "-2 -9"
+          }
+        ],
+        "hidden": [
+          {
+            "input": "1\n42",
+            "output": "42 42"
+          }
+        ]
+      }
+    },
+    {
+      "id": "GOLANG_TASK_004",
+      "title": "[Go] Reverse Words in a Sentence",
+      "question": "[Go] Reverse Words in a Sentence",
+      "description": "Using Go: Given a sentence, reverse the order of words while preserving single spaces between them.",
+      "difficulty": "easy",
+      "language": "golang",
+      "template": "package main\n\nimport \"fmt\"\n\nfunc main() {\n    // Write your solution here\n    _ = fmt.Sprint()\n}\n",
+      "inputFormat": "A single line sentence",
+      "outputFormat": "Words in reverse order",
+      "constraints": "1 <= len(s) <= 1000",
+      "sampleInput": "career assessment system",
+      "sampleOutput": "system assessment career",
+      "expectedInputOutput": "Splits by whitespace and prints words in reverse order.",
+      "testCases": {
+        "visible": [
+          {
+            "input": "career assessment system",
+            "output": "system assessment career"
+          },
+          {
+            "input": "hello world",
+            "output": "world hello"
+          }
+        ],
+        "hidden": [
+          {
+            "input": "single",
+            "output": "single"
+          }
+        ]
+      }
+    },
+    {
+      "id": "GOLANG_TASK_005",
+      "title": "[Go] Two Sum Indices",
+      "question": "[Go] Two Sum Indices",
+      "description": "Using Go: Given N integers and a target sum T, find 0-based indices (i j, i < j) of two numbers adding up to T.",
+      "difficulty": "medium",
+      "language": "golang",
+      "template": "package main\n\nimport \"fmt\"\n\nfunc main() {\n    // Write your solution here\n    _ = fmt.Sprint()\n}\n",
+      "inputFormat": "Line 1: N T; Line 2: N space-separated integers",
+      "outputFormat": "Two space-separated indices or -1",
+      "constraints": "2 <= N <= 10000",
+      "sampleInput": "4 9\n2 7 11 15",
+      "sampleOutput": "0 1",
+      "expectedInputOutput": "Uses a hash map in O(N) time to find the pair summing to T.",
+      "testCases": {
+        "visible": [
+          {
+            "input": "4 9\n2 7 11 15",
+            "output": "0 1"
+          },
+          {
+            "input": "3 6\n3 2 4",
+            "output": "1 2"
+          }
+        ],
+        "hidden": [
+          {
+            "input": "2 10\n5 5",
+            "output": "0 1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "GOLANG_TASK_006",
+      "title": "[Go] Valid Balanced Parentheses",
+      "question": "[Go] Valid Balanced Parentheses",
+      "description": "Using Go: Given a string containing (), {}, [], print true if brackets are properly balanced and nested, else false.",
+      "difficulty": "medium",
+      "language": "golang",
+      "template": "package main\n\nimport \"fmt\"\n\nfunc main() {\n    // Write your solution here\n    _ = fmt.Sprint()\n}\n",
+      "inputFormat": "A bracket string",
+      "outputFormat": "true or false",
+      "constraints": "1 <= len(s) <= 10000",
+      "sampleInput": "{[()]}",
+      "sampleOutput": "true",
+      "expectedInputOutput": "Uses a stack to validate matching bracket pairs.",
+      "testCases": {
+        "visible": [
+          {
+            "input": "{[()]}",
+            "output": "true"
+          },
+          {
+            "input": "([)]",
+            "output": "false"
+          }
+        ],
+        "hidden": [
+          {
+            "input": "((()))",
+            "output": "true"
+          },
+          {
+            "input": "(",
+            "output": "false"
+          }
+        ]
+      }
+    },
+    {
+      "id": "GOLANG_TASK_007",
+      "title": "[Go] First Non-Repeating Character",
+      "question": "[Go] First Non-Repeating Character",
+      "description": "Using Go: Find the first character in a string that appears only once. Print the character or NONE if all repeat.",
+      "difficulty": "medium",
+      "language": "golang",
+      "template": "package main\n\nimport \"fmt\"\n\nfunc main() {\n    // Write your solution here\n    _ = fmt.Sprint()\n}\n",
+      "inputFormat": "A single non-empty string",
+      "outputFormat": "First unique character or NONE",
+      "constraints": "1 <= len(s) <= 10000",
+      "sampleInput": "swiss",
+      "sampleOutput": "w",
+      "expectedInputOutput": "Counts character frequencies then returns the first with count 1.",
+      "testCases": {
+        "visible": [
+          {
+            "input": "swiss",
+            "output": "w"
+          },
+          {
+            "input": "aabbcc",
+            "output": "NONE"
+          }
+        ],
+        "hidden": [
+          {
+            "input": "leetcode",
+            "output": "l"
+          }
+        ]
+      }
+    },
+    {
+      "id": "GOLANG_TASK_008",
+      "title": "[Go] Frequency Top K Elements",
+      "question": "[Go] Frequency Top K Elements",
+      "description": "Using Go: Given N integers and K, print the K most frequent integers sorted by frequency descending (tie-break smaller value first).",
+      "difficulty": "medium",
+      "language": "golang",
+      "template": "package main\n\nimport \"fmt\"\n\nfunc main() {\n    // Write your solution here\n    _ = fmt.Sprint()\n}\n",
+      "inputFormat": "Line 1: N K; Line 2: N integers",
+      "outputFormat": "K space-separated integers",
+      "constraints": "1 <= K <= N <= 10000",
+      "sampleInput": "6 2\n1 1 1 2 2 3",
+      "sampleOutput": "1 2",
+      "expectedInputOutput": "Counts frequencies and sorts by (-freq, value).",
+      "testCases": {
+        "visible": [
+          {
+            "input": "6 2\n1 1 1 2 2 3",
+            "output": "1 2"
+          },
+          {
+            "input": "5 1\n4 4 5 5 5",
+            "output": "5"
+          }
+        ],
+        "hidden": [
+          {
+            "input": "4 2\n9 8 9 7",
+            "output": "9 7"
+          }
+        ]
+      }
+    },
+    {
+      "id": "GOLANG_TASK_009",
+      "title": "[Go] Longest Substring Without Repeating Characters",
+      "question": "[Go] Longest Substring Without Repeating Characters",
+      "description": "Using Go: Given a string S, print the length of the longest substring without duplicate characters.",
+      "difficulty": "advanced",
+      "language": "golang",
+      "template": "package main\n\nimport \"fmt\"\n\nfunc main() {\n    // Write your solution here\n    _ = fmt.Sprint()\n}\n",
+      "inputFormat": "A single string S",
+      "outputFormat": "Integer length",
+      "constraints": "0 <= len(S) <= 50000",
+      "sampleInput": "abcabcbb",
+      "sampleOutput": "3",
+      "expectedInputOutput": "Uses sliding window with last-seen character index map in O(N).",
+      "testCases": {
+        "visible": [
+          {
+            "input": "abcabcbb",
+            "output": "3"
+          },
+          {
+            "input": "bbbbb",
+            "output": "1"
+          }
+        ],
+        "hidden": [
+          {
+            "input": "pwwkew",
+            "output": "3"
+          },
+          {
+            "input": "abcdef",
+            "output": "6"
+          }
+        ]
+      }
+    },
+    {
+      "id": "GOLANG_TASK_010",
+      "title": "[Go] Merge Overlapping Intervals",
+      "question": "[Go] Merge Overlapping Intervals",
+      "description": "Using Go: Given N intervals [start end], merge all overlapping intervals and print them sorted by start.",
+      "difficulty": "advanced",
+      "language": "golang",
+      "template": "package main\n\nimport \"fmt\"\n\nfunc main() {\n    // Write your solution here\n    _ = fmt.Sprint()\n}\n",
+      "inputFormat": "Line 1: N; Next N lines: start end",
+      "outputFormat": "Merged intervals one per line",
+      "constraints": "1 <= N <= 10000",
+      "sampleInput": "4\n1 3\n2 6\n8 10\n15 18",
+      "sampleOutput": "1 6\n8 10\n15 18",
+      "expectedInputOutput": "Sorts intervals by start time and merges overlapping ranges in O(N log N).",
+      "testCases": {
+        "visible": [
+          {
+            "input": "4\n1 3\n2 6\n8 10\n15 18",
+            "output": "1 6\n8 10\n15 18"
+          }
+        ],
+        "hidden": [
+          {
+            "input": "2\n1 4\n4 5",
+            "output": "1 5"
+          }
+        ]
+      }
+    },
+    {
+      "id": "GOLANG_TASK_011",
+      "title": "[Go] Coin Change Minimum Coins",
+      "question": "[Go] Coin Change Minimum Coins",
+      "description": "Using Go: Given coin denominations and a target amount A, compute the minimum number of coins needed to form A, or -1 if impossible.",
+      "difficulty": "advanced",
+      "language": "golang",
+      "template": "package main\n\nimport \"fmt\"\n\nfunc main() {\n    // Write your solution here\n    _ = fmt.Sprint()\n}\n",
+      "inputFormat": "Line 1: N A; Line 2: N coin values",
+      "outputFormat": "Minimum coins or -1",
+      "constraints": "1 <= N <= 50, 0 <= A <= 10000",
+      "sampleInput": "3 11\n1 2 5",
+      "sampleOutput": "3",
+      "expectedInputOutput": "Uses bottom-up dynamic programming in O(N * A) time.",
+      "testCases": {
+        "visible": [
+          {
+            "input": "3 11\n1 2 5",
+            "output": "3"
+          },
+          {
+            "input": "1 3\n2",
+            "output": "-1"
+          }
+        ],
+        "hidden": [
+          {
+            "input": "3 0\n1 2 5",
+            "output": "0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "GOLANG_TASK_012",
+      "title": "[Go] Shortest Path in Unweighted Graph (BFS)",
+      "question": "[Go] Shortest Path in Unweighted Graph (BFS)",
+      "description": "Using Go: Given V vertices (0..V-1), E undirected edges, source S and target T, print the shortest distance (edges) from S to T or -1.",
+      "difficulty": "advanced",
+      "language": "golang",
+      "template": "package main\n\nimport \"fmt\"\n\nfunc main() {\n    // Write your solution here\n    _ = fmt.Sprint()\n}\n",
+      "inputFormat": "Line 1: V E S T; Next E lines: u v",
+      "outputFormat": "Integer shortest path length or -1",
+      "constraints": "1 <= V <= 10000",
+      "sampleInput": "5 5 0 4\n0 1\n1 2\n0 3\n3 4\n2 4",
+      "sampleOutput": "2",
+      "expectedInputOutput": "Runs Breadth-First Search from S to compute shortest unweighted path to T.",
+      "testCases": {
+        "visible": [
+          {
+            "input": "5 5 0 4\n0 1\n1 2\n0 3\n3 4\n2 4",
+            "output": "2"
+          }
+        ],
+        "hidden": [
+          {
+            "input": "3 1 0 2\n0 1",
+            "output": "-1"
+          }
+        ]
+      }
+    }
+  ]
+}

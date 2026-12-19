@@ -7,11 +7,12 @@ from flask_cors import CORS
 
 def create_app():
     app = Flask(__name__)
-    # Configure CORS to allow all origins for development
-    CORS(app, origins="*",
-         methods=["GET", "POST", "PUT", "DELETE", "OPTIONS"],
-         allow_headers=["Content-Type", "Authorization"],
-         supports_credentials=True)
+    CORS(
+    app,
+    resources={r"/*": {"origins": "*"}},
+    methods=["GET", "POST", "PUT", "DELETE", "OPTIONS"],
+    allow_headers=["Content-Type", "Authorization"]
+)
 
     # Load configuration
     app.config['SECRET_KEY'] = os.environ.get('SECRET_KEY', 'your-secret-key')
@@ -58,4 +59,4 @@ if __name__ == '__main__':
     print("Starting Career Assessment System backend server...")
     print("Server will run on http://localhost:5000")
     print("Note: MongoDB connection might fail if MongoDB is not installed")
-    app.run(debug=True, port=5000, host='0.0.0.0')
+    app.run(debug=True, use_reloader=False, port=5000, host='0.0.0.0')

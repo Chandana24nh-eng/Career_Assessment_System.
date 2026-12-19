@@ -1,5 +1,6 @@
 // services/api.js
-const API_BASE_URL = 'http://localhost:5000/api';
+const API_BASE_URL =
+  import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000/api';
 
 class ApiService {
   async request(endpoint, options = {}) {
@@ -34,8 +35,7 @@ class ApiService {
       return jsonData;
     } catch (error) {
       console.error('API request failed:', error);
-      // Return a default empty object instead of throwing
-      return {};
+      throw error;
     }
   }
 

@@ -1,1705 +1,209 @@
 {
-  "skill_name": "Solidity Extended",
-  "skill_id": "solidity_extended",
-  "description": "Comprehensive Solidity concepts and applications with extensive question coverage",
+  "skill_name": "Solidity",
+  "skill_id": "solidity",
+  "track": "technical",
+  "description": "Technical assessment questions for Solidity",
   "questions": {
     "easy": [
       {
-        "id": "SOLI_EASY_001",
+        "id": "TECH_SOLIDITY_EASY_01",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What does Solidity stand for? Question #1",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What is the primary purpose of Solidity?",
         "options": [
-          "Option A for question 1",
-          "Option B for question 1",
-          "Option C for question 1",
-          "Option D for question 1"
+          "Monitoring task, asset, or shipment progress accurately to spot delays early",
+          "Ensuring smooth daily workplace operations, supplies, safety, and vendor support",
+          "Writing secure smart contracts for ethereum and evm-compatible blockchains",
+          "Building, training, and deploying scalable deep learning models in production"
         ],
-        "correct_answer": "Option A for question 1",
-        "explanation": "This is the explanation for question 1."
-      },
-      {
-        "id": "SOLI_EASY_002",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Solidity stand for? Question #2",
+        "correct_answer": "Writing secure smart contracts for ethereum and evm-compatible blockchains",
+        "explanation": "Solidity focuses on writing secure smart contracts for Ethereum and EVM-compatible blockchains.",
         "keywords": [
           "solidity",
-          "basic",
-          "fundamental"
+          "fundamentals",
+          "purpose"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SOLI_EASY_003",
+        "id": "TECH_SOLIDITY_EASY_02",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What does Solidity stand for? Question #3",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which tools, elements, or concepts are most directly associated with Solidity?",
         "options": [
-          "Option A for question 3",
-          "Option B for question 3",
-          "Option C for question 3",
-          "Option D for question 3"
+          "Classes, Inheritance, Polymorphism, and Encapsulation",
+          "Resource Groups, Azure AD/Entra ID, VMs, and Blob Storage",
+          "bash, chmod/chown, ps/top, grep, and systemd",
+          "Contracts, State Variables, Modifiers, and Events"
         ],
-        "correct_answer": "Option A for question 3",
-        "explanation": "This is the explanation for question 3."
-      },
-      {
-        "id": "SOLI_EASY_004",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Solidity? Question #4",
+        "correct_answer": "Contracts, State Variables, Modifiers, and Events",
+        "explanation": "Solidity commonly relies on Contracts, State Variables, Modifiers, and Events.",
         "keywords": [
           "solidity",
-          "basic",
-          "fundamental"
+          "tools",
+          "basics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SOLI_EASY_005",
+        "id": "TECH_SOLIDITY_EASY_03",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which statement best describes Solidity? Question #5",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which foundational concept is central to understanding Solidity?",
         "options": [
-          "Option A for question 5",
-          "Option B for question 5",
-          "Option C for question 5",
-          "Option D for question 5"
+          "Storage vs memory vs calldata and payable/view/pure function modifiers",
+          "Zero-overhead abstractions combining oop, templates, and raii",
+          "Stateless function handlers triggered by api gateway, s3, or sqs events",
+          "Viewcontroller/swiftui view lifecycle, auto layout, and app sandboxing"
         ],
-        "correct_answer": "Option A for question 5",
-        "explanation": "This is the explanation for question 5."
-      },
-      {
-        "id": "SOLI_EASY_006",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Solidity? Question #6",
+        "correct_answer": "Storage vs memory vs calldata and payable/view/pure function modifiers",
+        "explanation": "A core foundation of Solidity is storage vs memory vs calldata and payable/view/pure function modifiers.",
         "keywords": [
           "solidity",
-          "basic",
-          "fundamental"
+          "core",
+          "concept"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SOLI_EASY_007",
+        "id": "TECH_SOLIDITY_EASY_04",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the main advantage of using Solidity? Question #7",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which practice is recommended as a standard best practice in Solidity?",
         "options": [
-          "Option A for question 7",
-          "Option B for question 7",
-          "Option C for question 7",
-          "Option D for question 7"
+          "Validating precision-recall across iou thresholds and lighting conditions",
+          "Setting resource requests/limits and separate readiness vs liveness probes",
+          "Building carrier redundancy and real-time shipment visibility for critical lanes",
+          "Following the checks-effects-interactions pattern before any external eth/token call"
         ],
-        "correct_answer": "Option A for question 7",
-        "explanation": "This is the explanation for question 7."
-      },
-      {
-        "id": "SOLI_EASY_008",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Solidity benefit software development? Question #8",
+        "correct_answer": "Following the checks-effects-interactions pattern before any external eth/token call",
+        "explanation": "In Solidity, following the Checks-Effects-Interactions pattern before any external ETH/token call helps ensure consistent, reliable outcomes.",
         "keywords": [
           "solidity",
-          "basic",
-          "fundamental"
+          "best-practice"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SOLI_EASY_009",
+        "id": "TECH_SOLIDITY_EASY_05",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the basic concept of Solidity? Question #9",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which metric or standard is commonly tracked to evaluate success in Solidity?",
         "options": [
-          "Option A for question 9",
-          "Option B for question 9",
-          "Option C for question 9",
-          "Option D for question 9"
+          "Risk mitigation coverage",
+          "Samples/sec and error %",
+          "Gas efficiency and audit pass rate",
+          "Anr rate and frame rendering time (<16ms)"
         ],
-        "correct_answer": "Option A for question 9",
-        "explanation": "This is the explanation for question 9."
-      },
-      {
-        "id": "SOLI_EASY_010",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Solidity? Question #10",
+        "correct_answer": "Gas efficiency and audit pass rate",
+        "explanation": "Gas efficiency and audit pass rate is a standard indicator used to assess Solidity.",
         "keywords": [
           "solidity",
-          "basic",
-          "fundamental"
+          "metrics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SOLI_EASY_011",
+        "id": "TECH_SOLIDITY_EASY_06",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which statement best describes Solidity? Question #11",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When starting a task involving Solidity, what should you prioritize first?",
         "options": [
-          "Option A for question 11",
-          "Option B for question 11",
-          "Option C for question 11",
-          "Option D for question 11"
+          "Replacing Contracts, State Variables, Modifiers, and Events with unverified manual guesswork",
+          "Skipping validation and ignoring gas efficiency and audit pass rate",
+          "Understanding storage vs memory vs calldata and payable/view/pure function modifiers and applying following the Checks-Effects-Interactions pattern before any external ETH/token call",
+          "Applying random changes without checking requirements or inputs"
         ],
-        "correct_answer": "Option A for question 11",
-        "explanation": "This is the explanation for question 11."
-      },
-      {
-        "id": "SOLI_EASY_012",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Solidity? Question #12",
+        "correct_answer": "Understanding storage vs memory vs calldata and payable/view/pure function modifiers and applying following the Checks-Effects-Interactions pattern before any external ETH/token call",
+        "explanation": "Effective work in Solidity starts with understanding storage vs memory vs calldata and payable/view/pure function modifiers and following following the Checks-Effects-Interactions pattern before any external ETH/token call.",
         "keywords": [
           "solidity",
-          "basic",
-          "fundamental"
+          "getting-started"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SOLI_EASY_013",
+        "id": "TECH_SOLIDITY_EASY_07",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of these is a common use case for Solidity? Question #13",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "In a team setting, why is Solidity valuable?",
         "options": [
-          "Option A for question 13",
-          "Option B for question 13",
-          "Option C for question 13",
-          "Option D for question 13"
+          "It replaces all testing, verification, and peer review",
+          "It directly supports writing secure smart contracts for Ethereum and EVM-compatible blockchains",
+          "It eliminates the need for any communication or documentation",
+          "It guarantees zero planning is ever required on a project"
         ],
-        "correct_answer": "Option A for question 13",
-        "explanation": "This is the explanation for question 13."
-      },
-      {
-        "id": "SOLI_EASY_014",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Solidity? Question #14",
+        "correct_answer": "It directly supports writing secure smart contracts for Ethereum and EVM-compatible blockchains",
+        "explanation": "Teams rely on Solidity specifically because it enables writing secure smart contracts for Ethereum and EVM-compatible blockchains.",
         "keywords": [
           "solidity",
-          "basic",
-          "fundamental"
+          "team-value"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SOLI_EASY_015",
+        "id": "TECH_SOLIDITY_EASY_08",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the basic concept of Solidity? Question #15",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which statement accurately describes a basic building block of Solidity?",
         "options": [
-          "Option A for question 15",
-          "Option B for question 15",
-          "Option C for question 15",
-          "Option D for question 15"
+          "It combines Contracts, State Variables, Modifiers, and Events to achieve writing secure smart contracts for Ethereum and EVM-compatible blockchains",
+          "It is only useful when gas efficiency and audit pass rate is completely ignored",
+          "It avoids Contracts, State Variables, Modifiers, and Events completely in favor of undocumented shortcuts",
+          "It operates without any structured rules, inputs, or feedback"
         ],
-        "correct_answer": "Option A for question 15",
-        "explanation": "This is the explanation for question 15."
-      },
-      {
-        "id": "SOLI_EASY_016",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Solidity benefit software development? Question #16",
+        "correct_answer": "It combines Contracts, State Variables, Modifiers, and Events to achieve writing secure smart contracts for Ethereum and EVM-compatible blockchains",
+        "explanation": "Solidity uses Contracts, State Variables, Modifiers, and Events in a structured way to achieve writing secure smart contracts for Ethereum and EVM-compatible blockchains.",
         "keywords": [
           "solidity",
-          "basic",
-          "fundamental"
+          "building-blocks"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SOLI_EASY_017",
+        "id": "TECH_SOLIDITY_EASY_09",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the primary purpose of Solidity? Question #17",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What indicates a healthy baseline implementation of Solidity?",
         "options": [
-          "Option A for question 17",
-          "Option B for question 17",
-          "Option C for question 17",
-          "Option D for question 17"
+          "Leaving configurations and expectations undocumented",
+          "Frequent ad-hoc fixes without tracking root causes",
+          "Consistent use of following the Checks-Effects-Interactions pattern before any external ETH/token call with positive gas efficiency and audit pass rate",
+          "Bypassing quality checks to rush initial delivery"
         ],
-        "correct_answer": "Option A for question 17",
-        "explanation": "This is the explanation for question 17."
-      },
-      {
-        "id": "SOLI_EASY_018",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Solidity? Question #18",
+        "correct_answer": "Consistent use of following the Checks-Effects-Interactions pattern before any external ETH/token call with positive gas efficiency and audit pass rate",
+        "explanation": "A strong baseline in Solidity demonstrates following the Checks-Effects-Interactions pattern before any external ETH/token call and healthy gas efficiency and audit pass rate.",
         "keywords": [
           "solidity",
-          "basic",
-          "fundamental"
+          "baseline"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SOLI_EASY_019",
+        "id": "TECH_SOLIDITY_EASY_10",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the primary purpose of Solidity? Question #19",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which of the following would be considered a common beginner mistake in Solidity?",
         "options": [
-          "Option A for question 19",
-          "Option B for question 19",
-          "Option C for question 19",
-          "Option D for question 19"
+          "Aligning deliverables with writing secure smart contracts for Ethereum and EVM-compatible blockchains",
+          "Monitoring gas efficiency and audit pass rate to confirm outcomes",
+          "Carefully utilizing Contracts, State Variables, Modifiers, and Events according to established standards",
+          "Neglecting storage vs memory vs calldata and payable/view/pure function modifiers and failing to apply following the Checks-Effects-Interactions pattern before any external ETH/token call"
         ],
-        "correct_answer": "Option A for question 19",
-        "explanation": "This is the explanation for question 19."
-      },
-      {
-        "id": "SOLI_EASY_020",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Solidity? Question #20",
+        "correct_answer": "Neglecting storage vs memory vs calldata and payable/view/pure function modifiers and failing to apply following the Checks-Effects-Interactions pattern before any external ETH/token call",
+        "explanation": "Beginners often overlook storage vs memory vs calldata and payable/view/pure function modifiers or skip following the Checks-Effects-Interactions pattern before any external ETH/token call, causing preventable errors.",
         "keywords": [
           "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_EASY_021",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Solidity? Question #21",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 21",
-          "Option B for question 21",
-          "Option C for question 21",
-          "Option D for question 21"
-        ],
-        "correct_answer": "Option A for question 21",
-        "explanation": "This is the explanation for question 21."
-      },
-      {
-        "id": "SOLI_EASY_022",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Solidity? Question #22",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_EASY_023",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Solidity? Question #23",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 23",
-          "Option B for question 23",
-          "Option C for question 23",
-          "Option D for question 23"
-        ],
-        "correct_answer": "Option A for question 23",
-        "explanation": "This is the explanation for question 23."
-      },
-      {
-        "id": "SOLI_EASY_024",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Solidity? Question #24",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_EASY_025",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Solidity stand for? Question #25",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 25",
-          "Option B for question 25",
-          "Option C for question 25",
-          "Option D for question 25"
-        ],
-        "correct_answer": "Option A for question 25",
-        "explanation": "This is the explanation for question 25."
-      },
-      {
-        "id": "SOLI_EASY_026",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Solidity stand for? Question #26",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_EASY_027",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Solidity? Question #27",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 27",
-          "Option B for question 27",
-          "Option C for question 27",
-          "Option D for question 27"
-        ],
-        "correct_answer": "Option A for question 27",
-        "explanation": "This is the explanation for question 27."
-      },
-      {
-        "id": "SOLI_EASY_028",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Solidity? Question #28",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_EASY_029",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Solidity? Question #29",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 29",
-          "Option B for question 29",
-          "Option C for question 29",
-          "Option D for question 29"
-        ],
-        "correct_answer": "Option A for question 29",
-        "explanation": "This is the explanation for question 29."
-      },
-      {
-        "id": "SOLI_EASY_030",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Solidity benefit software development? Question #30",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_EASY_031",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Solidity? Question #31",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 31",
-          "Option B for question 31",
-          "Option C for question 31",
-          "Option D for question 31"
-        ],
-        "correct_answer": "Option A for question 31",
-        "explanation": "This is the explanation for question 31."
-      },
-      {
-        "id": "SOLI_EASY_032",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Solidity? Question #32",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_EASY_033",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Solidity? Question #33",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 33",
-          "Option B for question 33",
-          "Option C for question 33",
-          "Option D for question 33"
-        ],
-        "correct_answer": "Option A for question 33",
-        "explanation": "This is the explanation for question 33."
-      },
-      {
-        "id": "SOLI_EASY_034",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Solidity? Question #34",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_EASY_035",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Solidity? Question #35",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 35",
-          "Option B for question 35",
-          "Option C for question 35",
-          "Option D for question 35"
-        ],
-        "correct_answer": "Option A for question 35",
-        "explanation": "This is the explanation for question 35."
-      },
-      {
-        "id": "SOLI_EASY_036",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Solidity? Question #36",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_EASY_037",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Solidity? Question #37",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 37",
-          "Option B for question 37",
-          "Option C for question 37",
-          "Option D for question 37"
-        ],
-        "correct_answer": "Option A for question 37",
-        "explanation": "This is the explanation for question 37."
-      },
-      {
-        "id": "SOLI_EASY_038",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Solidity? Question #38",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_EASY_039",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Solidity? Question #39",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 39",
-          "Option B for question 39",
-          "Option C for question 39",
-          "Option D for question 39"
-        ],
-        "correct_answer": "Option A for question 39",
-        "explanation": "This is the explanation for question 39."
-      },
-      {
-        "id": "SOLI_EASY_040",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Solidity? Question #40",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_EASY_041",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Solidity? Question #41",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 41",
-          "Option B for question 41",
-          "Option C for question 41",
-          "Option D for question 41"
-        ],
-        "correct_answer": "Option A for question 41",
-        "explanation": "This is the explanation for question 41."
-      },
-      {
-        "id": "SOLI_EASY_042",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Solidity? Question #42",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_EASY_043",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Solidity? Question #43",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 43",
-          "Option B for question 43",
-          "Option C for question 43",
-          "Option D for question 43"
-        ],
-        "correct_answer": "Option A for question 43",
-        "explanation": "This is the explanation for question 43."
-      },
-      {
-        "id": "SOLI_EASY_044",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Solidity? Question #44",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_EASY_045",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Solidity benefit software development? Question #45",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 45",
-          "Option B for question 45",
-          "Option C for question 45",
-          "Option D for question 45"
-        ],
-        "correct_answer": "Option A for question 45",
-        "explanation": "This is the explanation for question 45."
-      },
-      {
-        "id": "SOLI_EASY_046",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Solidity? Question #46",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_EASY_047",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Solidity? Question #47",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 47",
-          "Option B for question 47",
-          "Option C for question 47",
-          "Option D for question 47"
-        ],
-        "correct_answer": "Option A for question 47",
-        "explanation": "This is the explanation for question 47."
-      },
-      {
-        "id": "SOLI_EASY_048",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Solidity? Question #48",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_EASY_049",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Solidity? Question #49",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 49",
-          "Option B for question 49",
-          "Option C for question 49",
-          "Option D for question 49"
-        ],
-        "correct_answer": "Option A for question 49",
-        "explanation": "This is the explanation for question 49."
-      },
-      {
-        "id": "SOLI_EASY_050",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Solidity? Question #50",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_EASY_051",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Solidity? Question #51",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 51",
-          "Option B for question 51",
-          "Option C for question 51",
-          "Option D for question 51"
-        ],
-        "correct_answer": "Option A for question 51",
-        "explanation": "This is the explanation for question 51."
-      },
-      {
-        "id": "SOLI_EASY_052",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Solidity? Question #52",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_EASY_053",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Solidity? Question #53",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 53",
-          "Option B for question 53",
-          "Option C for question 53",
-          "Option D for question 53"
-        ],
-        "correct_answer": "Option A for question 53",
-        "explanation": "This is the explanation for question 53."
-      },
-      {
-        "id": "SOLI_EASY_054",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Solidity benefit software development? Question #54",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_EASY_055",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Solidity? Question #55",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 55",
-          "Option B for question 55",
-          "Option C for question 55",
-          "Option D for question 55"
-        ],
-        "correct_answer": "Option A for question 55",
-        "explanation": "This is the explanation for question 55."
-      },
-      {
-        "id": "SOLI_EASY_056",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Solidity? Question #56",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_EASY_057",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Solidity? Question #57",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 57",
-          "Option B for question 57",
-          "Option C for question 57",
-          "Option D for question 57"
-        ],
-        "correct_answer": "Option A for question 57",
-        "explanation": "This is the explanation for question 57."
-      },
-      {
-        "id": "SOLI_EASY_058",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Solidity? Question #58",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_EASY_059",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Solidity? Question #59",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 59",
-          "Option B for question 59",
-          "Option C for question 59",
-          "Option D for question 59"
-        ],
-        "correct_answer": "Option A for question 59",
-        "explanation": "This is the explanation for question 59."
-      },
-      {
-        "id": "SOLI_EASY_060",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Solidity? Question #60",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_EASY_061",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Solidity stand for? Question #61",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 61",
-          "Option B for question 61",
-          "Option C for question 61",
-          "Option D for question 61"
-        ],
-        "correct_answer": "Option A for question 61",
-        "explanation": "This is the explanation for question 61."
-      },
-      {
-        "id": "SOLI_EASY_062",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Solidity? Question #62",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_EASY_063",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Solidity? Question #63",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 63",
-          "Option B for question 63",
-          "Option C for question 63",
-          "Option D for question 63"
-        ],
-        "correct_answer": "Option A for question 63",
-        "explanation": "This is the explanation for question 63."
-      },
-      {
-        "id": "SOLI_EASY_064",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Solidity? Question #64",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_EASY_065",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Solidity? Question #65",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 65",
-          "Option B for question 65",
-          "Option C for question 65",
-          "Option D for question 65"
-        ],
-        "correct_answer": "Option A for question 65",
-        "explanation": "This is the explanation for question 65."
-      },
-      {
-        "id": "SOLI_EASY_066",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Solidity? Question #66",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_EASY_067",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Solidity? Question #67",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 67",
-          "Option B for question 67",
-          "Option C for question 67",
-          "Option D for question 67"
-        ],
-        "correct_answer": "Option A for question 67",
-        "explanation": "This is the explanation for question 67."
-      },
-      {
-        "id": "SOLI_EASY_068",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Solidity? Question #68",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_EASY_069",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Solidity? Question #69",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 69",
-          "Option B for question 69",
-          "Option C for question 69",
-          "Option D for question 69"
-        ],
-        "correct_answer": "Option A for question 69",
-        "explanation": "This is the explanation for question 69."
-      },
-      {
-        "id": "SOLI_EASY_070",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Solidity? Question #70",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_EASY_071",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Solidity? Question #71",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 71",
-          "Option B for question 71",
-          "Option C for question 71",
-          "Option D for question 71"
-        ],
-        "correct_answer": "Option A for question 71",
-        "explanation": "This is the explanation for question 71."
-      },
-      {
-        "id": "SOLI_EASY_072",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Solidity? Question #72",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_EASY_073",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Solidity? Question #73",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 73",
-          "Option B for question 73",
-          "Option C for question 73",
-          "Option D for question 73"
-        ],
-        "correct_answer": "Option A for question 73",
-        "explanation": "This is the explanation for question 73."
-      },
-      {
-        "id": "SOLI_EASY_074",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Solidity? Question #74",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_EASY_075",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Solidity? Question #75",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 75",
-          "Option B for question 75",
-          "Option C for question 75",
-          "Option D for question 75"
-        ],
-        "correct_answer": "Option A for question 75",
-        "explanation": "This is the explanation for question 75."
-      },
-      {
-        "id": "SOLI_EASY_076",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Solidity? Question #76",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_EASY_077",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Solidity stand for? Question #77",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 77",
-          "Option B for question 77",
-          "Option C for question 77",
-          "Option D for question 77"
-        ],
-        "correct_answer": "Option A for question 77",
-        "explanation": "This is the explanation for question 77."
-      },
-      {
-        "id": "SOLI_EASY_078",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Solidity? Question #78",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_EASY_079",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Solidity? Question #79",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 79",
-          "Option B for question 79",
-          "Option C for question 79",
-          "Option D for question 79"
-        ],
-        "correct_answer": "Option A for question 79",
-        "explanation": "This is the explanation for question 79."
-      },
-      {
-        "id": "SOLI_EASY_080",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Solidity benefit software development? Question #80",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_EASY_081",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Solidity? Question #81",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 81",
-          "Option B for question 81",
-          "Option C for question 81",
-          "Option D for question 81"
-        ],
-        "correct_answer": "Option A for question 81",
-        "explanation": "This is the explanation for question 81."
-      },
-      {
-        "id": "SOLI_EASY_082",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Solidity? Question #82",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_EASY_083",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Solidity? Question #83",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 83",
-          "Option B for question 83",
-          "Option C for question 83",
-          "Option D for question 83"
-        ],
-        "correct_answer": "Option A for question 83",
-        "explanation": "This is the explanation for question 83."
-      },
-      {
-        "id": "SOLI_EASY_084",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Solidity? Question #84",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_EASY_085",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Solidity? Question #85",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 85",
-          "Option B for question 85",
-          "Option C for question 85",
-          "Option D for question 85"
-        ],
-        "correct_answer": "Option A for question 85",
-        "explanation": "This is the explanation for question 85."
-      },
-      {
-        "id": "SOLI_EASY_086",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Solidity? Question #86",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_EASY_087",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Solidity? Question #87",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 87",
-          "Option B for question 87",
-          "Option C for question 87",
-          "Option D for question 87"
-        ],
-        "correct_answer": "Option A for question 87",
-        "explanation": "This is the explanation for question 87."
-      },
-      {
-        "id": "SOLI_EASY_088",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Solidity? Question #88",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_EASY_089",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Solidity? Question #89",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 89",
-          "Option B for question 89",
-          "Option C for question 89",
-          "Option D for question 89"
-        ],
-        "correct_answer": "Option A for question 89",
-        "explanation": "This is the explanation for question 89."
-      },
-      {
-        "id": "SOLI_EASY_090",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Solidity? Question #90",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_EASY_091",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Solidity? Question #91",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 91",
-          "Option B for question 91",
-          "Option C for question 91",
-          "Option D for question 91"
-        ],
-        "correct_answer": "Option A for question 91",
-        "explanation": "This is the explanation for question 91."
-      },
-      {
-        "id": "SOLI_EASY_092",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Solidity? Question #92",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_EASY_093",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Solidity? Question #93",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 93",
-          "Option B for question 93",
-          "Option C for question 93",
-          "Option D for question 93"
-        ],
-        "correct_answer": "Option A for question 93",
-        "explanation": "This is the explanation for question 93."
-      },
-      {
-        "id": "SOLI_EASY_094",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Solidity benefit software development? Question #94",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_EASY_095",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Solidity? Question #95",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 95",
-          "Option B for question 95",
-          "Option C for question 95",
-          "Option D for question 95"
-        ],
-        "correct_answer": "Option A for question 95",
-        "explanation": "This is the explanation for question 95."
-      },
-      {
-        "id": "SOLI_EASY_096",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Solidity benefit software development? Question #96",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_EASY_097",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Solidity stand for? Question #97",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 97",
-          "Option B for question 97",
-          "Option C for question 97",
-          "Option D for question 97"
-        ],
-        "correct_answer": "Option A for question 97",
-        "explanation": "This is the explanation for question 97."
-      },
-      {
-        "id": "SOLI_EASY_098",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Solidity benefit software development? Question #98",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_EASY_099",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Solidity? Question #99",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 99",
-          "Option B for question 99",
-          "Option C for question 99",
-          "Option D for question 99"
-        ],
-        "correct_answer": "Option A for question 99",
-        "explanation": "This is the explanation for question 99."
-      },
-      {
-        "id": "SOLI_EASY_100",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Solidity? Question #100",
-        "keywords": [
-          "solidity",
-          "basic",
-          "fundamental"
+          "mistakes"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -1707,1701 +211,202 @@
     ],
     "medium": [
       {
-        "id": "SOLI_MEDIUM_001",
+        "id": "TECH_SOLIDITY_MED_01",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Solidity integrate with other technologies? Question #1",
+        "question": "Which intermediate technique or mechanism is essential for effective Solidity?",
+        "options": [
+          "Keeping docs single-source-of-truth and embedding doc updates into workflows",
+          "Tls certificate verification, http/2 multiplexing, and dns record types (a, cname, mx)",
+          "Reentrancy guards, checks-effects-interactions pattern, and openzeppelin libraries",
+          "Dns resolution, nat, dhcp, tls handshakes, and traceroute/tcpdump diagnostics"
+        ],
+        "correct_answer": "Reentrancy guards, checks-effects-interactions pattern, and openzeppelin libraries",
+        "explanation": "At an intermediate level, Solidity requires mastering reentrancy guards, Checks-Effects-Interactions pattern, and OpenZeppelin libraries.",
         "keywords": [
           "solidity",
           "intermediate",
-          "application"
+          "technique"
         ],
         "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 1",
-          "Option B for medium question 1",
-          "Option C for medium question 1",
-          "Option D for medium question 1"
-        ],
-        "correct_answer": "Option B for medium question 1",
-        "explanation": "This is the explanation for medium question 1."
+        "round_type": "mcq"
       },
       {
-        "id": "SOLI_MEDIUM_002",
-        "type": "open",
+        "id": "TECH_SOLIDITY_MED_02",
+        "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Solidity integrate with other technologies? Question #2",
+        "question": "When applying Solidity to a real project, how does reentrancy guards help?",
+        "options": [
+          "It improves reliability and supports writing secure smart contracts for Ethereum and EVM-compatible blockchains",
+          "It prevents other team members from reviewing your work",
+          "It intentionally increases complexity with no measurable benefit",
+          "It removes the need to measure gas efficiency and audit pass rate"
+        ],
+        "correct_answer": "It improves reliability and supports writing secure smart contracts for Ethereum and EVM-compatible blockchains",
+        "explanation": "Using reentrancy guards strengthens execution and directly supports writing secure smart contracts for Ethereum and EVM-compatible blockchains.",
         "keywords": [
           "solidity",
-          "intermediate",
           "application"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SOLI_MEDIUM_003",
+        "id": "TECH_SOLIDITY_MED_03",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Solidity compare to alternative approaches? Question #3",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "If quality drops during a Solidity workflow, what is the most effective diagnostic step?",
         "options": [
-          "Option A for medium question 3",
-          "Option B for medium question 3",
-          "Option C for medium question 3",
-          "Option D for medium question 3"
+          "Ignore edge cases since they rarely occur in testing",
+          "Disable logging and metrics to speed up execution",
+          "Proceed to final delivery without investigating the cause",
+          "Review how Contracts, State Variables, Modifiers, and Events are applied and verify gas efficiency and audit pass rate"
         ],
-        "correct_answer": "Option B for medium question 3",
-        "explanation": "This is the explanation for medium question 3."
-      },
-      {
-        "id": "SOLI_MEDIUM_004",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Solidity compare to alternative approaches? Question #4",
+        "correct_answer": "Review how Contracts, State Variables, Modifiers, and Events are applied and verify gas efficiency and audit pass rate",
+        "explanation": "Checking Contracts, State Variables, Modifiers, and Events usage and gas efficiency and audit pass rate quickly isolates where Solidity is failing.",
         "keywords": [
           "solidity",
-          "intermediate",
-          "application"
+          "diagnostics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SOLI_MEDIUM_005",
+        "id": "TECH_SOLIDITY_MED_04",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are common pitfalls when using Solidity? Question #5",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "How do Contracts, State Variables, Modifiers, and Events relate to reentrancy guards in Solidity?",
         "options": [
-          "Option A for medium question 5",
-          "Option B for medium question 5",
-          "Option C for medium question 5",
-          "Option D for medium question 5"
+          "Neither has any impact on project outcomes",
+          "Contracts, State Variables, Modifiers, and Events provide the concrete foundation for executing reentrancy guards",
+          "They are mutually exclusive and cannot be used together",
+          "Contracts, State Variables, Modifiers, and Events only apply after reentrancy guards is removed"
         ],
-        "correct_answer": "Option B for medium question 5",
-        "explanation": "This is the explanation for medium question 5."
-      },
-      {
-        "id": "SOLI_MEDIUM_006",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Solidity? Question #6",
+        "correct_answer": "Contracts, State Variables, Modifiers, and Events provide the concrete foundation for executing reentrancy guards",
+        "explanation": "Practitioners use Contracts, State Variables, Modifiers, and Events to implement reentrancy guards effectively.",
         "keywords": [
           "solidity",
-          "intermediate",
-          "application"
+          "integration"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SOLI_MEDIUM_007",
+        "id": "TECH_SOLIDITY_MED_05",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the performance considerations for Solidity? Question #7",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which approach best prevents recurring mistakes in Solidity?",
         "options": [
-          "Option A for medium question 7",
-          "Option B for medium question 7",
-          "Option C for medium question 7",
-          "Option D for medium question 7"
+          "Making undocumented changes directly in final deliverables",
+          "Skipping peer review whenever timelines are tight",
+          "Relying solely on memory during high-pressure deadlines",
+          "Standardizing following the Checks-Effects-Interactions pattern before any external ETH/token call and tracking gas efficiency and audit pass rate consistently"
         ],
-        "correct_answer": "Option B for medium question 7",
-        "explanation": "This is the explanation for medium question 7."
-      },
-      {
-        "id": "SOLI_MEDIUM_008",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Solidity in a real-world scenario? Question #8",
+        "correct_answer": "Standardizing following the Checks-Effects-Interactions pattern before any external ETH/token call and tracking gas efficiency and audit pass rate consistently",
+        "explanation": "Consistent following the Checks-Effects-Interactions pattern before any external ETH/token call paired with gas efficiency and audit pass rate tracking prevents repeat defects.",
         "keywords": [
           "solidity",
-          "intermediate",
-          "application"
+          "quality"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SOLI_MEDIUM_009",
+        "id": "TECH_SOLIDITY_MED_06",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What best practices should be followed for Solidity? Question #9",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which scenario shows proper intermediate mastery of Solidity?",
         "options": [
-          "Option A for medium question 9",
-          "Option B for medium question 9",
-          "Option C for medium question 9",
-          "Option D for medium question 9"
+          "Optimizing vanity outputs while ignoring core stakeholder needs",
+          "Working in isolation without validating assumptions",
+          "Applying reentrancy guards, Checks-Effects-Interactions pattern, and OpenZeppelin libraries while upholding following the Checks-Effects-Interactions pattern before any external ETH/token call",
+          "Copying unverified templates without adapting them to requirements"
         ],
-        "correct_answer": "Option B for medium question 9",
-        "explanation": "This is the explanation for medium question 9."
-      },
-      {
-        "id": "SOLI_MEDIUM_010",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Solidity? Question #10",
+        "correct_answer": "Applying reentrancy guards, Checks-Effects-Interactions pattern, and OpenZeppelin libraries while upholding following the Checks-Effects-Interactions pattern before any external ETH/token call",
+        "explanation": "Intermediate proficiency combines reentrancy guards, Checks-Effects-Interactions pattern, and OpenZeppelin libraries with following the Checks-Effects-Interactions pattern before any external ETH/token call.",
         "keywords": [
           "solidity",
-          "intermediate",
-          "application"
+          "mastery"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SOLI_MEDIUM_011",
+        "id": "TECH_SOLIDITY_MED_07",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the key challenges when working with Solidity? Question #11",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When scaling Solidity across a growing team, what becomes most critical?",
         "options": [
-          "Option A for medium question 11",
-          "Option B for medium question 11",
-          "Option C for medium question 11",
-          "Option D for medium question 11"
+          "Removing all automated or peer verification steps",
+          "Hiding {metric} results from contributors",
+          "Allowing every team member to invent incompatible conventions",
+          "Clear standards around storage vs memory vs calldata and payable/view/pure function modifiers and following the Checks-Effects-Interactions pattern before any external ETH/token call"
         ],
-        "correct_answer": "Option B for medium question 11",
-        "explanation": "This is the explanation for medium question 11."
-      },
-      {
-        "id": "SOLI_MEDIUM_012",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Solidity in a project? Question #12",
+        "correct_answer": "Clear standards around storage vs memory vs calldata and payable/view/pure function modifiers and following the Checks-Effects-Interactions pattern before any external ETH/token call",
+        "explanation": "Scaling Solidity depends on shared standards for storage vs memory vs calldata and payable/view/pure function modifiers and following the Checks-Effects-Interactions pattern before any external ETH/token call.",
         "keywords": [
           "solidity",
-          "intermediate",
-          "application"
+          "scaling"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SOLI_MEDIUM_013",
+        "id": "TECH_SOLIDITY_MED_08",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How would you implement Solidity in a real-world scenario? Question #13",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "During a review of Solidity deliverables, which question is most important to ask?",
         "options": [
-          "Option A for medium question 13",
-          "Option B for medium question 13",
-          "Option C for medium question 13",
-          "Option D for medium question 13"
+          "Which verification steps can be skipped permanently?",
+          "Can we ship this without checking edge cases or requirements?",
+          "Does this satisfy following the Checks-Effects-Interactions pattern before any external ETH/token call and measurably improve gas efficiency and audit pass rate?",
+          "How can we avoid documenting the rationale behind key choices?"
         ],
-        "correct_answer": "Option B for medium question 13",
-        "explanation": "This is the explanation for medium question 13."
-      },
-      {
-        "id": "SOLI_MEDIUM_014",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Solidity be avoided? Question #14",
+        "correct_answer": "Does this satisfy following the Checks-Effects-Interactions pattern before any external ETH/token call and measurably improve gas efficiency and audit pass rate?",
+        "explanation": "Effective reviews verify adherence to following the Checks-Effects-Interactions pattern before any external ETH/token call and impact on gas efficiency and audit pass rate.",
         "keywords": [
           "solidity",
-          "intermediate",
-          "application"
+          "review"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SOLI_MEDIUM_015",
+        "id": "TECH_SOLIDITY_MED_09",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "When should you use Solidity in a project? Question #15",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which trade-off must practitioners manage regularly in Solidity?",
         "options": [
-          "Option A for medium question 15",
-          "Option B for medium question 15",
-          "Option C for medium question 15",
-          "Option D for medium question 15"
+          "Choosing between accurate results and complete guesswork",
+          "Deciding whether to track any requirements at all",
+          "Avoiding all collaboration with adjacent roles",
+          "Balancing delivery speed against following the Checks-Effects-Interactions pattern before any external ETH/token call and gas efficiency and audit pass rate"
         ],
-        "correct_answer": "Option B for medium question 15",
-        "explanation": "This is the explanation for medium question 15."
-      },
-      {
-        "id": "SOLI_MEDIUM_016",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Solidity compare to alternative approaches? Question #16",
+        "correct_answer": "Balancing delivery speed against following the Checks-Effects-Interactions pattern before any external ETH/token call and gas efficiency and audit pass rate",
+        "explanation": "Real-world Solidity requires balancing speed with following the Checks-Effects-Interactions pattern before any external ETH/token call and strong gas efficiency and audit pass rate.",
         "keywords": [
           "solidity",
-          "intermediate",
-          "application"
+          "tradeoffs"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SOLI_MEDIUM_017",
+        "id": "TECH_SOLIDITY_MED_10",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the key challenges when working with Solidity? Question #17",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What distinguishes an intermediate Solidity practitioner from a beginner?",
         "options": [
-          "Option A for medium question 17",
-          "Option B for medium question 17",
-          "Option C for medium question 17",
-          "Option D for medium question 17"
+          "Avoiding feedback so work appears complete faster",
+          "Applying one rigid template regardless of context",
+          "Memorizing buzzwords without applying them to real workflows",
+          "Fluency with reentrancy guards, Checks-Effects-Interactions pattern, and OpenZeppelin libraries and proactive handling of edge cases"
         ],
-        "correct_answer": "Option B for medium question 17",
-        "explanation": "This is the explanation for medium question 17."
-      },
-      {
-        "id": "SOLI_MEDIUM_018",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Solidity? Question #18",
+        "correct_answer": "Fluency with reentrancy guards, Checks-Effects-Interactions pattern, and OpenZeppelin libraries and proactive handling of edge cases",
+        "explanation": "Intermediate practitioners apply reentrancy guards, Checks-Effects-Interactions pattern, and OpenZeppelin libraries thoughtfully to handle real-world edge cases.",
         "keywords": [
           "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_MEDIUM_019",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Solidity in a project? Question #19",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 19",
-          "Option B for medium question 19",
-          "Option C for medium question 19",
-          "Option D for medium question 19"
-        ],
-        "correct_answer": "Option B for medium question 19",
-        "explanation": "This is the explanation for medium question 19."
-      },
-      {
-        "id": "SOLI_MEDIUM_020",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Solidity? Question #20",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_MEDIUM_021",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Solidity in a real-world scenario? Question #21",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 21",
-          "Option B for medium question 21",
-          "Option C for medium question 21",
-          "Option D for medium question 21"
-        ],
-        "correct_answer": "Option B for medium question 21",
-        "explanation": "This is the explanation for medium question 21."
-      },
-      {
-        "id": "SOLI_MEDIUM_022",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Solidity compare to alternative approaches? Question #22",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_MEDIUM_023",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Solidity? Question #23",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 23",
-          "Option B for medium question 23",
-          "Option C for medium question 23",
-          "Option D for medium question 23"
-        ],
-        "correct_answer": "Option B for medium question 23",
-        "explanation": "This is the explanation for medium question 23."
-      },
-      {
-        "id": "SOLI_MEDIUM_024",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Solidity be avoided? Question #24",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_MEDIUM_025",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Solidity? Question #25",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 25",
-          "Option B for medium question 25",
-          "Option C for medium question 25",
-          "Option D for medium question 25"
-        ],
-        "correct_answer": "Option B for medium question 25",
-        "explanation": "This is the explanation for medium question 25."
-      },
-      {
-        "id": "SOLI_MEDIUM_026",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Solidity integrate with other technologies? Question #26",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_MEDIUM_027",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Solidity in a project? Question #27",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 27",
-          "Option B for medium question 27",
-          "Option C for medium question 27",
-          "Option D for medium question 27"
-        ],
-        "correct_answer": "Option B for medium question 27",
-        "explanation": "This is the explanation for medium question 27."
-      },
-      {
-        "id": "SOLI_MEDIUM_028",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Solidity for better results? Question #28",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_MEDIUM_029",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Solidity? Question #29",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 29",
-          "Option B for medium question 29",
-          "Option C for medium question 29",
-          "Option D for medium question 29"
-        ],
-        "correct_answer": "Option B for medium question 29",
-        "explanation": "This is the explanation for medium question 29."
-      },
-      {
-        "id": "SOLI_MEDIUM_030",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Solidity compare to alternative approaches? Question #30",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_MEDIUM_031",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Solidity? Question #31",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 31",
-          "Option B for medium question 31",
-          "Option C for medium question 31",
-          "Option D for medium question 31"
-        ],
-        "correct_answer": "Option B for medium question 31",
-        "explanation": "This is the explanation for medium question 31."
-      },
-      {
-        "id": "SOLI_MEDIUM_032",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Solidity? Question #32",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_MEDIUM_033",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Solidity in a project? Question #33",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 33",
-          "Option B for medium question 33",
-          "Option C for medium question 33",
-          "Option D for medium question 33"
-        ],
-        "correct_answer": "Option B for medium question 33",
-        "explanation": "This is the explanation for medium question 33."
-      },
-      {
-        "id": "SOLI_MEDIUM_034",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Solidity be avoided? Question #34",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_MEDIUM_035",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Solidity compare to alternative approaches? Question #35",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 35",
-          "Option B for medium question 35",
-          "Option C for medium question 35",
-          "Option D for medium question 35"
-        ],
-        "correct_answer": "Option B for medium question 35",
-        "explanation": "This is the explanation for medium question 35."
-      },
-      {
-        "id": "SOLI_MEDIUM_036",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Solidity in a project? Question #36",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_MEDIUM_037",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Solidity? Question #37",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 37",
-          "Option B for medium question 37",
-          "Option C for medium question 37",
-          "Option D for medium question 37"
-        ],
-        "correct_answer": "Option B for medium question 37",
-        "explanation": "This is the explanation for medium question 37."
-      },
-      {
-        "id": "SOLI_MEDIUM_038",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Solidity integrate with other technologies? Question #38",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_MEDIUM_039",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Solidity be avoided? Question #39",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 39",
-          "Option B for medium question 39",
-          "Option C for medium question 39",
-          "Option D for medium question 39"
-        ],
-        "correct_answer": "Option B for medium question 39",
-        "explanation": "This is the explanation for medium question 39."
-      },
-      {
-        "id": "SOLI_MEDIUM_040",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Solidity? Question #40",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_MEDIUM_041",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Solidity? Question #41",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 41",
-          "Option B for medium question 41",
-          "Option C for medium question 41",
-          "Option D for medium question 41"
-        ],
-        "correct_answer": "Option B for medium question 41",
-        "explanation": "This is the explanation for medium question 41."
-      },
-      {
-        "id": "SOLI_MEDIUM_042",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Solidity compare to alternative approaches? Question #42",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_MEDIUM_043",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Solidity in a project? Question #43",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 43",
-          "Option B for medium question 43",
-          "Option C for medium question 43",
-          "Option D for medium question 43"
-        ],
-        "correct_answer": "Option B for medium question 43",
-        "explanation": "This is the explanation for medium question 43."
-      },
-      {
-        "id": "SOLI_MEDIUM_044",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Solidity? Question #44",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_MEDIUM_045",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Solidity? Question #45",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 45",
-          "Option B for medium question 45",
-          "Option C for medium question 45",
-          "Option D for medium question 45"
-        ],
-        "correct_answer": "Option B for medium question 45",
-        "explanation": "This is the explanation for medium question 45."
-      },
-      {
-        "id": "SOLI_MEDIUM_046",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Solidity? Question #46",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_MEDIUM_047",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Solidity in a real-world scenario? Question #47",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 47",
-          "Option B for medium question 47",
-          "Option C for medium question 47",
-          "Option D for medium question 47"
-        ],
-        "correct_answer": "Option B for medium question 47",
-        "explanation": "This is the explanation for medium question 47."
-      },
-      {
-        "id": "SOLI_MEDIUM_048",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Solidity for better results? Question #48",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_MEDIUM_049",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Solidity be avoided? Question #49",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 49",
-          "Option B for medium question 49",
-          "Option C for medium question 49",
-          "Option D for medium question 49"
-        ],
-        "correct_answer": "Option B for medium question 49",
-        "explanation": "This is the explanation for medium question 49."
-      },
-      {
-        "id": "SOLI_MEDIUM_050",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Solidity for better results? Question #50",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_MEDIUM_051",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Solidity? Question #51",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 51",
-          "Option B for medium question 51",
-          "Option C for medium question 51",
-          "Option D for medium question 51"
-        ],
-        "correct_answer": "Option B for medium question 51",
-        "explanation": "This is the explanation for medium question 51."
-      },
-      {
-        "id": "SOLI_MEDIUM_052",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Solidity integrate with other technologies? Question #52",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_MEDIUM_053",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Solidity for better results? Question #53",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 53",
-          "Option B for medium question 53",
-          "Option C for medium question 53",
-          "Option D for medium question 53"
-        ],
-        "correct_answer": "Option B for medium question 53",
-        "explanation": "This is the explanation for medium question 53."
-      },
-      {
-        "id": "SOLI_MEDIUM_054",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Solidity integrate with other technologies? Question #54",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_MEDIUM_055",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Solidity be avoided? Question #55",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 55",
-          "Option B for medium question 55",
-          "Option C for medium question 55",
-          "Option D for medium question 55"
-        ],
-        "correct_answer": "Option B for medium question 55",
-        "explanation": "This is the explanation for medium question 55."
-      },
-      {
-        "id": "SOLI_MEDIUM_056",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Solidity? Question #56",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_MEDIUM_057",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Solidity? Question #57",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 57",
-          "Option B for medium question 57",
-          "Option C for medium question 57",
-          "Option D for medium question 57"
-        ],
-        "correct_answer": "Option B for medium question 57",
-        "explanation": "This is the explanation for medium question 57."
-      },
-      {
-        "id": "SOLI_MEDIUM_058",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Solidity in a project? Question #58",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_MEDIUM_059",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Solidity in a real-world scenario? Question #59",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 59",
-          "Option B for medium question 59",
-          "Option C for medium question 59",
-          "Option D for medium question 59"
-        ],
-        "correct_answer": "Option B for medium question 59",
-        "explanation": "This is the explanation for medium question 59."
-      },
-      {
-        "id": "SOLI_MEDIUM_060",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Solidity? Question #60",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_MEDIUM_061",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Solidity? Question #61",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 61",
-          "Option B for medium question 61",
-          "Option C for medium question 61",
-          "Option D for medium question 61"
-        ],
-        "correct_answer": "Option B for medium question 61",
-        "explanation": "This is the explanation for medium question 61."
-      },
-      {
-        "id": "SOLI_MEDIUM_062",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Solidity? Question #62",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_MEDIUM_063",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Solidity? Question #63",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 63",
-          "Option B for medium question 63",
-          "Option C for medium question 63",
-          "Option D for medium question 63"
-        ],
-        "correct_answer": "Option B for medium question 63",
-        "explanation": "This is the explanation for medium question 63."
-      },
-      {
-        "id": "SOLI_MEDIUM_064",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Solidity? Question #64",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_MEDIUM_065",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Solidity compare to alternative approaches? Question #65",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 65",
-          "Option B for medium question 65",
-          "Option C for medium question 65",
-          "Option D for medium question 65"
-        ],
-        "correct_answer": "Option B for medium question 65",
-        "explanation": "This is the explanation for medium question 65."
-      },
-      {
-        "id": "SOLI_MEDIUM_066",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Solidity integrate with other technologies? Question #66",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_MEDIUM_067",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Solidity integrate with other technologies? Question #67",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 67",
-          "Option B for medium question 67",
-          "Option C for medium question 67",
-          "Option D for medium question 67"
-        ],
-        "correct_answer": "Option B for medium question 67",
-        "explanation": "This is the explanation for medium question 67."
-      },
-      {
-        "id": "SOLI_MEDIUM_068",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Solidity compare to alternative approaches? Question #68",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_MEDIUM_069",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Solidity compare to alternative approaches? Question #69",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 69",
-          "Option B for medium question 69",
-          "Option C for medium question 69",
-          "Option D for medium question 69"
-        ],
-        "correct_answer": "Option B for medium question 69",
-        "explanation": "This is the explanation for medium question 69."
-      },
-      {
-        "id": "SOLI_MEDIUM_070",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Solidity in a project? Question #70",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_MEDIUM_071",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Solidity in a project? Question #71",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 71",
-          "Option B for medium question 71",
-          "Option C for medium question 71",
-          "Option D for medium question 71"
-        ],
-        "correct_answer": "Option B for medium question 71",
-        "explanation": "This is the explanation for medium question 71."
-      },
-      {
-        "id": "SOLI_MEDIUM_072",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Solidity be avoided? Question #72",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_MEDIUM_073",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Solidity for better results? Question #73",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 73",
-          "Option B for medium question 73",
-          "Option C for medium question 73",
-          "Option D for medium question 73"
-        ],
-        "correct_answer": "Option B for medium question 73",
-        "explanation": "This is the explanation for medium question 73."
-      },
-      {
-        "id": "SOLI_MEDIUM_074",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Solidity for better results? Question #74",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_MEDIUM_075",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Solidity? Question #75",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 75",
-          "Option B for medium question 75",
-          "Option C for medium question 75",
-          "Option D for medium question 75"
-        ],
-        "correct_answer": "Option B for medium question 75",
-        "explanation": "This is the explanation for medium question 75."
-      },
-      {
-        "id": "SOLI_MEDIUM_076",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Solidity be avoided? Question #76",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_MEDIUM_077",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Solidity in a project? Question #77",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 77",
-          "Option B for medium question 77",
-          "Option C for medium question 77",
-          "Option D for medium question 77"
-        ],
-        "correct_answer": "Option B for medium question 77",
-        "explanation": "This is the explanation for medium question 77."
-      },
-      {
-        "id": "SOLI_MEDIUM_078",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Solidity? Question #78",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_MEDIUM_079",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Solidity? Question #79",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 79",
-          "Option B for medium question 79",
-          "Option C for medium question 79",
-          "Option D for medium question 79"
-        ],
-        "correct_answer": "Option B for medium question 79",
-        "explanation": "This is the explanation for medium question 79."
-      },
-      {
-        "id": "SOLI_MEDIUM_080",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Solidity in a real-world scenario? Question #80",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_MEDIUM_081",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Solidity in a project? Question #81",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 81",
-          "Option B for medium question 81",
-          "Option C for medium question 81",
-          "Option D for medium question 81"
-        ],
-        "correct_answer": "Option B for medium question 81",
-        "explanation": "This is the explanation for medium question 81."
-      },
-      {
-        "id": "SOLI_MEDIUM_082",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Solidity compare to alternative approaches? Question #82",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_MEDIUM_083",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Solidity integrate with other technologies? Question #83",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 83",
-          "Option B for medium question 83",
-          "Option C for medium question 83",
-          "Option D for medium question 83"
-        ],
-        "correct_answer": "Option B for medium question 83",
-        "explanation": "This is the explanation for medium question 83."
-      },
-      {
-        "id": "SOLI_MEDIUM_084",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Solidity compare to alternative approaches? Question #84",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_MEDIUM_085",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Solidity integrate with other technologies? Question #85",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 85",
-          "Option B for medium question 85",
-          "Option C for medium question 85",
-          "Option D for medium question 85"
-        ],
-        "correct_answer": "Option B for medium question 85",
-        "explanation": "This is the explanation for medium question 85."
-      },
-      {
-        "id": "SOLI_MEDIUM_086",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Solidity? Question #86",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_MEDIUM_087",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Solidity compare to alternative approaches? Question #87",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 87",
-          "Option B for medium question 87",
-          "Option C for medium question 87",
-          "Option D for medium question 87"
-        ],
-        "correct_answer": "Option B for medium question 87",
-        "explanation": "This is the explanation for medium question 87."
-      },
-      {
-        "id": "SOLI_MEDIUM_088",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Solidity? Question #88",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_MEDIUM_089",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Solidity compare to alternative approaches? Question #89",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 89",
-          "Option B for medium question 89",
-          "Option C for medium question 89",
-          "Option D for medium question 89"
-        ],
-        "correct_answer": "Option B for medium question 89",
-        "explanation": "This is the explanation for medium question 89."
-      },
-      {
-        "id": "SOLI_MEDIUM_090",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Solidity? Question #90",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_MEDIUM_091",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Solidity compare to alternative approaches? Question #91",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 91",
-          "Option B for medium question 91",
-          "Option C for medium question 91",
-          "Option D for medium question 91"
-        ],
-        "correct_answer": "Option B for medium question 91",
-        "explanation": "This is the explanation for medium question 91."
-      },
-      {
-        "id": "SOLI_MEDIUM_092",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Solidity? Question #92",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_MEDIUM_093",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Solidity in a real-world scenario? Question #93",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 93",
-          "Option B for medium question 93",
-          "Option C for medium question 93",
-          "Option D for medium question 93"
-        ],
-        "correct_answer": "Option B for medium question 93",
-        "explanation": "This is the explanation for medium question 93."
-      },
-      {
-        "id": "SOLI_MEDIUM_094",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Solidity for better results? Question #94",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_MEDIUM_095",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Solidity? Question #95",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 95",
-          "Option B for medium question 95",
-          "Option C for medium question 95",
-          "Option D for medium question 95"
-        ],
-        "correct_answer": "Option B for medium question 95",
-        "explanation": "This is the explanation for medium question 95."
-      },
-      {
-        "id": "SOLI_MEDIUM_096",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Solidity be avoided? Question #96",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_MEDIUM_097",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Solidity? Question #97",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 97",
-          "Option B for medium question 97",
-          "Option C for medium question 97",
-          "Option D for medium question 97"
-        ],
-        "correct_answer": "Option B for medium question 97",
-        "explanation": "This is the explanation for medium question 97."
-      },
-      {
-        "id": "SOLI_MEDIUM_098",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Solidity for better results? Question #98",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_MEDIUM_099",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Solidity in a real-world scenario? Question #99",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 99",
-          "Option B for medium question 99",
-          "Option C for medium question 99",
-          "Option D for medium question 99"
-        ],
-        "correct_answer": "Option B for medium question 99",
-        "explanation": "This is the explanation for medium question 99."
-      },
-      {
-        "id": "SOLI_MEDIUM_100",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Solidity for better results? Question #100",
-        "keywords": [
-          "solidity",
-          "intermediate",
-          "application"
+          "proficiency"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -3409,1401 +414,202 @@
     ],
     "advanced": [
       {
-        "id": "SOLI_ADVANCED_001",
-        "type": "open",
+        "id": "TECH_SOLIDITY_ADV_01",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Solidity and their trade-offs. Question #1",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_002",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Solidity and their trade-offs. Question #2",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_003",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Solidity. Question #3",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_004",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Solidity contributes to organizational success in complex scenarios. Question #4",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_005",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Solidity. Question #5",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_006",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Solidity in enterprise environments. Question #6",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_007",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Solidity. Question #7",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_008",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Solidity and related technologies. Question #8",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_009",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Solidity and their trade-offs. Question #9",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_010",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Solidity in high-volume applications. Question #10",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_011",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Solidity and related technologies. Question #11",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_012",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Solidity in high-volume applications. Question #12",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_013",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Solidity in enterprise environments. Question #13",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_014",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Solidity. Question #14",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_015",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Solidity and their trade-offs. Question #15",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_016",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Solidity in an organization. Question #16",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_017",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Solidity implementations. Question #17",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_018",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Solidity in production systems. Question #18",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_019",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Solidity contributes to organizational success in complex scenarios. Question #19",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_020",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Solidity. Question #20",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_021",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Solidity contributes to organizational success in complex scenarios. Question #21",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_022",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Solidity in high-volume applications. Question #22",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_023",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Solidity in enterprise environments. Question #23",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_024",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Solidity. Question #24",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_025",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Solidity. Question #25",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_026",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Solidity contributes to organizational success in complex scenarios. Question #26",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_027",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Solidity. Question #27",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_028",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Solidity. Question #28",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_029",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Solidity contributes to organizational success in complex scenarios. Question #29",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_030",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Solidity in an organization. Question #30",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_031",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Solidity technology. Question #31",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_032",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Solidity in high-volume applications. Question #32",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_033",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Solidity in enterprise environments. Question #33",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_034",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Solidity in production systems. Question #34",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_035",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Solidity technology. Question #35",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_036",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Solidity in production systems. Question #36",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_037",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Solidity in high-volume applications. Question #37",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_038",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Solidity technology. Question #38",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_039",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Solidity in enterprise environments. Question #39",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_040",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Solidity in enterprise environments. Question #40",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_041",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Solidity and related technologies. Question #41",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_042",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Solidity. Question #42",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_043",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Solidity technology. Question #43",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_044",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Solidity technology. Question #44",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_045",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Solidity in production systems. Question #45",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_046",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Solidity and related technologies. Question #46",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_047",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Solidity and related technologies. Question #47",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_048",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Solidity in production systems. Question #48",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_049",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Solidity and related technologies. Question #49",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_050",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Solidity and related technologies. Question #50",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_051",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Solidity and related technologies. Question #51",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_052",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Solidity technology. Question #52",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_053",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Solidity and related technologies. Question #53",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_054",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Solidity and their trade-offs. Question #54",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_055",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Solidity technology. Question #55",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_056",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Solidity implementations. Question #56",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_057",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Solidity implementations. Question #57",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_058",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Solidity in an organization. Question #58",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_059",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Solidity technology. Question #59",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_060",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Solidity in production systems. Question #60",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_061",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Solidity implementations. Question #61",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_062",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Solidity implementations. Question #62",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which complex challenge is characteristic of senior-level Solidity?",
+        "options": [
+          "Preventing buffer overflows, dangling pointers, and undefined behavior",
+          "Coordinating cross-functional breach communications, legal reporting, and post-mortems",
+          "Preventing integer issues, delegatecall storage collisions, and flash-loan exploits",
+          "Preventing state corruption, managing sensitive state values, and safe refactoring with moved blocks"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_063",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Solidity implementations. Question #63",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_064",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Solidity technology. Question #64",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_065",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Solidity. Question #65",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_066",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Solidity technology. Question #66",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_067",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Solidity. Question #67",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_068",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Solidity and related technologies. Question #68",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_069",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Solidity in production systems. Question #69",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_070",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Solidity contributes to organizational success in complex scenarios. Question #70",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_071",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Solidity in high-volume applications. Question #71",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_072",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Solidity and related technologies. Question #72",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_073",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Solidity in production systems. Question #73",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_074",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Solidity technology. Question #74",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_075",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Solidity contributes to organizational success in complex scenarios. Question #75",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_076",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Solidity contributes to organizational success in complex scenarios. Question #76",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_077",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Solidity technology. Question #77",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_078",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Solidity in enterprise environments. Question #78",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_079",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Solidity and their trade-offs. Question #79",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_080",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Solidity in enterprise environments. Question #80",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_081",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Solidity in an organization. Question #81",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_082",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Solidity and related technologies. Question #82",
+        "correct_answer": "Preventing integer issues, delegatecall storage collisions, and flash-loan exploits",
+        "explanation": "At an advanced level, Solidity involves resolving preventing integer issues, delegatecall storage collisions, and flash-loan exploits.",
         "keywords": [
           "solidity",
           "advanced",
-          "strategic",
-          "complex"
+          "challenge"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SOLI_ADVANCED_083",
-        "type": "open",
+        "id": "TECH_SOLIDITY_ADV_02",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Explain the complex interactions between Solidity and related technologies. Question #83",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When confronted with preventing integer issues, delegatecall storage collisions, and flash-loan exploits in Solidity, what is the strongest architectural or strategic response?",
+        "options": [
+          "Add unmonitored complexity without clear ownership",
+          "Address root causes systematically using following the Checks-Effects-Interactions pattern before any external ETH/token call and verify via gas efficiency and audit pass rate",
+          "Ignore the warning signs until a major failure forces an emergency halt",
+          "Apply temporary surface patches without measuring downstream effects"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_084",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Solidity implementations. Question #84",
+        "correct_answer": "Address root causes systematically using following the Checks-Effects-Interactions pattern before any external ETH/token call and verify via gas efficiency and audit pass rate",
+        "explanation": "Senior execution resolves preventing integer issues, delegatecall storage collisions, and flash-loan exploits at the root while measuring gas efficiency and audit pass rate.",
         "keywords": [
           "solidity",
-          "advanced",
-          "strategic",
-          "complex"
+          "strategy"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SOLI_ADVANCED_085",
-        "type": "open",
+        "id": "TECH_SOLIDITY_ADV_03",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Describe how Solidity contributes to organizational success in complex scenarios. Question #85",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "How does preventing integer issues, delegatecall storage collisions, and flash-loan exploits impact overall outcomes if left unaddressed in Solidity?",
+        "options": [
+          "It simplifies maintenance by removing guardrails",
+          "It degrades gas efficiency and audit pass rate and undermines writing secure smart contracts for Ethereum and EVM-compatible blockchains",
+          "It automatically improves reliability over time",
+          "It only affects cosmetic details with zero operational risk"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_086",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Solidity in high-volume applications. Question #86",
+        "correct_answer": "It degrades gas efficiency and audit pass rate and undermines writing secure smart contracts for Ethereum and EVM-compatible blockchains",
+        "explanation": "Unresolved preventing integer issues, delegatecall storage collisions, and flash-loan exploits directly harms gas efficiency and audit pass rate and compromises writing secure smart contracts for Ethereum and EVM-compatible blockchains.",
         "keywords": [
           "solidity",
-          "advanced",
-          "strategic",
-          "complex"
+          "risk"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SOLI_ADVANCED_087",
-        "type": "open",
+        "id": "TECH_SOLIDITY_ADV_04",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Solidity technology. Question #87",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "In high-stakes environments, how should a lead practitioner govern Solidity?",
+        "options": [
+          "Mandate manual sign-offs for every minor change without automation",
+          "Eliminate retrospectives to save meeting time",
+          "Optimize exclusively for short-term speed regardless of failure risk",
+          "Establish measurable guardrails around gas efficiency and audit pass rate and audit following the Checks-Effects-Interactions pattern before any external ETH/token call"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_088",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Solidity and their trade-offs. Question #88",
+        "correct_answer": "Establish measurable guardrails around gas efficiency and audit pass rate and audit following the Checks-Effects-Interactions pattern before any external ETH/token call",
+        "explanation": "Strong governance pairs following the Checks-Effects-Interactions pattern before any external ETH/token call with continuous tracking of gas efficiency and audit pass rate.",
         "keywords": [
           "solidity",
-          "advanced",
-          "strategic",
-          "complex"
+          "governance"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SOLI_ADVANCED_089",
-        "type": "open",
+        "id": "TECH_SOLIDITY_ADV_05",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Assess the security implications of using Solidity in production systems. Question #89",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which advanced integration pattern elevates Solidity across an organization?",
+        "options": [
+          "Combining reentrancy guards, Checks-Effects-Interactions pattern, and OpenZeppelin libraries with automated feedback loops on gas efficiency and audit pass rate",
+          "Replacing structured standards with ad-hoc tribal knowledge",
+          "Deferring all quality checks until after customer impact",
+          "Siloing {name} knowledge with a single individual"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_090",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Solidity in high-volume applications. Question #90",
+        "correct_answer": "Combining reentrancy guards, Checks-Effects-Interactions pattern, and OpenZeppelin libraries with automated feedback loops on gas efficiency and audit pass rate",
+        "explanation": "High-maturity organizations connect reentrancy guards, Checks-Effects-Interactions pattern, and OpenZeppelin libraries to continuous gas efficiency and audit pass rate feedback.",
         "keywords": [
           "solidity",
-          "advanced",
-          "strategic",
-          "complex"
+          "maturity"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SOLI_ADVANCED_091",
-        "type": "open",
+        "id": "TECH_SOLIDITY_ADV_06",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Solidity implementations. Question #91",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When mentoring a team on Solidity, which principle should you emphasize most?",
+        "options": [
+          "Treating symptoms quickly instead of investigating root causes",
+          "Avoiding cross-functional reviews to move faster",
+          "Never questioning legacy conventions even when requirements change",
+          "Following the checks-effects-interactions pattern before any external eth/token call as the safeguard against preventing integer issues, delegatecall storage collisions, and flash-loan exploits"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_092",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Solidity in enterprise environments. Question #92",
+        "correct_answer": "Following the checks-effects-interactions pattern before any external eth/token call as the safeguard against preventing integer issues, delegatecall storage collisions, and flash-loan exploits",
+        "explanation": "Emphasizing following the Checks-Effects-Interactions pattern before any external ETH/token call equips teams to prevent preventing integer issues, delegatecall storage collisions, and flash-loan exploits.",
         "keywords": [
           "solidity",
-          "advanced",
-          "strategic",
-          "complex"
+          "mentoring"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SOLI_ADVANCED_093",
-        "type": "open",
+        "id": "TECH_SOLIDITY_ADV_07",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Assess the security implications of using Solidity in production systems. Question #93",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "If two senior proposals for Solidity conflict, how should you decide between them?",
+        "options": [
+          "Select whichever proposal has the longest slide deck",
+          "Choose the newest trend without checking fit or risk",
+          "Avoid deciding and run both incompatible approaches simultaneously",
+          "Evaluate both objectively against gas efficiency and audit pass rate, risks of preventing integer issues, delegatecall storage collisions, and flash-loan exploits, and writing secure smart contracts for Ethereum and EVM-compatible blockchains"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_094",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Solidity technology. Question #94",
+        "correct_answer": "Evaluate both objectively against gas efficiency and audit pass rate, risks of preventing integer issues, delegatecall storage collisions, and flash-loan exploits, and writing secure smart contracts for Ethereum and EVM-compatible blockchains",
+        "explanation": "Objective evaluation weighs gas efficiency and audit pass rate, preventing integer issues, delegatecall storage collisions, and flash-loan exploits risk, and alignment with writing secure smart contracts for Ethereum and EVM-compatible blockchains.",
         "keywords": [
           "solidity",
-          "advanced",
-          "strategic",
-          "complex"
+          "decision-making"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SOLI_ADVANCED_095",
-        "type": "open",
+        "id": "TECH_SOLIDITY_ADV_08",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Solidity and their trade-offs. Question #95",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "What is the subtle risk of over-engineering Solidity?",
+        "options": [
+          "Introducing unnecessary friction while failing to improve gas efficiency and audit pass rate or writing secure smart contracts for Ethereum and EVM-compatible blockchains",
+          "Achieving excessively clear documentation for new team members",
+          "Reducing error rates faster than planned",
+          "Making workflows too simple and easy to maintain"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_096",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Solidity in enterprise environments. Question #96",
+        "correct_answer": "Introducing unnecessary friction while failing to improve gas efficiency and audit pass rate or writing secure smart contracts for Ethereum and EVM-compatible blockchains",
+        "explanation": "Over-engineering adds complexity without proportional gains in gas efficiency and audit pass rate or writing secure smart contracts for Ethereum and EVM-compatible blockchains.",
         "keywords": [
           "solidity",
-          "advanced",
-          "strategic",
-          "complex"
+          "over-engineering"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SOLI_ADVANCED_097",
-        "type": "open",
+        "id": "TECH_SOLIDITY_ADV_09",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Solidity implementations. Question #97",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "After an incident involving preventing integer issues, delegatecall storage collisions, and flash-loan exploits in Solidity, what should happen next?",
+        "options": [
+          "Conduct a blameless root-cause review and strengthen following the Checks-Effects-Interactions pattern before any external ETH/token call",
+          "Stop using {tools} altogether without a replacement plan",
+          "Hide the incident metrics so dashboards look unchanged",
+          "Blame a single contributor without improving the underlying workflow"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_098",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Solidity technology. Question #98",
+        "correct_answer": "Conduct a blameless root-cause review and strengthen following the Checks-Effects-Interactions pattern before any external ETH/token call",
+        "explanation": "Blameless postmortems turn preventing integer issues, delegatecall storage collisions, and flash-loan exploits incidents into durable improvements in following the Checks-Effects-Interactions pattern before any external ETH/token call.",
         "keywords": [
           "solidity",
-          "advanced",
-          "strategic",
-          "complex"
+          "postmortem"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SOLI_ADVANCED_099",
-        "type": "open",
+        "id": "TECH_SOLIDITY_ADV_10",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Assess the security implications of using Solidity in production systems. Question #99",
-        "keywords": [
-          "solidity",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which outcome best demonstrates senior mastery of Solidity?",
+        "options": [
+          "Delivering one-off results that cannot be repeated by the rest of the team",
+          "Requiring constant heroic firefighting to keep basic workflows alive",
+          "Sustaining high gas efficiency and audit pass rate at scale while proactively preventing preventing integer issues, delegatecall storage collisions, and flash-loan exploits",
+          "Ignoring evolving requirements once initial setup is finished"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SOLI_ADVANCED_100",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Solidity contributes to organizational success in complex scenarios. Question #100",
+        "correct_answer": "Sustaining high gas efficiency and audit pass rate at scale while proactively preventing preventing integer issues, delegatecall storage collisions, and flash-loan exploits",
+        "explanation": "Senior mastery means repeatable excellence in gas efficiency and audit pass rate and resilience against preventing integer issues, delegatecall storage collisions, and flash-loan exploits.",
         "keywords": [
           "solidity",
-          "advanced",
-          "strategic",
-          "complex"
+          "senior-mastery"
         ],
         "track": "technical",
         "round_type": "mcq"

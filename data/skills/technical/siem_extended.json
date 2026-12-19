@@ -1,0 +1,619 @@
+{
+  "skill_name": "SIEM (Security Information & Event Management)",
+  "skill_id": "siem",
+  "track": "technical",
+  "description": "Technical assessment questions for SIEM (Security Information & Event Management)",
+  "questions": {
+    "easy": [
+      {
+        "id": "TECH_SIEM_EASY_01",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the primary purpose of SIEM (Security Information & Event Management)?",
+        "options": [
+          "Identifying malicious activity early through telemetry, rules, and behavioral anomalies",
+          "Aggregating and correlating security logs across infrastructure in real time",
+          "Adding interactive behavior to web browsers and building node.js servers",
+          "Performing numerical matrix computation, signal processing, and control simulation"
+        ],
+        "correct_answer": "Aggregating and correlating security logs across infrastructure in real time",
+        "explanation": "SIEM (Security Information & Event Management) focuses on aggregating and correlating security logs across infrastructure in real time.",
+        "keywords": [
+          "siem",
+          "fundamentals",
+          "purpose"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_SIEM_EASY_02",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which tools, elements, or concepts are most directly associated with SIEM (Security Information & Event Management)?",
+        "options": [
+          "Log Ingestion, Correlation Rules, and Dashboards",
+          "go mod and the Go compiler",
+          "Game Design Documents (GDD), core loops, and playtesting",
+          "3-2-1 Rule, Full/Incremental Backups, RPO, and RTO"
+        ],
+        "correct_answer": "Log Ingestion, Correlation Rules, and Dashboards",
+        "explanation": "SIEM (Security Information & Event Management) commonly relies on Log Ingestion, Correlation Rules, and Dashboards.",
+        "keywords": [
+          "siem",
+          "tools",
+          "basics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_SIEM_EASY_03",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which foundational concept is central to understanding SIEM (Security Information & Event Management)?",
+        "options": [
+          "Differentiating load testing (expected traffic) from stress testing (breaking point)",
+          "Strongly typed schema defining queries, mutations, and subscriptions",
+          "Centralizing firewall, os, and auth logs for search and alerting",
+          "Distinguishing block storage (ebs/disks) from object storage (s3/blob) and nfs file shares"
+        ],
+        "correct_answer": "Centralizing firewall, os, and auth logs for search and alerting",
+        "explanation": "A core foundation of SIEM (Security Information & Event Management) is centralizing firewall, OS, and auth logs for search and alerting.",
+        "keywords": [
+          "siem",
+          "core",
+          "concept"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_SIEM_EASY_04",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which practice is recommended as a standard best practice in SIEM (Security Information & Event Management)?",
+        "options": [
+          "Using explicit waits and stable test ids instead of fragile xpath or sleep()",
+          "Synchronizing clocks with ntp across all log sources for accurate correlation",
+          "Making automation scripts idempotent so re-running them produces the same safe state",
+          "Evaluating with task-appropriate metrics (pr-auc for imbalanced data) on unseen splits"
+        ],
+        "correct_answer": "Synchronizing clocks with ntp across all log sources for accurate correlation",
+        "explanation": "In SIEM (Security Information & Event Management), synchronizing clocks with NTP across all log sources for accurate correlation helps ensure consistent, reliable outcomes.",
+        "keywords": [
+          "siem",
+          "best-practice"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_SIEM_EASY_05",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which metric or standard is commonly tracked to evaluate success in SIEM (Security Information & Event Management)?",
+        "options": [
+          "Pod availability and scheduling latency",
+          "Execution plan reuse and batch throughput",
+          "Visitor wait time and front-desk csat",
+          "Alert triage sla and log coverage"
+        ],
+        "correct_answer": "Alert triage sla and log coverage",
+        "explanation": "Alert triage sla and log coverage is a standard indicator used to assess SIEM (Security Information & Event Management).",
+        "keywords": [
+          "siem",
+          "metrics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_SIEM_EASY_06",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "When starting a task involving SIEM (Security Information & Event Management), what should you prioritize first?",
+        "options": [
+          "Applying random changes without checking requirements or inputs",
+          "Understanding centralizing firewall, OS, and auth logs for search and alerting and applying synchronizing clocks with NTP across all log sources for accurate correlation",
+          "Skipping validation and ignoring alert triage SLA and log coverage",
+          "Replacing Log Ingestion, Correlation Rules, and Dashboards with unverified manual guesswork"
+        ],
+        "correct_answer": "Understanding centralizing firewall, OS, and auth logs for search and alerting and applying synchronizing clocks with NTP across all log sources for accurate correlation",
+        "explanation": "Effective work in SIEM (Security Information & Event Management) starts with understanding centralizing firewall, OS, and auth logs for search and alerting and following synchronizing clocks with NTP across all log sources for accurate correlation.",
+        "keywords": [
+          "siem",
+          "getting-started"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_SIEM_EASY_07",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "In a team setting, why is SIEM (Security Information & Event Management) valuable?",
+        "options": [
+          "It replaces all testing, verification, and peer review",
+          "It directly supports aggregating and correlating security logs across infrastructure in real time",
+          "It eliminates the need for any communication or documentation",
+          "It guarantees zero planning is ever required on a project"
+        ],
+        "correct_answer": "It directly supports aggregating and correlating security logs across infrastructure in real time",
+        "explanation": "Teams rely on SIEM (Security Information & Event Management) specifically because it enables aggregating and correlating security logs across infrastructure in real time.",
+        "keywords": [
+          "siem",
+          "team-value"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_SIEM_EASY_08",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which statement accurately describes a basic building block of SIEM (Security Information & Event Management)?",
+        "options": [
+          "It is only useful when alert triage SLA and log coverage is completely ignored",
+          "It operates without any structured rules, inputs, or feedback",
+          "It combines Log Ingestion, Correlation Rules, and Dashboards to achieve aggregating and correlating security logs across infrastructure in real time",
+          "It avoids Log Ingestion, Correlation Rules, and Dashboards completely in favor of undocumented shortcuts"
+        ],
+        "correct_answer": "It combines Log Ingestion, Correlation Rules, and Dashboards to achieve aggregating and correlating security logs across infrastructure in real time",
+        "explanation": "SIEM (Security Information & Event Management) uses Log Ingestion, Correlation Rules, and Dashboards in a structured way to achieve aggregating and correlating security logs across infrastructure in real time.",
+        "keywords": [
+          "siem",
+          "building-blocks"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_SIEM_EASY_09",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What indicates a healthy baseline implementation of SIEM (Security Information & Event Management)?",
+        "options": [
+          "Frequent ad-hoc fixes without tracking root causes",
+          "Consistent use of synchronizing clocks with NTP across all log sources for accurate correlation with positive alert triage SLA and log coverage",
+          "Leaving configurations and expectations undocumented",
+          "Bypassing quality checks to rush initial delivery"
+        ],
+        "correct_answer": "Consistent use of synchronizing clocks with NTP across all log sources for accurate correlation with positive alert triage SLA and log coverage",
+        "explanation": "A strong baseline in SIEM (Security Information & Event Management) demonstrates synchronizing clocks with NTP across all log sources for accurate correlation and healthy alert triage SLA and log coverage.",
+        "keywords": [
+          "siem",
+          "baseline"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_SIEM_EASY_10",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which of the following would be considered a common beginner mistake in SIEM (Security Information & Event Management)?",
+        "options": [
+          "Carefully utilizing Log Ingestion, Correlation Rules, and Dashboards according to established standards",
+          "Monitoring alert triage SLA and log coverage to confirm outcomes",
+          "Neglecting centralizing firewall, OS, and auth logs for search and alerting and failing to apply synchronizing clocks with NTP across all log sources for accurate correlation",
+          "Aligning deliverables with aggregating and correlating security logs across infrastructure in real time"
+        ],
+        "correct_answer": "Neglecting centralizing firewall, OS, and auth logs for search and alerting and failing to apply synchronizing clocks with NTP across all log sources for accurate correlation",
+        "explanation": "Beginners often overlook centralizing firewall, OS, and auth logs for search and alerting or skip synchronizing clocks with NTP across all log sources for accurate correlation, causing preventable errors.",
+        "keywords": [
+          "siem",
+          "mistakes"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ],
+    "medium": [
+      {
+        "id": "TECH_SIEM_MED_01",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which intermediate technique or mechanism is essential for effective SIEM (Security Information & Event Management)?",
+        "options": [
+          "Cdn caching, redis, database read replicas, async queues, and rate limiting",
+          "Idempotent playbooks, inventory grouping, and encrypted secrets (vault)",
+          "Automated validation rules, peer review checklists, and source-to-target reconciliation",
+          "Normalizing log schemas, building correlation alerts, and investigating timelines"
+        ],
+        "correct_answer": "Normalizing log schemas, building correlation alerts, and investigating timelines",
+        "explanation": "At an intermediate level, SIEM (Security Information & Event Management) requires mastering normalizing log schemas, building correlation alerts, and investigating timelines.",
+        "keywords": [
+          "siem",
+          "intermediate",
+          "technique"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_SIEM_MED_02",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "When applying SIEM (Security Information & Event Management) to a real project, how does normalizing log schemas help?",
+        "options": [
+          "It improves reliability and supports aggregating and correlating security logs across infrastructure in real time",
+          "It intentionally increases complexity with no measurable benefit",
+          "It removes the need to measure alert triage SLA and log coverage",
+          "It prevents other team members from reviewing your work"
+        ],
+        "correct_answer": "It improves reliability and supports aggregating and correlating security logs across infrastructure in real time",
+        "explanation": "Using normalizing log schemas strengthens execution and directly supports aggregating and correlating security logs across infrastructure in real time.",
+        "keywords": [
+          "siem",
+          "application"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_SIEM_MED_03",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "If quality drops during a SIEM (Security Information & Event Management) workflow, what is the most effective diagnostic step?",
+        "options": [
+          "Disable logging and metrics to speed up execution",
+          "Ignore edge cases since they rarely occur in testing",
+          "Review how Log Ingestion, Correlation Rules, and Dashboards are applied and verify alert triage SLA and log coverage",
+          "Proceed to final delivery without investigating the cause"
+        ],
+        "correct_answer": "Review how Log Ingestion, Correlation Rules, and Dashboards are applied and verify alert triage SLA and log coverage",
+        "explanation": "Checking Log Ingestion, Correlation Rules, and Dashboards usage and alert triage SLA and log coverage quickly isolates where SIEM (Security Information & Event Management) is failing.",
+        "keywords": [
+          "siem",
+          "diagnostics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_SIEM_MED_04",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "How do Log Ingestion, Correlation Rules, and Dashboards relate to normalizing log schemas in SIEM (Security Information & Event Management)?",
+        "options": [
+          "Neither has any impact on project outcomes",
+          "Log Ingestion, Correlation Rules, and Dashboards only apply after normalizing log schemas is removed",
+          "They are mutually exclusive and cannot be used together",
+          "Log Ingestion, Correlation Rules, and Dashboards provide the concrete foundation for executing normalizing log schemas"
+        ],
+        "correct_answer": "Log Ingestion, Correlation Rules, and Dashboards provide the concrete foundation for executing normalizing log schemas",
+        "explanation": "Practitioners use Log Ingestion, Correlation Rules, and Dashboards to implement normalizing log schemas effectively.",
+        "keywords": [
+          "siem",
+          "integration"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_SIEM_MED_05",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which approach best prevents recurring mistakes in SIEM (Security Information & Event Management)?",
+        "options": [
+          "Making undocumented changes directly in final deliverables",
+          "Skipping peer review whenever timelines are tight",
+          "Relying solely on memory during high-pressure deadlines",
+          "Standardizing synchronizing clocks with NTP across all log sources for accurate correlation and tracking alert triage SLA and log coverage consistently"
+        ],
+        "correct_answer": "Standardizing synchronizing clocks with NTP across all log sources for accurate correlation and tracking alert triage SLA and log coverage consistently",
+        "explanation": "Consistent synchronizing clocks with NTP across all log sources for accurate correlation paired with alert triage SLA and log coverage tracking prevents repeat defects.",
+        "keywords": [
+          "siem",
+          "quality"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_SIEM_MED_06",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which scenario shows proper intermediate mastery of SIEM (Security Information & Event Management)?",
+        "options": [
+          "Optimizing vanity outputs while ignoring core stakeholder needs",
+          "Working in isolation without validating assumptions",
+          "Applying normalizing log schemas, building correlation alerts, and investigating timelines while upholding synchronizing clocks with NTP across all log sources for accurate correlation",
+          "Copying unverified templates without adapting them to requirements"
+        ],
+        "correct_answer": "Applying normalizing log schemas, building correlation alerts, and investigating timelines while upholding synchronizing clocks with NTP across all log sources for accurate correlation",
+        "explanation": "Intermediate proficiency combines normalizing log schemas, building correlation alerts, and investigating timelines with synchronizing clocks with NTP across all log sources for accurate correlation.",
+        "keywords": [
+          "siem",
+          "mastery"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_SIEM_MED_07",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "When scaling SIEM (Security Information & Event Management) across a growing team, what becomes most critical?",
+        "options": [
+          "Clear standards around centralizing firewall, OS, and auth logs for search and alerting and synchronizing clocks with NTP across all log sources for accurate correlation",
+          "Hiding {metric} results from contributors",
+          "Allowing every team member to invent incompatible conventions",
+          "Removing all automated or peer verification steps"
+        ],
+        "correct_answer": "Clear standards around centralizing firewall, OS, and auth logs for search and alerting and synchronizing clocks with NTP across all log sources for accurate correlation",
+        "explanation": "Scaling SIEM (Security Information & Event Management) depends on shared standards for centralizing firewall, OS, and auth logs for search and alerting and synchronizing clocks with NTP across all log sources for accurate correlation.",
+        "keywords": [
+          "siem",
+          "scaling"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_SIEM_MED_08",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "During a review of SIEM (Security Information & Event Management) deliverables, which question is most important to ask?",
+        "options": [
+          "How can we avoid documenting the rationale behind key choices?",
+          "Does this satisfy synchronizing clocks with NTP across all log sources for accurate correlation and measurably improve alert triage SLA and log coverage?",
+          "Can we ship this without checking edge cases or requirements?",
+          "Which verification steps can be skipped permanently?"
+        ],
+        "correct_answer": "Does this satisfy synchronizing clocks with NTP across all log sources for accurate correlation and measurably improve alert triage SLA and log coverage?",
+        "explanation": "Effective reviews verify adherence to synchronizing clocks with NTP across all log sources for accurate correlation and impact on alert triage SLA and log coverage.",
+        "keywords": [
+          "siem",
+          "review"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_SIEM_MED_09",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which trade-off must practitioners manage regularly in SIEM (Security Information & Event Management)?",
+        "options": [
+          "Deciding whether to track any requirements at all",
+          "Choosing between accurate results and complete guesswork",
+          "Balancing delivery speed against synchronizing clocks with NTP across all log sources for accurate correlation and alert triage SLA and log coverage",
+          "Avoiding all collaboration with adjacent roles"
+        ],
+        "correct_answer": "Balancing delivery speed against synchronizing clocks with NTP across all log sources for accurate correlation and alert triage SLA and log coverage",
+        "explanation": "Real-world SIEM (Security Information & Event Management) requires balancing speed with synchronizing clocks with NTP across all log sources for accurate correlation and strong alert triage SLA and log coverage.",
+        "keywords": [
+          "siem",
+          "tradeoffs"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_SIEM_MED_10",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What distinguishes an intermediate SIEM (Security Information & Event Management) practitioner from a beginner?",
+        "options": [
+          "Fluency with normalizing log schemas, building correlation alerts, and investigating timelines and proactive handling of edge cases",
+          "Applying one rigid template regardless of context",
+          "Avoiding feedback so work appears complete faster",
+          "Memorizing buzzwords without applying them to real workflows"
+        ],
+        "correct_answer": "Fluency with normalizing log schemas, building correlation alerts, and investigating timelines and proactive handling of edge cases",
+        "explanation": "Intermediate practitioners apply normalizing log schemas, building correlation alerts, and investigating timelines thoughtfully to handle real-world edge cases.",
+        "keywords": [
+          "siem",
+          "proficiency"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ],
+    "advanced": [
+      {
+        "id": "TECH_SIEM_ADV_01",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "Which complex challenge is characteristic of senior-level SIEM (Security Information & Event Management)?",
+        "options": [
+          "Resolving ambiguous relationships, context transition bugs, and slow dax visuals",
+          "Handling live day-of disruptions calmly without attendees noticing",
+          "Troubleshooting noise, transient spikes, and component derating under load",
+          "Tuning high-volume noisy log sources and optimizing siem query performance"
+        ],
+        "correct_answer": "Tuning high-volume noisy log sources and optimizing siem query performance",
+        "explanation": "At an advanced level, SIEM (Security Information & Event Management) involves resolving tuning high-volume noisy log sources and optimizing SIEM query performance.",
+        "keywords": [
+          "siem",
+          "advanced",
+          "challenge"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_SIEM_ADV_02",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "When confronted with tuning high-volume noisy log sources and optimizing SIEM query performance in SIEM (Security Information & Event Management), what is the strongest architectural or strategic response?",
+        "options": [
+          "Address root causes systematically using synchronizing clocks with NTP across all log sources for accurate correlation and verify via alert triage SLA and log coverage",
+          "Apply temporary surface patches without measuring downstream effects",
+          "Add unmonitored complexity without clear ownership",
+          "Ignore the warning signs until a major failure forces an emergency halt"
+        ],
+        "correct_answer": "Address root causes systematically using synchronizing clocks with NTP across all log sources for accurate correlation and verify via alert triage SLA and log coverage",
+        "explanation": "Senior execution resolves tuning high-volume noisy log sources and optimizing SIEM query performance at the root while measuring alert triage SLA and log coverage.",
+        "keywords": [
+          "siem",
+          "strategy"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_SIEM_ADV_03",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "How does tuning high-volume noisy log sources and optimizing SIEM query performance impact overall outcomes if left unaddressed in SIEM (Security Information & Event Management)?",
+        "options": [
+          "It only affects cosmetic details with zero operational risk",
+          "It automatically improves reliability over time",
+          "It degrades alert triage SLA and log coverage and undermines aggregating and correlating security logs across infrastructure in real time",
+          "It simplifies maintenance by removing guardrails"
+        ],
+        "correct_answer": "It degrades alert triage SLA and log coverage and undermines aggregating and correlating security logs across infrastructure in real time",
+        "explanation": "Unresolved tuning high-volume noisy log sources and optimizing SIEM query performance directly harms alert triage SLA and log coverage and compromises aggregating and correlating security logs across infrastructure in real time.",
+        "keywords": [
+          "siem",
+          "risk"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_SIEM_ADV_04",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "In high-stakes environments, how should a lead practitioner govern SIEM (Security Information & Event Management)?",
+        "options": [
+          "Mandate manual sign-offs for every minor change without automation",
+          "Establish measurable guardrails around alert triage SLA and log coverage and audit synchronizing clocks with NTP across all log sources for accurate correlation",
+          "Optimize exclusively for short-term speed regardless of failure risk",
+          "Eliminate retrospectives to save meeting time"
+        ],
+        "correct_answer": "Establish measurable guardrails around alert triage SLA and log coverage and audit synchronizing clocks with NTP across all log sources for accurate correlation",
+        "explanation": "Strong governance pairs synchronizing clocks with NTP across all log sources for accurate correlation with continuous tracking of alert triage SLA and log coverage.",
+        "keywords": [
+          "siem",
+          "governance"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_SIEM_ADV_05",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "Which advanced integration pattern elevates SIEM (Security Information & Event Management) across an organization?",
+        "options": [
+          "Deferring all quality checks until after customer impact",
+          "Siloing {name} knowledge with a single individual",
+          "Combining normalizing log schemas, building correlation alerts, and investigating timelines with automated feedback loops on alert triage SLA and log coverage",
+          "Replacing structured standards with ad-hoc tribal knowledge"
+        ],
+        "correct_answer": "Combining normalizing log schemas, building correlation alerts, and investigating timelines with automated feedback loops on alert triage SLA and log coverage",
+        "explanation": "High-maturity organizations connect normalizing log schemas, building correlation alerts, and investigating timelines to continuous alert triage SLA and log coverage feedback.",
+        "keywords": [
+          "siem",
+          "maturity"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_SIEM_ADV_06",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "When mentoring a team on SIEM (Security Information & Event Management), which principle should you emphasize most?",
+        "options": [
+          "Treating symptoms quickly instead of investigating root causes",
+          "Never questioning legacy conventions even when requirements change",
+          "Synchronizing clocks with ntp across all log sources for accurate correlation as the safeguard against tuning high-volume noisy log sources and optimizing SIEM query performance",
+          "Avoiding cross-functional reviews to move faster"
+        ],
+        "correct_answer": "Synchronizing clocks with ntp across all log sources for accurate correlation as the safeguard against tuning high-volume noisy log sources and optimizing SIEM query performance",
+        "explanation": "Emphasizing synchronizing clocks with NTP across all log sources for accurate correlation equips teams to prevent tuning high-volume noisy log sources and optimizing SIEM query performance.",
+        "keywords": [
+          "siem",
+          "mentoring"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_SIEM_ADV_07",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "If two senior proposals for SIEM (Security Information & Event Management) conflict, how should you decide between them?",
+        "options": [
+          "Avoid deciding and run both incompatible approaches simultaneously",
+          "Evaluate both objectively against alert triage SLA and log coverage, risks of tuning high-volume noisy log sources and optimizing SIEM query performance, and aggregating and correlating security logs across infrastructure in real time",
+          "Select whichever proposal has the longest slide deck",
+          "Choose the newest trend without checking fit or risk"
+        ],
+        "correct_answer": "Evaluate both objectively against alert triage SLA and log coverage, risks of tuning high-volume noisy log sources and optimizing SIEM query performance, and aggregating and correlating security logs across infrastructure in real time",
+        "explanation": "Objective evaluation weighs alert triage SLA and log coverage, tuning high-volume noisy log sources and optimizing SIEM query performance risk, and alignment with aggregating and correlating security logs across infrastructure in real time.",
+        "keywords": [
+          "siem",
+          "decision-making"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_SIEM_ADV_08",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "What is the subtle risk of over-engineering SIEM (Security Information & Event Management)?",
+        "options": [
+          "Introducing unnecessary friction while failing to improve alert triage SLA and log coverage or aggregating and correlating security logs across infrastructure in real time",
+          "Reducing error rates faster than planned",
+          "Making workflows too simple and easy to maintain",
+          "Achieving excessively clear documentation for new team members"
+        ],
+        "correct_answer": "Introducing unnecessary friction while failing to improve alert triage SLA and log coverage or aggregating and correlating security logs across infrastructure in real time",
+        "explanation": "Over-engineering adds complexity without proportional gains in alert triage SLA and log coverage or aggregating and correlating security logs across infrastructure in real time.",
+        "keywords": [
+          "siem",
+          "over-engineering"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_SIEM_ADV_09",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "After an incident involving tuning high-volume noisy log sources and optimizing SIEM query performance in SIEM (Security Information & Event Management), what should happen next?",
+        "options": [
+          "Hide the incident metrics so dashboards look unchanged",
+          "Stop using {tools} altogether without a replacement plan",
+          "Blame a single contributor without improving the underlying workflow",
+          "Conduct a blameless root-cause review and strengthen synchronizing clocks with NTP across all log sources for accurate correlation"
+        ],
+        "correct_answer": "Conduct a blameless root-cause review and strengthen synchronizing clocks with NTP across all log sources for accurate correlation",
+        "explanation": "Blameless postmortems turn tuning high-volume noisy log sources and optimizing SIEM query performance incidents into durable improvements in synchronizing clocks with NTP across all log sources for accurate correlation.",
+        "keywords": [
+          "siem",
+          "postmortem"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_SIEM_ADV_10",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "Which outcome best demonstrates senior mastery of SIEM (Security Information & Event Management)?",
+        "options": [
+          "Requiring constant heroic firefighting to keep basic workflows alive",
+          "Sustaining high alert triage SLA and log coverage at scale while proactively preventing tuning high-volume noisy log sources and optimizing SIEM query performance",
+          "Ignoring evolving requirements once initial setup is finished",
+          "Delivering one-off results that cannot be repeated by the rest of the team"
+        ],
+        "correct_answer": "Sustaining high alert triage SLA and log coverage at scale while proactively preventing tuning high-volume noisy log sources and optimizing SIEM query performance",
+        "explanation": "Senior mastery means repeatable excellence in alert triage SLA and log coverage and resilience against tuning high-volume noisy log sources and optimizing SIEM query performance.",
+        "keywords": [
+          "siem",
+          "senior-mastery"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ]
+  }
+}

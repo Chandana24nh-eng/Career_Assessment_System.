@@ -13,13 +13,20 @@ db = None
 def connect_to_mongodb():
     global mongo_client, db
     try:
-        # Use MongoDB connection string from environment or default
+        # Use MongoDB connection string from environment or default with short timeout
         mongo_uri = os.getenv('MONGODB_URI', 'mongodb://localhost:27017/')
-        mongo_client = pymongo.MongoClient(mongo_uri)
+        mongo_client = pymongo.MongoClient(
+            mongo_uri,
+            serverSelectionTimeoutMS=1500,
+            connectTimeoutMS=1500,
+        )
+        mongo_client.admin.command('ping')
         db = mongo_client['career_assessment']
         return True
     except Exception as e:
         print(f"Failed to connect to MongoDB: {e}")
+        mongo_client = None
+        db = None
         return False
 
 @bp.route('/connect', methods=['POST'])

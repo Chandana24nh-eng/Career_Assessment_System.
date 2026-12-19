@@ -1,0 +1,619 @@
+{
+  "skill_name": "Test Analysis",
+  "skill_id": "test_analysis",
+  "track": "technical",
+  "description": "Technical assessment questions for Test Analysis",
+  "questions": {
+    "easy": [
+      {
+        "id": "TECH_TEST_ANALYSIS_EASY_01",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the primary purpose of Test Analysis?",
+        "options": [
+          "Identifying what to test, assessing risk, and defining coverage criteria from specs",
+          "Ensuring web interfaces adapt seamlessly across mobile, tablet, and desktop screens",
+          "Persisting block, file, and object data reliably across cloud environments",
+          "Identifying malicious activity early through telemetry, rules, and behavioral anomalies"
+        ],
+        "correct_answer": "Identifying what to test, assessing risk, and defining coverage criteria from specs",
+        "explanation": "Test Analysis focuses on identifying what to test, assessing risk, and defining coverage criteria from specs.",
+        "keywords": [
+          "test_analysis",
+          "fundamentals",
+          "purpose"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TEST_ANALYSIS_EASY_02",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which tools, elements, or concepts are most directly associated with Test Analysis?",
+        "options": [
+          "DevTools, Linters, Formatters, Profilers, and Git CLI",
+          "Requirements analysis, Risk matrices, and Test conditions",
+          "Ansible, Python/Bash scripts, and CI/CD triggers",
+          "DataFrame, Series, groupby, merge, and pivot_table"
+        ],
+        "correct_answer": "Requirements analysis, Risk matrices, and Test conditions",
+        "explanation": "Test Analysis commonly relies on Requirements analysis, Risk matrices, and Test conditions.",
+        "keywords": [
+          "test_analysis",
+          "tools",
+          "basics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TEST_ANALYSIS_EASY_03",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which foundational concept is central to understanding Test Analysis?",
+        "options": [
+          "Deriving test conditions from user stories and acceptance criteria",
+          "Importing/transforming data in power query and building star-schema relationships",
+          "Event-driven, single-threaded non-blocking execution",
+          "Routine inspections, lubrication, calibration, and spare-parts readiness"
+        ],
+        "correct_answer": "Deriving test conditions from user stories and acceptance criteria",
+        "explanation": "A core foundation of Test Analysis is deriving test conditions from user stories and acceptance criteria.",
+        "keywords": [
+          "test_analysis",
+          "core",
+          "concept"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TEST_ANALYSIS_EASY_04",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which practice is recommended as a standard best practice in Test Analysis?",
+        "options": [
+          "Maintaining tested playbooks and offline immutable backups before incidents strike",
+          "Alerting on user-impacting slo burn rates rather than noisy cpu spikes",
+          "Starting test analysis during requirements review before code is written",
+          "Favoring immutable values and pure functions for concurrent safety"
+        ],
+        "correct_answer": "Starting test analysis during requirements review before code is written",
+        "explanation": "In Test Analysis, starting test analysis during requirements review before code is written helps ensure consistent, reliable outcomes.",
+        "keywords": [
+          "test_analysis",
+          "best-practice"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TEST_ANALYSIS_EASY_05",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which metric or standard is commonly tracked to evaluate success in Test Analysis?",
+        "options": [
+          "Jvm heap utilization and gc pause time",
+          "Acceptance test pass rate",
+          "Query latency and storage efficiency",
+          "Requirement ambiguity caught early"
+        ],
+        "correct_answer": "Requirement ambiguity caught early",
+        "explanation": "Requirement ambiguity caught early is a standard indicator used to assess Test Analysis.",
+        "keywords": [
+          "test_analysis",
+          "metrics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TEST_ANALYSIS_EASY_06",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "When starting a task involving Test Analysis, what should you prioritize first?",
+        "options": [
+          "Understanding deriving test conditions from user stories and acceptance criteria and applying starting test analysis during requirements review before code is written",
+          "Skipping validation and ignoring requirement ambiguity caught early",
+          "Replacing Requirements analysis, Risk matrices, and Test conditions with unverified manual guesswork",
+          "Applying random changes without checking requirements or inputs"
+        ],
+        "correct_answer": "Understanding deriving test conditions from user stories and acceptance criteria and applying starting test analysis during requirements review before code is written",
+        "explanation": "Effective work in Test Analysis starts with understanding deriving test conditions from user stories and acceptance criteria and following starting test analysis during requirements review before code is written.",
+        "keywords": [
+          "test_analysis",
+          "getting-started"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TEST_ANALYSIS_EASY_07",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "In a team setting, why is Test Analysis valuable?",
+        "options": [
+          "It replaces all testing, verification, and peer review",
+          "It eliminates the need for any communication or documentation",
+          "It directly supports identifying what to test, assessing risk, and defining coverage criteria from specs",
+          "It guarantees zero planning is ever required on a project"
+        ],
+        "correct_answer": "It directly supports identifying what to test, assessing risk, and defining coverage criteria from specs",
+        "explanation": "Teams rely on Test Analysis specifically because it enables identifying what to test, assessing risk, and defining coverage criteria from specs.",
+        "keywords": [
+          "test_analysis",
+          "team-value"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TEST_ANALYSIS_EASY_08",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which statement accurately describes a basic building block of Test Analysis?",
+        "options": [
+          "It is only useful when requirement ambiguity caught early is completely ignored",
+          "It avoids Requirements analysis, Risk matrices, and Test conditions completely in favor of undocumented shortcuts",
+          "It operates without any structured rules, inputs, or feedback",
+          "It combines Requirements analysis, Risk matrices, and Test conditions to achieve identifying what to test, assessing risk, and defining coverage criteria from specs"
+        ],
+        "correct_answer": "It combines Requirements analysis, Risk matrices, and Test conditions to achieve identifying what to test, assessing risk, and defining coverage criteria from specs",
+        "explanation": "Test Analysis uses Requirements analysis, Risk matrices, and Test conditions in a structured way to achieve identifying what to test, assessing risk, and defining coverage criteria from specs.",
+        "keywords": [
+          "test_analysis",
+          "building-blocks"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TEST_ANALYSIS_EASY_09",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What indicates a healthy baseline implementation of Test Analysis?",
+        "options": [
+          "Consistent use of starting test analysis during requirements review before code is written with positive requirement ambiguity caught early",
+          "Bypassing quality checks to rush initial delivery",
+          "Frequent ad-hoc fixes without tracking root causes",
+          "Leaving configurations and expectations undocumented"
+        ],
+        "correct_answer": "Consistent use of starting test analysis during requirements review before code is written with positive requirement ambiguity caught early",
+        "explanation": "A strong baseline in Test Analysis demonstrates starting test analysis during requirements review before code is written and healthy requirement ambiguity caught early.",
+        "keywords": [
+          "test_analysis",
+          "baseline"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TEST_ANALYSIS_EASY_10",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which of the following would be considered a common beginner mistake in Test Analysis?",
+        "options": [
+          "Monitoring requirement ambiguity caught early to confirm outcomes",
+          "Carefully utilizing Requirements analysis, Risk matrices, and Test conditions according to established standards",
+          "Neglecting deriving test conditions from user stories and acceptance criteria and failing to apply starting test analysis during requirements review before code is written",
+          "Aligning deliverables with identifying what to test, assessing risk, and defining coverage criteria from specs"
+        ],
+        "correct_answer": "Neglecting deriving test conditions from user stories and acceptance criteria and failing to apply starting test analysis during requirements review before code is written",
+        "explanation": "Beginners often overlook deriving test conditions from user stories and acceptance criteria or skip starting test analysis during requirements review before code is written, causing preventable errors.",
+        "keywords": [
+          "test_analysis",
+          "mistakes"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ],
+    "medium": [
+      {
+        "id": "TECH_TEST_ANALYSIS_MED_01",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which intermediate technique or mechanism is essential for effective Test Analysis?",
+        "options": [
+          "Communication buses (i2c, spi, uart), pwm, and low-power sleep modes",
+          "Risk-based prioritization and identifying gaps in acceptance criteria early",
+          "Smart pointers (unique_ptr, shared_ptr), stl containers, and move semantics",
+          "Qos levels, battery-efficient protocols (ble/lorawan), and ota firmware updates"
+        ],
+        "correct_answer": "Risk-based prioritization and identifying gaps in acceptance criteria early",
+        "explanation": "At an intermediate level, Test Analysis requires mastering risk-based prioritization and identifying gaps in acceptance criteria early.",
+        "keywords": [
+          "test_analysis",
+          "intermediate",
+          "technique"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TEST_ANALYSIS_MED_02",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "When applying Test Analysis to a real project, how does risk-based prioritization and identifying gaps in acceptance criteria early help?",
+        "options": [
+          "It removes the need to measure requirement ambiguity caught early",
+          "It improves reliability and supports identifying what to test, assessing risk, and defining coverage criteria from specs",
+          "It prevents other team members from reviewing your work",
+          "It intentionally increases complexity with no measurable benefit"
+        ],
+        "correct_answer": "It improves reliability and supports identifying what to test, assessing risk, and defining coverage criteria from specs",
+        "explanation": "Using risk-based prioritization and identifying gaps in acceptance criteria early strengthens execution and directly supports identifying what to test, assessing risk, and defining coverage criteria from specs.",
+        "keywords": [
+          "test_analysis",
+          "application"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TEST_ANALYSIS_MED_03",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "If quality drops during a Test Analysis workflow, what is the most effective diagnostic step?",
+        "options": [
+          "Disable logging and metrics to speed up execution",
+          "Review how Requirements analysis, Risk matrices, and Test conditions are applied and verify requirement ambiguity caught early",
+          "Ignore edge cases since they rarely occur in testing",
+          "Proceed to final delivery without investigating the cause"
+        ],
+        "correct_answer": "Review how Requirements analysis, Risk matrices, and Test conditions are applied and verify requirement ambiguity caught early",
+        "explanation": "Checking Requirements analysis, Risk matrices, and Test conditions usage and requirement ambiguity caught early quickly isolates where Test Analysis is failing.",
+        "keywords": [
+          "test_analysis",
+          "diagnostics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TEST_ANALYSIS_MED_04",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "How do Requirements analysis, Risk matrices, and Test conditions relate to risk-based prioritization and identifying gaps in acceptance criteria early in Test Analysis?",
+        "options": [
+          "They are mutually exclusive and cannot be used together",
+          "Requirements analysis, Risk matrices, and Test conditions only apply after risk-based prioritization and identifying gaps in acceptance criteria early is removed",
+          "Requirements analysis, Risk matrices, and Test conditions provide the concrete foundation for executing risk-based prioritization and identifying gaps in acceptance criteria early",
+          "Neither has any impact on project outcomes"
+        ],
+        "correct_answer": "Requirements analysis, Risk matrices, and Test conditions provide the concrete foundation for executing risk-based prioritization and identifying gaps in acceptance criteria early",
+        "explanation": "Practitioners use Requirements analysis, Risk matrices, and Test conditions to implement risk-based prioritization and identifying gaps in acceptance criteria early effectively.",
+        "keywords": [
+          "test_analysis",
+          "integration"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TEST_ANALYSIS_MED_05",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which approach best prevents recurring mistakes in Test Analysis?",
+        "options": [
+          "Standardizing starting test analysis during requirements review before code is written and tracking requirement ambiguity caught early consistently",
+          "Making undocumented changes directly in final deliverables",
+          "Skipping peer review whenever timelines are tight",
+          "Relying solely on memory during high-pressure deadlines"
+        ],
+        "correct_answer": "Standardizing starting test analysis during requirements review before code is written and tracking requirement ambiguity caught early consistently",
+        "explanation": "Consistent starting test analysis during requirements review before code is written paired with requirement ambiguity caught early tracking prevents repeat defects.",
+        "keywords": [
+          "test_analysis",
+          "quality"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TEST_ANALYSIS_MED_06",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which scenario shows proper intermediate mastery of Test Analysis?",
+        "options": [
+          "Optimizing vanity outputs while ignoring core stakeholder needs",
+          "Working in isolation without validating assumptions",
+          "Copying unverified templates without adapting them to requirements",
+          "Applying risk-based prioritization and identifying gaps in acceptance criteria early while upholding starting test analysis during requirements review before code is written"
+        ],
+        "correct_answer": "Applying risk-based prioritization and identifying gaps in acceptance criteria early while upholding starting test analysis during requirements review before code is written",
+        "explanation": "Intermediate proficiency combines risk-based prioritization and identifying gaps in acceptance criteria early with starting test analysis during requirements review before code is written.",
+        "keywords": [
+          "test_analysis",
+          "mastery"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TEST_ANALYSIS_MED_07",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "When scaling Test Analysis across a growing team, what becomes most critical?",
+        "options": [
+          "Allowing every team member to invent incompatible conventions",
+          "Removing all automated or peer verification steps",
+          "Hiding {metric} results from contributors",
+          "Clear standards around deriving test conditions from user stories and acceptance criteria and starting test analysis during requirements review before code is written"
+        ],
+        "correct_answer": "Clear standards around deriving test conditions from user stories and acceptance criteria and starting test analysis during requirements review before code is written",
+        "explanation": "Scaling Test Analysis depends on shared standards for deriving test conditions from user stories and acceptance criteria and starting test analysis during requirements review before code is written.",
+        "keywords": [
+          "test_analysis",
+          "scaling"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TEST_ANALYSIS_MED_08",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "During a review of Test Analysis deliverables, which question is most important to ask?",
+        "options": [
+          "Which verification steps can be skipped permanently?",
+          "Can we ship this without checking edge cases or requirements?",
+          "Does this satisfy starting test analysis during requirements review before code is written and measurably improve requirement ambiguity caught early?",
+          "How can we avoid documenting the rationale behind key choices?"
+        ],
+        "correct_answer": "Does this satisfy starting test analysis during requirements review before code is written and measurably improve requirement ambiguity caught early?",
+        "explanation": "Effective reviews verify adherence to starting test analysis during requirements review before code is written and impact on requirement ambiguity caught early.",
+        "keywords": [
+          "test_analysis",
+          "review"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TEST_ANALYSIS_MED_09",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which trade-off must practitioners manage regularly in Test Analysis?",
+        "options": [
+          "Avoiding all collaboration with adjacent roles",
+          "Choosing between accurate results and complete guesswork",
+          "Balancing delivery speed against starting test analysis during requirements review before code is written and requirement ambiguity caught early",
+          "Deciding whether to track any requirements at all"
+        ],
+        "correct_answer": "Balancing delivery speed against starting test analysis during requirements review before code is written and requirement ambiguity caught early",
+        "explanation": "Real-world Test Analysis requires balancing speed with starting test analysis during requirements review before code is written and strong requirement ambiguity caught early.",
+        "keywords": [
+          "test_analysis",
+          "tradeoffs"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TEST_ANALYSIS_MED_10",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What distinguishes an intermediate Test Analysis practitioner from a beginner?",
+        "options": [
+          "Avoiding feedback so work appears complete faster",
+          "Memorizing buzzwords without applying them to real workflows",
+          "Applying one rigid template regardless of context",
+          "Fluency with risk-based prioritization and identifying gaps in acceptance criteria early and proactive handling of edge cases"
+        ],
+        "correct_answer": "Fluency with risk-based prioritization and identifying gaps in acceptance criteria early and proactive handling of edge cases",
+        "explanation": "Intermediate practitioners apply risk-based prioritization and identifying gaps in acceptance criteria early thoughtfully to handle real-world edge cases.",
+        "keywords": [
+          "test_analysis",
+          "proficiency"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ],
+    "advanced": [
+      {
+        "id": "TECH_TEST_ANALYSIS_ADV_01",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "Which complex challenge is characteristic of senior-level Test Analysis?",
+        "options": [
+          "Diagnosing mtu/mss clamping issues and transitioning toward zero trust network access",
+          "Mitigating token replay, session fixation, and jwt algorithm-confusion attacks",
+          "Evaluating production defect trends to strengthen weak test areas",
+          "Optimizing draw calls, gpu instancing, lods, and shader instruction throughput"
+        ],
+        "correct_answer": "Evaluating production defect trends to strengthen weak test areas",
+        "explanation": "At an advanced level, Test Analysis involves resolving evaluating production defect trends to strengthen weak test areas.",
+        "keywords": [
+          "test_analysis",
+          "advanced",
+          "challenge"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TEST_ANALYSIS_ADV_02",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "When confronted with evaluating production defect trends to strengthen weak test areas in Test Analysis, what is the strongest architectural or strategic response?",
+        "options": [
+          "Ignore the warning signs until a major failure forces an emergency halt",
+          "Add unmonitored complexity without clear ownership",
+          "Address root causes systematically using starting test analysis during requirements review before code is written and verify via requirement ambiguity caught early",
+          "Apply temporary surface patches without measuring downstream effects"
+        ],
+        "correct_answer": "Address root causes systematically using starting test analysis during requirements review before code is written and verify via requirement ambiguity caught early",
+        "explanation": "Senior execution resolves evaluating production defect trends to strengthen weak test areas at the root while measuring requirement ambiguity caught early.",
+        "keywords": [
+          "test_analysis",
+          "strategy"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TEST_ANALYSIS_ADV_03",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "How does evaluating production defect trends to strengthen weak test areas impact overall outcomes if left unaddressed in Test Analysis?",
+        "options": [
+          "It degrades requirement ambiguity caught early and undermines identifying what to test, assessing risk, and defining coverage criteria from specs",
+          "It automatically improves reliability over time",
+          "It only affects cosmetic details with zero operational risk",
+          "It simplifies maintenance by removing guardrails"
+        ],
+        "correct_answer": "It degrades requirement ambiguity caught early and undermines identifying what to test, assessing risk, and defining coverage criteria from specs",
+        "explanation": "Unresolved evaluating production defect trends to strengthen weak test areas directly harms requirement ambiguity caught early and compromises identifying what to test, assessing risk, and defining coverage criteria from specs.",
+        "keywords": [
+          "test_analysis",
+          "risk"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TEST_ANALYSIS_ADV_04",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "In high-stakes environments, how should a lead practitioner govern Test Analysis?",
+        "options": [
+          "Mandate manual sign-offs for every minor change without automation",
+          "Establish measurable guardrails around requirement ambiguity caught early and audit starting test analysis during requirements review before code is written",
+          "Optimize exclusively for short-term speed regardless of failure risk",
+          "Eliminate retrospectives to save meeting time"
+        ],
+        "correct_answer": "Establish measurable guardrails around requirement ambiguity caught early and audit starting test analysis during requirements review before code is written",
+        "explanation": "Strong governance pairs starting test analysis during requirements review before code is written with continuous tracking of requirement ambiguity caught early.",
+        "keywords": [
+          "test_analysis",
+          "governance"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TEST_ANALYSIS_ADV_05",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "Which advanced integration pattern elevates Test Analysis across an organization?",
+        "options": [
+          "Replacing structured standards with ad-hoc tribal knowledge",
+          "Deferring all quality checks until after customer impact",
+          "Siloing {name} knowledge with a single individual",
+          "Combining risk-based prioritization and identifying gaps in acceptance criteria early with automated feedback loops on requirement ambiguity caught early"
+        ],
+        "correct_answer": "Combining risk-based prioritization and identifying gaps in acceptance criteria early with automated feedback loops on requirement ambiguity caught early",
+        "explanation": "High-maturity organizations connect risk-based prioritization and identifying gaps in acceptance criteria early to continuous requirement ambiguity caught early feedback.",
+        "keywords": [
+          "test_analysis",
+          "maturity"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TEST_ANALYSIS_ADV_06",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "When mentoring a team on Test Analysis, which principle should you emphasize most?",
+        "options": [
+          "Starting test analysis during requirements review before code is written as the safeguard against evaluating production defect trends to strengthen weak test areas",
+          "Never questioning legacy conventions even when requirements change",
+          "Treating symptoms quickly instead of investigating root causes",
+          "Avoiding cross-functional reviews to move faster"
+        ],
+        "correct_answer": "Starting test analysis during requirements review before code is written as the safeguard against evaluating production defect trends to strengthen weak test areas",
+        "explanation": "Emphasizing starting test analysis during requirements review before code is written equips teams to prevent evaluating production defect trends to strengthen weak test areas.",
+        "keywords": [
+          "test_analysis",
+          "mentoring"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TEST_ANALYSIS_ADV_07",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "If two senior proposals for Test Analysis conflict, how should you decide between them?",
+        "options": [
+          "Select whichever proposal has the longest slide deck",
+          "Choose the newest trend without checking fit or risk",
+          "Avoid deciding and run both incompatible approaches simultaneously",
+          "Evaluate both objectively against requirement ambiguity caught early, risks of evaluating production defect trends to strengthen weak test areas, and identifying what to test, assessing risk, and defining coverage criteria from specs"
+        ],
+        "correct_answer": "Evaluate both objectively against requirement ambiguity caught early, risks of evaluating production defect trends to strengthen weak test areas, and identifying what to test, assessing risk, and defining coverage criteria from specs",
+        "explanation": "Objective evaluation weighs requirement ambiguity caught early, evaluating production defect trends to strengthen weak test areas risk, and alignment with identifying what to test, assessing risk, and defining coverage criteria from specs.",
+        "keywords": [
+          "test_analysis",
+          "decision-making"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TEST_ANALYSIS_ADV_08",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "What is the subtle risk of over-engineering Test Analysis?",
+        "options": [
+          "Reducing error rates faster than planned",
+          "Making workflows too simple and easy to maintain",
+          "Introducing unnecessary friction while failing to improve requirement ambiguity caught early or identifying what to test, assessing risk, and defining coverage criteria from specs",
+          "Achieving excessively clear documentation for new team members"
+        ],
+        "correct_answer": "Introducing unnecessary friction while failing to improve requirement ambiguity caught early or identifying what to test, assessing risk, and defining coverage criteria from specs",
+        "explanation": "Over-engineering adds complexity without proportional gains in requirement ambiguity caught early or identifying what to test, assessing risk, and defining coverage criteria from specs.",
+        "keywords": [
+          "test_analysis",
+          "over-engineering"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TEST_ANALYSIS_ADV_09",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "After an incident involving evaluating production defect trends to strengthen weak test areas in Test Analysis, what should happen next?",
+        "options": [
+          "Hide the incident metrics so dashboards look unchanged",
+          "Stop using {tools} altogether without a replacement plan",
+          "Conduct a blameless root-cause review and strengthen starting test analysis during requirements review before code is written",
+          "Blame a single contributor without improving the underlying workflow"
+        ],
+        "correct_answer": "Conduct a blameless root-cause review and strengthen starting test analysis during requirements review before code is written",
+        "explanation": "Blameless postmortems turn evaluating production defect trends to strengthen weak test areas incidents into durable improvements in starting test analysis during requirements review before code is written.",
+        "keywords": [
+          "test_analysis",
+          "postmortem"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TEST_ANALYSIS_ADV_10",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "Which outcome best demonstrates senior mastery of Test Analysis?",
+        "options": [
+          "Sustaining high requirement ambiguity caught early at scale while proactively preventing evaluating production defect trends to strengthen weak test areas",
+          "Ignoring evolving requirements once initial setup is finished",
+          "Requiring constant heroic firefighting to keep basic workflows alive",
+          "Delivering one-off results that cannot be repeated by the rest of the team"
+        ],
+        "correct_answer": "Sustaining high requirement ambiguity caught early at scale while proactively preventing evaluating production defect trends to strengthen weak test areas",
+        "explanation": "Senior mastery means repeatable excellence in requirement ambiguity caught early and resilience against evaluating production defect trends to strengthen weak test areas.",
+        "keywords": [
+          "test_analysis",
+          "senior-mastery"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ]
+  }
+}

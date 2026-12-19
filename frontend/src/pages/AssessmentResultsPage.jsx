@@ -229,16 +229,28 @@ const AssessmentResultsPage = () => {
                           </div>
                           <div className="mt-2">
                             <p className="text-sm font-medium text-[#5E5E61]">Your Answer:</p>
-                            <p className={`mt-1 p-3 rounded-lg ${
+                            <p className={`mt-1 p-3 rounded-lg font-mono text-sm ${
                               answeredQuestion && answeredQuestion.isAnswered ? 'bg-gray-50' : 'bg-red-50 border border-red-200'
                             }`}>
                               {answeredQuestion && answeredQuestion.isAnswered ? answeredQuestion.userAnswer : 'No answer provided'}
                             </p>
                           </div>
+                          {answeredQuestion && answeredQuestion.correct_answer && (
+                            <div className="mt-2">
+                              <p className="text-sm font-medium text-green-700">Correct Answer:</p>
+                              <p className="mt-1 p-2.5 bg-green-50 text-green-900 rounded-lg text-sm">{answeredQuestion.correct_answer}</p>
+                            </div>
+                          )}
+                          {answeredQuestion && answeredQuestion.explanation && (
+                            <div className="mt-2">
+                              <p className="text-sm font-medium text-blue-800">Explanation:</p>
+                              <p className="mt-1 p-2.5 bg-blue-50 text-[#1A1A1E] rounded-lg text-sm">{answeredQuestion.explanation}</p>
+                            </div>
+                          )}
                           {answeredQuestion && answeredQuestion.analysis && answeredQuestion.isAnswered && (
                             <div className="mt-3">
                               <p className="text-sm font-medium text-[#5E5E61]">Feedback:</p>
-                              <p className="mt-1 p-3 bg-blue-50 rounded-lg text-sm">{answeredQuestion.analysis.feedback}</p>
+                              <p className="mt-1 p-3 bg-gray-100 rounded-lg text-sm">{answeredQuestion.analysis.feedback}</p>
                             </div>
                           )}
                         </div>
@@ -254,7 +266,88 @@ const AssessmentResultsPage = () => {
         )}
       </div>
 
+      {/* Technical Track */}
+      {showTechnical && results?.analysis?.technical && (
+        <div className="rounded-lg p-6 mb-8 bg-white border border-[#E2E2E6]">
+          <h2 className="text-2xl font-bold mb-6 text-[#1A1A1E]">💻 Technical Track</h2>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+            <div className="p-4 rounded-lg border bg-white border-[#E2E2E6]">
+              <h4 className="font-semibold mb-3 text-[#2ECC71]">Technical Strengths</h4>
+              {results.analysis.technical.strengths?.length > 0 ? (
+                <div className="flex flex-wrap gap-2">
+                  {results.analysis.technical.strengths.map((strength, idx) => (
+                    <span key={`t-str-${idx}`} className="px-3 py-1 rounded-full text-sm bg-[#2ecc71]/10 text-[#2ECC71]">{strength}</span>
+                  ))}
+                </div>
+              ) : (
+                <p className="text-[#5E5E61]">Complete more technical questions to highlight strengths.</p>
+              )}
+            </div>
+            <div className="p-4 rounded-lg border bg-white border-[#E2E2E6]">
+              <h4 className="font-semibold mb-3 text-[#E74C3C]">Areas for Improvement</h4>
+              {results.analysis.technical.weaknesses?.length > 0 ? (
+                <div className="flex flex-wrap gap-2">
+                  {results.analysis.technical.weaknesses.map((weakness, idx) => (
+                    <span key={`t-weak-${idx}`} className="px-3 py-1 rounded-full text-sm bg-[#e74c3c]/10 text-[#E74C3C]">{weakness}</span>
+                  ))}
+                </div>
+              ) : (
+                <p className="text-[#5E5E61]">No technical weaknesses flagged.</p>
+              )}
+            </div>
+          </div>
+
+          <div className="mb-8">
+            <h3 className="text-xl font-semibold mb-4 text-[#6C63FF]">🛠️ Technical Projects</h3>
+            {results.analysis.technical.projects?.length > 0 ? (
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+                {results.analysis.technical.projects.map((project, idx) => (
+                  <div key={`t-proj-${idx}`} className="p-4 rounded-lg border bg-white border-[#E2E2E6]">
+                    <h4 className="font-semibold text-[#1A1A1E]">{project}</h4>
+                  </div>
+                ))}
+              </div>
+            ) : (
+              <p className="text-[#5E5E61]">No technical projects recommended.</p>
+            )}
+          </div>
+
+          <div className="mb-8">
+            <h3 className="text-xl font-semibold mb-4 text-[#6C63FF]">🚀 Technical Upskilling Plan</h3>
+            {results.analysis.technical.roadmap?.length > 0 ? (
+              <div className="space-y-3">
+                {results.analysis.technical.roadmap.map((step, idx) => (
+                  <div key={`t-road-${idx}`} className="flex items-start">
+                    <div className="flex-shrink-0 w-8 h-8 rounded-full flex items-center justify-center mr-3 bg-[#6C63FF] text-white">{idx + 1}</div>
+                    <div className="p-3 rounded-lg bg-[#6c63ff]/10 flex-1">
+                      <p className="text-[#1A1A1E]">{step}</p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            ) : (
+              <p className="text-[#5E5E61]">No upskilling roadmap available.</p>
+            )}
+          </div>
+
+          <div>
+            <h3 className="text-xl font-semibold mb-4 text-[#6C63FF]">📚 Technical Resources</h3>
+            {results.analysis.technical.resources?.length > 0 ? (
+              <div className="flex flex-wrap gap-3">
+                {results.analysis.technical.resources.map((resource, idx) => (
+                  <span key={`t-res-${idx}`} className="px-4 py-2 rounded-lg bg-[#6c63ff]/10 text-[#6C63FF]">{resource}</span>
+                ))}
+              </div>
+            ) : (
+              <p className="text-[#5E5E61]">No resources recommended.</p>
+            )}
+          </div>
+        </div>
+      )}
+
       {/* Non-Technical Track */}
+      {showNonTechnical && (
       <div className="rounded-lg p-6 mb-8 bg-white border border-[#E2E2E6]">
         <h2 className="text-2xl font-bold mb-6 text-[#1A1A1E]">🧠 Non-Technical Track</h2>
 
@@ -352,6 +445,7 @@ const AssessmentResultsPage = () => {
           )}
         </div>
       </div>
+      )}
 
       {/* Career Recommendations - Score Based */}
       <div className="rounded-lg p-6 mb-8 bg-white border border-[#E2E2E6]">

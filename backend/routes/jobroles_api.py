@@ -5,69 +5,57 @@ import os
 bp = Blueprint('jobroles', __name__, url_prefix='/api/jobRoles')
 
 
-def get_available_skills():
-    """Get all available skill datasets"""
+def _project_root():
+    return os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+
+def get_available_skills(category=None):
+    """Get available skill datasets strictly for the requested category (or all if omitted)."""
     available_skills = set()
+    root = _project_root()
 
-    # Check technical skills directory
-    tech_dir = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), 'data', 'skills', 'technical')
-    if os.path.exists(tech_dir):
-        for f in os.listdir(tech_dir):
-            if f.endswith('_extended.json'):
-                skill_name = f.replace('_extended.json', '')
-                available_skills.add(skill_name)
+    folders = []
+    if category == "Technical":
+        folders = ["technical"]
+    elif category == "Non-Technical":
+        folders = ["non_technical"]
+    else:
+        folders = ["technical", "non_technical"]
 
-    # Check non-technical skills directory
-    nontech_dir = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), 'data', 'skills', 'non_technical')
-    if os.path.exists(nontech_dir):
-        for f in os.listdir(nontech_dir):
-            if f.endswith('_extended.json'):
-                skill_name = f.replace('_extended.json', '')
+    for folder in folders:
+        skill_dir = os.path.join(root, "data", "skills", folder)
+        if os.path.exists(skill_dir):
+            for f in os.listdir(skill_dir):
+                if not f.endswith(".json"):
+                    continue
+                skill_name = f[:-5]
+                for suffix in ("_extended", "_advanced"):
+                    if skill_name.endswith(suffix):
+                        skill_name = skill_name[: -len(suffix)]
+                        break
                 available_skills.add(skill_name)
 
     return available_skills
 
+
 def load_job_roles(category):
     """Load job roles from JSON files"""
     try:
-        # Get the absolute path to the data directory
-        # First try relative to current working directory
-        base_dir = os.getcwd()
-        data_dir = os.path.join(base_dir, '..', 'data', 'job_roles')  # Go up one level to project root
-
+        data_dir = os.path.join(_project_root(), "data", "job_roles")
         if category == "Technical":
-            file_path = os.path.join(data_dir, 'technical.json')
+            file_path = os.path.join(data_dir, "technical.json")
         elif category == "Non-Technical":
-            file_path = os.path.join(data_dir, 'non_technical.json')
+            file_path = os.path.join(data_dir, "non_technical.json")
         else:
             return None
 
-        with open(file_path, 'r') as f:
+        with open(file_path, "r", encoding="utf-8") as f:
             data = json.load(f)
-            return data.get('roles', [])
-    except FileNotFoundError as e:
-        print(f"File not found in relative path: {e}")
-        # Try absolute path from script location
-        try:
-            script_dir = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-            data_dir = os.path.join(script_dir, 'data', 'job_roles')
-
-            if category == "Technical":
-                file_path = os.path.join(data_dir, 'technical.json')
-            elif category == "Non-Technical":
-                file_path = os.path.join(data_dir, 'non_technical.json')
-            else:
-                return None
-
-            with open(file_path, 'r') as f:
-                data = json.load(f)
-                return data.get('roles', [])
-        except FileNotFoundError as e2:
-            print(f"Absolute path also failed: {e2}")
-            return []
+            return data.get("roles", [])
     except Exception as e:
         print(f"Error loading job roles: {e}")
         return []
+
 
 @bp.route('', methods=['GET'])
 def get_job_roles():
@@ -78,14 +66,11 @@ def get_job_roles():
         return jsonify({'error': 'Category is required'}), 400
 
     roles = load_job_roles(category)
-
     if roles is None:
         return jsonify({'error': 'Invalid category'}), 400
 
-    # Get available skills to check which job roles have all required skills available
-    available_skills = get_available_skills()
+    available_skills = get_available_skills(category)
 
-    # Process roles to include skill availability information
     processed_roles = []
     for role in roles:
         required_skills = role.get('required_skills', [])

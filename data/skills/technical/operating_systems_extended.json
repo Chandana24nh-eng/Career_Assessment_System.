@@ -1,0 +1,619 @@
+{
+  "skill_name": "Operating Systems",
+  "skill_id": "operating_systems",
+  "track": "technical",
+  "description": "Technical assessment questions for Operating Systems",
+  "questions": {
+    "easy": [
+      {
+        "id": "TECH_OPERATING_SYSTEMS_EASY_01",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the primary purpose of Operating Systems?",
+        "options": [
+          "Creating fast, type-safe ios, macos, and apple ecosystem applications",
+          "Delivering equal or higher quality output with less wasted time, cost, or effort",
+          "Running customizable virtual machines on google cloud infrastructure",
+          "Managing cpu scheduling, memory, filesystems, and i/o for running programs"
+        ],
+        "correct_answer": "Managing cpu scheduling, memory, filesystems, and i/o for running programs",
+        "explanation": "Operating Systems focuses on managing CPU scheduling, memory, filesystems, and I/O for running programs.",
+        "keywords": [
+          "operating_systems",
+          "fundamentals",
+          "purpose"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_OPERATING_SYSTEMS_EASY_02",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which tools, elements, or concepts are most directly associated with Operating Systems?",
+        "options": [
+          "Action Items, Dependencies, Status Tracking, and Follow-ups",
+          "DevTools, Linters, Formatters, Profilers, and Git CLI",
+          "Jenkinsfile (Declarative/Scripted), Agents, and Plugins",
+          "Processes, Threads, Virtual Memory, and Deadlocks"
+        ],
+        "correct_answer": "Processes, Threads, Virtual Memory, and Deadlocks",
+        "explanation": "Operating Systems commonly relies on Processes, Threads, Virtual Memory, and Deadlocks.",
+        "keywords": [
+          "operating_systems",
+          "tools",
+          "basics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_OPERATING_SYSTEMS_EASY_03",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which foundational concept is central to understanding Operating Systems?",
+        "options": [
+          "Unidirectional data flow from parent props to reusable ui components",
+          "Process vs thread isolation, context switching, and memory paging",
+          "Horizontal vs vertical scaling, stateless services, and cap theorem trade-offs",
+          "Filesystem hierarchy, file permissions (rwx), and process signals"
+        ],
+        "correct_answer": "Process vs thread isolation, context switching, and memory paging",
+        "explanation": "A core foundation of Operating Systems is process vs thread isolation, context switching, and memory paging.",
+        "keywords": [
+          "operating_systems",
+          "core",
+          "concept"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_OPERATING_SYSTEMS_EASY_04",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which practice is recommended as a standard best practice in Operating Systems?",
+        "options": [
+          "Setting resource requests/limits and separate readiness vs liveness probes",
+          "Acquiring locks in a consistent global order to prevent deadlocks",
+          "Enforcing mfa on vpn logins and rotating tunnel keys regularly",
+          "Maintaining preventive maintenance schedules and emergency evacuation drills"
+        ],
+        "correct_answer": "Acquiring locks in a consistent global order to prevent deadlocks",
+        "explanation": "In Operating Systems, acquiring locks in a consistent global order to prevent deadlocks helps ensure consistent, reliable outcomes.",
+        "keywords": [
+          "operating_systems",
+          "best-practice"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_OPERATING_SYSTEMS_EASY_05",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which metric or standard is commonly tracked to evaluate success in Operating Systems?",
+        "options": [
+          "Measurement accuracy and snr",
+          "First contact resolution (fcr) and csat",
+          "Cpu utilization and context-switch overhead",
+          "Process cycle time and data consistency"
+        ],
+        "correct_answer": "Cpu utilization and context-switch overhead",
+        "explanation": "Cpu utilization and context-switch overhead is a standard indicator used to assess Operating Systems.",
+        "keywords": [
+          "operating_systems",
+          "metrics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_OPERATING_SYSTEMS_EASY_06",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "When starting a task involving Operating Systems, what should you prioritize first?",
+        "options": [
+          "Replacing Processes, Threads, Virtual Memory, and Deadlocks with unverified manual guesswork",
+          "Applying random changes without checking requirements or inputs",
+          "Skipping validation and ignoring CPU utilization and context-switch overhead",
+          "Understanding process vs thread isolation, context switching, and memory paging and applying acquiring locks in a consistent global order to prevent deadlocks"
+        ],
+        "correct_answer": "Understanding process vs thread isolation, context switching, and memory paging and applying acquiring locks in a consistent global order to prevent deadlocks",
+        "explanation": "Effective work in Operating Systems starts with understanding process vs thread isolation, context switching, and memory paging and following acquiring locks in a consistent global order to prevent deadlocks.",
+        "keywords": [
+          "operating_systems",
+          "getting-started"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_OPERATING_SYSTEMS_EASY_07",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "In a team setting, why is Operating Systems valuable?",
+        "options": [
+          "It replaces all testing, verification, and peer review",
+          "It eliminates the need for any communication or documentation",
+          "It guarantees zero planning is ever required on a project",
+          "It directly supports managing CPU scheduling, memory, filesystems, and I/O for running programs"
+        ],
+        "correct_answer": "It directly supports managing CPU scheduling, memory, filesystems, and I/O for running programs",
+        "explanation": "Teams rely on Operating Systems specifically because it enables managing CPU scheduling, memory, filesystems, and I/O for running programs.",
+        "keywords": [
+          "operating_systems",
+          "team-value"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_OPERATING_SYSTEMS_EASY_08",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which statement accurately describes a basic building block of Operating Systems?",
+        "options": [
+          "It operates without any structured rules, inputs, or feedback",
+          "It combines Processes, Threads, Virtual Memory, and Deadlocks to achieve managing CPU scheduling, memory, filesystems, and I/O for running programs",
+          "It avoids Processes, Threads, Virtual Memory, and Deadlocks completely in favor of undocumented shortcuts",
+          "It is only useful when CPU utilization and context-switch overhead is completely ignored"
+        ],
+        "correct_answer": "It combines Processes, Threads, Virtual Memory, and Deadlocks to achieve managing CPU scheduling, memory, filesystems, and I/O for running programs",
+        "explanation": "Operating Systems uses Processes, Threads, Virtual Memory, and Deadlocks in a structured way to achieve managing CPU scheduling, memory, filesystems, and I/O for running programs.",
+        "keywords": [
+          "operating_systems",
+          "building-blocks"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_OPERATING_SYSTEMS_EASY_09",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What indicates a healthy baseline implementation of Operating Systems?",
+        "options": [
+          "Leaving configurations and expectations undocumented",
+          "Frequent ad-hoc fixes without tracking root causes",
+          "Bypassing quality checks to rush initial delivery",
+          "Consistent use of acquiring locks in a consistent global order to prevent deadlocks with positive CPU utilization and context-switch overhead"
+        ],
+        "correct_answer": "Consistent use of acquiring locks in a consistent global order to prevent deadlocks with positive CPU utilization and context-switch overhead",
+        "explanation": "A strong baseline in Operating Systems demonstrates acquiring locks in a consistent global order to prevent deadlocks and healthy CPU utilization and context-switch overhead.",
+        "keywords": [
+          "operating_systems",
+          "baseline"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_OPERATING_SYSTEMS_EASY_10",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which of the following would be considered a common beginner mistake in Operating Systems?",
+        "options": [
+          "Neglecting process vs thread isolation, context switching, and memory paging and failing to apply acquiring locks in a consistent global order to prevent deadlocks",
+          "Carefully utilizing Processes, Threads, Virtual Memory, and Deadlocks according to established standards",
+          "Monitoring CPU utilization and context-switch overhead to confirm outcomes",
+          "Aligning deliverables with managing CPU scheduling, memory, filesystems, and I/O for running programs"
+        ],
+        "correct_answer": "Neglecting process vs thread isolation, context switching, and memory paging and failing to apply acquiring locks in a consistent global order to prevent deadlocks",
+        "explanation": "Beginners often overlook process vs thread isolation, context switching, and memory paging or skip acquiring locks in a consistent global order to prevent deadlocks, causing preventable errors.",
+        "keywords": [
+          "operating_systems",
+          "mistakes"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ],
+    "medium": [
+      {
+        "id": "TECH_OPERATING_SYSTEMS_MED_01",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which intermediate technique or mechanism is essential for effective Operating Systems?",
+        "options": [
+          "Group policy (gpo), active directory users/groups, and windows firewall rules",
+          "Versioning, lifecycle rules, server-side encryption (sse), and presigned urls",
+          "Managing office budgets, vendor slas, and workplace safety protocols",
+          "Cpu scheduling algorithms, mutexes/semaphores, and deadlock conditions (coffman)"
+        ],
+        "correct_answer": "Cpu scheduling algorithms, mutexes/semaphores, and deadlock conditions (coffman)",
+        "explanation": "At an intermediate level, Operating Systems requires mastering CPU scheduling algorithms, mutexes/semaphores, and deadlock conditions (Coffman).",
+        "keywords": [
+          "operating_systems",
+          "intermediate",
+          "technique"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_OPERATING_SYSTEMS_MED_02",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "When applying Operating Systems to a real project, how does CPU scheduling algorithms help?",
+        "options": [
+          "It prevents other team members from reviewing your work",
+          "It removes the need to measure CPU utilization and context-switch overhead",
+          "It intentionally increases complexity with no measurable benefit",
+          "It improves reliability and supports managing CPU scheduling, memory, filesystems, and I/O for running programs"
+        ],
+        "correct_answer": "It improves reliability and supports managing CPU scheduling, memory, filesystems, and I/O for running programs",
+        "explanation": "Using CPU scheduling algorithms strengthens execution and directly supports managing CPU scheduling, memory, filesystems, and I/O for running programs.",
+        "keywords": [
+          "operating_systems",
+          "application"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_OPERATING_SYSTEMS_MED_03",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "If quality drops during a Operating Systems workflow, what is the most effective diagnostic step?",
+        "options": [
+          "Ignore edge cases since they rarely occur in testing",
+          "Proceed to final delivery without investigating the cause",
+          "Disable logging and metrics to speed up execution",
+          "Review how Processes, Threads, Virtual Memory, and Deadlocks are applied and verify CPU utilization and context-switch overhead"
+        ],
+        "correct_answer": "Review how Processes, Threads, Virtual Memory, and Deadlocks are applied and verify CPU utilization and context-switch overhead",
+        "explanation": "Checking Processes, Threads, Virtual Memory, and Deadlocks usage and CPU utilization and context-switch overhead quickly isolates where Operating Systems is failing.",
+        "keywords": [
+          "operating_systems",
+          "diagnostics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_OPERATING_SYSTEMS_MED_04",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "How do Processes, Threads, Virtual Memory, and Deadlocks relate to CPU scheduling algorithms in Operating Systems?",
+        "options": [
+          "They are mutually exclusive and cannot be used together",
+          "Processes, Threads, Virtual Memory, and Deadlocks only apply after CPU scheduling algorithms is removed",
+          "Neither has any impact on project outcomes",
+          "Processes, Threads, Virtual Memory, and Deadlocks provide the concrete foundation for executing CPU scheduling algorithms"
+        ],
+        "correct_answer": "Processes, Threads, Virtual Memory, and Deadlocks provide the concrete foundation for executing CPU scheduling algorithms",
+        "explanation": "Practitioners use Processes, Threads, Virtual Memory, and Deadlocks to implement CPU scheduling algorithms effectively.",
+        "keywords": [
+          "operating_systems",
+          "integration"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_OPERATING_SYSTEMS_MED_05",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which approach best prevents recurring mistakes in Operating Systems?",
+        "options": [
+          "Skipping peer review whenever timelines are tight",
+          "Relying solely on memory during high-pressure deadlines",
+          "Making undocumented changes directly in final deliverables",
+          "Standardizing acquiring locks in a consistent global order to prevent deadlocks and tracking CPU utilization and context-switch overhead consistently"
+        ],
+        "correct_answer": "Standardizing acquiring locks in a consistent global order to prevent deadlocks and tracking CPU utilization and context-switch overhead consistently",
+        "explanation": "Consistent acquiring locks in a consistent global order to prevent deadlocks paired with CPU utilization and context-switch overhead tracking prevents repeat defects.",
+        "keywords": [
+          "operating_systems",
+          "quality"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_OPERATING_SYSTEMS_MED_06",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which scenario shows proper intermediate mastery of Operating Systems?",
+        "options": [
+          "Copying unverified templates without adapting them to requirements",
+          "Working in isolation without validating assumptions",
+          "Applying CPU scheduling algorithms, mutexes/semaphores, and deadlock conditions (Coffman) while upholding acquiring locks in a consistent global order to prevent deadlocks",
+          "Optimizing vanity outputs while ignoring core stakeholder needs"
+        ],
+        "correct_answer": "Applying CPU scheduling algorithms, mutexes/semaphores, and deadlock conditions (Coffman) while upholding acquiring locks in a consistent global order to prevent deadlocks",
+        "explanation": "Intermediate proficiency combines CPU scheduling algorithms, mutexes/semaphores, and deadlock conditions (Coffman) with acquiring locks in a consistent global order to prevent deadlocks.",
+        "keywords": [
+          "operating_systems",
+          "mastery"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_OPERATING_SYSTEMS_MED_07",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "When scaling Operating Systems across a growing team, what becomes most critical?",
+        "options": [
+          "Hiding {metric} results from contributors",
+          "Removing all automated or peer verification steps",
+          "Clear standards around process vs thread isolation, context switching, and memory paging and acquiring locks in a consistent global order to prevent deadlocks",
+          "Allowing every team member to invent incompatible conventions"
+        ],
+        "correct_answer": "Clear standards around process vs thread isolation, context switching, and memory paging and acquiring locks in a consistent global order to prevent deadlocks",
+        "explanation": "Scaling Operating Systems depends on shared standards for process vs thread isolation, context switching, and memory paging and acquiring locks in a consistent global order to prevent deadlocks.",
+        "keywords": [
+          "operating_systems",
+          "scaling"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_OPERATING_SYSTEMS_MED_08",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "During a review of Operating Systems deliverables, which question is most important to ask?",
+        "options": [
+          "Can we ship this without checking edge cases or requirements?",
+          "How can we avoid documenting the rationale behind key choices?",
+          "Which verification steps can be skipped permanently?",
+          "Does this satisfy acquiring locks in a consistent global order to prevent deadlocks and measurably improve CPU utilization and context-switch overhead?"
+        ],
+        "correct_answer": "Does this satisfy acquiring locks in a consistent global order to prevent deadlocks and measurably improve CPU utilization and context-switch overhead?",
+        "explanation": "Effective reviews verify adherence to acquiring locks in a consistent global order to prevent deadlocks and impact on CPU utilization and context-switch overhead.",
+        "keywords": [
+          "operating_systems",
+          "review"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_OPERATING_SYSTEMS_MED_09",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which trade-off must practitioners manage regularly in Operating Systems?",
+        "options": [
+          "Balancing delivery speed against acquiring locks in a consistent global order to prevent deadlocks and CPU utilization and context-switch overhead",
+          "Deciding whether to track any requirements at all",
+          "Choosing between accurate results and complete guesswork",
+          "Avoiding all collaboration with adjacent roles"
+        ],
+        "correct_answer": "Balancing delivery speed against acquiring locks in a consistent global order to prevent deadlocks and CPU utilization and context-switch overhead",
+        "explanation": "Real-world Operating Systems requires balancing speed with acquiring locks in a consistent global order to prevent deadlocks and strong CPU utilization and context-switch overhead.",
+        "keywords": [
+          "operating_systems",
+          "tradeoffs"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_OPERATING_SYSTEMS_MED_10",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What distinguishes an intermediate Operating Systems practitioner from a beginner?",
+        "options": [
+          "Avoiding feedback so work appears complete faster",
+          "Applying one rigid template regardless of context",
+          "Memorizing buzzwords without applying them to real workflows",
+          "Fluency with CPU scheduling algorithms, mutexes/semaphores, and deadlock conditions (Coffman) and proactive handling of edge cases"
+        ],
+        "correct_answer": "Fluency with CPU scheduling algorithms, mutexes/semaphores, and deadlock conditions (Coffman) and proactive handling of edge cases",
+        "explanation": "Intermediate practitioners apply CPU scheduling algorithms, mutexes/semaphores, and deadlock conditions (Coffman) thoughtfully to handle real-world edge cases.",
+        "keywords": [
+          "operating_systems",
+          "proficiency"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ],
+    "advanced": [
+      {
+        "id": "TECH_OPERATING_SYSTEMS_ADV_01",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "Which complex challenge is characteristic of senior-level Operating Systems?",
+        "options": [
+          "Building resilient multi-tier supplier networks against geopolitical/weather disruptions",
+          "Diagnosing page thrashing, priority inversion, and lock-free concurrency hazards",
+          "Detecting simpson's paradox, selection bias, and spurious correlations in messy datasets",
+          "Modeling realistic traffic mixes instead of hitting a single cached endpoint"
+        ],
+        "correct_answer": "Diagnosing page thrashing, priority inversion, and lock-free concurrency hazards",
+        "explanation": "At an advanced level, Operating Systems involves resolving diagnosing page thrashing, priority inversion, and lock-free concurrency hazards.",
+        "keywords": [
+          "operating_systems",
+          "advanced",
+          "challenge"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_OPERATING_SYSTEMS_ADV_02",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "When confronted with diagnosing page thrashing, priority inversion, and lock-free concurrency hazards in Operating Systems, what is the strongest architectural or strategic response?",
+        "options": [
+          "Add unmonitored complexity without clear ownership",
+          "Address root causes systematically using acquiring locks in a consistent global order to prevent deadlocks and verify via CPU utilization and context-switch overhead",
+          "Apply temporary surface patches without measuring downstream effects",
+          "Ignore the warning signs until a major failure forces an emergency halt"
+        ],
+        "correct_answer": "Address root causes systematically using acquiring locks in a consistent global order to prevent deadlocks and verify via CPU utilization and context-switch overhead",
+        "explanation": "Senior execution resolves diagnosing page thrashing, priority inversion, and lock-free concurrency hazards at the root while measuring CPU utilization and context-switch overhead.",
+        "keywords": [
+          "operating_systems",
+          "strategy"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_OPERATING_SYSTEMS_ADV_03",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "How does diagnosing page thrashing, priority inversion, and lock-free concurrency hazards impact overall outcomes if left unaddressed in Operating Systems?",
+        "options": [
+          "It only affects cosmetic details with zero operational risk",
+          "It automatically improves reliability over time",
+          "It simplifies maintenance by removing guardrails",
+          "It degrades CPU utilization and context-switch overhead and undermines managing CPU scheduling, memory, filesystems, and I/O for running programs"
+        ],
+        "correct_answer": "It degrades CPU utilization and context-switch overhead and undermines managing CPU scheduling, memory, filesystems, and I/O for running programs",
+        "explanation": "Unresolved diagnosing page thrashing, priority inversion, and lock-free concurrency hazards directly harms CPU utilization and context-switch overhead and compromises managing CPU scheduling, memory, filesystems, and I/O for running programs.",
+        "keywords": [
+          "operating_systems",
+          "risk"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_OPERATING_SYSTEMS_ADV_04",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "In high-stakes environments, how should a lead practitioner govern Operating Systems?",
+        "options": [
+          "Eliminate retrospectives to save meeting time",
+          "Mandate manual sign-offs for every minor change without automation",
+          "Establish measurable guardrails around CPU utilization and context-switch overhead and audit acquiring locks in a consistent global order to prevent deadlocks",
+          "Optimize exclusively for short-term speed regardless of failure risk"
+        ],
+        "correct_answer": "Establish measurable guardrails around CPU utilization and context-switch overhead and audit acquiring locks in a consistent global order to prevent deadlocks",
+        "explanation": "Strong governance pairs acquiring locks in a consistent global order to prevent deadlocks with continuous tracking of CPU utilization and context-switch overhead.",
+        "keywords": [
+          "operating_systems",
+          "governance"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_OPERATING_SYSTEMS_ADV_05",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "Which advanced integration pattern elevates Operating Systems across an organization?",
+        "options": [
+          "Replacing structured standards with ad-hoc tribal knowledge",
+          "Deferring all quality checks until after customer impact",
+          "Siloing {name} knowledge with a single individual",
+          "Combining CPU scheduling algorithms, mutexes/semaphores, and deadlock conditions (Coffman) with automated feedback loops on CPU utilization and context-switch overhead"
+        ],
+        "correct_answer": "Combining CPU scheduling algorithms, mutexes/semaphores, and deadlock conditions (Coffman) with automated feedback loops on CPU utilization and context-switch overhead",
+        "explanation": "High-maturity organizations connect CPU scheduling algorithms, mutexes/semaphores, and deadlock conditions (Coffman) to continuous CPU utilization and context-switch overhead feedback.",
+        "keywords": [
+          "operating_systems",
+          "maturity"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_OPERATING_SYSTEMS_ADV_06",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "When mentoring a team on Operating Systems, which principle should you emphasize most?",
+        "options": [
+          "Avoiding cross-functional reviews to move faster",
+          "Acquiring locks in a consistent global order to prevent deadlocks as the safeguard against diagnosing page thrashing, priority inversion, and lock-free concurrency hazards",
+          "Never questioning legacy conventions even when requirements change",
+          "Treating symptoms quickly instead of investigating root causes"
+        ],
+        "correct_answer": "Acquiring locks in a consistent global order to prevent deadlocks as the safeguard against diagnosing page thrashing, priority inversion, and lock-free concurrency hazards",
+        "explanation": "Emphasizing acquiring locks in a consistent global order to prevent deadlocks equips teams to prevent diagnosing page thrashing, priority inversion, and lock-free concurrency hazards.",
+        "keywords": [
+          "operating_systems",
+          "mentoring"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_OPERATING_SYSTEMS_ADV_07",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "If two senior proposals for Operating Systems conflict, how should you decide between them?",
+        "options": [
+          "Select whichever proposal has the longest slide deck",
+          "Choose the newest trend without checking fit or risk",
+          "Avoid deciding and run both incompatible approaches simultaneously",
+          "Evaluate both objectively against CPU utilization and context-switch overhead, risks of diagnosing page thrashing, priority inversion, and lock-free concurrency hazards, and managing CPU scheduling, memory, filesystems, and I/O for running programs"
+        ],
+        "correct_answer": "Evaluate both objectively against CPU utilization and context-switch overhead, risks of diagnosing page thrashing, priority inversion, and lock-free concurrency hazards, and managing CPU scheduling, memory, filesystems, and I/O for running programs",
+        "explanation": "Objective evaluation weighs CPU utilization and context-switch overhead, diagnosing page thrashing, priority inversion, and lock-free concurrency hazards risk, and alignment with managing CPU scheduling, memory, filesystems, and I/O for running programs.",
+        "keywords": [
+          "operating_systems",
+          "decision-making"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_OPERATING_SYSTEMS_ADV_08",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "What is the subtle risk of over-engineering Operating Systems?",
+        "options": [
+          "Making workflows too simple and easy to maintain",
+          "Achieving excessively clear documentation for new team members",
+          "Introducing unnecessary friction while failing to improve CPU utilization and context-switch overhead or managing CPU scheduling, memory, filesystems, and I/O for running programs",
+          "Reducing error rates faster than planned"
+        ],
+        "correct_answer": "Introducing unnecessary friction while failing to improve CPU utilization and context-switch overhead or managing CPU scheduling, memory, filesystems, and I/O for running programs",
+        "explanation": "Over-engineering adds complexity without proportional gains in CPU utilization and context-switch overhead or managing CPU scheduling, memory, filesystems, and I/O for running programs.",
+        "keywords": [
+          "operating_systems",
+          "over-engineering"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_OPERATING_SYSTEMS_ADV_09",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "After an incident involving diagnosing page thrashing, priority inversion, and lock-free concurrency hazards in Operating Systems, what should happen next?",
+        "options": [
+          "Hide the incident metrics so dashboards look unchanged",
+          "Blame a single contributor without improving the underlying workflow",
+          "Conduct a blameless root-cause review and strengthen acquiring locks in a consistent global order to prevent deadlocks",
+          "Stop using {tools} altogether without a replacement plan"
+        ],
+        "correct_answer": "Conduct a blameless root-cause review and strengthen acquiring locks in a consistent global order to prevent deadlocks",
+        "explanation": "Blameless postmortems turn diagnosing page thrashing, priority inversion, and lock-free concurrency hazards incidents into durable improvements in acquiring locks in a consistent global order to prevent deadlocks.",
+        "keywords": [
+          "operating_systems",
+          "postmortem"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_OPERATING_SYSTEMS_ADV_10",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "Which outcome best demonstrates senior mastery of Operating Systems?",
+        "options": [
+          "Sustaining high CPU utilization and context-switch overhead at scale while proactively preventing diagnosing page thrashing, priority inversion, and lock-free concurrency hazards",
+          "Delivering one-off results that cannot be repeated by the rest of the team",
+          "Requiring constant heroic firefighting to keep basic workflows alive",
+          "Ignoring evolving requirements once initial setup is finished"
+        ],
+        "correct_answer": "Sustaining high CPU utilization and context-switch overhead at scale while proactively preventing diagnosing page thrashing, priority inversion, and lock-free concurrency hazards",
+        "explanation": "Senior mastery means repeatable excellence in CPU utilization and context-switch overhead and resilience against diagnosing page thrashing, priority inversion, and lock-free concurrency hazards.",
+        "keywords": [
+          "operating_systems",
+          "senior-mastery"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ]
+  }
+}

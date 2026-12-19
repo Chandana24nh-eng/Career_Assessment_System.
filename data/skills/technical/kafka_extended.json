@@ -1,1705 +1,209 @@
 {
-  "skill_name": "Kafka Extended",
-  "skill_id": "kafka_extended",
-  "description": "Comprehensive Kafka concepts and applications with extensive question coverage",
+  "skill_name": "Apache Kafka",
+  "skill_id": "kafka",
+  "track": "technical",
+  "description": "Technical assessment questions for Apache Kafka",
   "questions": {
     "easy": [
       {
-        "id": "KAFK_EASY_001",
+        "id": "TECH_KAFKA_EASY_01",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which statement best describes Kafka? Question #1",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What is the primary purpose of Apache Kafka?",
         "options": [
-          "Option A for question 1",
-          "Option B for question 1",
-          "Option C for question 1",
-          "Option D for question 1"
+          "Preventing workplace accidents and ensuring regulatory health and safety compliance",
+          "Inspecting, cleaning, transforming, and interpreting data to support decisions",
+          "Profiling and optimizing code, queries, and infrastructure for fast response times",
+          "Streaming high-throughput, fault-tolerant real-time event data across services"
         ],
-        "correct_answer": "Option A for question 1",
-        "explanation": "This is the explanation for question 1."
-      },
-      {
-        "id": "KAFK_EASY_002",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Kafka? Question #2",
+        "correct_answer": "Streaming high-throughput, fault-tolerant real-time event data across services",
+        "explanation": "Apache Kafka focuses on streaming high-throughput, fault-tolerant real-time event data across services.",
         "keywords": [
           "kafka",
-          "basic",
-          "fundamental"
+          "fundamentals",
+          "purpose"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "KAFK_EASY_003",
+        "id": "TECH_KAFKA_EASY_02",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What does Kafka stand for? Question #3",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which tools, elements, or concepts are most directly associated with Apache Kafka?",
         "options": [
-          "Option A for question 3",
-          "Option B for question 3",
-          "Option C for question 3",
-          "Option D for question 3"
+          "DevTools, Linters, Formatters, Profilers, and Git CLI",
+          "Topics, Partitions, Producers, Consumers, and Consumer Groups",
+          "Actuators, Sensors, Microcontrollers, and CAD",
+          "bar/line/scatter charts, Matplotlib, Tableau, and Power BI"
         ],
-        "correct_answer": "Option A for question 3",
-        "explanation": "This is the explanation for question 3."
-      },
-      {
-        "id": "KAFK_EASY_004",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Kafka benefit software development? Question #4",
+        "correct_answer": "Topics, Partitions, Producers, Consumers, and Consumer Groups",
+        "explanation": "Apache Kafka commonly relies on Topics, Partitions, Producers, Consumers, and Consumer Groups.",
         "keywords": [
           "kafka",
-          "basic",
-          "fundamental"
+          "tools",
+          "basics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "KAFK_EASY_005",
+        "id": "TECH_KAFKA_EASY_03",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What are the basic components of Kafka? Question #5",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which foundational concept is central to understanding Apache Kafka?",
         "options": [
-          "Option A for question 5",
-          "Option B for question 5",
-          "Option C for question 5",
-          "Option D for question 5"
+          "Rendering native platform ui components driven by javascript logic",
+          "Verifying least-privilege permissions, change logs, and backup records",
+          "Append-only partitioned logs enabling pub-sub and replayable event streams",
+          "Listing potential failure points and rating their likelihood and business impact"
         ],
-        "correct_answer": "Option A for question 5",
-        "explanation": "This is the explanation for question 5."
-      },
-      {
-        "id": "KAFK_EASY_006",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Kafka? Question #6",
+        "correct_answer": "Append-only partitioned logs enabling pub-sub and replayable event streams",
+        "explanation": "A core foundation of Apache Kafka is append-only partitioned logs enabling pub-sub and replayable event streams.",
         "keywords": [
           "kafka",
-          "basic",
-          "fundamental"
+          "core",
+          "concept"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "KAFK_EASY_007",
+        "id": "TECH_KAFKA_EASY_04",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What are the basic components of Kafka? Question #7",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which practice is recommended as a standard best practice in Apache Kafka?",
         "options": [
-          "Option A for question 7",
-          "Option B for question 7",
-          "Option C for question 7",
-          "Option D for question 7"
+          "Avoiding nulls with option",
+          "Enabling bpdu guard on access ports and separating management/guest vlans",
+          "Choosing partition keys that distribute load evenly while preserving needed order",
+          "Never placing database select statements inside nested loop blocks"
         ],
-        "correct_answer": "Option A for question 7",
-        "explanation": "This is the explanation for question 7."
-      },
-      {
-        "id": "KAFK_EASY_008",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Kafka? Question #8",
+        "correct_answer": "Choosing partition keys that distribute load evenly while preserving needed order",
+        "explanation": "In Apache Kafka, choosing partition keys that distribute load evenly while preserving needed order helps ensure consistent, reliable outcomes.",
         "keywords": [
           "kafka",
-          "basic",
-          "fundamental"
+          "best-practice"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "KAFK_EASY_009",
+        "id": "TECH_KAFKA_EASY_05",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the primary purpose of Kafka? Question #9",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which metric or standard is commonly tracked to evaluate success in Apache Kafka?",
         "options": [
-          "Option A for question 9",
-          "Option B for question 9",
-          "Option C for question 9",
-          "Option D for question 9"
+          "Zero double-bookings and coverage %",
+          "Gas cost and transaction success rate",
+          "Event loop utilization and requests per second",
+          "Consumer lag and broker throughput"
         ],
-        "correct_answer": "Option A for question 9",
-        "explanation": "This is the explanation for question 9."
-      },
-      {
-        "id": "KAFK_EASY_010",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Kafka? Question #10",
+        "correct_answer": "Consumer lag and broker throughput",
+        "explanation": "Consumer lag and broker throughput is a standard indicator used to assess Apache Kafka.",
         "keywords": [
           "kafka",
-          "basic",
-          "fundamental"
+          "metrics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "KAFK_EASY_011",
+        "id": "TECH_KAFKA_EASY_06",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the basic concept of Kafka? Question #11",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When starting a task involving Apache Kafka, what should you prioritize first?",
         "options": [
-          "Option A for question 11",
-          "Option B for question 11",
-          "Option C for question 11",
-          "Option D for question 11"
+          "Replacing Topics, Partitions, Producers, Consumers, and Consumer Groups with unverified manual guesswork",
+          "Skipping validation and ignoring consumer lag and broker throughput",
+          "Applying random changes without checking requirements or inputs",
+          "Understanding append-only partitioned logs enabling pub-sub and replayable event streams and applying choosing partition keys that distribute load evenly while preserving needed order"
         ],
-        "correct_answer": "Option A for question 11",
-        "explanation": "This is the explanation for question 11."
-      },
-      {
-        "id": "KAFK_EASY_012",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Kafka? Question #12",
+        "correct_answer": "Understanding append-only partitioned logs enabling pub-sub and replayable event streams and applying choosing partition keys that distribute load evenly while preserving needed order",
+        "explanation": "Effective work in Apache Kafka starts with understanding append-only partitioned logs enabling pub-sub and replayable event streams and following choosing partition keys that distribute load evenly while preserving needed order.",
         "keywords": [
           "kafka",
-          "basic",
-          "fundamental"
+          "getting-started"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "KAFK_EASY_013",
+        "id": "TECH_KAFKA_EASY_07",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the primary purpose of Kafka? Question #13",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "In a team setting, why is Apache Kafka valuable?",
         "options": [
-          "Option A for question 13",
-          "Option B for question 13",
-          "Option C for question 13",
-          "Option D for question 13"
+          "It directly supports streaming high-throughput, fault-tolerant real-time event data across services",
+          "It guarantees zero planning is ever required on a project",
+          "It replaces all testing, verification, and peer review",
+          "It eliminates the need for any communication or documentation"
         ],
-        "correct_answer": "Option A for question 13",
-        "explanation": "This is the explanation for question 13."
-      },
-      {
-        "id": "KAFK_EASY_014",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Kafka? Question #14",
+        "correct_answer": "It directly supports streaming high-throughput, fault-tolerant real-time event data across services",
+        "explanation": "Teams rely on Apache Kafka specifically because it enables streaming high-throughput, fault-tolerant real-time event data across services.",
         "keywords": [
           "kafka",
-          "basic",
-          "fundamental"
+          "team-value"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "KAFK_EASY_015",
+        "id": "TECH_KAFKA_EASY_08",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What does Kafka stand for? Question #15",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which statement accurately describes a basic building block of Apache Kafka?",
         "options": [
-          "Option A for question 15",
-          "Option B for question 15",
-          "Option C for question 15",
-          "Option D for question 15"
+          "It operates without any structured rules, inputs, or feedback",
+          "It combines Topics, Partitions, Producers, Consumers, and Consumer Groups to achieve streaming high-throughput, fault-tolerant real-time event data across services",
+          "It is only useful when consumer lag and broker throughput is completely ignored",
+          "It avoids Topics, Partitions, Producers, Consumers, and Consumer Groups completely in favor of undocumented shortcuts"
         ],
-        "correct_answer": "Option A for question 15",
-        "explanation": "This is the explanation for question 15."
-      },
-      {
-        "id": "KAFK_EASY_016",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Kafka? Question #16",
+        "correct_answer": "It combines Topics, Partitions, Producers, Consumers, and Consumer Groups to achieve streaming high-throughput, fault-tolerant real-time event data across services",
+        "explanation": "Apache Kafka uses Topics, Partitions, Producers, Consumers, and Consumer Groups in a structured way to achieve streaming high-throughput, fault-tolerant real-time event data across services.",
         "keywords": [
           "kafka",
-          "basic",
-          "fundamental"
+          "building-blocks"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "KAFK_EASY_017",
+        "id": "TECH_KAFKA_EASY_09",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the main advantage of using Kafka? Question #17",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What indicates a healthy baseline implementation of Apache Kafka?",
         "options": [
-          "Option A for question 17",
-          "Option B for question 17",
-          "Option C for question 17",
-          "Option D for question 17"
+          "Bypassing quality checks to rush initial delivery",
+          "Frequent ad-hoc fixes without tracking root causes",
+          "Consistent use of choosing partition keys that distribute load evenly while preserving needed order with positive consumer lag and broker throughput",
+          "Leaving configurations and expectations undocumented"
         ],
-        "correct_answer": "Option A for question 17",
-        "explanation": "This is the explanation for question 17."
-      },
-      {
-        "id": "KAFK_EASY_018",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Kafka? Question #18",
+        "correct_answer": "Consistent use of choosing partition keys that distribute load evenly while preserving needed order with positive consumer lag and broker throughput",
+        "explanation": "A strong baseline in Apache Kafka demonstrates choosing partition keys that distribute load evenly while preserving needed order and healthy consumer lag and broker throughput.",
         "keywords": [
           "kafka",
-          "basic",
-          "fundamental"
+          "baseline"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "KAFK_EASY_019",
+        "id": "TECH_KAFKA_EASY_10",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Kafka? Question #19",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which of the following would be considered a common beginner mistake in Apache Kafka?",
         "options": [
-          "Option A for question 19",
-          "Option B for question 19",
-          "Option C for question 19",
-          "Option D for question 19"
+          "Aligning deliverables with streaming high-throughput, fault-tolerant real-time event data across services",
+          "Neglecting append-only partitioned logs enabling pub-sub and replayable event streams and failing to apply choosing partition keys that distribute load evenly while preserving needed order",
+          "Monitoring consumer lag and broker throughput to confirm outcomes",
+          "Carefully utilizing Topics, Partitions, Producers, Consumers, and Consumer Groups according to established standards"
         ],
-        "correct_answer": "Option A for question 19",
-        "explanation": "This is the explanation for question 19."
-      },
-      {
-        "id": "KAFK_EASY_020",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Kafka stand for? Question #20",
+        "correct_answer": "Neglecting append-only partitioned logs enabling pub-sub and replayable event streams and failing to apply choosing partition keys that distribute load evenly while preserving needed order",
+        "explanation": "Beginners often overlook append-only partitioned logs enabling pub-sub and replayable event streams or skip choosing partition keys that distribute load evenly while preserving needed order, causing preventable errors.",
         "keywords": [
           "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_EASY_021",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Kafka? Question #21",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 21",
-          "Option B for question 21",
-          "Option C for question 21",
-          "Option D for question 21"
-        ],
-        "correct_answer": "Option A for question 21",
-        "explanation": "This is the explanation for question 21."
-      },
-      {
-        "id": "KAFK_EASY_022",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Kafka? Question #22",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_EASY_023",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Kafka benefit software development? Question #23",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 23",
-          "Option B for question 23",
-          "Option C for question 23",
-          "Option D for question 23"
-        ],
-        "correct_answer": "Option A for question 23",
-        "explanation": "This is the explanation for question 23."
-      },
-      {
-        "id": "KAFK_EASY_024",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Kafka? Question #24",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_EASY_025",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Kafka stand for? Question #25",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 25",
-          "Option B for question 25",
-          "Option C for question 25",
-          "Option D for question 25"
-        ],
-        "correct_answer": "Option A for question 25",
-        "explanation": "This is the explanation for question 25."
-      },
-      {
-        "id": "KAFK_EASY_026",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Kafka benefit software development? Question #26",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_EASY_027",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Kafka? Question #27",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 27",
-          "Option B for question 27",
-          "Option C for question 27",
-          "Option D for question 27"
-        ],
-        "correct_answer": "Option A for question 27",
-        "explanation": "This is the explanation for question 27."
-      },
-      {
-        "id": "KAFK_EASY_028",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Kafka? Question #28",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_EASY_029",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Kafka? Question #29",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 29",
-          "Option B for question 29",
-          "Option C for question 29",
-          "Option D for question 29"
-        ],
-        "correct_answer": "Option A for question 29",
-        "explanation": "This is the explanation for question 29."
-      },
-      {
-        "id": "KAFK_EASY_030",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Kafka? Question #30",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_EASY_031",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Kafka stand for? Question #31",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 31",
-          "Option B for question 31",
-          "Option C for question 31",
-          "Option D for question 31"
-        ],
-        "correct_answer": "Option A for question 31",
-        "explanation": "This is the explanation for question 31."
-      },
-      {
-        "id": "KAFK_EASY_032",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Kafka benefit software development? Question #32",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_EASY_033",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Kafka? Question #33",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 33",
-          "Option B for question 33",
-          "Option C for question 33",
-          "Option D for question 33"
-        ],
-        "correct_answer": "Option A for question 33",
-        "explanation": "This is the explanation for question 33."
-      },
-      {
-        "id": "KAFK_EASY_034",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Kafka? Question #34",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_EASY_035",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Kafka? Question #35",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 35",
-          "Option B for question 35",
-          "Option C for question 35",
-          "Option D for question 35"
-        ],
-        "correct_answer": "Option A for question 35",
-        "explanation": "This is the explanation for question 35."
-      },
-      {
-        "id": "KAFK_EASY_036",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Kafka? Question #36",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_EASY_037",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Kafka? Question #37",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 37",
-          "Option B for question 37",
-          "Option C for question 37",
-          "Option D for question 37"
-        ],
-        "correct_answer": "Option A for question 37",
-        "explanation": "This is the explanation for question 37."
-      },
-      {
-        "id": "KAFK_EASY_038",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Kafka? Question #38",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_EASY_039",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Kafka benefit software development? Question #39",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 39",
-          "Option B for question 39",
-          "Option C for question 39",
-          "Option D for question 39"
-        ],
-        "correct_answer": "Option A for question 39",
-        "explanation": "This is the explanation for question 39."
-      },
-      {
-        "id": "KAFK_EASY_040",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Kafka? Question #40",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_EASY_041",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Kafka stand for? Question #41",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 41",
-          "Option B for question 41",
-          "Option C for question 41",
-          "Option D for question 41"
-        ],
-        "correct_answer": "Option A for question 41",
-        "explanation": "This is the explanation for question 41."
-      },
-      {
-        "id": "KAFK_EASY_042",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Kafka? Question #42",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_EASY_043",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Kafka? Question #43",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 43",
-          "Option B for question 43",
-          "Option C for question 43",
-          "Option D for question 43"
-        ],
-        "correct_answer": "Option A for question 43",
-        "explanation": "This is the explanation for question 43."
-      },
-      {
-        "id": "KAFK_EASY_044",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Kafka benefit software development? Question #44",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_EASY_045",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Kafka? Question #45",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 45",
-          "Option B for question 45",
-          "Option C for question 45",
-          "Option D for question 45"
-        ],
-        "correct_answer": "Option A for question 45",
-        "explanation": "This is the explanation for question 45."
-      },
-      {
-        "id": "KAFK_EASY_046",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Kafka? Question #46",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_EASY_047",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Kafka? Question #47",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 47",
-          "Option B for question 47",
-          "Option C for question 47",
-          "Option D for question 47"
-        ],
-        "correct_answer": "Option A for question 47",
-        "explanation": "This is the explanation for question 47."
-      },
-      {
-        "id": "KAFK_EASY_048",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Kafka? Question #48",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_EASY_049",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Kafka? Question #49",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 49",
-          "Option B for question 49",
-          "Option C for question 49",
-          "Option D for question 49"
-        ],
-        "correct_answer": "Option A for question 49",
-        "explanation": "This is the explanation for question 49."
-      },
-      {
-        "id": "KAFK_EASY_050",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Kafka? Question #50",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_EASY_051",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Kafka? Question #51",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 51",
-          "Option B for question 51",
-          "Option C for question 51",
-          "Option D for question 51"
-        ],
-        "correct_answer": "Option A for question 51",
-        "explanation": "This is the explanation for question 51."
-      },
-      {
-        "id": "KAFK_EASY_052",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Kafka? Question #52",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_EASY_053",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Kafka? Question #53",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 53",
-          "Option B for question 53",
-          "Option C for question 53",
-          "Option D for question 53"
-        ],
-        "correct_answer": "Option A for question 53",
-        "explanation": "This is the explanation for question 53."
-      },
-      {
-        "id": "KAFK_EASY_054",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Kafka benefit software development? Question #54",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_EASY_055",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Kafka stand for? Question #55",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 55",
-          "Option B for question 55",
-          "Option C for question 55",
-          "Option D for question 55"
-        ],
-        "correct_answer": "Option A for question 55",
-        "explanation": "This is the explanation for question 55."
-      },
-      {
-        "id": "KAFK_EASY_056",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Kafka stand for? Question #56",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_EASY_057",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Kafka? Question #57",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 57",
-          "Option B for question 57",
-          "Option C for question 57",
-          "Option D for question 57"
-        ],
-        "correct_answer": "Option A for question 57",
-        "explanation": "This is the explanation for question 57."
-      },
-      {
-        "id": "KAFK_EASY_058",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Kafka benefit software development? Question #58",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_EASY_059",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Kafka? Question #59",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 59",
-          "Option B for question 59",
-          "Option C for question 59",
-          "Option D for question 59"
-        ],
-        "correct_answer": "Option A for question 59",
-        "explanation": "This is the explanation for question 59."
-      },
-      {
-        "id": "KAFK_EASY_060",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Kafka? Question #60",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_EASY_061",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Kafka? Question #61",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 61",
-          "Option B for question 61",
-          "Option C for question 61",
-          "Option D for question 61"
-        ],
-        "correct_answer": "Option A for question 61",
-        "explanation": "This is the explanation for question 61."
-      },
-      {
-        "id": "KAFK_EASY_062",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Kafka? Question #62",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_EASY_063",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Kafka? Question #63",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 63",
-          "Option B for question 63",
-          "Option C for question 63",
-          "Option D for question 63"
-        ],
-        "correct_answer": "Option A for question 63",
-        "explanation": "This is the explanation for question 63."
-      },
-      {
-        "id": "KAFK_EASY_064",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Kafka? Question #64",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_EASY_065",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Kafka? Question #65",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 65",
-          "Option B for question 65",
-          "Option C for question 65",
-          "Option D for question 65"
-        ],
-        "correct_answer": "Option A for question 65",
-        "explanation": "This is the explanation for question 65."
-      },
-      {
-        "id": "KAFK_EASY_066",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Kafka? Question #66",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_EASY_067",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Kafka? Question #67",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 67",
-          "Option B for question 67",
-          "Option C for question 67",
-          "Option D for question 67"
-        ],
-        "correct_answer": "Option A for question 67",
-        "explanation": "This is the explanation for question 67."
-      },
-      {
-        "id": "KAFK_EASY_068",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Kafka? Question #68",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_EASY_069",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Kafka? Question #69",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 69",
-          "Option B for question 69",
-          "Option C for question 69",
-          "Option D for question 69"
-        ],
-        "correct_answer": "Option A for question 69",
-        "explanation": "This is the explanation for question 69."
-      },
-      {
-        "id": "KAFK_EASY_070",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Kafka? Question #70",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_EASY_071",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Kafka? Question #71",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 71",
-          "Option B for question 71",
-          "Option C for question 71",
-          "Option D for question 71"
-        ],
-        "correct_answer": "Option A for question 71",
-        "explanation": "This is the explanation for question 71."
-      },
-      {
-        "id": "KAFK_EASY_072",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Kafka? Question #72",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_EASY_073",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Kafka? Question #73",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 73",
-          "Option B for question 73",
-          "Option C for question 73",
-          "Option D for question 73"
-        ],
-        "correct_answer": "Option A for question 73",
-        "explanation": "This is the explanation for question 73."
-      },
-      {
-        "id": "KAFK_EASY_074",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Kafka? Question #74",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_EASY_075",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Kafka? Question #75",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 75",
-          "Option B for question 75",
-          "Option C for question 75",
-          "Option D for question 75"
-        ],
-        "correct_answer": "Option A for question 75",
-        "explanation": "This is the explanation for question 75."
-      },
-      {
-        "id": "KAFK_EASY_076",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Kafka? Question #76",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_EASY_077",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Kafka? Question #77",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 77",
-          "Option B for question 77",
-          "Option C for question 77",
-          "Option D for question 77"
-        ],
-        "correct_answer": "Option A for question 77",
-        "explanation": "This is the explanation for question 77."
-      },
-      {
-        "id": "KAFK_EASY_078",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Kafka? Question #78",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_EASY_079",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Kafka? Question #79",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 79",
-          "Option B for question 79",
-          "Option C for question 79",
-          "Option D for question 79"
-        ],
-        "correct_answer": "Option A for question 79",
-        "explanation": "This is the explanation for question 79."
-      },
-      {
-        "id": "KAFK_EASY_080",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Kafka? Question #80",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_EASY_081",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Kafka? Question #81",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 81",
-          "Option B for question 81",
-          "Option C for question 81",
-          "Option D for question 81"
-        ],
-        "correct_answer": "Option A for question 81",
-        "explanation": "This is the explanation for question 81."
-      },
-      {
-        "id": "KAFK_EASY_082",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Kafka stand for? Question #82",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_EASY_083",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Kafka? Question #83",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 83",
-          "Option B for question 83",
-          "Option C for question 83",
-          "Option D for question 83"
-        ],
-        "correct_answer": "Option A for question 83",
-        "explanation": "This is the explanation for question 83."
-      },
-      {
-        "id": "KAFK_EASY_084",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Kafka? Question #84",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_EASY_085",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Kafka? Question #85",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 85",
-          "Option B for question 85",
-          "Option C for question 85",
-          "Option D for question 85"
-        ],
-        "correct_answer": "Option A for question 85",
-        "explanation": "This is the explanation for question 85."
-      },
-      {
-        "id": "KAFK_EASY_086",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Kafka? Question #86",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_EASY_087",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Kafka? Question #87",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 87",
-          "Option B for question 87",
-          "Option C for question 87",
-          "Option D for question 87"
-        ],
-        "correct_answer": "Option A for question 87",
-        "explanation": "This is the explanation for question 87."
-      },
-      {
-        "id": "KAFK_EASY_088",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Kafka benefit software development? Question #88",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_EASY_089",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Kafka? Question #89",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 89",
-          "Option B for question 89",
-          "Option C for question 89",
-          "Option D for question 89"
-        ],
-        "correct_answer": "Option A for question 89",
-        "explanation": "This is the explanation for question 89."
-      },
-      {
-        "id": "KAFK_EASY_090",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Kafka? Question #90",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_EASY_091",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Kafka? Question #91",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 91",
-          "Option B for question 91",
-          "Option C for question 91",
-          "Option D for question 91"
-        ],
-        "correct_answer": "Option A for question 91",
-        "explanation": "This is the explanation for question 91."
-      },
-      {
-        "id": "KAFK_EASY_092",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Kafka? Question #92",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_EASY_093",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Kafka stand for? Question #93",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 93",
-          "Option B for question 93",
-          "Option C for question 93",
-          "Option D for question 93"
-        ],
-        "correct_answer": "Option A for question 93",
-        "explanation": "This is the explanation for question 93."
-      },
-      {
-        "id": "KAFK_EASY_094",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Kafka? Question #94",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_EASY_095",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Kafka? Question #95",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 95",
-          "Option B for question 95",
-          "Option C for question 95",
-          "Option D for question 95"
-        ],
-        "correct_answer": "Option A for question 95",
-        "explanation": "This is the explanation for question 95."
-      },
-      {
-        "id": "KAFK_EASY_096",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Kafka? Question #96",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_EASY_097",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Kafka? Question #97",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 97",
-          "Option B for question 97",
-          "Option C for question 97",
-          "Option D for question 97"
-        ],
-        "correct_answer": "Option A for question 97",
-        "explanation": "This is the explanation for question 97."
-      },
-      {
-        "id": "KAFK_EASY_098",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Kafka? Question #98",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_EASY_099",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Kafka? Question #99",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 99",
-          "Option B for question 99",
-          "Option C for question 99",
-          "Option D for question 99"
-        ],
-        "correct_answer": "Option A for question 99",
-        "explanation": "This is the explanation for question 99."
-      },
-      {
-        "id": "KAFK_EASY_100",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Kafka? Question #100",
-        "keywords": [
-          "kafka",
-          "basic",
-          "fundamental"
+          "mistakes"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -1707,1701 +211,202 @@
     ],
     "medium": [
       {
-        "id": "KAFK_MEDIUM_001",
+        "id": "TECH_KAFKA_MED_01",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What best practices should be followed for Kafka? Question #1",
+        "question": "Which intermediate technique or mechanism is essential for effective Apache Kafka?",
+        "options": [
+          "Imputation",
+          "Partition keys for ordering, consumer group rebalancing, and offset commits",
+          "Virtual networks, azure functions, app service, and azure monitor",
+          "Condition-based monitoring and tracking mean time between failures (mtbf)"
+        ],
+        "correct_answer": "Partition keys for ordering, consumer group rebalancing, and offset commits",
+        "explanation": "At an intermediate level, Apache Kafka requires mastering partition keys for ordering, consumer group rebalancing, and offset commits.",
         "keywords": [
           "kafka",
           "intermediate",
-          "application"
+          "technique"
         ],
         "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 1",
-          "Option B for medium question 1",
-          "Option C for medium question 1",
-          "Option D for medium question 1"
-        ],
-        "correct_answer": "Option B for medium question 1",
-        "explanation": "This is the explanation for medium question 1."
+        "round_type": "mcq"
       },
       {
-        "id": "KAFK_MEDIUM_002",
-        "type": "open",
+        "id": "TECH_KAFKA_MED_02",
+        "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Kafka integrate with other technologies? Question #2",
+        "question": "When applying Apache Kafka to a real project, how does partition keys for ordering help?",
+        "options": [
+          "It intentionally increases complexity with no measurable benefit",
+          "It removes the need to measure consumer lag and broker throughput",
+          "It prevents other team members from reviewing your work",
+          "It improves reliability and supports streaming high-throughput, fault-tolerant real-time event data across services"
+        ],
+        "correct_answer": "It improves reliability and supports streaming high-throughput, fault-tolerant real-time event data across services",
+        "explanation": "Using partition keys for ordering strengthens execution and directly supports streaming high-throughput, fault-tolerant real-time event data across services.",
         "keywords": [
           "kafka",
-          "intermediate",
           "application"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "KAFK_MEDIUM_003",
+        "id": "TECH_KAFKA_MED_03",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the performance considerations for Kafka? Question #3",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "If quality drops during a Apache Kafka workflow, what is the most effective diagnostic step?",
         "options": [
-          "Option A for medium question 3",
-          "Option B for medium question 3",
-          "Option C for medium question 3",
-          "Option D for medium question 3"
+          "Ignore edge cases since they rarely occur in testing",
+          "Disable logging and metrics to speed up execution",
+          "Proceed to final delivery without investigating the cause",
+          "Review how Topics, Partitions, Producers, Consumers, and Consumer Groups are applied and verify consumer lag and broker throughput"
         ],
-        "correct_answer": "Option B for medium question 3",
-        "explanation": "This is the explanation for medium question 3."
-      },
-      {
-        "id": "KAFK_MEDIUM_004",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Kafka in a real-world scenario? Question #4",
+        "correct_answer": "Review how Topics, Partitions, Producers, Consumers, and Consumer Groups are applied and verify consumer lag and broker throughput",
+        "explanation": "Checking Topics, Partitions, Producers, Consumers, and Consumer Groups usage and consumer lag and broker throughput quickly isolates where Apache Kafka is failing.",
         "keywords": [
           "kafka",
-          "intermediate",
-          "application"
+          "diagnostics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "KAFK_MEDIUM_005",
+        "id": "TECH_KAFKA_MED_04",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Kafka compare to alternative approaches? Question #5",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "How do Topics, Partitions, Producers, Consumers, and Consumer Groups relate to partition keys for ordering in Apache Kafka?",
         "options": [
-          "Option A for medium question 5",
-          "Option B for medium question 5",
-          "Option C for medium question 5",
-          "Option D for medium question 5"
+          "Neither has any impact on project outcomes",
+          "They are mutually exclusive and cannot be used together",
+          "Topics, Partitions, Producers, Consumers, and Consumer Groups provide the concrete foundation for executing partition keys for ordering",
+          "Topics, Partitions, Producers, Consumers, and Consumer Groups only apply after partition keys for ordering is removed"
         ],
-        "correct_answer": "Option B for medium question 5",
-        "explanation": "This is the explanation for medium question 5."
-      },
-      {
-        "id": "KAFK_MEDIUM_006",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Kafka for better results? Question #6",
+        "correct_answer": "Topics, Partitions, Producers, Consumers, and Consumer Groups provide the concrete foundation for executing partition keys for ordering",
+        "explanation": "Practitioners use Topics, Partitions, Producers, Consumers, and Consumer Groups to implement partition keys for ordering effectively.",
         "keywords": [
           "kafka",
-          "intermediate",
-          "application"
+          "integration"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "KAFK_MEDIUM_007",
+        "id": "TECH_KAFKA_MED_05",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How would you implement Kafka in a real-world scenario? Question #7",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which approach best prevents recurring mistakes in Apache Kafka?",
         "options": [
-          "Option A for medium question 7",
-          "Option B for medium question 7",
-          "Option C for medium question 7",
-          "Option D for medium question 7"
+          "Skipping peer review whenever timelines are tight",
+          "Standardizing choosing partition keys that distribute load evenly while preserving needed order and tracking consumer lag and broker throughput consistently",
+          "Relying solely on memory during high-pressure deadlines",
+          "Making undocumented changes directly in final deliverables"
         ],
-        "correct_answer": "Option B for medium question 7",
-        "explanation": "This is the explanation for medium question 7."
-      },
-      {
-        "id": "KAFK_MEDIUM_008",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Kafka integrate with other technologies? Question #8",
+        "correct_answer": "Standardizing choosing partition keys that distribute load evenly while preserving needed order and tracking consumer lag and broker throughput consistently",
+        "explanation": "Consistent choosing partition keys that distribute load evenly while preserving needed order paired with consumer lag and broker throughput tracking prevents repeat defects.",
         "keywords": [
           "kafka",
-          "intermediate",
-          "application"
+          "quality"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "KAFK_MEDIUM_009",
+        "id": "TECH_KAFKA_MED_06",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What best practices should be followed for Kafka? Question #9",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which scenario shows proper intermediate mastery of Apache Kafka?",
         "options": [
-          "Option A for medium question 9",
-          "Option B for medium question 9",
-          "Option C for medium question 9",
-          "Option D for medium question 9"
+          "Applying partition keys for ordering, consumer group rebalancing, and offset commits while upholding choosing partition keys that distribute load evenly while preserving needed order",
+          "Working in isolation without validating assumptions",
+          "Optimizing vanity outputs while ignoring core stakeholder needs",
+          "Copying unverified templates without adapting them to requirements"
         ],
-        "correct_answer": "Option B for medium question 9",
-        "explanation": "This is the explanation for medium question 9."
-      },
-      {
-        "id": "KAFK_MEDIUM_010",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Kafka compare to alternative approaches? Question #10",
+        "correct_answer": "Applying partition keys for ordering, consumer group rebalancing, and offset commits while upholding choosing partition keys that distribute load evenly while preserving needed order",
+        "explanation": "Intermediate proficiency combines partition keys for ordering, consumer group rebalancing, and offset commits with choosing partition keys that distribute load evenly while preserving needed order.",
         "keywords": [
           "kafka",
-          "intermediate",
-          "application"
+          "mastery"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "KAFK_MEDIUM_011",
+        "id": "TECH_KAFKA_MED_07",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How would you implement Kafka in a real-world scenario? Question #11",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When scaling Apache Kafka across a growing team, what becomes most critical?",
         "options": [
-          "Option A for medium question 11",
-          "Option B for medium question 11",
-          "Option C for medium question 11",
-          "Option D for medium question 11"
+          "Hiding {metric} results from contributors",
+          "Allowing every team member to invent incompatible conventions",
+          "Removing all automated or peer verification steps",
+          "Clear standards around append-only partitioned logs enabling pub-sub and replayable event streams and choosing partition keys that distribute load evenly while preserving needed order"
         ],
-        "correct_answer": "Option B for medium question 11",
-        "explanation": "This is the explanation for medium question 11."
-      },
-      {
-        "id": "KAFK_MEDIUM_012",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Kafka compare to alternative approaches? Question #12",
+        "correct_answer": "Clear standards around append-only partitioned logs enabling pub-sub and replayable event streams and choosing partition keys that distribute load evenly while preserving needed order",
+        "explanation": "Scaling Apache Kafka depends on shared standards for append-only partitioned logs enabling pub-sub and replayable event streams and choosing partition keys that distribute load evenly while preserving needed order.",
         "keywords": [
           "kafka",
-          "intermediate",
-          "application"
+          "scaling"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "KAFK_MEDIUM_013",
+        "id": "TECH_KAFKA_MED_08",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the key challenges when working with Kafka? Question #13",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "During a review of Apache Kafka deliverables, which question is most important to ask?",
         "options": [
-          "Option A for medium question 13",
-          "Option B for medium question 13",
-          "Option C for medium question 13",
-          "Option D for medium question 13"
+          "Can we ship this without checking edge cases or requirements?",
+          "How can we avoid documenting the rationale behind key choices?",
+          "Which verification steps can be skipped permanently?",
+          "Does this satisfy choosing partition keys that distribute load evenly while preserving needed order and measurably improve consumer lag and broker throughput?"
         ],
-        "correct_answer": "Option B for medium question 13",
-        "explanation": "This is the explanation for medium question 13."
-      },
-      {
-        "id": "KAFK_MEDIUM_014",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Kafka compare to alternative approaches? Question #14",
+        "correct_answer": "Does this satisfy choosing partition keys that distribute load evenly while preserving needed order and measurably improve consumer lag and broker throughput?",
+        "explanation": "Effective reviews verify adherence to choosing partition keys that distribute load evenly while preserving needed order and impact on consumer lag and broker throughput.",
         "keywords": [
           "kafka",
-          "intermediate",
-          "application"
+          "review"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "KAFK_MEDIUM_015",
+        "id": "TECH_KAFKA_MED_09",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How can you optimize Kafka for better results? Question #15",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which trade-off must practitioners manage regularly in Apache Kafka?",
         "options": [
-          "Option A for medium question 15",
-          "Option B for medium question 15",
-          "Option C for medium question 15",
-          "Option D for medium question 15"
+          "Balancing delivery speed against choosing partition keys that distribute load evenly while preserving needed order and consumer lag and broker throughput",
+          "Choosing between accurate results and complete guesswork",
+          "Deciding whether to track any requirements at all",
+          "Avoiding all collaboration with adjacent roles"
         ],
-        "correct_answer": "Option B for medium question 15",
-        "explanation": "This is the explanation for medium question 15."
-      },
-      {
-        "id": "KAFK_MEDIUM_016",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Kafka in a project? Question #16",
+        "correct_answer": "Balancing delivery speed against choosing partition keys that distribute load evenly while preserving needed order and consumer lag and broker throughput",
+        "explanation": "Real-world Apache Kafka requires balancing speed with choosing partition keys that distribute load evenly while preserving needed order and strong consumer lag and broker throughput.",
         "keywords": [
           "kafka",
-          "intermediate",
-          "application"
+          "tradeoffs"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "KAFK_MEDIUM_017",
+        "id": "TECH_KAFKA_MED_10",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the performance considerations for Kafka? Question #17",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What distinguishes an intermediate Apache Kafka practitioner from a beginner?",
         "options": [
-          "Option A for medium question 17",
-          "Option B for medium question 17",
-          "Option C for medium question 17",
-          "Option D for medium question 17"
+          "Avoiding feedback so work appears complete faster",
+          "Applying one rigid template regardless of context",
+          "Fluency with partition keys for ordering, consumer group rebalancing, and offset commits and proactive handling of edge cases",
+          "Memorizing buzzwords without applying them to real workflows"
         ],
-        "correct_answer": "Option B for medium question 17",
-        "explanation": "This is the explanation for medium question 17."
-      },
-      {
-        "id": "KAFK_MEDIUM_018",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Kafka compare to alternative approaches? Question #18",
+        "correct_answer": "Fluency with partition keys for ordering, consumer group rebalancing, and offset commits and proactive handling of edge cases",
+        "explanation": "Intermediate practitioners apply partition keys for ordering, consumer group rebalancing, and offset commits thoughtfully to handle real-world edge cases.",
         "keywords": [
           "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_MEDIUM_019",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Kafka? Question #19",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 19",
-          "Option B for medium question 19",
-          "Option C for medium question 19",
-          "Option D for medium question 19"
-        ],
-        "correct_answer": "Option B for medium question 19",
-        "explanation": "This is the explanation for medium question 19."
-      },
-      {
-        "id": "KAFK_MEDIUM_020",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Kafka compare to alternative approaches? Question #20",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_MEDIUM_021",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Kafka? Question #21",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 21",
-          "Option B for medium question 21",
-          "Option C for medium question 21",
-          "Option D for medium question 21"
-        ],
-        "correct_answer": "Option B for medium question 21",
-        "explanation": "This is the explanation for medium question 21."
-      },
-      {
-        "id": "KAFK_MEDIUM_022",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Kafka? Question #22",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_MEDIUM_023",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Kafka be avoided? Question #23",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 23",
-          "Option B for medium question 23",
-          "Option C for medium question 23",
-          "Option D for medium question 23"
-        ],
-        "correct_answer": "Option B for medium question 23",
-        "explanation": "This is the explanation for medium question 23."
-      },
-      {
-        "id": "KAFK_MEDIUM_024",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Kafka integrate with other technologies? Question #24",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_MEDIUM_025",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Kafka? Question #25",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 25",
-          "Option B for medium question 25",
-          "Option C for medium question 25",
-          "Option D for medium question 25"
-        ],
-        "correct_answer": "Option B for medium question 25",
-        "explanation": "This is the explanation for medium question 25."
-      },
-      {
-        "id": "KAFK_MEDIUM_026",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Kafka for better results? Question #26",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_MEDIUM_027",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Kafka? Question #27",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 27",
-          "Option B for medium question 27",
-          "Option C for medium question 27",
-          "Option D for medium question 27"
-        ],
-        "correct_answer": "Option B for medium question 27",
-        "explanation": "This is the explanation for medium question 27."
-      },
-      {
-        "id": "KAFK_MEDIUM_028",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Kafka? Question #28",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_MEDIUM_029",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Kafka in a real-world scenario? Question #29",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 29",
-          "Option B for medium question 29",
-          "Option C for medium question 29",
-          "Option D for medium question 29"
-        ],
-        "correct_answer": "Option B for medium question 29",
-        "explanation": "This is the explanation for medium question 29."
-      },
-      {
-        "id": "KAFK_MEDIUM_030",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Kafka in a real-world scenario? Question #30",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_MEDIUM_031",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Kafka in a project? Question #31",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 31",
-          "Option B for medium question 31",
-          "Option C for medium question 31",
-          "Option D for medium question 31"
-        ],
-        "correct_answer": "Option B for medium question 31",
-        "explanation": "This is the explanation for medium question 31."
-      },
-      {
-        "id": "KAFK_MEDIUM_032",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Kafka in a real-world scenario? Question #32",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_MEDIUM_033",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Kafka? Question #33",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 33",
-          "Option B for medium question 33",
-          "Option C for medium question 33",
-          "Option D for medium question 33"
-        ],
-        "correct_answer": "Option B for medium question 33",
-        "explanation": "This is the explanation for medium question 33."
-      },
-      {
-        "id": "KAFK_MEDIUM_034",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Kafka for better results? Question #34",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_MEDIUM_035",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Kafka integrate with other technologies? Question #35",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 35",
-          "Option B for medium question 35",
-          "Option C for medium question 35",
-          "Option D for medium question 35"
-        ],
-        "correct_answer": "Option B for medium question 35",
-        "explanation": "This is the explanation for medium question 35."
-      },
-      {
-        "id": "KAFK_MEDIUM_036",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Kafka in a real-world scenario? Question #36",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_MEDIUM_037",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Kafka in a real-world scenario? Question #37",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 37",
-          "Option B for medium question 37",
-          "Option C for medium question 37",
-          "Option D for medium question 37"
-        ],
-        "correct_answer": "Option B for medium question 37",
-        "explanation": "This is the explanation for medium question 37."
-      },
-      {
-        "id": "KAFK_MEDIUM_038",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Kafka? Question #38",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_MEDIUM_039",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Kafka? Question #39",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 39",
-          "Option B for medium question 39",
-          "Option C for medium question 39",
-          "Option D for medium question 39"
-        ],
-        "correct_answer": "Option B for medium question 39",
-        "explanation": "This is the explanation for medium question 39."
-      },
-      {
-        "id": "KAFK_MEDIUM_040",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Kafka? Question #40",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_MEDIUM_041",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Kafka? Question #41",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 41",
-          "Option B for medium question 41",
-          "Option C for medium question 41",
-          "Option D for medium question 41"
-        ],
-        "correct_answer": "Option B for medium question 41",
-        "explanation": "This is the explanation for medium question 41."
-      },
-      {
-        "id": "KAFK_MEDIUM_042",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Kafka? Question #42",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_MEDIUM_043",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Kafka for better results? Question #43",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 43",
-          "Option B for medium question 43",
-          "Option C for medium question 43",
-          "Option D for medium question 43"
-        ],
-        "correct_answer": "Option B for medium question 43",
-        "explanation": "This is the explanation for medium question 43."
-      },
-      {
-        "id": "KAFK_MEDIUM_044",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Kafka compare to alternative approaches? Question #44",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_MEDIUM_045",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Kafka integrate with other technologies? Question #45",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 45",
-          "Option B for medium question 45",
-          "Option C for medium question 45",
-          "Option D for medium question 45"
-        ],
-        "correct_answer": "Option B for medium question 45",
-        "explanation": "This is the explanation for medium question 45."
-      },
-      {
-        "id": "KAFK_MEDIUM_046",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Kafka? Question #46",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_MEDIUM_047",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Kafka be avoided? Question #47",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 47",
-          "Option B for medium question 47",
-          "Option C for medium question 47",
-          "Option D for medium question 47"
-        ],
-        "correct_answer": "Option B for medium question 47",
-        "explanation": "This is the explanation for medium question 47."
-      },
-      {
-        "id": "KAFK_MEDIUM_048",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Kafka be avoided? Question #48",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_MEDIUM_049",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Kafka? Question #49",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 49",
-          "Option B for medium question 49",
-          "Option C for medium question 49",
-          "Option D for medium question 49"
-        ],
-        "correct_answer": "Option B for medium question 49",
-        "explanation": "This is the explanation for medium question 49."
-      },
-      {
-        "id": "KAFK_MEDIUM_050",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Kafka? Question #50",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_MEDIUM_051",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Kafka for better results? Question #51",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 51",
-          "Option B for medium question 51",
-          "Option C for medium question 51",
-          "Option D for medium question 51"
-        ],
-        "correct_answer": "Option B for medium question 51",
-        "explanation": "This is the explanation for medium question 51."
-      },
-      {
-        "id": "KAFK_MEDIUM_052",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Kafka be avoided? Question #52",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_MEDIUM_053",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Kafka? Question #53",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 53",
-          "Option B for medium question 53",
-          "Option C for medium question 53",
-          "Option D for medium question 53"
-        ],
-        "correct_answer": "Option B for medium question 53",
-        "explanation": "This is the explanation for medium question 53."
-      },
-      {
-        "id": "KAFK_MEDIUM_054",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Kafka in a project? Question #54",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_MEDIUM_055",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Kafka in a project? Question #55",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 55",
-          "Option B for medium question 55",
-          "Option C for medium question 55",
-          "Option D for medium question 55"
-        ],
-        "correct_answer": "Option B for medium question 55",
-        "explanation": "This is the explanation for medium question 55."
-      },
-      {
-        "id": "KAFK_MEDIUM_056",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Kafka in a project? Question #56",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_MEDIUM_057",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Kafka in a project? Question #57",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 57",
-          "Option B for medium question 57",
-          "Option C for medium question 57",
-          "Option D for medium question 57"
-        ],
-        "correct_answer": "Option B for medium question 57",
-        "explanation": "This is the explanation for medium question 57."
-      },
-      {
-        "id": "KAFK_MEDIUM_058",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Kafka in a project? Question #58",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_MEDIUM_059",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Kafka for better results? Question #59",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 59",
-          "Option B for medium question 59",
-          "Option C for medium question 59",
-          "Option D for medium question 59"
-        ],
-        "correct_answer": "Option B for medium question 59",
-        "explanation": "This is the explanation for medium question 59."
-      },
-      {
-        "id": "KAFK_MEDIUM_060",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Kafka for better results? Question #60",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_MEDIUM_061",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Kafka in a project? Question #61",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 61",
-          "Option B for medium question 61",
-          "Option C for medium question 61",
-          "Option D for medium question 61"
-        ],
-        "correct_answer": "Option B for medium question 61",
-        "explanation": "This is the explanation for medium question 61."
-      },
-      {
-        "id": "KAFK_MEDIUM_062",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Kafka in a project? Question #62",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_MEDIUM_063",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Kafka compare to alternative approaches? Question #63",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 63",
-          "Option B for medium question 63",
-          "Option C for medium question 63",
-          "Option D for medium question 63"
-        ],
-        "correct_answer": "Option B for medium question 63",
-        "explanation": "This is the explanation for medium question 63."
-      },
-      {
-        "id": "KAFK_MEDIUM_064",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Kafka in a project? Question #64",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_MEDIUM_065",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Kafka in a real-world scenario? Question #65",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 65",
-          "Option B for medium question 65",
-          "Option C for medium question 65",
-          "Option D for medium question 65"
-        ],
-        "correct_answer": "Option B for medium question 65",
-        "explanation": "This is the explanation for medium question 65."
-      },
-      {
-        "id": "KAFK_MEDIUM_066",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Kafka compare to alternative approaches? Question #66",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_MEDIUM_067",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Kafka in a real-world scenario? Question #67",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 67",
-          "Option B for medium question 67",
-          "Option C for medium question 67",
-          "Option D for medium question 67"
-        ],
-        "correct_answer": "Option B for medium question 67",
-        "explanation": "This is the explanation for medium question 67."
-      },
-      {
-        "id": "KAFK_MEDIUM_068",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Kafka be avoided? Question #68",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_MEDIUM_069",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Kafka for better results? Question #69",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 69",
-          "Option B for medium question 69",
-          "Option C for medium question 69",
-          "Option D for medium question 69"
-        ],
-        "correct_answer": "Option B for medium question 69",
-        "explanation": "This is the explanation for medium question 69."
-      },
-      {
-        "id": "KAFK_MEDIUM_070",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Kafka in a project? Question #70",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_MEDIUM_071",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Kafka in a project? Question #71",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 71",
-          "Option B for medium question 71",
-          "Option C for medium question 71",
-          "Option D for medium question 71"
-        ],
-        "correct_answer": "Option B for medium question 71",
-        "explanation": "This is the explanation for medium question 71."
-      },
-      {
-        "id": "KAFK_MEDIUM_072",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Kafka for better results? Question #72",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_MEDIUM_073",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Kafka in a project? Question #73",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 73",
-          "Option B for medium question 73",
-          "Option C for medium question 73",
-          "Option D for medium question 73"
-        ],
-        "correct_answer": "Option B for medium question 73",
-        "explanation": "This is the explanation for medium question 73."
-      },
-      {
-        "id": "KAFK_MEDIUM_074",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Kafka for better results? Question #74",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_MEDIUM_075",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Kafka for better results? Question #75",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 75",
-          "Option B for medium question 75",
-          "Option C for medium question 75",
-          "Option D for medium question 75"
-        ],
-        "correct_answer": "Option B for medium question 75",
-        "explanation": "This is the explanation for medium question 75."
-      },
-      {
-        "id": "KAFK_MEDIUM_076",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Kafka be avoided? Question #76",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_MEDIUM_077",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Kafka? Question #77",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 77",
-          "Option B for medium question 77",
-          "Option C for medium question 77",
-          "Option D for medium question 77"
-        ],
-        "correct_answer": "Option B for medium question 77",
-        "explanation": "This is the explanation for medium question 77."
-      },
-      {
-        "id": "KAFK_MEDIUM_078",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Kafka in a project? Question #78",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_MEDIUM_079",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Kafka? Question #79",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 79",
-          "Option B for medium question 79",
-          "Option C for medium question 79",
-          "Option D for medium question 79"
-        ],
-        "correct_answer": "Option B for medium question 79",
-        "explanation": "This is the explanation for medium question 79."
-      },
-      {
-        "id": "KAFK_MEDIUM_080",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Kafka integrate with other technologies? Question #80",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_MEDIUM_081",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Kafka? Question #81",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 81",
-          "Option B for medium question 81",
-          "Option C for medium question 81",
-          "Option D for medium question 81"
-        ],
-        "correct_answer": "Option B for medium question 81",
-        "explanation": "This is the explanation for medium question 81."
-      },
-      {
-        "id": "KAFK_MEDIUM_082",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Kafka? Question #82",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_MEDIUM_083",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Kafka be avoided? Question #83",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 83",
-          "Option B for medium question 83",
-          "Option C for medium question 83",
-          "Option D for medium question 83"
-        ],
-        "correct_answer": "Option B for medium question 83",
-        "explanation": "This is the explanation for medium question 83."
-      },
-      {
-        "id": "KAFK_MEDIUM_084",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Kafka integrate with other technologies? Question #84",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_MEDIUM_085",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Kafka compare to alternative approaches? Question #85",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 85",
-          "Option B for medium question 85",
-          "Option C for medium question 85",
-          "Option D for medium question 85"
-        ],
-        "correct_answer": "Option B for medium question 85",
-        "explanation": "This is the explanation for medium question 85."
-      },
-      {
-        "id": "KAFK_MEDIUM_086",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Kafka? Question #86",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_MEDIUM_087",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Kafka in a project? Question #87",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 87",
-          "Option B for medium question 87",
-          "Option C for medium question 87",
-          "Option D for medium question 87"
-        ],
-        "correct_answer": "Option B for medium question 87",
-        "explanation": "This is the explanation for medium question 87."
-      },
-      {
-        "id": "KAFK_MEDIUM_088",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Kafka? Question #88",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_MEDIUM_089",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Kafka for better results? Question #89",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 89",
-          "Option B for medium question 89",
-          "Option C for medium question 89",
-          "Option D for medium question 89"
-        ],
-        "correct_answer": "Option B for medium question 89",
-        "explanation": "This is the explanation for medium question 89."
-      },
-      {
-        "id": "KAFK_MEDIUM_090",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Kafka in a real-world scenario? Question #90",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_MEDIUM_091",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Kafka? Question #91",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 91",
-          "Option B for medium question 91",
-          "Option C for medium question 91",
-          "Option D for medium question 91"
-        ],
-        "correct_answer": "Option B for medium question 91",
-        "explanation": "This is the explanation for medium question 91."
-      },
-      {
-        "id": "KAFK_MEDIUM_092",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Kafka? Question #92",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_MEDIUM_093",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Kafka compare to alternative approaches? Question #93",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 93",
-          "Option B for medium question 93",
-          "Option C for medium question 93",
-          "Option D for medium question 93"
-        ],
-        "correct_answer": "Option B for medium question 93",
-        "explanation": "This is the explanation for medium question 93."
-      },
-      {
-        "id": "KAFK_MEDIUM_094",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Kafka in a project? Question #94",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_MEDIUM_095",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Kafka? Question #95",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 95",
-          "Option B for medium question 95",
-          "Option C for medium question 95",
-          "Option D for medium question 95"
-        ],
-        "correct_answer": "Option B for medium question 95",
-        "explanation": "This is the explanation for medium question 95."
-      },
-      {
-        "id": "KAFK_MEDIUM_096",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Kafka in a real-world scenario? Question #96",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_MEDIUM_097",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Kafka in a project? Question #97",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 97",
-          "Option B for medium question 97",
-          "Option C for medium question 97",
-          "Option D for medium question 97"
-        ],
-        "correct_answer": "Option B for medium question 97",
-        "explanation": "This is the explanation for medium question 97."
-      },
-      {
-        "id": "KAFK_MEDIUM_098",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Kafka? Question #98",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_MEDIUM_099",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Kafka in a real-world scenario? Question #99",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 99",
-          "Option B for medium question 99",
-          "Option C for medium question 99",
-          "Option D for medium question 99"
-        ],
-        "correct_answer": "Option B for medium question 99",
-        "explanation": "This is the explanation for medium question 99."
-      },
-      {
-        "id": "KAFK_MEDIUM_100",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Kafka for better results? Question #100",
-        "keywords": [
-          "kafka",
-          "intermediate",
-          "application"
+          "proficiency"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -3409,1401 +414,202 @@
     ],
     "advanced": [
       {
-        "id": "KAFK_ADVANCED_001",
-        "type": "open",
+        "id": "TECH_KAFKA_ADV_01",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Kafka in high-volume applications. Question #1",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_002",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Kafka in an organization. Question #2",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_003",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Kafka in an organization. Question #3",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_004",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Kafka technology. Question #4",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_005",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Kafka. Question #5",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_006",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Kafka technology. Question #6",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_007",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Kafka in production systems. Question #7",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_008",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Kafka. Question #8",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_009",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Kafka implementations. Question #9",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_010",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Kafka in production systems. Question #10",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_011",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Kafka and related technologies. Question #11",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_012",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Kafka implementations. Question #12",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_013",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Kafka contributes to organizational success in complex scenarios. Question #13",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_014",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Kafka contributes to organizational success in complex scenarios. Question #14",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_015",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Kafka in high-volume applications. Question #15",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_016",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Kafka in production systems. Question #16",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_017",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Kafka and their trade-offs. Question #17",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_018",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Kafka in enterprise environments. Question #18",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_019",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Kafka contributes to organizational success in complex scenarios. Question #19",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_020",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Kafka and related technologies. Question #20",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_021",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Kafka. Question #21",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_022",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Kafka. Question #22",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_023",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Kafka in high-volume applications. Question #23",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_024",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Kafka implementations. Question #24",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_025",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Kafka in high-volume applications. Question #25",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_026",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Kafka implementations. Question #26",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_027",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Kafka in enterprise environments. Question #27",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_028",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Kafka and related technologies. Question #28",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_029",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Kafka and related technologies. Question #29",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_030",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Kafka and related technologies. Question #30",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_031",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Kafka. Question #31",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_032",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Kafka contributes to organizational success in complex scenarios. Question #32",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_033",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Kafka in enterprise environments. Question #33",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_034",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Kafka and related technologies. Question #34",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_035",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Kafka contributes to organizational success in complex scenarios. Question #35",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_036",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Kafka contributes to organizational success in complex scenarios. Question #36",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_037",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Kafka in high-volume applications. Question #37",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_038",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Kafka in enterprise environments. Question #38",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_039",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Kafka in an organization. Question #39",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_040",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Kafka in an organization. Question #40",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_041",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Kafka technology. Question #41",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_042",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Kafka in high-volume applications. Question #42",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_043",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Kafka in an organization. Question #43",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_044",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Kafka in high-volume applications. Question #44",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_045",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Kafka. Question #45",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_046",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Kafka in high-volume applications. Question #46",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_047",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Kafka in an organization. Question #47",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_048",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Kafka technology. Question #48",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_049",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Kafka in an organization. Question #49",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_050",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Kafka in an organization. Question #50",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_051",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Kafka implementations. Question #51",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_052",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Kafka in production systems. Question #52",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_053",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Kafka in high-volume applications. Question #53",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_054",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Kafka and their trade-offs. Question #54",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_055",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Kafka and their trade-offs. Question #55",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_056",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Kafka and their trade-offs. Question #56",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_057",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Kafka and related technologies. Question #57",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_058",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Kafka technology. Question #58",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_059",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Kafka technology. Question #59",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_060",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Kafka in production systems. Question #60",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_061",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Kafka technology. Question #61",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_062",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Kafka contributes to organizational success in complex scenarios. Question #62",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which complex challenge is characteristic of senior-level Apache Kafka?",
+        "options": [
+          "Customizing design systems without fighting framework specificity or bloating css",
+          "Diagnosing anrs (application not responding), memory leaks, and strict mode violations",
+          "Ensuring exactly-once semantics, managing lag spikes, and avoiding hot partitions",
+          "Bridging objective-c runtime selectors safely with swift modules"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_063",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Kafka in high-volume applications. Question #63",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_064",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Kafka and related technologies. Question #64",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_065",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Kafka in production systems. Question #65",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_066",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Kafka implementations. Question #66",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_067",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Kafka in enterprise environments. Question #67",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_068",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Kafka implementations. Question #68",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_069",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Kafka and related technologies. Question #69",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_070",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Kafka technology. Question #70",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_071",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Kafka contributes to organizational success in complex scenarios. Question #71",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_072",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Kafka in enterprise environments. Question #72",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_073",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Kafka in high-volume applications. Question #73",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_074",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Kafka in production systems. Question #74",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_075",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Kafka in production systems. Question #75",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_076",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Kafka in production systems. Question #76",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_077",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Kafka. Question #77",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_078",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Kafka in enterprise environments. Question #78",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_079",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Kafka contributes to organizational success in complex scenarios. Question #79",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_080",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Kafka in production systems. Question #80",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_081",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Kafka implementations. Question #81",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_082",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Kafka and their trade-offs. Question #82",
+        "correct_answer": "Ensuring exactly-once semantics, managing lag spikes, and avoiding hot partitions",
+        "explanation": "At an advanced level, Apache Kafka involves resolving ensuring exactly-once semantics, managing lag spikes, and avoiding hot partitions.",
         "keywords": [
           "kafka",
           "advanced",
-          "strategic",
-          "complex"
+          "challenge"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "KAFK_ADVANCED_083",
-        "type": "open",
+        "id": "TECH_KAFKA_ADV_02",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Kafka in enterprise environments. Question #83",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When confronted with ensuring exactly-once semantics, managing lag spikes, and avoiding hot partitions in Apache Kafka, what is the strongest architectural or strategic response?",
+        "options": [
+          "Ignore the warning signs until a major failure forces an emergency halt",
+          "Add unmonitored complexity without clear ownership",
+          "Apply temporary surface patches without measuring downstream effects",
+          "Address root causes systematically using choosing partition keys that distribute load evenly while preserving needed order and verify via consumer lag and broker throughput"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_084",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Kafka in high-volume applications. Question #84",
+        "correct_answer": "Address root causes systematically using choosing partition keys that distribute load evenly while preserving needed order and verify via consumer lag and broker throughput",
+        "explanation": "Senior execution resolves ensuring exactly-once semantics, managing lag spikes, and avoiding hot partitions at the root while measuring consumer lag and broker throughput.",
         "keywords": [
           "kafka",
-          "advanced",
-          "strategic",
-          "complex"
+          "strategy"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "KAFK_ADVANCED_085",
-        "type": "open",
+        "id": "TECH_KAFKA_ADV_03",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Assess the security implications of using Kafka in production systems. Question #85",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "How does ensuring exactly-once semantics, managing lag spikes, and avoiding hot partitions impact overall outcomes if left unaddressed in Apache Kafka?",
+        "options": [
+          "It degrades consumer lag and broker throughput and undermines streaming high-throughput, fault-tolerant real-time event data across services",
+          "It simplifies maintenance by removing guardrails",
+          "It only affects cosmetic details with zero operational risk",
+          "It automatically improves reliability over time"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_086",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Kafka in an organization. Question #86",
+        "correct_answer": "It degrades consumer lag and broker throughput and undermines streaming high-throughput, fault-tolerant real-time event data across services",
+        "explanation": "Unresolved ensuring exactly-once semantics, managing lag spikes, and avoiding hot partitions directly harms consumer lag and broker throughput and compromises streaming high-throughput, fault-tolerant real-time event data across services.",
         "keywords": [
           "kafka",
-          "advanced",
-          "strategic",
-          "complex"
+          "risk"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "KAFK_ADVANCED_087",
-        "type": "open",
+        "id": "TECH_KAFKA_ADV_04",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Kafka and their trade-offs. Question #87",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "In high-stakes environments, how should a lead practitioner govern Apache Kafka?",
+        "options": [
+          "Establish measurable guardrails around consumer lag and broker throughput and audit choosing partition keys that distribute load evenly while preserving needed order",
+          "Mandate manual sign-offs for every minor change without automation",
+          "Eliminate retrospectives to save meeting time",
+          "Optimize exclusively for short-term speed regardless of failure risk"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_088",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Kafka and related technologies. Question #88",
+        "correct_answer": "Establish measurable guardrails around consumer lag and broker throughput and audit choosing partition keys that distribute load evenly while preserving needed order",
+        "explanation": "Strong governance pairs choosing partition keys that distribute load evenly while preserving needed order with continuous tracking of consumer lag and broker throughput.",
         "keywords": [
           "kafka",
-          "advanced",
-          "strategic",
-          "complex"
+          "governance"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "KAFK_ADVANCED_089",
-        "type": "open",
+        "id": "TECH_KAFKA_ADV_05",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Assess the security implications of using Kafka in production systems. Question #89",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which advanced integration pattern elevates Apache Kafka across an organization?",
+        "options": [
+          "Deferring all quality checks until after customer impact",
+          "Siloing {name} knowledge with a single individual",
+          "Replacing structured standards with ad-hoc tribal knowledge",
+          "Combining partition keys for ordering, consumer group rebalancing, and offset commits with automated feedback loops on consumer lag and broker throughput"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_090",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Kafka in high-volume applications. Question #90",
+        "correct_answer": "Combining partition keys for ordering, consumer group rebalancing, and offset commits with automated feedback loops on consumer lag and broker throughput",
+        "explanation": "High-maturity organizations connect partition keys for ordering, consumer group rebalancing, and offset commits to continuous consumer lag and broker throughput feedback.",
         "keywords": [
           "kafka",
-          "advanced",
-          "strategic",
-          "complex"
+          "maturity"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "KAFK_ADVANCED_091",
-        "type": "open",
+        "id": "TECH_KAFKA_ADV_06",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Explain the complex interactions between Kafka and related technologies. Question #91",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When mentoring a team on Apache Kafka, which principle should you emphasize most?",
+        "options": [
+          "Avoiding cross-functional reviews to move faster",
+          "Never questioning legacy conventions even when requirements change",
+          "Treating symptoms quickly instead of investigating root causes",
+          "Choosing partition keys that distribute load evenly while preserving needed order as the safeguard against ensuring exactly-once semantics, managing lag spikes, and avoiding hot partitions"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_092",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Kafka. Question #92",
+        "correct_answer": "Choosing partition keys that distribute load evenly while preserving needed order as the safeguard against ensuring exactly-once semantics, managing lag spikes, and avoiding hot partitions",
+        "explanation": "Emphasizing choosing partition keys that distribute load evenly while preserving needed order equips teams to prevent ensuring exactly-once semantics, managing lag spikes, and avoiding hot partitions.",
         "keywords": [
           "kafka",
-          "advanced",
-          "strategic",
-          "complex"
+          "mentoring"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "KAFK_ADVANCED_093",
-        "type": "open",
+        "id": "TECH_KAFKA_ADV_07",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Kafka in an organization. Question #93",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "If two senior proposals for Apache Kafka conflict, how should you decide between them?",
+        "options": [
+          "Evaluate both objectively against consumer lag and broker throughput, risks of ensuring exactly-once semantics, managing lag spikes, and avoiding hot partitions, and streaming high-throughput, fault-tolerant real-time event data across services",
+          "Choose the newest trend without checking fit or risk",
+          "Avoid deciding and run both incompatible approaches simultaneously",
+          "Select whichever proposal has the longest slide deck"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_094",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Kafka in enterprise environments. Question #94",
+        "correct_answer": "Evaluate both objectively against consumer lag and broker throughput, risks of ensuring exactly-once semantics, managing lag spikes, and avoiding hot partitions, and streaming high-throughput, fault-tolerant real-time event data across services",
+        "explanation": "Objective evaluation weighs consumer lag and broker throughput, ensuring exactly-once semantics, managing lag spikes, and avoiding hot partitions risk, and alignment with streaming high-throughput, fault-tolerant real-time event data across services.",
         "keywords": [
           "kafka",
-          "advanced",
-          "strategic",
-          "complex"
+          "decision-making"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "KAFK_ADVANCED_095",
-        "type": "open",
+        "id": "TECH_KAFKA_ADV_08",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Kafka in enterprise environments. Question #95",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "What is the subtle risk of over-engineering Apache Kafka?",
+        "options": [
+          "Introducing unnecessary friction while failing to improve consumer lag and broker throughput or streaming high-throughput, fault-tolerant real-time event data across services",
+          "Making workflows too simple and easy to maintain",
+          "Reducing error rates faster than planned",
+          "Achieving excessively clear documentation for new team members"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_096",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Kafka. Question #96",
+        "correct_answer": "Introducing unnecessary friction while failing to improve consumer lag and broker throughput or streaming high-throughput, fault-tolerant real-time event data across services",
+        "explanation": "Over-engineering adds complexity without proportional gains in consumer lag and broker throughput or streaming high-throughput, fault-tolerant real-time event data across services.",
         "keywords": [
           "kafka",
-          "advanced",
-          "strategic",
-          "complex"
+          "over-engineering"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "KAFK_ADVANCED_097",
-        "type": "open",
+        "id": "TECH_KAFKA_ADV_09",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Kafka technology. Question #97",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "After an incident involving ensuring exactly-once semantics, managing lag spikes, and avoiding hot partitions in Apache Kafka, what should happen next?",
+        "options": [
+          "Stop using {tools} altogether without a replacement plan",
+          "Conduct a blameless root-cause review and strengthen choosing partition keys that distribute load evenly while preserving needed order",
+          "Hide the incident metrics so dashboards look unchanged",
+          "Blame a single contributor without improving the underlying workflow"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_098",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Kafka and related technologies. Question #98",
+        "correct_answer": "Conduct a blameless root-cause review and strengthen choosing partition keys that distribute load evenly while preserving needed order",
+        "explanation": "Blameless postmortems turn ensuring exactly-once semantics, managing lag spikes, and avoiding hot partitions incidents into durable improvements in choosing partition keys that distribute load evenly while preserving needed order.",
         "keywords": [
           "kafka",
-          "advanced",
-          "strategic",
-          "complex"
+          "postmortem"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "KAFK_ADVANCED_099",
-        "type": "open",
+        "id": "TECH_KAFKA_ADV_10",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Kafka. Question #99",
-        "keywords": [
-          "kafka",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which outcome best demonstrates senior mastery of Apache Kafka?",
+        "options": [
+          "Ignoring evolving requirements once initial setup is finished",
+          "Requiring constant heroic firefighting to keep basic workflows alive",
+          "Sustaining high consumer lag and broker throughput at scale while proactively preventing ensuring exactly-once semantics, managing lag spikes, and avoiding hot partitions",
+          "Delivering one-off results that cannot be repeated by the rest of the team"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "KAFK_ADVANCED_100",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Kafka. Question #100",
+        "correct_answer": "Sustaining high consumer lag and broker throughput at scale while proactively preventing ensuring exactly-once semantics, managing lag spikes, and avoiding hot partitions",
+        "explanation": "Senior mastery means repeatable excellence in consumer lag and broker throughput and resilience against ensuring exactly-once semantics, managing lag spikes, and avoiding hot partitions.",
         "keywords": [
           "kafka",
-          "advanced",
-          "strategic",
-          "complex"
+          "senior-mastery"
         ],
         "track": "technical",
         "round_type": "mcq"

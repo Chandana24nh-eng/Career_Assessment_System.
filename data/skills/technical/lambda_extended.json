@@ -1,0 +1,619 @@
+{
+  "skill_name": "AWS Lambda",
+  "skill_id": "lambda",
+  "track": "technical",
+  "description": "Technical assessment questions for AWS Lambda",
+  "questions": {
+    "easy": [
+      {
+        "id": "TECH_LAMBDA_EASY_01",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the primary purpose of AWS Lambda?",
+        "options": [
+          "Coordinating end-to-end flow of materials, info, and goods from suppliers to customers",
+          "Analyzing forces, materials, tolerances, and motion in physical systems",
+          "Running event-driven serverless functions without provisioning servers",
+          "Adding interactive behavior to web browsers and building node.js servers"
+        ],
+        "correct_answer": "Running event-driven serverless functions without provisioning servers",
+        "explanation": "AWS Lambda focuses on running event-driven serverless functions without provisioning servers.",
+        "keywords": [
+          "lambda",
+          "fundamentals",
+          "purpose"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LAMBDA_EASY_02",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which tools, elements, or concepts are most directly associated with AWS Lambda?",
+        "options": [
+          "Internal Tables, Data Dictionary, BAPI, and ALV",
+          "Event triggers, Execution Roles, and Pay-per-invocation",
+          "CSS Grid, Flexbox, and viewport media queries",
+          "Ticketing systems, Triage, Troubleshooting, and KB articles"
+        ],
+        "correct_answer": "Event triggers, Execution Roles, and Pay-per-invocation",
+        "explanation": "AWS Lambda commonly relies on Event triggers, Execution Roles, and Pay-per-invocation.",
+        "keywords": [
+          "lambda",
+          "tools",
+          "basics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LAMBDA_EASY_03",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which foundational concept is central to understanding AWS Lambda?",
+        "options": [
+          "Semantic html, keyboard focus order, alt text, and sufficient color contrast",
+          "Activity/view controller lifecycles, permissions, and offline storage",
+          "Stateless function handlers triggered by api gateway, s3, or sqs events",
+          "Mapping inputs, decision gates, roles, and outputs across enterprise systems"
+        ],
+        "correct_answer": "Stateless function handlers triggered by api gateway, s3, or sqs events",
+        "explanation": "A core foundation of AWS Lambda is stateless function handlers triggered by API Gateway, S3, or SQS events.",
+        "keywords": [
+          "lambda",
+          "core",
+          "concept"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LAMBDA_EASY_04",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which practice is recommended as a standard best practice in AWS Lambda?",
+        "options": [
+          "Validating behavior against explicit acceptance criteria rather than assumptions",
+          "Initializing sdk clients outside the handler to reuse connections across warm invocations",
+          "Assigning a single accountable process owner to every cross-functional workflow",
+          "Covering invalid inputs, boundary values, and error messages alongside happy paths"
+        ],
+        "correct_answer": "Initializing sdk clients outside the handler to reuse connections across warm invocations",
+        "explanation": "In AWS Lambda, initializing SDK clients outside the handler to reuse connections across warm invocations helps ensure consistent, reliable outcomes.",
+        "keywords": [
+          "lambda",
+          "best-practice"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LAMBDA_EASY_05",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which metric or standard is commonly tracked to evaluate success in AWS Lambda?",
+        "options": [
+          "Execution speed and dataframe memory usage",
+          "Cold start duration and invocation error rate",
+          "P95 api latency and 5xx error rate",
+          "Configuration drift incidents"
+        ],
+        "correct_answer": "Cold start duration and invocation error rate",
+        "explanation": "Cold start duration and invocation error rate is a standard indicator used to assess AWS Lambda.",
+        "keywords": [
+          "lambda",
+          "metrics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LAMBDA_EASY_06",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "When starting a task involving AWS Lambda, what should you prioritize first?",
+        "options": [
+          "Replacing Event triggers, Execution Roles, and Pay-per-invocation with unverified manual guesswork",
+          "Skipping validation and ignoring cold start duration and invocation error rate",
+          "Understanding stateless function handlers triggered by API Gateway, S3, or SQS events and applying initializing SDK clients outside the handler to reuse connections across warm invocations",
+          "Applying random changes without checking requirements or inputs"
+        ],
+        "correct_answer": "Understanding stateless function handlers triggered by API Gateway, S3, or SQS events and applying initializing SDK clients outside the handler to reuse connections across warm invocations",
+        "explanation": "Effective work in AWS Lambda starts with understanding stateless function handlers triggered by API Gateway, S3, or SQS events and following initializing SDK clients outside the handler to reuse connections across warm invocations.",
+        "keywords": [
+          "lambda",
+          "getting-started"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LAMBDA_EASY_07",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "In a team setting, why is AWS Lambda valuable?",
+        "options": [
+          "It guarantees zero planning is ever required on a project",
+          "It replaces all testing, verification, and peer review",
+          "It eliminates the need for any communication or documentation",
+          "It directly supports running event-driven serverless functions without provisioning servers"
+        ],
+        "correct_answer": "It directly supports running event-driven serverless functions without provisioning servers",
+        "explanation": "Teams rely on AWS Lambda specifically because it enables running event-driven serverless functions without provisioning servers.",
+        "keywords": [
+          "lambda",
+          "team-value"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LAMBDA_EASY_08",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which statement accurately describes a basic building block of AWS Lambda?",
+        "options": [
+          "It avoids Event triggers, Execution Roles, and Pay-per-invocation completely in favor of undocumented shortcuts",
+          "It combines Event triggers, Execution Roles, and Pay-per-invocation to achieve running event-driven serverless functions without provisioning servers",
+          "It is only useful when cold start duration and invocation error rate is completely ignored",
+          "It operates without any structured rules, inputs, or feedback"
+        ],
+        "correct_answer": "It combines Event triggers, Execution Roles, and Pay-per-invocation to achieve running event-driven serverless functions without provisioning servers",
+        "explanation": "AWS Lambda uses Event triggers, Execution Roles, and Pay-per-invocation in a structured way to achieve running event-driven serverless functions without provisioning servers.",
+        "keywords": [
+          "lambda",
+          "building-blocks"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LAMBDA_EASY_09",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What indicates a healthy baseline implementation of AWS Lambda?",
+        "options": [
+          "Leaving configurations and expectations undocumented",
+          "Consistent use of initializing SDK clients outside the handler to reuse connections across warm invocations with positive cold start duration and invocation error rate",
+          "Frequent ad-hoc fixes without tracking root causes",
+          "Bypassing quality checks to rush initial delivery"
+        ],
+        "correct_answer": "Consistent use of initializing SDK clients outside the handler to reuse connections across warm invocations with positive cold start duration and invocation error rate",
+        "explanation": "A strong baseline in AWS Lambda demonstrates initializing SDK clients outside the handler to reuse connections across warm invocations and healthy cold start duration and invocation error rate.",
+        "keywords": [
+          "lambda",
+          "baseline"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LAMBDA_EASY_10",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which of the following would be considered a common beginner mistake in AWS Lambda?",
+        "options": [
+          "Neglecting stateless function handlers triggered by API Gateway, S3, or SQS events and failing to apply initializing SDK clients outside the handler to reuse connections across warm invocations",
+          "Carefully utilizing Event triggers, Execution Roles, and Pay-per-invocation according to established standards",
+          "Aligning deliverables with running event-driven serverless functions without provisioning servers",
+          "Monitoring cold start duration and invocation error rate to confirm outcomes"
+        ],
+        "correct_answer": "Neglecting stateless function handlers triggered by API Gateway, S3, or SQS events and failing to apply initializing SDK clients outside the handler to reuse connections across warm invocations",
+        "explanation": "Beginners often overlook stateless function handlers triggered by API Gateway, S3, or SQS events or skip initializing SDK clients outside the handler to reuse connections across warm invocations, causing preventable errors.",
+        "keywords": [
+          "lambda",
+          "mistakes"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ],
+    "medium": [
+      {
+        "id": "TECH_LAMBDA_MED_01",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which intermediate technique or mechanism is essential for effective AWS Lambda?",
+        "options": [
+          "Parameterized tests, mocking dependencies, and parallel worker execution",
+          "Writing sigma/yara detection rules and tuning false positives",
+          "Memory/cpu scaling, environment variables, layers, and dead-letter queues",
+          "Automated testing gates, blue-green/canary deployments, and immutable infrastructure"
+        ],
+        "correct_answer": "Memory/cpu scaling, environment variables, layers, and dead-letter queues",
+        "explanation": "At an intermediate level, AWS Lambda requires mastering memory/CPU scaling, environment variables, layers, and dead-letter queues.",
+        "keywords": [
+          "lambda",
+          "intermediate",
+          "technique"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LAMBDA_MED_02",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "When applying AWS Lambda to a real project, how does memory/CPU scaling help?",
+        "options": [
+          "It removes the need to measure cold start duration and invocation error rate",
+          "It prevents other team members from reviewing your work",
+          "It improves reliability and supports running event-driven serverless functions without provisioning servers",
+          "It intentionally increases complexity with no measurable benefit"
+        ],
+        "correct_answer": "It improves reliability and supports running event-driven serverless functions without provisioning servers",
+        "explanation": "Using memory/CPU scaling strengthens execution and directly supports running event-driven serverless functions without provisioning servers.",
+        "keywords": [
+          "lambda",
+          "application"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LAMBDA_MED_03",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "If quality drops during a AWS Lambda workflow, what is the most effective diagnostic step?",
+        "options": [
+          "Proceed to final delivery without investigating the cause",
+          "Disable logging and metrics to speed up execution",
+          "Review how Event triggers, Execution Roles, and Pay-per-invocation are applied and verify cold start duration and invocation error rate",
+          "Ignore edge cases since they rarely occur in testing"
+        ],
+        "correct_answer": "Review how Event triggers, Execution Roles, and Pay-per-invocation are applied and verify cold start duration and invocation error rate",
+        "explanation": "Checking Event triggers, Execution Roles, and Pay-per-invocation usage and cold start duration and invocation error rate quickly isolates where AWS Lambda is failing.",
+        "keywords": [
+          "lambda",
+          "diagnostics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LAMBDA_MED_04",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "How do Event triggers, Execution Roles, and Pay-per-invocation relate to memory/CPU scaling in AWS Lambda?",
+        "options": [
+          "Event triggers, Execution Roles, and Pay-per-invocation only apply after memory/CPU scaling is removed",
+          "Event triggers, Execution Roles, and Pay-per-invocation provide the concrete foundation for executing memory/CPU scaling",
+          "Neither has any impact on project outcomes",
+          "They are mutually exclusive and cannot be used together"
+        ],
+        "correct_answer": "Event triggers, Execution Roles, and Pay-per-invocation provide the concrete foundation for executing memory/CPU scaling",
+        "explanation": "Practitioners use Event triggers, Execution Roles, and Pay-per-invocation to implement memory/CPU scaling effectively.",
+        "keywords": [
+          "lambda",
+          "integration"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LAMBDA_MED_05",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which approach best prevents recurring mistakes in AWS Lambda?",
+        "options": [
+          "Skipping peer review whenever timelines are tight",
+          "Relying solely on memory during high-pressure deadlines",
+          "Standardizing initializing SDK clients outside the handler to reuse connections across warm invocations and tracking cold start duration and invocation error rate consistently",
+          "Making undocumented changes directly in final deliverables"
+        ],
+        "correct_answer": "Standardizing initializing SDK clients outside the handler to reuse connections across warm invocations and tracking cold start duration and invocation error rate consistently",
+        "explanation": "Consistent initializing SDK clients outside the handler to reuse connections across warm invocations paired with cold start duration and invocation error rate tracking prevents repeat defects.",
+        "keywords": [
+          "lambda",
+          "quality"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LAMBDA_MED_06",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which scenario shows proper intermediate mastery of AWS Lambda?",
+        "options": [
+          "Working in isolation without validating assumptions",
+          "Optimizing vanity outputs while ignoring core stakeholder needs",
+          "Applying memory/CPU scaling, environment variables, layers, and dead-letter queues while upholding initializing SDK clients outside the handler to reuse connections across warm invocations",
+          "Copying unverified templates without adapting them to requirements"
+        ],
+        "correct_answer": "Applying memory/CPU scaling, environment variables, layers, and dead-letter queues while upholding initializing SDK clients outside the handler to reuse connections across warm invocations",
+        "explanation": "Intermediate proficiency combines memory/CPU scaling, environment variables, layers, and dead-letter queues with initializing SDK clients outside the handler to reuse connections across warm invocations.",
+        "keywords": [
+          "lambda",
+          "mastery"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LAMBDA_MED_07",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "When scaling AWS Lambda across a growing team, what becomes most critical?",
+        "options": [
+          "Removing all automated or peer verification steps",
+          "Allowing every team member to invent incompatible conventions",
+          "Clear standards around stateless function handlers triggered by API Gateway, S3, or SQS events and initializing SDK clients outside the handler to reuse connections across warm invocations",
+          "Hiding {metric} results from contributors"
+        ],
+        "correct_answer": "Clear standards around stateless function handlers triggered by API Gateway, S3, or SQS events and initializing SDK clients outside the handler to reuse connections across warm invocations",
+        "explanation": "Scaling AWS Lambda depends on shared standards for stateless function handlers triggered by API Gateway, S3, or SQS events and initializing SDK clients outside the handler to reuse connections across warm invocations.",
+        "keywords": [
+          "lambda",
+          "scaling"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LAMBDA_MED_08",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "During a review of AWS Lambda deliverables, which question is most important to ask?",
+        "options": [
+          "How can we avoid documenting the rationale behind key choices?",
+          "Can we ship this without checking edge cases or requirements?",
+          "Which verification steps can be skipped permanently?",
+          "Does this satisfy initializing SDK clients outside the handler to reuse connections across warm invocations and measurably improve cold start duration and invocation error rate?"
+        ],
+        "correct_answer": "Does this satisfy initializing SDK clients outside the handler to reuse connections across warm invocations and measurably improve cold start duration and invocation error rate?",
+        "explanation": "Effective reviews verify adherence to initializing SDK clients outside the handler to reuse connections across warm invocations and impact on cold start duration and invocation error rate.",
+        "keywords": [
+          "lambda",
+          "review"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LAMBDA_MED_09",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which trade-off must practitioners manage regularly in AWS Lambda?",
+        "options": [
+          "Deciding whether to track any requirements at all",
+          "Balancing delivery speed against initializing SDK clients outside the handler to reuse connections across warm invocations and cold start duration and invocation error rate",
+          "Avoiding all collaboration with adjacent roles",
+          "Choosing between accurate results and complete guesswork"
+        ],
+        "correct_answer": "Balancing delivery speed against initializing SDK clients outside the handler to reuse connections across warm invocations and cold start duration and invocation error rate",
+        "explanation": "Real-world AWS Lambda requires balancing speed with initializing SDK clients outside the handler to reuse connections across warm invocations and strong cold start duration and invocation error rate.",
+        "keywords": [
+          "lambda",
+          "tradeoffs"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LAMBDA_MED_10",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What distinguishes an intermediate AWS Lambda practitioner from a beginner?",
+        "options": [
+          "Applying one rigid template regardless of context",
+          "Avoiding feedback so work appears complete faster",
+          "Memorizing buzzwords without applying them to real workflows",
+          "Fluency with memory/CPU scaling, environment variables, layers, and dead-letter queues and proactive handling of edge cases"
+        ],
+        "correct_answer": "Fluency with memory/CPU scaling, environment variables, layers, and dead-letter queues and proactive handling of edge cases",
+        "explanation": "Intermediate practitioners apply memory/CPU scaling, environment variables, layers, and dead-letter queues thoughtfully to handle real-world edge cases.",
+        "keywords": [
+          "lambda",
+          "proficiency"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ],
+    "advanced": [
+      {
+        "id": "TECH_LAMBDA_ADV_01",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "Which complex challenge is characteristic of senior-level AWS Lambda?",
+        "options": [
+          "Diagnosing mtu/mss clamping issues and transitioning toward zero trust network access",
+          "Minimizing cold starts, managing vpc eni limits, and keeping functions idempotent",
+          "Avoiding stale backlogs and extracting defect density trends per module",
+          "Re-assessing supply-chain and third-party vendor risks after architecture changes"
+        ],
+        "correct_answer": "Minimizing cold starts, managing vpc eni limits, and keeping functions idempotent",
+        "explanation": "At an advanced level, AWS Lambda involves resolving minimizing cold starts, managing VPC ENI limits, and keeping functions idempotent.",
+        "keywords": [
+          "lambda",
+          "advanced",
+          "challenge"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LAMBDA_ADV_02",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "When confronted with minimizing cold starts, managing VPC ENI limits, and keeping functions idempotent in AWS Lambda, what is the strongest architectural or strategic response?",
+        "options": [
+          "Address root causes systematically using initializing SDK clients outside the handler to reuse connections across warm invocations and verify via cold start duration and invocation error rate",
+          "Ignore the warning signs until a major failure forces an emergency halt",
+          "Apply temporary surface patches without measuring downstream effects",
+          "Add unmonitored complexity without clear ownership"
+        ],
+        "correct_answer": "Address root causes systematically using initializing SDK clients outside the handler to reuse connections across warm invocations and verify via cold start duration and invocation error rate",
+        "explanation": "Senior execution resolves minimizing cold starts, managing VPC ENI limits, and keeping functions idempotent at the root while measuring cold start duration and invocation error rate.",
+        "keywords": [
+          "lambda",
+          "strategy"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LAMBDA_ADV_03",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "How does minimizing cold starts, managing VPC ENI limits, and keeping functions idempotent impact overall outcomes if left unaddressed in AWS Lambda?",
+        "options": [
+          "It automatically improves reliability over time",
+          "It simplifies maintenance by removing guardrails",
+          "It only affects cosmetic details with zero operational risk",
+          "It degrades cold start duration and invocation error rate and undermines running event-driven serverless functions without provisioning servers"
+        ],
+        "correct_answer": "It degrades cold start duration and invocation error rate and undermines running event-driven serverless functions without provisioning servers",
+        "explanation": "Unresolved minimizing cold starts, managing VPC ENI limits, and keeping functions idempotent directly harms cold start duration and invocation error rate and compromises running event-driven serverless functions without provisioning servers.",
+        "keywords": [
+          "lambda",
+          "risk"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LAMBDA_ADV_04",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "In high-stakes environments, how should a lead practitioner govern AWS Lambda?",
+        "options": [
+          "Optimize exclusively for short-term speed regardless of failure risk",
+          "Establish measurable guardrails around cold start duration and invocation error rate and audit initializing SDK clients outside the handler to reuse connections across warm invocations",
+          "Eliminate retrospectives to save meeting time",
+          "Mandate manual sign-offs for every minor change without automation"
+        ],
+        "correct_answer": "Establish measurable guardrails around cold start duration and invocation error rate and audit initializing SDK clients outside the handler to reuse connections across warm invocations",
+        "explanation": "Strong governance pairs initializing SDK clients outside the handler to reuse connections across warm invocations with continuous tracking of cold start duration and invocation error rate.",
+        "keywords": [
+          "lambda",
+          "governance"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LAMBDA_ADV_05",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "Which advanced integration pattern elevates AWS Lambda across an organization?",
+        "options": [
+          "Combining memory/CPU scaling, environment variables, layers, and dead-letter queues with automated feedback loops on cold start duration and invocation error rate",
+          "Deferring all quality checks until after customer impact",
+          "Siloing {name} knowledge with a single individual",
+          "Replacing structured standards with ad-hoc tribal knowledge"
+        ],
+        "correct_answer": "Combining memory/CPU scaling, environment variables, layers, and dead-letter queues with automated feedback loops on cold start duration and invocation error rate",
+        "explanation": "High-maturity organizations connect memory/CPU scaling, environment variables, layers, and dead-letter queues to continuous cold start duration and invocation error rate feedback.",
+        "keywords": [
+          "lambda",
+          "maturity"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LAMBDA_ADV_06",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "When mentoring a team on AWS Lambda, which principle should you emphasize most?",
+        "options": [
+          "Initializing sdk clients outside the handler to reuse connections across warm invocations as the safeguard against minimizing cold starts, managing VPC ENI limits, and keeping functions idempotent",
+          "Treating symptoms quickly instead of investigating root causes",
+          "Never questioning legacy conventions even when requirements change",
+          "Avoiding cross-functional reviews to move faster"
+        ],
+        "correct_answer": "Initializing sdk clients outside the handler to reuse connections across warm invocations as the safeguard against minimizing cold starts, managing VPC ENI limits, and keeping functions idempotent",
+        "explanation": "Emphasizing initializing SDK clients outside the handler to reuse connections across warm invocations equips teams to prevent minimizing cold starts, managing VPC ENI limits, and keeping functions idempotent.",
+        "keywords": [
+          "lambda",
+          "mentoring"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LAMBDA_ADV_07",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "If two senior proposals for AWS Lambda conflict, how should you decide between them?",
+        "options": [
+          "Avoid deciding and run both incompatible approaches simultaneously",
+          "Choose the newest trend without checking fit or risk",
+          "Select whichever proposal has the longest slide deck",
+          "Evaluate both objectively against cold start duration and invocation error rate, risks of minimizing cold starts, managing VPC ENI limits, and keeping functions idempotent, and running event-driven serverless functions without provisioning servers"
+        ],
+        "correct_answer": "Evaluate both objectively against cold start duration and invocation error rate, risks of minimizing cold starts, managing VPC ENI limits, and keeping functions idempotent, and running event-driven serverless functions without provisioning servers",
+        "explanation": "Objective evaluation weighs cold start duration and invocation error rate, minimizing cold starts, managing VPC ENI limits, and keeping functions idempotent risk, and alignment with running event-driven serverless functions without provisioning servers.",
+        "keywords": [
+          "lambda",
+          "decision-making"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LAMBDA_ADV_08",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "What is the subtle risk of over-engineering AWS Lambda?",
+        "options": [
+          "Introducing unnecessary friction while failing to improve cold start duration and invocation error rate or running event-driven serverless functions without provisioning servers",
+          "Reducing error rates faster than planned",
+          "Making workflows too simple and easy to maintain",
+          "Achieving excessively clear documentation for new team members"
+        ],
+        "correct_answer": "Introducing unnecessary friction while failing to improve cold start duration and invocation error rate or running event-driven serverless functions without provisioning servers",
+        "explanation": "Over-engineering adds complexity without proportional gains in cold start duration and invocation error rate or running event-driven serverless functions without provisioning servers.",
+        "keywords": [
+          "lambda",
+          "over-engineering"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LAMBDA_ADV_09",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "After an incident involving minimizing cold starts, managing VPC ENI limits, and keeping functions idempotent in AWS Lambda, what should happen next?",
+        "options": [
+          "Hide the incident metrics so dashboards look unchanged",
+          "Blame a single contributor without improving the underlying workflow",
+          "Stop using {tools} altogether without a replacement plan",
+          "Conduct a blameless root-cause review and strengthen initializing SDK clients outside the handler to reuse connections across warm invocations"
+        ],
+        "correct_answer": "Conduct a blameless root-cause review and strengthen initializing SDK clients outside the handler to reuse connections across warm invocations",
+        "explanation": "Blameless postmortems turn minimizing cold starts, managing VPC ENI limits, and keeping functions idempotent incidents into durable improvements in initializing SDK clients outside the handler to reuse connections across warm invocations.",
+        "keywords": [
+          "lambda",
+          "postmortem"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LAMBDA_ADV_10",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "Which outcome best demonstrates senior mastery of AWS Lambda?",
+        "options": [
+          "Ignoring evolving requirements once initial setup is finished",
+          "Sustaining high cold start duration and invocation error rate at scale while proactively preventing minimizing cold starts, managing VPC ENI limits, and keeping functions idempotent",
+          "Requiring constant heroic firefighting to keep basic workflows alive",
+          "Delivering one-off results that cannot be repeated by the rest of the team"
+        ],
+        "correct_answer": "Sustaining high cold start duration and invocation error rate at scale while proactively preventing minimizing cold starts, managing VPC ENI limits, and keeping functions idempotent",
+        "explanation": "Senior mastery means repeatable excellence in cold start duration and invocation error rate and resilience against minimizing cold starts, managing VPC ENI limits, and keeping functions idempotent.",
+        "keywords": [
+          "lambda",
+          "senior-mastery"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ]
+  }
+}

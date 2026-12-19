@@ -1,0 +1,619 @@
+{
+  "skill_name": "Apache JMeter",
+  "skill_id": "jmeter",
+  "track": "technical",
+  "description": "Technical assessment questions for Apache JMeter",
+  "questions": {
+    "easy": [
+      {
+        "id": "TECH_JMETER_EASY_01",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the primary purpose of Apache JMeter?",
+        "options": [
+          "Laying out reliable printed circuit boards with clean routing and manufacturability",
+          "Setting up software, network, and os parameters accurately and securely",
+          "Creating and running performance test plans for web, api, and database workloads",
+          "Identifying malicious activity early through telemetry, rules, and behavioral anomalies"
+        ],
+        "correct_answer": "Creating and running performance test plans for web, api, and database workloads",
+        "explanation": "Apache JMeter focuses on creating and running performance test plans for web, API, and database workloads.",
+        "keywords": [
+          "jmeter",
+          "fundamentals",
+          "purpose"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_JMETER_EASY_02",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which tools, elements, or concepts are most directly associated with Apache JMeter?",
+        "options": [
+          "MAC Tables, VLANs, Trunking (802.1Q), and STP",
+          "Thread Groups, Samplers, Listeners, and Assertions",
+          "CVSS scores, CVE scanners, and Patch SLAs",
+          "go mod and the Go compiler"
+        ],
+        "correct_answer": "Thread Groups, Samplers, Listeners, and Assertions",
+        "explanation": "Apache JMeter commonly relies on Thread Groups, Samplers, Listeners, and Assertions.",
+        "keywords": [
+          "jmeter",
+          "tools",
+          "basics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_JMETER_EASY_03",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which foundational concept is central to understanding Apache JMeter?",
+        "options": [
+          "Configuring thread groups, http request samplers, and response assertions",
+          "Sensors/actuators, lightweight mqtt pub/sub, and edge-to-cloud telemetry",
+          "Layers, activation functions (relu/gelu), loss functions, and gradient descent",
+          "Distinguishing defect prevention (qa) from defect detection (qc)"
+        ],
+        "correct_answer": "Configuring thread groups, http request samplers, and response assertions",
+        "explanation": "A core foundation of Apache JMeter is configuring Thread Groups, HTTP Request samplers, and Response Assertions.",
+        "keywords": [
+          "jmeter",
+          "core",
+          "concept"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_JMETER_EASY_04",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which practice is recommended as a standard best practice in Apache JMeter?",
+        "options": [
+          "Designing mobile-first with relative units (rem, %, vw) instead of fixed pixels",
+          "Using standard sap configuration before writing custom abap extensions",
+          "Always running actual load tests in jmeter cli (non-gui) mode",
+          "Failing fast on unit tests and never hardcoding secrets in pipeline yaml"
+        ],
+        "correct_answer": "Always running actual load tests in jmeter cli (non-gui) mode",
+        "explanation": "In Apache JMeter, always running actual load tests in JMeter CLI (non-GUI) mode helps ensure consistent, reliable outcomes.",
+        "keywords": [
+          "jmeter",
+          "best-practice"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_JMETER_EASY_05",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which metric or standard is commonly tracked to evaluate success in Apache JMeter?",
+        "options": [
+          "Dora metrics (deployment frequency, mttr)",
+          "Component render time and core web vitals",
+          "Samples/sec and error %",
+          "Bug reopen rate"
+        ],
+        "correct_answer": "Samples/sec and error %",
+        "explanation": "Samples/sec and error % is a standard indicator used to assess Apache JMeter.",
+        "keywords": [
+          "jmeter",
+          "metrics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_JMETER_EASY_06",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "When starting a task involving Apache JMeter, what should you prioritize first?",
+        "options": [
+          "Skipping validation and ignoring samples/sec and error %",
+          "Understanding configuring Thread Groups, HTTP Request samplers, and Response Assertions and applying always running actual load tests in JMeter CLI (non-GUI) mode",
+          "Applying random changes without checking requirements or inputs",
+          "Replacing Thread Groups, Samplers, Listeners, and Assertions with unverified manual guesswork"
+        ],
+        "correct_answer": "Understanding configuring Thread Groups, HTTP Request samplers, and Response Assertions and applying always running actual load tests in JMeter CLI (non-GUI) mode",
+        "explanation": "Effective work in Apache JMeter starts with understanding configuring Thread Groups, HTTP Request samplers, and Response Assertions and following always running actual load tests in JMeter CLI (non-GUI) mode.",
+        "keywords": [
+          "jmeter",
+          "getting-started"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_JMETER_EASY_07",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "In a team setting, why is Apache JMeter valuable?",
+        "options": [
+          "It replaces all testing, verification, and peer review",
+          "It eliminates the need for any communication or documentation",
+          "It guarantees zero planning is ever required on a project",
+          "It directly supports creating and running performance test plans for web, API, and database workloads"
+        ],
+        "correct_answer": "It directly supports creating and running performance test plans for web, API, and database workloads",
+        "explanation": "Teams rely on Apache JMeter specifically because it enables creating and running performance test plans for web, API, and database workloads.",
+        "keywords": [
+          "jmeter",
+          "team-value"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_JMETER_EASY_08",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which statement accurately describes a basic building block of Apache JMeter?",
+        "options": [
+          "It is only useful when samples/sec and error % is completely ignored",
+          "It combines Thread Groups, Samplers, Listeners, and Assertions to achieve creating and running performance test plans for web, API, and database workloads",
+          "It avoids Thread Groups, Samplers, Listeners, and Assertions completely in favor of undocumented shortcuts",
+          "It operates without any structured rules, inputs, or feedback"
+        ],
+        "correct_answer": "It combines Thread Groups, Samplers, Listeners, and Assertions to achieve creating and running performance test plans for web, API, and database workloads",
+        "explanation": "Apache JMeter uses Thread Groups, Samplers, Listeners, and Assertions in a structured way to achieve creating and running performance test plans for web, API, and database workloads.",
+        "keywords": [
+          "jmeter",
+          "building-blocks"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_JMETER_EASY_09",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What indicates a healthy baseline implementation of Apache JMeter?",
+        "options": [
+          "Frequent ad-hoc fixes without tracking root causes",
+          "Leaving configurations and expectations undocumented",
+          "Bypassing quality checks to rush initial delivery",
+          "Consistent use of always running actual load tests in JMeter CLI (non-GUI) mode with positive samples/sec and error %"
+        ],
+        "correct_answer": "Consistent use of always running actual load tests in JMeter CLI (non-GUI) mode with positive samples/sec and error %",
+        "explanation": "A strong baseline in Apache JMeter demonstrates always running actual load tests in JMeter CLI (non-GUI) mode and healthy samples/sec and error %.",
+        "keywords": [
+          "jmeter",
+          "baseline"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_JMETER_EASY_10",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which of the following would be considered a common beginner mistake in Apache JMeter?",
+        "options": [
+          "Aligning deliverables with creating and running performance test plans for web, API, and database workloads",
+          "Monitoring samples/sec and error % to confirm outcomes",
+          "Carefully utilizing Thread Groups, Samplers, Listeners, and Assertions according to established standards",
+          "Neglecting configuring Thread Groups, HTTP Request samplers, and Response Assertions and failing to apply always running actual load tests in JMeter CLI (non-GUI) mode"
+        ],
+        "correct_answer": "Neglecting configuring Thread Groups, HTTP Request samplers, and Response Assertions and failing to apply always running actual load tests in JMeter CLI (non-GUI) mode",
+        "explanation": "Beginners often overlook configuring Thread Groups, HTTP Request samplers, and Response Assertions or skip always running actual load tests in JMeter CLI (non-GUI) mode, causing preventable errors.",
+        "keywords": [
+          "jmeter",
+          "mistakes"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ],
+    "medium": [
+      {
+        "id": "TECH_JMETER_MED_01",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which intermediate technique or mechanism is essential for effective Apache JMeter?",
+        "options": [
+          "Key exchange, digital signatures, salts for password hashing, and tls certificates",
+          "Csv data set parameterization, regex/json extractors, and non-gui cli execution",
+          "Automating policy-as-code checks in ci/cd and regional data residency controls",
+          "Multi-stage builds, .dockerignore, bridge networks, and non-root container users"
+        ],
+        "correct_answer": "Csv data set parameterization, regex/json extractors, and non-gui cli execution",
+        "explanation": "At an intermediate level, Apache JMeter requires mastering CSV Data Set parameterization, regex/JSON extractors, and non-GUI CLI execution.",
+        "keywords": [
+          "jmeter",
+          "intermediate",
+          "technique"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_JMETER_MED_02",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "When applying Apache JMeter to a real project, how does CSV Data Set parameterization help?",
+        "options": [
+          "It improves reliability and supports creating and running performance test plans for web, API, and database workloads",
+          "It removes the need to measure samples/sec and error %",
+          "It intentionally increases complexity with no measurable benefit",
+          "It prevents other team members from reviewing your work"
+        ],
+        "correct_answer": "It improves reliability and supports creating and running performance test plans for web, API, and database workloads",
+        "explanation": "Using CSV Data Set parameterization strengthens execution and directly supports creating and running performance test plans for web, API, and database workloads.",
+        "keywords": [
+          "jmeter",
+          "application"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_JMETER_MED_03",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "If quality drops during a Apache JMeter workflow, what is the most effective diagnostic step?",
+        "options": [
+          "Disable logging and metrics to speed up execution",
+          "Ignore edge cases since they rarely occur in testing",
+          "Review how Thread Groups, Samplers, Listeners, and Assertions are applied and verify samples/sec and error %",
+          "Proceed to final delivery without investigating the cause"
+        ],
+        "correct_answer": "Review how Thread Groups, Samplers, Listeners, and Assertions are applied and verify samples/sec and error %",
+        "explanation": "Checking Thread Groups, Samplers, Listeners, and Assertions usage and samples/sec and error % quickly isolates where Apache JMeter is failing.",
+        "keywords": [
+          "jmeter",
+          "diagnostics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_JMETER_MED_04",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "How do Thread Groups, Samplers, Listeners, and Assertions relate to CSV Data Set parameterization in Apache JMeter?",
+        "options": [
+          "Neither has any impact on project outcomes",
+          "Thread Groups, Samplers, Listeners, and Assertions only apply after CSV Data Set parameterization is removed",
+          "They are mutually exclusive and cannot be used together",
+          "Thread Groups, Samplers, Listeners, and Assertions provide the concrete foundation for executing CSV Data Set parameterization"
+        ],
+        "correct_answer": "Thread Groups, Samplers, Listeners, and Assertions provide the concrete foundation for executing CSV Data Set parameterization",
+        "explanation": "Practitioners use Thread Groups, Samplers, Listeners, and Assertions to implement CSV Data Set parameterization effectively.",
+        "keywords": [
+          "jmeter",
+          "integration"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_JMETER_MED_05",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which approach best prevents recurring mistakes in Apache JMeter?",
+        "options": [
+          "Making undocumented changes directly in final deliverables",
+          "Skipping peer review whenever timelines are tight",
+          "Relying solely on memory during high-pressure deadlines",
+          "Standardizing always running actual load tests in JMeter CLI (non-GUI) mode and tracking samples/sec and error % consistently"
+        ],
+        "correct_answer": "Standardizing always running actual load tests in JMeter CLI (non-GUI) mode and tracking samples/sec and error % consistently",
+        "explanation": "Consistent always running actual load tests in JMeter CLI (non-GUI) mode paired with samples/sec and error % tracking prevents repeat defects.",
+        "keywords": [
+          "jmeter",
+          "quality"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_JMETER_MED_06",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which scenario shows proper intermediate mastery of Apache JMeter?",
+        "options": [
+          "Copying unverified templates without adapting them to requirements",
+          "Optimizing vanity outputs while ignoring core stakeholder needs",
+          "Applying CSV Data Set parameterization, regex/JSON extractors, and non-GUI CLI execution while upholding always running actual load tests in JMeter CLI (non-GUI) mode",
+          "Working in isolation without validating assumptions"
+        ],
+        "correct_answer": "Applying CSV Data Set parameterization, regex/JSON extractors, and non-GUI CLI execution while upholding always running actual load tests in JMeter CLI (non-GUI) mode",
+        "explanation": "Intermediate proficiency combines CSV Data Set parameterization, regex/JSON extractors, and non-GUI CLI execution with always running actual load tests in JMeter CLI (non-GUI) mode.",
+        "keywords": [
+          "jmeter",
+          "mastery"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_JMETER_MED_07",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "When scaling Apache JMeter across a growing team, what becomes most critical?",
+        "options": [
+          "Clear standards around configuring Thread Groups, HTTP Request samplers, and Response Assertions and always running actual load tests in JMeter CLI (non-GUI) mode",
+          "Removing all automated or peer verification steps",
+          "Hiding {metric} results from contributors",
+          "Allowing every team member to invent incompatible conventions"
+        ],
+        "correct_answer": "Clear standards around configuring Thread Groups, HTTP Request samplers, and Response Assertions and always running actual load tests in JMeter CLI (non-GUI) mode",
+        "explanation": "Scaling Apache JMeter depends on shared standards for configuring Thread Groups, HTTP Request samplers, and Response Assertions and always running actual load tests in JMeter CLI (non-GUI) mode.",
+        "keywords": [
+          "jmeter",
+          "scaling"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_JMETER_MED_08",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "During a review of Apache JMeter deliverables, which question is most important to ask?",
+        "options": [
+          "Does this satisfy always running actual load tests in JMeter CLI (non-GUI) mode and measurably improve samples/sec and error %?",
+          "Which verification steps can be skipped permanently?",
+          "How can we avoid documenting the rationale behind key choices?",
+          "Can we ship this without checking edge cases or requirements?"
+        ],
+        "correct_answer": "Does this satisfy always running actual load tests in JMeter CLI (non-GUI) mode and measurably improve samples/sec and error %?",
+        "explanation": "Effective reviews verify adherence to always running actual load tests in JMeter CLI (non-GUI) mode and impact on samples/sec and error %.",
+        "keywords": [
+          "jmeter",
+          "review"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_JMETER_MED_09",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which trade-off must practitioners manage regularly in Apache JMeter?",
+        "options": [
+          "Avoiding all collaboration with adjacent roles",
+          "Choosing between accurate results and complete guesswork",
+          "Deciding whether to track any requirements at all",
+          "Balancing delivery speed against always running actual load tests in JMeter CLI (non-GUI) mode and samples/sec and error %"
+        ],
+        "correct_answer": "Balancing delivery speed against always running actual load tests in JMeter CLI (non-GUI) mode and samples/sec and error %",
+        "explanation": "Real-world Apache JMeter requires balancing speed with always running actual load tests in JMeter CLI (non-GUI) mode and strong samples/sec and error %.",
+        "keywords": [
+          "jmeter",
+          "tradeoffs"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_JMETER_MED_10",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What distinguishes an intermediate Apache JMeter practitioner from a beginner?",
+        "options": [
+          "Avoiding feedback so work appears complete faster",
+          "Fluency with CSV Data Set parameterization, regex/JSON extractors, and non-GUI CLI execution and proactive handling of edge cases",
+          "Applying one rigid template regardless of context",
+          "Memorizing buzzwords without applying them to real workflows"
+        ],
+        "correct_answer": "Fluency with CSV Data Set parameterization, regex/JSON extractors, and non-GUI CLI execution and proactive handling of edge cases",
+        "explanation": "Intermediate practitioners apply CSV Data Set parameterization, regex/JSON extractors, and non-GUI CLI execution thoughtfully to handle real-world edge cases.",
+        "keywords": [
+          "jmeter",
+          "proficiency"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ],
+    "advanced": [
+      {
+        "id": "TECH_JMETER_ADV_01",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "Which complex challenge is characteristic of senior-level Apache JMeter?",
+        "options": [
+          "Designing rate limiting, caching headers (etag/cache-control), and backward compatibility",
+          "Running distributed jmeter load generators without saturating the test client",
+          "Preventing event loop blocking on cpu tasks and diagnosing memory leaks",
+          "Optimizing custom machine shapes, live migration behavior, and vpc peering"
+        ],
+        "correct_answer": "Running distributed jmeter load generators without saturating the test client",
+        "explanation": "At an advanced level, Apache JMeter involves resolving running distributed JMeter load generators without saturating the test client.",
+        "keywords": [
+          "jmeter",
+          "advanced",
+          "challenge"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_JMETER_ADV_02",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "When confronted with running distributed JMeter load generators without saturating the test client in Apache JMeter, what is the strongest architectural or strategic response?",
+        "options": [
+          "Ignore the warning signs until a major failure forces an emergency halt",
+          "Apply temporary surface patches without measuring downstream effects",
+          "Add unmonitored complexity without clear ownership",
+          "Address root causes systematically using always running actual load tests in JMeter CLI (non-GUI) mode and verify via samples/sec and error %"
+        ],
+        "correct_answer": "Address root causes systematically using always running actual load tests in JMeter CLI (non-GUI) mode and verify via samples/sec and error %",
+        "explanation": "Senior execution resolves running distributed JMeter load generators without saturating the test client at the root while measuring samples/sec and error %.",
+        "keywords": [
+          "jmeter",
+          "strategy"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_JMETER_ADV_03",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "How does running distributed JMeter load generators without saturating the test client impact overall outcomes if left unaddressed in Apache JMeter?",
+        "options": [
+          "It only affects cosmetic details with zero operational risk",
+          "It automatically improves reliability over time",
+          "It degrades samples/sec and error % and undermines creating and running performance test plans for web, API, and database workloads",
+          "It simplifies maintenance by removing guardrails"
+        ],
+        "correct_answer": "It degrades samples/sec and error % and undermines creating and running performance test plans for web, API, and database workloads",
+        "explanation": "Unresolved running distributed JMeter load generators without saturating the test client directly harms samples/sec and error % and compromises creating and running performance test plans for web, API, and database workloads.",
+        "keywords": [
+          "jmeter",
+          "risk"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_JMETER_ADV_04",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "In high-stakes environments, how should a lead practitioner govern Apache JMeter?",
+        "options": [
+          "Mandate manual sign-offs for every minor change without automation",
+          "Optimize exclusively for short-term speed regardless of failure risk",
+          "Eliminate retrospectives to save meeting time",
+          "Establish measurable guardrails around samples/sec and error % and audit always running actual load tests in JMeter CLI (non-GUI) mode"
+        ],
+        "correct_answer": "Establish measurable guardrails around samples/sec and error % and audit always running actual load tests in JMeter CLI (non-GUI) mode",
+        "explanation": "Strong governance pairs always running actual load tests in JMeter CLI (non-GUI) mode with continuous tracking of samples/sec and error %.",
+        "keywords": [
+          "jmeter",
+          "governance"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_JMETER_ADV_05",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "Which advanced integration pattern elevates Apache JMeter across an organization?",
+        "options": [
+          "Combining CSV Data Set parameterization, regex/JSON extractors, and non-GUI CLI execution with automated feedback loops on samples/sec and error %",
+          "Replacing structured standards with ad-hoc tribal knowledge",
+          "Siloing {name} knowledge with a single individual",
+          "Deferring all quality checks until after customer impact"
+        ],
+        "correct_answer": "Combining CSV Data Set parameterization, regex/JSON extractors, and non-GUI CLI execution with automated feedback loops on samples/sec and error %",
+        "explanation": "High-maturity organizations connect CSV Data Set parameterization, regex/JSON extractors, and non-GUI CLI execution to continuous samples/sec and error % feedback.",
+        "keywords": [
+          "jmeter",
+          "maturity"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_JMETER_ADV_06",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "When mentoring a team on Apache JMeter, which principle should you emphasize most?",
+        "options": [
+          "Always running actual load tests in jmeter cli (non-gui) mode as the safeguard against running distributed JMeter load generators without saturating the test client",
+          "Treating symptoms quickly instead of investigating root causes",
+          "Avoiding cross-functional reviews to move faster",
+          "Never questioning legacy conventions even when requirements change"
+        ],
+        "correct_answer": "Always running actual load tests in jmeter cli (non-gui) mode as the safeguard against running distributed JMeter load generators without saturating the test client",
+        "explanation": "Emphasizing always running actual load tests in JMeter CLI (non-GUI) mode equips teams to prevent running distributed JMeter load generators without saturating the test client.",
+        "keywords": [
+          "jmeter",
+          "mentoring"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_JMETER_ADV_07",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "If two senior proposals for Apache JMeter conflict, how should you decide between them?",
+        "options": [
+          "Evaluate both objectively against samples/sec and error %, risks of running distributed JMeter load generators without saturating the test client, and creating and running performance test plans for web, API, and database workloads",
+          "Select whichever proposal has the longest slide deck",
+          "Choose the newest trend without checking fit or risk",
+          "Avoid deciding and run both incompatible approaches simultaneously"
+        ],
+        "correct_answer": "Evaluate both objectively against samples/sec and error %, risks of running distributed JMeter load generators without saturating the test client, and creating and running performance test plans for web, API, and database workloads",
+        "explanation": "Objective evaluation weighs samples/sec and error %, running distributed JMeter load generators without saturating the test client risk, and alignment with creating and running performance test plans for web, API, and database workloads.",
+        "keywords": [
+          "jmeter",
+          "decision-making"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_JMETER_ADV_08",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "What is the subtle risk of over-engineering Apache JMeter?",
+        "options": [
+          "Reducing error rates faster than planned",
+          "Achieving excessively clear documentation for new team members",
+          "Introducing unnecessary friction while failing to improve samples/sec and error % or creating and running performance test plans for web, API, and database workloads",
+          "Making workflows too simple and easy to maintain"
+        ],
+        "correct_answer": "Introducing unnecessary friction while failing to improve samples/sec and error % or creating and running performance test plans for web, API, and database workloads",
+        "explanation": "Over-engineering adds complexity without proportional gains in samples/sec and error % or creating and running performance test plans for web, API, and database workloads.",
+        "keywords": [
+          "jmeter",
+          "over-engineering"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_JMETER_ADV_09",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "After an incident involving running distributed JMeter load generators without saturating the test client in Apache JMeter, what should happen next?",
+        "options": [
+          "Conduct a blameless root-cause review and strengthen always running actual load tests in JMeter CLI (non-GUI) mode",
+          "Blame a single contributor without improving the underlying workflow",
+          "Stop using {tools} altogether without a replacement plan",
+          "Hide the incident metrics so dashboards look unchanged"
+        ],
+        "correct_answer": "Conduct a blameless root-cause review and strengthen always running actual load tests in JMeter CLI (non-GUI) mode",
+        "explanation": "Blameless postmortems turn running distributed JMeter load generators without saturating the test client incidents into durable improvements in always running actual load tests in JMeter CLI (non-GUI) mode.",
+        "keywords": [
+          "jmeter",
+          "postmortem"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_JMETER_ADV_10",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "Which outcome best demonstrates senior mastery of Apache JMeter?",
+        "options": [
+          "Ignoring evolving requirements once initial setup is finished",
+          "Sustaining high samples/sec and error % at scale while proactively preventing running distributed JMeter load generators without saturating the test client",
+          "Delivering one-off results that cannot be repeated by the rest of the team",
+          "Requiring constant heroic firefighting to keep basic workflows alive"
+        ],
+        "correct_answer": "Sustaining high samples/sec and error % at scale while proactively preventing running distributed JMeter load generators without saturating the test client",
+        "explanation": "Senior mastery means repeatable excellence in samples/sec and error % and resilience against running distributed JMeter load generators without saturating the test client.",
+        "keywords": [
+          "jmeter",
+          "senior-mastery"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ]
+  }
+}

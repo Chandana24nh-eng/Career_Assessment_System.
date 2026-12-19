@@ -1,1705 +1,209 @@
 {
-  "skill_name": "Scada Extended",
-  "skill_id": "scada_extended",
-  "description": "Comprehensive Scada concepts and applications with extensive question coverage",
+  "skill_name": "SCADA Systems",
+  "skill_id": "scada",
+  "track": "technical",
+  "description": "Technical assessment questions for SCADA Systems",
   "questions": {
     "easy": [
       {
-        "id": "SCAD_EASY_001",
+        "id": "TECH_SCADA_EASY_01",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the basic concept of Scada? Question #1",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What is the primary purpose of SCADA Systems?",
         "options": [
-          "Option A for question 1",
-          "Option B for question 1",
-          "Option C for question 1",
-          "Option D for question 1"
+          "Monitoring and controlling distributed industrial plants from central hmi dashboards",
+          "Ethically simulating cyberattacks to uncover and remediate vulnerabilities",
+          "Making web pages load fast and respond smoothly to user interactions",
+          "Generating accurate automated data reports and dashboards from sql/bi systems"
         ],
-        "correct_answer": "Option A for question 1",
-        "explanation": "This is the explanation for question 1."
-      },
-      {
-        "id": "SCAD_EASY_002",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Scada? Question #2",
+        "correct_answer": "Monitoring and controlling distributed industrial plants from central hmi dashboards",
+        "explanation": "SCADA Systems focuses on monitoring and controlling distributed industrial plants from central HMI dashboards.",
         "keywords": [
           "scada",
-          "basic",
-          "fundamental"
+          "fundamentals",
+          "purpose"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SCAD_EASY_003",
+        "id": "TECH_SCADA_EASY_02",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which statement best describes Scada? Question #3",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which tools, elements, or concepts are most directly associated with SCADA Systems?",
         "options": [
-          "Option A for question 3",
-          "Option B for question 3",
-          "Option C for question 3",
-          "Option D for question 3"
+          "Time Zones, Buffers, Priorities, and Resource Allocation",
+          "RTUs, PLCs, HMIs, Alarms, and Historians",
+          "Arrays, Linked Lists, Hash Maps, Trees, and Graphs",
+          "Cmdlets (Verb-Noun), Pipelines, and Scripts"
         ],
-        "correct_answer": "Option A for question 3",
-        "explanation": "This is the explanation for question 3."
-      },
-      {
-        "id": "SCAD_EASY_004",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Scada? Question #4",
+        "correct_answer": "RTUs, PLCs, HMIs, Alarms, and Historians",
+        "explanation": "SCADA Systems commonly relies on RTUs, PLCs, HMIs, Alarms, and Historians.",
         "keywords": [
           "scada",
-          "basic",
-          "fundamental"
+          "tools",
+          "basics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SCAD_EASY_005",
+        "id": "TECH_SCADA_EASY_03",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What are the basic components of Scada? Question #5",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which foundational concept is central to understanding SCADA Systems?",
         "options": [
-          "Option A for question 5",
-          "Option B for question 5",
-          "Option C for question 5",
-          "Option D for question 5"
+          "Data acquisition from field rtus/plcs and operator visualization on hmis",
+          "Object-oriented classes, interfaces, and strong static typing",
+          "Usability heuristics, information architecture, and empathy for user goals",
+          "Encapsulating and encrypting network traffic over untrusted public networks"
         ],
-        "correct_answer": "Option A for question 5",
-        "explanation": "This is the explanation for question 5."
-      },
-      {
-        "id": "SCAD_EASY_006",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Scada benefit software development? Question #6",
+        "correct_answer": "Data acquisition from field rtus/plcs and operator visualization on hmis",
+        "explanation": "A core foundation of SCADA Systems is data acquisition from field RTUs/PLCs and operator visualization on HMIs.",
         "keywords": [
           "scada",
-          "basic",
-          "fundamental"
+          "core",
+          "concept"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SCAD_EASY_007",
+        "id": "TECH_SCADA_EASY_04",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "How does Scada benefit software development? Question #7",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which practice is recommended as a standard best practice in SCADA Systems?",
         "options": [
-          "Option A for question 7",
-          "Option B for question 7",
-          "Option C for question 7",
-          "Option D for question 7"
+          "Committing lockfiles (package-lock.json) so every build uses identical dependency versions",
+          "Never blocking inside an isr and minimizing shared mutable state between tasks",
+          "Isolating ot/scada control networks from corporate it networks via firewalls",
+          "Maintaining tested playbooks and offline immutable backups before incidents strike"
         ],
-        "correct_answer": "Option A for question 7",
-        "explanation": "This is the explanation for question 7."
-      },
-      {
-        "id": "SCAD_EASY_008",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Scada? Question #8",
+        "correct_answer": "Isolating ot/scada control networks from corporate it networks via firewalls",
+        "explanation": "In SCADA Systems, isolating OT/SCADA control networks from corporate IT networks via firewalls helps ensure consistent, reliable outcomes.",
         "keywords": [
           "scada",
-          "basic",
-          "fundamental"
+          "best-practice"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SCAD_EASY_009",
+        "id": "TECH_SCADA_EASY_05",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the main advantage of using Scada? Question #9",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which metric or standard is commonly tracked to evaluate success in SCADA Systems?",
         "options": [
-          "Option A for question 9",
-          "Option B for question 9",
-          "Option C for question 9",
-          "Option D for question 9"
+          "Dora metrics (deployment frequency, mttr)",
+          "Wcag aa compliance and axe-core zero violations",
+          "End-to-end sla adherence",
+          "Alarm response rate and telemetry uptime"
         ],
-        "correct_answer": "Option A for question 9",
-        "explanation": "This is the explanation for question 9."
-      },
-      {
-        "id": "SCAD_EASY_010",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Scada benefit software development? Question #10",
+        "correct_answer": "Alarm response rate and telemetry uptime",
+        "explanation": "Alarm response rate and telemetry uptime is a standard indicator used to assess SCADA Systems.",
         "keywords": [
           "scada",
-          "basic",
-          "fundamental"
+          "metrics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SCAD_EASY_011",
+        "id": "TECH_SCADA_EASY_06",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Scada? Question #11",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When starting a task involving SCADA Systems, what should you prioritize first?",
         "options": [
-          "Option A for question 11",
-          "Option B for question 11",
-          "Option C for question 11",
-          "Option D for question 11"
+          "Skipping validation and ignoring alarm response rate and telemetry uptime",
+          "Replacing RTUs, PLCs, HMIs, Alarms, and Historians with unverified manual guesswork",
+          "Understanding data acquisition from field RTUs/PLCs and operator visualization on HMIs and applying isolating OT/SCADA control networks from corporate IT networks via firewalls",
+          "Applying random changes without checking requirements or inputs"
         ],
-        "correct_answer": "Option A for question 11",
-        "explanation": "This is the explanation for question 11."
-      },
-      {
-        "id": "SCAD_EASY_012",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Scada? Question #12",
+        "correct_answer": "Understanding data acquisition from field RTUs/PLCs and operator visualization on HMIs and applying isolating OT/SCADA control networks from corporate IT networks via firewalls",
+        "explanation": "Effective work in SCADA Systems starts with understanding data acquisition from field RTUs/PLCs and operator visualization on HMIs and following isolating OT/SCADA control networks from corporate IT networks via firewalls.",
         "keywords": [
           "scada",
-          "basic",
-          "fundamental"
+          "getting-started"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SCAD_EASY_013",
+        "id": "TECH_SCADA_EASY_07",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the main advantage of using Scada? Question #13",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "In a team setting, why is SCADA Systems valuable?",
         "options": [
-          "Option A for question 13",
-          "Option B for question 13",
-          "Option C for question 13",
-          "Option D for question 13"
+          "It directly supports monitoring and controlling distributed industrial plants from central HMI dashboards",
+          "It guarantees zero planning is ever required on a project",
+          "It eliminates the need for any communication or documentation",
+          "It replaces all testing, verification, and peer review"
         ],
-        "correct_answer": "Option A for question 13",
-        "explanation": "This is the explanation for question 13."
-      },
-      {
-        "id": "SCAD_EASY_014",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Scada benefit software development? Question #14",
+        "correct_answer": "It directly supports monitoring and controlling distributed industrial plants from central HMI dashboards",
+        "explanation": "Teams rely on SCADA Systems specifically because it enables monitoring and controlling distributed industrial plants from central HMI dashboards.",
         "keywords": [
           "scada",
-          "basic",
-          "fundamental"
+          "team-value"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SCAD_EASY_015",
+        "id": "TECH_SCADA_EASY_08",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Scada? Question #15",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which statement accurately describes a basic building block of SCADA Systems?",
         "options": [
-          "Option A for question 15",
-          "Option B for question 15",
-          "Option C for question 15",
-          "Option D for question 15"
+          "It avoids RTUs, PLCs, HMIs, Alarms, and Historians completely in favor of undocumented shortcuts",
+          "It is only useful when alarm response rate and telemetry uptime is completely ignored",
+          "It combines RTUs, PLCs, HMIs, Alarms, and Historians to achieve monitoring and controlling distributed industrial plants from central HMI dashboards",
+          "It operates without any structured rules, inputs, or feedback"
         ],
-        "correct_answer": "Option A for question 15",
-        "explanation": "This is the explanation for question 15."
-      },
-      {
-        "id": "SCAD_EASY_016",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Scada? Question #16",
+        "correct_answer": "It combines RTUs, PLCs, HMIs, Alarms, and Historians to achieve monitoring and controlling distributed industrial plants from central HMI dashboards",
+        "explanation": "SCADA Systems uses RTUs, PLCs, HMIs, Alarms, and Historians in a structured way to achieve monitoring and controlling distributed industrial plants from central HMI dashboards.",
         "keywords": [
           "scada",
-          "basic",
-          "fundamental"
+          "building-blocks"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SCAD_EASY_017",
+        "id": "TECH_SCADA_EASY_09",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What does Scada stand for? Question #17",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What indicates a healthy baseline implementation of SCADA Systems?",
         "options": [
-          "Option A for question 17",
-          "Option B for question 17",
-          "Option C for question 17",
-          "Option D for question 17"
+          "Frequent ad-hoc fixes without tracking root causes",
+          "Consistent use of isolating OT/SCADA control networks from corporate IT networks via firewalls with positive alarm response rate and telemetry uptime",
+          "Bypassing quality checks to rush initial delivery",
+          "Leaving configurations and expectations undocumented"
         ],
-        "correct_answer": "Option A for question 17",
-        "explanation": "This is the explanation for question 17."
-      },
-      {
-        "id": "SCAD_EASY_018",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Scada? Question #18",
+        "correct_answer": "Consistent use of isolating OT/SCADA control networks from corporate IT networks via firewalls with positive alarm response rate and telemetry uptime",
+        "explanation": "A strong baseline in SCADA Systems demonstrates isolating OT/SCADA control networks from corporate IT networks via firewalls and healthy alarm response rate and telemetry uptime.",
         "keywords": [
           "scada",
-          "basic",
-          "fundamental"
+          "baseline"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SCAD_EASY_019",
+        "id": "TECH_SCADA_EASY_10",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "How does Scada benefit software development? Question #19",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which of the following would be considered a common beginner mistake in SCADA Systems?",
         "options": [
-          "Option A for question 19",
-          "Option B for question 19",
-          "Option C for question 19",
-          "Option D for question 19"
+          "Neglecting data acquisition from field RTUs/PLCs and operator visualization on HMIs and failing to apply isolating OT/SCADA control networks from corporate IT networks via firewalls",
+          "Aligning deliverables with monitoring and controlling distributed industrial plants from central HMI dashboards",
+          "Monitoring alarm response rate and telemetry uptime to confirm outcomes",
+          "Carefully utilizing RTUs, PLCs, HMIs, Alarms, and Historians according to established standards"
         ],
-        "correct_answer": "Option A for question 19",
-        "explanation": "This is the explanation for question 19."
-      },
-      {
-        "id": "SCAD_EASY_020",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Scada? Question #20",
+        "correct_answer": "Neglecting data acquisition from field RTUs/PLCs and operator visualization on HMIs and failing to apply isolating OT/SCADA control networks from corporate IT networks via firewalls",
+        "explanation": "Beginners often overlook data acquisition from field RTUs/PLCs and operator visualization on HMIs or skip isolating OT/SCADA control networks from corporate IT networks via firewalls, causing preventable errors.",
         "keywords": [
           "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_EASY_021",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Scada benefit software development? Question #21",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 21",
-          "Option B for question 21",
-          "Option C for question 21",
-          "Option D for question 21"
-        ],
-        "correct_answer": "Option A for question 21",
-        "explanation": "This is the explanation for question 21."
-      },
-      {
-        "id": "SCAD_EASY_022",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Scada? Question #22",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_EASY_023",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Scada stand for? Question #23",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 23",
-          "Option B for question 23",
-          "Option C for question 23",
-          "Option D for question 23"
-        ],
-        "correct_answer": "Option A for question 23",
-        "explanation": "This is the explanation for question 23."
-      },
-      {
-        "id": "SCAD_EASY_024",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Scada? Question #24",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_EASY_025",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Scada? Question #25",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 25",
-          "Option B for question 25",
-          "Option C for question 25",
-          "Option D for question 25"
-        ],
-        "correct_answer": "Option A for question 25",
-        "explanation": "This is the explanation for question 25."
-      },
-      {
-        "id": "SCAD_EASY_026",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Scada? Question #26",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_EASY_027",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Scada? Question #27",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 27",
-          "Option B for question 27",
-          "Option C for question 27",
-          "Option D for question 27"
-        ],
-        "correct_answer": "Option A for question 27",
-        "explanation": "This is the explanation for question 27."
-      },
-      {
-        "id": "SCAD_EASY_028",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Scada? Question #28",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_EASY_029",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Scada? Question #29",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 29",
-          "Option B for question 29",
-          "Option C for question 29",
-          "Option D for question 29"
-        ],
-        "correct_answer": "Option A for question 29",
-        "explanation": "This is the explanation for question 29."
-      },
-      {
-        "id": "SCAD_EASY_030",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Scada? Question #30",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_EASY_031",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Scada? Question #31",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 31",
-          "Option B for question 31",
-          "Option C for question 31",
-          "Option D for question 31"
-        ],
-        "correct_answer": "Option A for question 31",
-        "explanation": "This is the explanation for question 31."
-      },
-      {
-        "id": "SCAD_EASY_032",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Scada? Question #32",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_EASY_033",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Scada? Question #33",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 33",
-          "Option B for question 33",
-          "Option C for question 33",
-          "Option D for question 33"
-        ],
-        "correct_answer": "Option A for question 33",
-        "explanation": "This is the explanation for question 33."
-      },
-      {
-        "id": "SCAD_EASY_034",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Scada? Question #34",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_EASY_035",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Scada? Question #35",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 35",
-          "Option B for question 35",
-          "Option C for question 35",
-          "Option D for question 35"
-        ],
-        "correct_answer": "Option A for question 35",
-        "explanation": "This is the explanation for question 35."
-      },
-      {
-        "id": "SCAD_EASY_036",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Scada? Question #36",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_EASY_037",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Scada? Question #37",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 37",
-          "Option B for question 37",
-          "Option C for question 37",
-          "Option D for question 37"
-        ],
-        "correct_answer": "Option A for question 37",
-        "explanation": "This is the explanation for question 37."
-      },
-      {
-        "id": "SCAD_EASY_038",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Scada? Question #38",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_EASY_039",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Scada? Question #39",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 39",
-          "Option B for question 39",
-          "Option C for question 39",
-          "Option D for question 39"
-        ],
-        "correct_answer": "Option A for question 39",
-        "explanation": "This is the explanation for question 39."
-      },
-      {
-        "id": "SCAD_EASY_040",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Scada? Question #40",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_EASY_041",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Scada? Question #41",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 41",
-          "Option B for question 41",
-          "Option C for question 41",
-          "Option D for question 41"
-        ],
-        "correct_answer": "Option A for question 41",
-        "explanation": "This is the explanation for question 41."
-      },
-      {
-        "id": "SCAD_EASY_042",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Scada? Question #42",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_EASY_043",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Scada benefit software development? Question #43",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 43",
-          "Option B for question 43",
-          "Option C for question 43",
-          "Option D for question 43"
-        ],
-        "correct_answer": "Option A for question 43",
-        "explanation": "This is the explanation for question 43."
-      },
-      {
-        "id": "SCAD_EASY_044",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Scada stand for? Question #44",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_EASY_045",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Scada? Question #45",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 45",
-          "Option B for question 45",
-          "Option C for question 45",
-          "Option D for question 45"
-        ],
-        "correct_answer": "Option A for question 45",
-        "explanation": "This is the explanation for question 45."
-      },
-      {
-        "id": "SCAD_EASY_046",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Scada? Question #46",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_EASY_047",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Scada? Question #47",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 47",
-          "Option B for question 47",
-          "Option C for question 47",
-          "Option D for question 47"
-        ],
-        "correct_answer": "Option A for question 47",
-        "explanation": "This is the explanation for question 47."
-      },
-      {
-        "id": "SCAD_EASY_048",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Scada? Question #48",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_EASY_049",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Scada? Question #49",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 49",
-          "Option B for question 49",
-          "Option C for question 49",
-          "Option D for question 49"
-        ],
-        "correct_answer": "Option A for question 49",
-        "explanation": "This is the explanation for question 49."
-      },
-      {
-        "id": "SCAD_EASY_050",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Scada? Question #50",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_EASY_051",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Scada? Question #51",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 51",
-          "Option B for question 51",
-          "Option C for question 51",
-          "Option D for question 51"
-        ],
-        "correct_answer": "Option A for question 51",
-        "explanation": "This is the explanation for question 51."
-      },
-      {
-        "id": "SCAD_EASY_052",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Scada? Question #52",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_EASY_053",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Scada stand for? Question #53",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 53",
-          "Option B for question 53",
-          "Option C for question 53",
-          "Option D for question 53"
-        ],
-        "correct_answer": "Option A for question 53",
-        "explanation": "This is the explanation for question 53."
-      },
-      {
-        "id": "SCAD_EASY_054",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Scada? Question #54",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_EASY_055",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Scada? Question #55",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 55",
-          "Option B for question 55",
-          "Option C for question 55",
-          "Option D for question 55"
-        ],
-        "correct_answer": "Option A for question 55",
-        "explanation": "This is the explanation for question 55."
-      },
-      {
-        "id": "SCAD_EASY_056",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Scada? Question #56",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_EASY_057",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Scada benefit software development? Question #57",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 57",
-          "Option B for question 57",
-          "Option C for question 57",
-          "Option D for question 57"
-        ],
-        "correct_answer": "Option A for question 57",
-        "explanation": "This is the explanation for question 57."
-      },
-      {
-        "id": "SCAD_EASY_058",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Scada stand for? Question #58",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_EASY_059",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Scada? Question #59",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 59",
-          "Option B for question 59",
-          "Option C for question 59",
-          "Option D for question 59"
-        ],
-        "correct_answer": "Option A for question 59",
-        "explanation": "This is the explanation for question 59."
-      },
-      {
-        "id": "SCAD_EASY_060",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Scada? Question #60",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_EASY_061",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Scada? Question #61",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 61",
-          "Option B for question 61",
-          "Option C for question 61",
-          "Option D for question 61"
-        ],
-        "correct_answer": "Option A for question 61",
-        "explanation": "This is the explanation for question 61."
-      },
-      {
-        "id": "SCAD_EASY_062",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Scada? Question #62",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_EASY_063",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Scada stand for? Question #63",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 63",
-          "Option B for question 63",
-          "Option C for question 63",
-          "Option D for question 63"
-        ],
-        "correct_answer": "Option A for question 63",
-        "explanation": "This is the explanation for question 63."
-      },
-      {
-        "id": "SCAD_EASY_064",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Scada? Question #64",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_EASY_065",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Scada? Question #65",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 65",
-          "Option B for question 65",
-          "Option C for question 65",
-          "Option D for question 65"
-        ],
-        "correct_answer": "Option A for question 65",
-        "explanation": "This is the explanation for question 65."
-      },
-      {
-        "id": "SCAD_EASY_066",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Scada? Question #66",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_EASY_067",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Scada? Question #67",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 67",
-          "Option B for question 67",
-          "Option C for question 67",
-          "Option D for question 67"
-        ],
-        "correct_answer": "Option A for question 67",
-        "explanation": "This is the explanation for question 67."
-      },
-      {
-        "id": "SCAD_EASY_068",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Scada benefit software development? Question #68",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_EASY_069",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Scada? Question #69",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 69",
-          "Option B for question 69",
-          "Option C for question 69",
-          "Option D for question 69"
-        ],
-        "correct_answer": "Option A for question 69",
-        "explanation": "This is the explanation for question 69."
-      },
-      {
-        "id": "SCAD_EASY_070",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Scada? Question #70",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_EASY_071",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Scada benefit software development? Question #71",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 71",
-          "Option B for question 71",
-          "Option C for question 71",
-          "Option D for question 71"
-        ],
-        "correct_answer": "Option A for question 71",
-        "explanation": "This is the explanation for question 71."
-      },
-      {
-        "id": "SCAD_EASY_072",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Scada stand for? Question #72",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_EASY_073",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Scada? Question #73",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 73",
-          "Option B for question 73",
-          "Option C for question 73",
-          "Option D for question 73"
-        ],
-        "correct_answer": "Option A for question 73",
-        "explanation": "This is the explanation for question 73."
-      },
-      {
-        "id": "SCAD_EASY_074",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Scada? Question #74",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_EASY_075",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Scada? Question #75",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 75",
-          "Option B for question 75",
-          "Option C for question 75",
-          "Option D for question 75"
-        ],
-        "correct_answer": "Option A for question 75",
-        "explanation": "This is the explanation for question 75."
-      },
-      {
-        "id": "SCAD_EASY_076",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Scada? Question #76",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_EASY_077",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Scada? Question #77",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 77",
-          "Option B for question 77",
-          "Option C for question 77",
-          "Option D for question 77"
-        ],
-        "correct_answer": "Option A for question 77",
-        "explanation": "This is the explanation for question 77."
-      },
-      {
-        "id": "SCAD_EASY_078",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Scada? Question #78",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_EASY_079",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Scada stand for? Question #79",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 79",
-          "Option B for question 79",
-          "Option C for question 79",
-          "Option D for question 79"
-        ],
-        "correct_answer": "Option A for question 79",
-        "explanation": "This is the explanation for question 79."
-      },
-      {
-        "id": "SCAD_EASY_080",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Scada? Question #80",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_EASY_081",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Scada? Question #81",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 81",
-          "Option B for question 81",
-          "Option C for question 81",
-          "Option D for question 81"
-        ],
-        "correct_answer": "Option A for question 81",
-        "explanation": "This is the explanation for question 81."
-      },
-      {
-        "id": "SCAD_EASY_082",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Scada? Question #82",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_EASY_083",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Scada? Question #83",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 83",
-          "Option B for question 83",
-          "Option C for question 83",
-          "Option D for question 83"
-        ],
-        "correct_answer": "Option A for question 83",
-        "explanation": "This is the explanation for question 83."
-      },
-      {
-        "id": "SCAD_EASY_084",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Scada? Question #84",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_EASY_085",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Scada? Question #85",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 85",
-          "Option B for question 85",
-          "Option C for question 85",
-          "Option D for question 85"
-        ],
-        "correct_answer": "Option A for question 85",
-        "explanation": "This is the explanation for question 85."
-      },
-      {
-        "id": "SCAD_EASY_086",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Scada? Question #86",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_EASY_087",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Scada? Question #87",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 87",
-          "Option B for question 87",
-          "Option C for question 87",
-          "Option D for question 87"
-        ],
-        "correct_answer": "Option A for question 87",
-        "explanation": "This is the explanation for question 87."
-      },
-      {
-        "id": "SCAD_EASY_088",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Scada? Question #88",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_EASY_089",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Scada? Question #89",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 89",
-          "Option B for question 89",
-          "Option C for question 89",
-          "Option D for question 89"
-        ],
-        "correct_answer": "Option A for question 89",
-        "explanation": "This is the explanation for question 89."
-      },
-      {
-        "id": "SCAD_EASY_090",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Scada? Question #90",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_EASY_091",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Scada benefit software development? Question #91",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 91",
-          "Option B for question 91",
-          "Option C for question 91",
-          "Option D for question 91"
-        ],
-        "correct_answer": "Option A for question 91",
-        "explanation": "This is the explanation for question 91."
-      },
-      {
-        "id": "SCAD_EASY_092",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Scada? Question #92",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_EASY_093",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Scada stand for? Question #93",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 93",
-          "Option B for question 93",
-          "Option C for question 93",
-          "Option D for question 93"
-        ],
-        "correct_answer": "Option A for question 93",
-        "explanation": "This is the explanation for question 93."
-      },
-      {
-        "id": "SCAD_EASY_094",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Scada? Question #94",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_EASY_095",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Scada stand for? Question #95",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 95",
-          "Option B for question 95",
-          "Option C for question 95",
-          "Option D for question 95"
-        ],
-        "correct_answer": "Option A for question 95",
-        "explanation": "This is the explanation for question 95."
-      },
-      {
-        "id": "SCAD_EASY_096",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Scada stand for? Question #96",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_EASY_097",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Scada? Question #97",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 97",
-          "Option B for question 97",
-          "Option C for question 97",
-          "Option D for question 97"
-        ],
-        "correct_answer": "Option A for question 97",
-        "explanation": "This is the explanation for question 97."
-      },
-      {
-        "id": "SCAD_EASY_098",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Scada? Question #98",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_EASY_099",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Scada? Question #99",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 99",
-          "Option B for question 99",
-          "Option C for question 99",
-          "Option D for question 99"
-        ],
-        "correct_answer": "Option A for question 99",
-        "explanation": "This is the explanation for question 99."
-      },
-      {
-        "id": "SCAD_EASY_100",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Scada? Question #100",
-        "keywords": [
-          "scada",
-          "basic",
-          "fundamental"
+          "mistakes"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -1707,1701 +211,202 @@
     ],
     "medium": [
       {
-        "id": "SCAD_MEDIUM_001",
+        "id": "TECH_SCADA_MED_01",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How can you optimize Scada for better results? Question #1",
+        "question": "Which intermediate technique or mechanism is essential for effective SCADA Systems?",
+        "options": [
+          "Conducting safety walkthroughs, near-miss reporting, and ergonomics checks",
+          "Alarm prioritization, historical trend logging, and communication polling",
+          "Scheduling preventive maintenance vs costly reactive emergency repairs",
+          "Memory/cpu scaling, environment variables, layers, and dead-letter queues"
+        ],
+        "correct_answer": "Alarm prioritization, historical trend logging, and communication polling",
+        "explanation": "At an intermediate level, SCADA Systems requires mastering alarm prioritization, historical trend logging, and communication polling.",
         "keywords": [
           "scada",
           "intermediate",
-          "application"
+          "technique"
         ],
         "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 1",
-          "Option B for medium question 1",
-          "Option C for medium question 1",
-          "Option D for medium question 1"
-        ],
-        "correct_answer": "Option B for medium question 1",
-        "explanation": "This is the explanation for medium question 1."
+        "round_type": "mcq"
       },
       {
-        "id": "SCAD_MEDIUM_002",
-        "type": "open",
+        "id": "TECH_SCADA_MED_02",
+        "type": "mcq",
         "difficulty": "medium",
-        "question": "When should you use Scada in a project? Question #2",
+        "question": "When applying SCADA Systems to a real project, how does alarm prioritization help?",
+        "options": [
+          "It removes the need to measure alarm response rate and telemetry uptime",
+          "It improves reliability and supports monitoring and controlling distributed industrial plants from central HMI dashboards",
+          "It intentionally increases complexity with no measurable benefit",
+          "It prevents other team members from reviewing your work"
+        ],
+        "correct_answer": "It improves reliability and supports monitoring and controlling distributed industrial plants from central HMI dashboards",
+        "explanation": "Using alarm prioritization strengthens execution and directly supports monitoring and controlling distributed industrial plants from central HMI dashboards.",
         "keywords": [
           "scada",
-          "intermediate",
           "application"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SCAD_MEDIUM_003",
+        "id": "TECH_SCADA_MED_03",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "When should you use Scada in a project? Question #3",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "If quality drops during a SCADA Systems workflow, what is the most effective diagnostic step?",
         "options": [
-          "Option A for medium question 3",
-          "Option B for medium question 3",
-          "Option C for medium question 3",
-          "Option D for medium question 3"
+          "Disable logging and metrics to speed up execution",
+          "Ignore edge cases since they rarely occur in testing",
+          "Proceed to final delivery without investigating the cause",
+          "Review how RTUs, PLCs, HMIs, Alarms, and Historians are applied and verify alarm response rate and telemetry uptime"
         ],
-        "correct_answer": "Option B for medium question 3",
-        "explanation": "This is the explanation for medium question 3."
-      },
-      {
-        "id": "SCAD_MEDIUM_004",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Scada? Question #4",
+        "correct_answer": "Review how RTUs, PLCs, HMIs, Alarms, and Historians are applied and verify alarm response rate and telemetry uptime",
+        "explanation": "Checking RTUs, PLCs, HMIs, Alarms, and Historians usage and alarm response rate and telemetry uptime quickly isolates where SCADA Systems is failing.",
         "keywords": [
           "scada",
-          "intermediate",
-          "application"
+          "diagnostics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SCAD_MEDIUM_005",
+        "id": "TECH_SCADA_MED_04",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the key challenges when working with Scada? Question #5",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "How do RTUs, PLCs, HMIs, Alarms, and Historians relate to alarm prioritization in SCADA Systems?",
         "options": [
-          "Option A for medium question 5",
-          "Option B for medium question 5",
-          "Option C for medium question 5",
-          "Option D for medium question 5"
+          "RTUs, PLCs, HMIs, Alarms, and Historians provide the concrete foundation for executing alarm prioritization",
+          "RTUs, PLCs, HMIs, Alarms, and Historians only apply after alarm prioritization is removed",
+          "They are mutually exclusive and cannot be used together",
+          "Neither has any impact on project outcomes"
         ],
-        "correct_answer": "Option B for medium question 5",
-        "explanation": "This is the explanation for medium question 5."
-      },
-      {
-        "id": "SCAD_MEDIUM_006",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Scada? Question #6",
+        "correct_answer": "RTUs, PLCs, HMIs, Alarms, and Historians provide the concrete foundation for executing alarm prioritization",
+        "explanation": "Practitioners use RTUs, PLCs, HMIs, Alarms, and Historians to implement alarm prioritization effectively.",
         "keywords": [
           "scada",
-          "intermediate",
-          "application"
+          "integration"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SCAD_MEDIUM_007",
+        "id": "TECH_SCADA_MED_05",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the performance considerations for Scada? Question #7",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which approach best prevents recurring mistakes in SCADA Systems?",
         "options": [
-          "Option A for medium question 7",
-          "Option B for medium question 7",
-          "Option C for medium question 7",
-          "Option D for medium question 7"
+          "Making undocumented changes directly in final deliverables",
+          "Relying solely on memory during high-pressure deadlines",
+          "Skipping peer review whenever timelines are tight",
+          "Standardizing isolating OT/SCADA control networks from corporate IT networks via firewalls and tracking alarm response rate and telemetry uptime consistently"
         ],
-        "correct_answer": "Option B for medium question 7",
-        "explanation": "This is the explanation for medium question 7."
-      },
-      {
-        "id": "SCAD_MEDIUM_008",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Scada? Question #8",
+        "correct_answer": "Standardizing isolating OT/SCADA control networks from corporate IT networks via firewalls and tracking alarm response rate and telemetry uptime consistently",
+        "explanation": "Consistent isolating OT/SCADA control networks from corporate IT networks via firewalls paired with alarm response rate and telemetry uptime tracking prevents repeat defects.",
         "keywords": [
           "scada",
-          "intermediate",
-          "application"
+          "quality"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SCAD_MEDIUM_009",
+        "id": "TECH_SCADA_MED_06",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the key challenges when working with Scada? Question #9",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which scenario shows proper intermediate mastery of SCADA Systems?",
         "options": [
-          "Option A for medium question 9",
-          "Option B for medium question 9",
-          "Option C for medium question 9",
-          "Option D for medium question 9"
+          "Working in isolation without validating assumptions",
+          "Optimizing vanity outputs while ignoring core stakeholder needs",
+          "Copying unverified templates without adapting them to requirements",
+          "Applying alarm prioritization, historical trend logging, and communication polling while upholding isolating OT/SCADA control networks from corporate IT networks via firewalls"
         ],
-        "correct_answer": "Option B for medium question 9",
-        "explanation": "This is the explanation for medium question 9."
-      },
-      {
-        "id": "SCAD_MEDIUM_010",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Scada for better results? Question #10",
+        "correct_answer": "Applying alarm prioritization, historical trend logging, and communication polling while upholding isolating OT/SCADA control networks from corporate IT networks via firewalls",
+        "explanation": "Intermediate proficiency combines alarm prioritization, historical trend logging, and communication polling with isolating OT/SCADA control networks from corporate IT networks via firewalls.",
         "keywords": [
           "scada",
-          "intermediate",
-          "application"
+          "mastery"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SCAD_MEDIUM_011",
+        "id": "TECH_SCADA_MED_07",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Scada compare to alternative approaches? Question #11",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When scaling SCADA Systems across a growing team, what becomes most critical?",
         "options": [
-          "Option A for medium question 11",
-          "Option B for medium question 11",
-          "Option C for medium question 11",
-          "Option D for medium question 11"
+          "Allowing every team member to invent incompatible conventions",
+          "Hiding {metric} results from contributors",
+          "Clear standards around data acquisition from field RTUs/PLCs and operator visualization on HMIs and isolating OT/SCADA control networks from corporate IT networks via firewalls",
+          "Removing all automated or peer verification steps"
         ],
-        "correct_answer": "Option B for medium question 11",
-        "explanation": "This is the explanation for medium question 11."
-      },
-      {
-        "id": "SCAD_MEDIUM_012",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Scada? Question #12",
+        "correct_answer": "Clear standards around data acquisition from field RTUs/PLCs and operator visualization on HMIs and isolating OT/SCADA control networks from corporate IT networks via firewalls",
+        "explanation": "Scaling SCADA Systems depends on shared standards for data acquisition from field RTUs/PLCs and operator visualization on HMIs and isolating OT/SCADA control networks from corporate IT networks via firewalls.",
         "keywords": [
           "scada",
-          "intermediate",
-          "application"
+          "scaling"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SCAD_MEDIUM_013",
+        "id": "TECH_SCADA_MED_08",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are common pitfalls when using Scada? Question #13",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "During a review of SCADA Systems deliverables, which question is most important to ask?",
         "options": [
-          "Option A for medium question 13",
-          "Option B for medium question 13",
-          "Option C for medium question 13",
-          "Option D for medium question 13"
+          "Which verification steps can be skipped permanently?",
+          "Does this satisfy isolating OT/SCADA control networks from corporate IT networks via firewalls and measurably improve alarm response rate and telemetry uptime?",
+          "Can we ship this without checking edge cases or requirements?",
+          "How can we avoid documenting the rationale behind key choices?"
         ],
-        "correct_answer": "Option B for medium question 13",
-        "explanation": "This is the explanation for medium question 13."
-      },
-      {
-        "id": "SCAD_MEDIUM_014",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Scada for better results? Question #14",
+        "correct_answer": "Does this satisfy isolating OT/SCADA control networks from corporate IT networks via firewalls and measurably improve alarm response rate and telemetry uptime?",
+        "explanation": "Effective reviews verify adherence to isolating OT/SCADA control networks from corporate IT networks via firewalls and impact on alarm response rate and telemetry uptime.",
         "keywords": [
           "scada",
-          "intermediate",
-          "application"
+          "review"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SCAD_MEDIUM_015",
+        "id": "TECH_SCADA_MED_09",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How can you optimize Scada for better results? Question #15",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which trade-off must practitioners manage regularly in SCADA Systems?",
         "options": [
-          "Option A for medium question 15",
-          "Option B for medium question 15",
-          "Option C for medium question 15",
-          "Option D for medium question 15"
+          "Balancing delivery speed against isolating OT/SCADA control networks from corporate IT networks via firewalls and alarm response rate and telemetry uptime",
+          "Avoiding all collaboration with adjacent roles",
+          "Deciding whether to track any requirements at all",
+          "Choosing between accurate results and complete guesswork"
         ],
-        "correct_answer": "Option B for medium question 15",
-        "explanation": "This is the explanation for medium question 15."
-      },
-      {
-        "id": "SCAD_MEDIUM_016",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Scada be avoided? Question #16",
+        "correct_answer": "Balancing delivery speed against isolating OT/SCADA control networks from corporate IT networks via firewalls and alarm response rate and telemetry uptime",
+        "explanation": "Real-world SCADA Systems requires balancing speed with isolating OT/SCADA control networks from corporate IT networks via firewalls and strong alarm response rate and telemetry uptime.",
         "keywords": [
           "scada",
-          "intermediate",
-          "application"
+          "tradeoffs"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SCAD_MEDIUM_017",
+        "id": "TECH_SCADA_MED_10",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "In what situations should Scada be avoided? Question #17",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What distinguishes an intermediate SCADA Systems practitioner from a beginner?",
         "options": [
-          "Option A for medium question 17",
-          "Option B for medium question 17",
-          "Option C for medium question 17",
-          "Option D for medium question 17"
+          "Memorizing buzzwords without applying them to real workflows",
+          "Fluency with alarm prioritization, historical trend logging, and communication polling and proactive handling of edge cases",
+          "Avoiding feedback so work appears complete faster",
+          "Applying one rigid template regardless of context"
         ],
-        "correct_answer": "Option B for medium question 17",
-        "explanation": "This is the explanation for medium question 17."
-      },
-      {
-        "id": "SCAD_MEDIUM_018",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Scada be avoided? Question #18",
+        "correct_answer": "Fluency with alarm prioritization, historical trend logging, and communication polling and proactive handling of edge cases",
+        "explanation": "Intermediate practitioners apply alarm prioritization, historical trend logging, and communication polling thoughtfully to handle real-world edge cases.",
         "keywords": [
           "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_MEDIUM_019",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Scada in a project? Question #19",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 19",
-          "Option B for medium question 19",
-          "Option C for medium question 19",
-          "Option D for medium question 19"
-        ],
-        "correct_answer": "Option B for medium question 19",
-        "explanation": "This is the explanation for medium question 19."
-      },
-      {
-        "id": "SCAD_MEDIUM_020",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Scada for better results? Question #20",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_MEDIUM_021",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Scada compare to alternative approaches? Question #21",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 21",
-          "Option B for medium question 21",
-          "Option C for medium question 21",
-          "Option D for medium question 21"
-        ],
-        "correct_answer": "Option B for medium question 21",
-        "explanation": "This is the explanation for medium question 21."
-      },
-      {
-        "id": "SCAD_MEDIUM_022",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Scada in a project? Question #22",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_MEDIUM_023",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Scada be avoided? Question #23",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 23",
-          "Option B for medium question 23",
-          "Option C for medium question 23",
-          "Option D for medium question 23"
-        ],
-        "correct_answer": "Option B for medium question 23",
-        "explanation": "This is the explanation for medium question 23."
-      },
-      {
-        "id": "SCAD_MEDIUM_024",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Scada? Question #24",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_MEDIUM_025",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Scada? Question #25",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 25",
-          "Option B for medium question 25",
-          "Option C for medium question 25",
-          "Option D for medium question 25"
-        ],
-        "correct_answer": "Option B for medium question 25",
-        "explanation": "This is the explanation for medium question 25."
-      },
-      {
-        "id": "SCAD_MEDIUM_026",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Scada? Question #26",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_MEDIUM_027",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Scada compare to alternative approaches? Question #27",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 27",
-          "Option B for medium question 27",
-          "Option C for medium question 27",
-          "Option D for medium question 27"
-        ],
-        "correct_answer": "Option B for medium question 27",
-        "explanation": "This is the explanation for medium question 27."
-      },
-      {
-        "id": "SCAD_MEDIUM_028",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Scada be avoided? Question #28",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_MEDIUM_029",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Scada in a project? Question #29",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 29",
-          "Option B for medium question 29",
-          "Option C for medium question 29",
-          "Option D for medium question 29"
-        ],
-        "correct_answer": "Option B for medium question 29",
-        "explanation": "This is the explanation for medium question 29."
-      },
-      {
-        "id": "SCAD_MEDIUM_030",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Scada integrate with other technologies? Question #30",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_MEDIUM_031",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Scada in a project? Question #31",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 31",
-          "Option B for medium question 31",
-          "Option C for medium question 31",
-          "Option D for medium question 31"
-        ],
-        "correct_answer": "Option B for medium question 31",
-        "explanation": "This is the explanation for medium question 31."
-      },
-      {
-        "id": "SCAD_MEDIUM_032",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Scada? Question #32",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_MEDIUM_033",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Scada in a project? Question #33",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 33",
-          "Option B for medium question 33",
-          "Option C for medium question 33",
-          "Option D for medium question 33"
-        ],
-        "correct_answer": "Option B for medium question 33",
-        "explanation": "This is the explanation for medium question 33."
-      },
-      {
-        "id": "SCAD_MEDIUM_034",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Scada? Question #34",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_MEDIUM_035",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Scada integrate with other technologies? Question #35",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 35",
-          "Option B for medium question 35",
-          "Option C for medium question 35",
-          "Option D for medium question 35"
-        ],
-        "correct_answer": "Option B for medium question 35",
-        "explanation": "This is the explanation for medium question 35."
-      },
-      {
-        "id": "SCAD_MEDIUM_036",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Scada for better results? Question #36",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_MEDIUM_037",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Scada? Question #37",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 37",
-          "Option B for medium question 37",
-          "Option C for medium question 37",
-          "Option D for medium question 37"
-        ],
-        "correct_answer": "Option B for medium question 37",
-        "explanation": "This is the explanation for medium question 37."
-      },
-      {
-        "id": "SCAD_MEDIUM_038",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Scada? Question #38",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_MEDIUM_039",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Scada be avoided? Question #39",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 39",
-          "Option B for medium question 39",
-          "Option C for medium question 39",
-          "Option D for medium question 39"
-        ],
-        "correct_answer": "Option B for medium question 39",
-        "explanation": "This is the explanation for medium question 39."
-      },
-      {
-        "id": "SCAD_MEDIUM_040",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Scada be avoided? Question #40",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_MEDIUM_041",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Scada? Question #41",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 41",
-          "Option B for medium question 41",
-          "Option C for medium question 41",
-          "Option D for medium question 41"
-        ],
-        "correct_answer": "Option B for medium question 41",
-        "explanation": "This is the explanation for medium question 41."
-      },
-      {
-        "id": "SCAD_MEDIUM_042",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Scada? Question #42",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_MEDIUM_043",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Scada compare to alternative approaches? Question #43",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 43",
-          "Option B for medium question 43",
-          "Option C for medium question 43",
-          "Option D for medium question 43"
-        ],
-        "correct_answer": "Option B for medium question 43",
-        "explanation": "This is the explanation for medium question 43."
-      },
-      {
-        "id": "SCAD_MEDIUM_044",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Scada be avoided? Question #44",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_MEDIUM_045",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Scada in a project? Question #45",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 45",
-          "Option B for medium question 45",
-          "Option C for medium question 45",
-          "Option D for medium question 45"
-        ],
-        "correct_answer": "Option B for medium question 45",
-        "explanation": "This is the explanation for medium question 45."
-      },
-      {
-        "id": "SCAD_MEDIUM_046",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Scada? Question #46",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_MEDIUM_047",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Scada in a project? Question #47",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 47",
-          "Option B for medium question 47",
-          "Option C for medium question 47",
-          "Option D for medium question 47"
-        ],
-        "correct_answer": "Option B for medium question 47",
-        "explanation": "This is the explanation for medium question 47."
-      },
-      {
-        "id": "SCAD_MEDIUM_048",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Scada? Question #48",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_MEDIUM_049",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Scada? Question #49",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 49",
-          "Option B for medium question 49",
-          "Option C for medium question 49",
-          "Option D for medium question 49"
-        ],
-        "correct_answer": "Option B for medium question 49",
-        "explanation": "This is the explanation for medium question 49."
-      },
-      {
-        "id": "SCAD_MEDIUM_050",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Scada? Question #50",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_MEDIUM_051",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Scada in a project? Question #51",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 51",
-          "Option B for medium question 51",
-          "Option C for medium question 51",
-          "Option D for medium question 51"
-        ],
-        "correct_answer": "Option B for medium question 51",
-        "explanation": "This is the explanation for medium question 51."
-      },
-      {
-        "id": "SCAD_MEDIUM_052",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Scada? Question #52",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_MEDIUM_053",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Scada? Question #53",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 53",
-          "Option B for medium question 53",
-          "Option C for medium question 53",
-          "Option D for medium question 53"
-        ],
-        "correct_answer": "Option B for medium question 53",
-        "explanation": "This is the explanation for medium question 53."
-      },
-      {
-        "id": "SCAD_MEDIUM_054",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Scada? Question #54",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_MEDIUM_055",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Scada? Question #55",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 55",
-          "Option B for medium question 55",
-          "Option C for medium question 55",
-          "Option D for medium question 55"
-        ],
-        "correct_answer": "Option B for medium question 55",
-        "explanation": "This is the explanation for medium question 55."
-      },
-      {
-        "id": "SCAD_MEDIUM_056",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Scada in a real-world scenario? Question #56",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_MEDIUM_057",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Scada? Question #57",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 57",
-          "Option B for medium question 57",
-          "Option C for medium question 57",
-          "Option D for medium question 57"
-        ],
-        "correct_answer": "Option B for medium question 57",
-        "explanation": "This is the explanation for medium question 57."
-      },
-      {
-        "id": "SCAD_MEDIUM_058",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Scada in a real-world scenario? Question #58",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_MEDIUM_059",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Scada? Question #59",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 59",
-          "Option B for medium question 59",
-          "Option C for medium question 59",
-          "Option D for medium question 59"
-        ],
-        "correct_answer": "Option B for medium question 59",
-        "explanation": "This is the explanation for medium question 59."
-      },
-      {
-        "id": "SCAD_MEDIUM_060",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Scada? Question #60",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_MEDIUM_061",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Scada in a project? Question #61",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 61",
-          "Option B for medium question 61",
-          "Option C for medium question 61",
-          "Option D for medium question 61"
-        ],
-        "correct_answer": "Option B for medium question 61",
-        "explanation": "This is the explanation for medium question 61."
-      },
-      {
-        "id": "SCAD_MEDIUM_062",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Scada? Question #62",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_MEDIUM_063",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Scada? Question #63",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 63",
-          "Option B for medium question 63",
-          "Option C for medium question 63",
-          "Option D for medium question 63"
-        ],
-        "correct_answer": "Option B for medium question 63",
-        "explanation": "This is the explanation for medium question 63."
-      },
-      {
-        "id": "SCAD_MEDIUM_064",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Scada for better results? Question #64",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_MEDIUM_065",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Scada compare to alternative approaches? Question #65",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 65",
-          "Option B for medium question 65",
-          "Option C for medium question 65",
-          "Option D for medium question 65"
-        ],
-        "correct_answer": "Option B for medium question 65",
-        "explanation": "This is the explanation for medium question 65."
-      },
-      {
-        "id": "SCAD_MEDIUM_066",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Scada? Question #66",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_MEDIUM_067",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Scada? Question #67",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 67",
-          "Option B for medium question 67",
-          "Option C for medium question 67",
-          "Option D for medium question 67"
-        ],
-        "correct_answer": "Option B for medium question 67",
-        "explanation": "This is the explanation for medium question 67."
-      },
-      {
-        "id": "SCAD_MEDIUM_068",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Scada compare to alternative approaches? Question #68",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_MEDIUM_069",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Scada? Question #69",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 69",
-          "Option B for medium question 69",
-          "Option C for medium question 69",
-          "Option D for medium question 69"
-        ],
-        "correct_answer": "Option B for medium question 69",
-        "explanation": "This is the explanation for medium question 69."
-      },
-      {
-        "id": "SCAD_MEDIUM_070",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Scada integrate with other technologies? Question #70",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_MEDIUM_071",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Scada? Question #71",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 71",
-          "Option B for medium question 71",
-          "Option C for medium question 71",
-          "Option D for medium question 71"
-        ],
-        "correct_answer": "Option B for medium question 71",
-        "explanation": "This is the explanation for medium question 71."
-      },
-      {
-        "id": "SCAD_MEDIUM_072",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Scada compare to alternative approaches? Question #72",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_MEDIUM_073",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Scada integrate with other technologies? Question #73",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 73",
-          "Option B for medium question 73",
-          "Option C for medium question 73",
-          "Option D for medium question 73"
-        ],
-        "correct_answer": "Option B for medium question 73",
-        "explanation": "This is the explanation for medium question 73."
-      },
-      {
-        "id": "SCAD_MEDIUM_074",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Scada in a real-world scenario? Question #74",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_MEDIUM_075",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Scada? Question #75",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 75",
-          "Option B for medium question 75",
-          "Option C for medium question 75",
-          "Option D for medium question 75"
-        ],
-        "correct_answer": "Option B for medium question 75",
-        "explanation": "This is the explanation for medium question 75."
-      },
-      {
-        "id": "SCAD_MEDIUM_076",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Scada be avoided? Question #76",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_MEDIUM_077",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Scada? Question #77",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 77",
-          "Option B for medium question 77",
-          "Option C for medium question 77",
-          "Option D for medium question 77"
-        ],
-        "correct_answer": "Option B for medium question 77",
-        "explanation": "This is the explanation for medium question 77."
-      },
-      {
-        "id": "SCAD_MEDIUM_078",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Scada in a project? Question #78",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_MEDIUM_079",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Scada? Question #79",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 79",
-          "Option B for medium question 79",
-          "Option C for medium question 79",
-          "Option D for medium question 79"
-        ],
-        "correct_answer": "Option B for medium question 79",
-        "explanation": "This is the explanation for medium question 79."
-      },
-      {
-        "id": "SCAD_MEDIUM_080",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Scada in a project? Question #80",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_MEDIUM_081",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Scada compare to alternative approaches? Question #81",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 81",
-          "Option B for medium question 81",
-          "Option C for medium question 81",
-          "Option D for medium question 81"
-        ],
-        "correct_answer": "Option B for medium question 81",
-        "explanation": "This is the explanation for medium question 81."
-      },
-      {
-        "id": "SCAD_MEDIUM_082",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Scada be avoided? Question #82",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_MEDIUM_083",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Scada in a real-world scenario? Question #83",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 83",
-          "Option B for medium question 83",
-          "Option C for medium question 83",
-          "Option D for medium question 83"
-        ],
-        "correct_answer": "Option B for medium question 83",
-        "explanation": "This is the explanation for medium question 83."
-      },
-      {
-        "id": "SCAD_MEDIUM_084",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Scada be avoided? Question #84",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_MEDIUM_085",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Scada? Question #85",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 85",
-          "Option B for medium question 85",
-          "Option C for medium question 85",
-          "Option D for medium question 85"
-        ],
-        "correct_answer": "Option B for medium question 85",
-        "explanation": "This is the explanation for medium question 85."
-      },
-      {
-        "id": "SCAD_MEDIUM_086",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Scada compare to alternative approaches? Question #86",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_MEDIUM_087",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Scada? Question #87",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 87",
-          "Option B for medium question 87",
-          "Option C for medium question 87",
-          "Option D for medium question 87"
-        ],
-        "correct_answer": "Option B for medium question 87",
-        "explanation": "This is the explanation for medium question 87."
-      },
-      {
-        "id": "SCAD_MEDIUM_088",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Scada? Question #88",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_MEDIUM_089",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Scada for better results? Question #89",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 89",
-          "Option B for medium question 89",
-          "Option C for medium question 89",
-          "Option D for medium question 89"
-        ],
-        "correct_answer": "Option B for medium question 89",
-        "explanation": "This is the explanation for medium question 89."
-      },
-      {
-        "id": "SCAD_MEDIUM_090",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Scada for better results? Question #90",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_MEDIUM_091",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Scada for better results? Question #91",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 91",
-          "Option B for medium question 91",
-          "Option C for medium question 91",
-          "Option D for medium question 91"
-        ],
-        "correct_answer": "Option B for medium question 91",
-        "explanation": "This is the explanation for medium question 91."
-      },
-      {
-        "id": "SCAD_MEDIUM_092",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Scada for better results? Question #92",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_MEDIUM_093",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Scada? Question #93",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 93",
-          "Option B for medium question 93",
-          "Option C for medium question 93",
-          "Option D for medium question 93"
-        ],
-        "correct_answer": "Option B for medium question 93",
-        "explanation": "This is the explanation for medium question 93."
-      },
-      {
-        "id": "SCAD_MEDIUM_094",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Scada? Question #94",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_MEDIUM_095",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Scada compare to alternative approaches? Question #95",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 95",
-          "Option B for medium question 95",
-          "Option C for medium question 95",
-          "Option D for medium question 95"
-        ],
-        "correct_answer": "Option B for medium question 95",
-        "explanation": "This is the explanation for medium question 95."
-      },
-      {
-        "id": "SCAD_MEDIUM_096",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Scada in a real-world scenario? Question #96",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_MEDIUM_097",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Scada? Question #97",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 97",
-          "Option B for medium question 97",
-          "Option C for medium question 97",
-          "Option D for medium question 97"
-        ],
-        "correct_answer": "Option B for medium question 97",
-        "explanation": "This is the explanation for medium question 97."
-      },
-      {
-        "id": "SCAD_MEDIUM_098",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Scada be avoided? Question #98",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_MEDIUM_099",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Scada in a project? Question #99",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 99",
-          "Option B for medium question 99",
-          "Option C for medium question 99",
-          "Option D for medium question 99"
-        ],
-        "correct_answer": "Option B for medium question 99",
-        "explanation": "This is the explanation for medium question 99."
-      },
-      {
-        "id": "SCAD_MEDIUM_100",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Scada? Question #100",
-        "keywords": [
-          "scada",
-          "intermediate",
-          "application"
+          "proficiency"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -3409,1401 +414,202 @@
     ],
     "advanced": [
       {
-        "id": "SCAD_ADVANCED_001",
-        "type": "open",
+        "id": "TECH_SCADA_ADV_01",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Scada. Question #1",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_002",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Scada and related technologies. Question #2",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_003",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Scada and their trade-offs. Question #3",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_004",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Scada and their trade-offs. Question #4",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_005",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Scada technology. Question #5",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_006",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Scada in enterprise environments. Question #6",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_007",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Scada contributes to organizational success in complex scenarios. Question #7",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_008",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Scada in an organization. Question #8",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_009",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Scada contributes to organizational success in complex scenarios. Question #9",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_010",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Scada in production systems. Question #10",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_011",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Scada technology. Question #11",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_012",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Scada and their trade-offs. Question #12",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_013",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Scada. Question #13",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_014",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Scada. Question #14",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_015",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Scada in an organization. Question #15",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_016",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Scada in high-volume applications. Question #16",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_017",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Scada in high-volume applications. Question #17",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_018",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Scada implementations. Question #18",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_019",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Scada and related technologies. Question #19",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_020",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Scada technology. Question #20",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_021",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Scada technology. Question #21",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_022",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Scada in an organization. Question #22",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_023",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Scada technology. Question #23",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_024",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Scada in production systems. Question #24",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_025",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Scada contributes to organizational success in complex scenarios. Question #25",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_026",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Scada in an organization. Question #26",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_027",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Scada and their trade-offs. Question #27",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_028",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Scada in production systems. Question #28",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_029",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Scada in production systems. Question #29",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_030",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Scada in production systems. Question #30",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_031",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Scada. Question #31",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_032",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Scada technology. Question #32",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_033",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Scada in enterprise environments. Question #33",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_034",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Scada in enterprise environments. Question #34",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_035",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Scada. Question #35",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_036",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Scada and related technologies. Question #36",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_037",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Scada contributes to organizational success in complex scenarios. Question #37",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_038",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Scada and related technologies. Question #38",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_039",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Scada contributes to organizational success in complex scenarios. Question #39",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_040",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Scada and their trade-offs. Question #40",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_041",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Scada. Question #41",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_042",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Scada in enterprise environments. Question #42",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_043",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Scada in high-volume applications. Question #43",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_044",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Scada technology. Question #44",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_045",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Scada and related technologies. Question #45",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_046",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Scada technology. Question #46",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_047",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Scada implementations. Question #47",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_048",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Scada. Question #48",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_049",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Scada in high-volume applications. Question #49",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_050",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Scada. Question #50",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_051",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Scada in production systems. Question #51",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_052",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Scada implementations. Question #52",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_053",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Scada. Question #53",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_054",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Scada in an organization. Question #54",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_055",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Scada implementations. Question #55",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_056",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Scada implementations. Question #56",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_057",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Scada technology. Question #57",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_058",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Scada. Question #58",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_059",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Scada and related technologies. Question #59",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_060",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Scada. Question #60",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_061",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Scada in an organization. Question #61",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_062",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Scada technology. Question #62",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which complex challenge is characteristic of senior-level SCADA Systems?",
+        "options": [
+          "Hardening scada networks with dmz segmentation and strict access controls",
+          "Avoiding stale backlogs and extracting defect density trends per module",
+          "Analyzing event viewer security logs, crash dumps, and kerberos authentication issues",
+          "Modeling realistic traffic mixes instead of hitting a single cached endpoint"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_063",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Scada and related technologies. Question #63",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_064",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Scada contributes to organizational success in complex scenarios. Question #64",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_065",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Scada and related technologies. Question #65",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_066",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Scada technology. Question #66",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_067",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Scada in high-volume applications. Question #67",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_068",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Scada and related technologies. Question #68",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_069",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Scada technology. Question #69",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_070",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Scada and related technologies. Question #70",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_071",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Scada. Question #71",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_072",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Scada technology. Question #72",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_073",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Scada contributes to organizational success in complex scenarios. Question #73",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_074",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Scada in an organization. Question #74",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_075",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Scada and related technologies. Question #75",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_076",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Scada and their trade-offs. Question #76",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_077",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Scada in enterprise environments. Question #77",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_078",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Scada implementations. Question #78",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_079",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Scada technology. Question #79",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_080",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Scada in high-volume applications. Question #80",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_081",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Scada. Question #81",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_082",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Scada and their trade-offs. Question #82",
+        "correct_answer": "Hardening scada networks with dmz segmentation and strict access controls",
+        "explanation": "At an advanced level, SCADA Systems involves resolving hardening SCADA networks with DMZ segmentation and strict access controls.",
         "keywords": [
           "scada",
           "advanced",
-          "strategic",
-          "complex"
+          "challenge"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SCAD_ADVANCED_083",
-        "type": "open",
+        "id": "TECH_SCADA_ADV_02",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Scada technology. Question #83",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When confronted with hardening SCADA networks with DMZ segmentation and strict access controls in SCADA Systems, what is the strongest architectural or strategic response?",
+        "options": [
+          "Apply temporary surface patches without measuring downstream effects",
+          "Add unmonitored complexity without clear ownership",
+          "Address root causes systematically using isolating OT/SCADA control networks from corporate IT networks via firewalls and verify via alarm response rate and telemetry uptime",
+          "Ignore the warning signs until a major failure forces an emergency halt"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_084",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Scada in an organization. Question #84",
+        "correct_answer": "Address root causes systematically using isolating OT/SCADA control networks from corporate IT networks via firewalls and verify via alarm response rate and telemetry uptime",
+        "explanation": "Senior execution resolves hardening SCADA networks with DMZ segmentation and strict access controls at the root while measuring alarm response rate and telemetry uptime.",
         "keywords": [
           "scada",
-          "advanced",
-          "strategic",
-          "complex"
+          "strategy"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SCAD_ADVANCED_085",
-        "type": "open",
+        "id": "TECH_SCADA_ADV_03",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Scada implementations. Question #85",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "How does hardening SCADA networks with DMZ segmentation and strict access controls impact overall outcomes if left unaddressed in SCADA Systems?",
+        "options": [
+          "It only affects cosmetic details with zero operational risk",
+          "It automatically improves reliability over time",
+          "It degrades alarm response rate and telemetry uptime and undermines monitoring and controlling distributed industrial plants from central HMI dashboards",
+          "It simplifies maintenance by removing guardrails"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_086",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Scada and their trade-offs. Question #86",
+        "correct_answer": "It degrades alarm response rate and telemetry uptime and undermines monitoring and controlling distributed industrial plants from central HMI dashboards",
+        "explanation": "Unresolved hardening SCADA networks with DMZ segmentation and strict access controls directly harms alarm response rate and telemetry uptime and compromises monitoring and controlling distributed industrial plants from central HMI dashboards.",
         "keywords": [
           "scada",
-          "advanced",
-          "strategic",
-          "complex"
+          "risk"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SCAD_ADVANCED_087",
-        "type": "open",
+        "id": "TECH_SCADA_ADV_04",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Assess the security implications of using Scada in production systems. Question #87",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "In high-stakes environments, how should a lead practitioner govern SCADA Systems?",
+        "options": [
+          "Optimize exclusively for short-term speed regardless of failure risk",
+          "Establish measurable guardrails around alarm response rate and telemetry uptime and audit isolating OT/SCADA control networks from corporate IT networks via firewalls",
+          "Eliminate retrospectives to save meeting time",
+          "Mandate manual sign-offs for every minor change without automation"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_088",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Scada in production systems. Question #88",
+        "correct_answer": "Establish measurable guardrails around alarm response rate and telemetry uptime and audit isolating OT/SCADA control networks from corporate IT networks via firewalls",
+        "explanation": "Strong governance pairs isolating OT/SCADA control networks from corporate IT networks via firewalls with continuous tracking of alarm response rate and telemetry uptime.",
         "keywords": [
           "scada",
-          "advanced",
-          "strategic",
-          "complex"
+          "governance"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SCAD_ADVANCED_089",
-        "type": "open",
+        "id": "TECH_SCADA_ADV_05",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Explain the complex interactions between Scada and related technologies. Question #89",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which advanced integration pattern elevates SCADA Systems across an organization?",
+        "options": [
+          "Combining alarm prioritization, historical trend logging, and communication polling with automated feedback loops on alarm response rate and telemetry uptime",
+          "Siloing {name} knowledge with a single individual",
+          "Deferring all quality checks until after customer impact",
+          "Replacing structured standards with ad-hoc tribal knowledge"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_090",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Scada technology. Question #90",
+        "correct_answer": "Combining alarm prioritization, historical trend logging, and communication polling with automated feedback loops on alarm response rate and telemetry uptime",
+        "explanation": "High-maturity organizations connect alarm prioritization, historical trend logging, and communication polling to continuous alarm response rate and telemetry uptime feedback.",
         "keywords": [
           "scada",
-          "advanced",
-          "strategic",
-          "complex"
+          "maturity"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SCAD_ADVANCED_091",
-        "type": "open",
+        "id": "TECH_SCADA_ADV_06",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Scada and their trade-offs. Question #91",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When mentoring a team on SCADA Systems, which principle should you emphasize most?",
+        "options": [
+          "Isolating ot/scada control networks from corporate it networks via firewalls as the safeguard against hardening SCADA networks with DMZ segmentation and strict access controls",
+          "Treating symptoms quickly instead of investigating root causes",
+          "Never questioning legacy conventions even when requirements change",
+          "Avoiding cross-functional reviews to move faster"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_092",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Scada contributes to organizational success in complex scenarios. Question #92",
+        "correct_answer": "Isolating ot/scada control networks from corporate it networks via firewalls as the safeguard against hardening SCADA networks with DMZ segmentation and strict access controls",
+        "explanation": "Emphasizing isolating OT/SCADA control networks from corporate IT networks via firewalls equips teams to prevent hardening SCADA networks with DMZ segmentation and strict access controls.",
         "keywords": [
           "scada",
-          "advanced",
-          "strategic",
-          "complex"
+          "mentoring"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SCAD_ADVANCED_093",
-        "type": "open",
+        "id": "TECH_SCADA_ADV_07",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Scada in an organization. Question #93",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "If two senior proposals for SCADA Systems conflict, how should you decide between them?",
+        "options": [
+          "Evaluate both objectively against alarm response rate and telemetry uptime, risks of hardening SCADA networks with DMZ segmentation and strict access controls, and monitoring and controlling distributed industrial plants from central HMI dashboards",
+          "Select whichever proposal has the longest slide deck",
+          "Choose the newest trend without checking fit or risk",
+          "Avoid deciding and run both incompatible approaches simultaneously"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_094",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Scada implementations. Question #94",
+        "correct_answer": "Evaluate both objectively against alarm response rate and telemetry uptime, risks of hardening SCADA networks with DMZ segmentation and strict access controls, and monitoring and controlling distributed industrial plants from central HMI dashboards",
+        "explanation": "Objective evaluation weighs alarm response rate and telemetry uptime, hardening SCADA networks with DMZ segmentation and strict access controls risk, and alignment with monitoring and controlling distributed industrial plants from central HMI dashboards.",
         "keywords": [
           "scada",
-          "advanced",
-          "strategic",
-          "complex"
+          "decision-making"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SCAD_ADVANCED_095",
-        "type": "open",
+        "id": "TECH_SCADA_ADV_08",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Scada in enterprise environments. Question #95",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "What is the subtle risk of over-engineering SCADA Systems?",
+        "options": [
+          "Reducing error rates faster than planned",
+          "Making workflows too simple and easy to maintain",
+          "Achieving excessively clear documentation for new team members",
+          "Introducing unnecessary friction while failing to improve alarm response rate and telemetry uptime or monitoring and controlling distributed industrial plants from central HMI dashboards"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_096",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Scada. Question #96",
+        "correct_answer": "Introducing unnecessary friction while failing to improve alarm response rate and telemetry uptime or monitoring and controlling distributed industrial plants from central HMI dashboards",
+        "explanation": "Over-engineering adds complexity without proportional gains in alarm response rate and telemetry uptime or monitoring and controlling distributed industrial plants from central HMI dashboards.",
         "keywords": [
           "scada",
-          "advanced",
-          "strategic",
-          "complex"
+          "over-engineering"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SCAD_ADVANCED_097",
-        "type": "open",
+        "id": "TECH_SCADA_ADV_09",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Scada technology. Question #97",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "After an incident involving hardening SCADA networks with DMZ segmentation and strict access controls in SCADA Systems, what should happen next?",
+        "options": [
+          "Blame a single contributor without improving the underlying workflow",
+          "Stop using {tools} altogether without a replacement plan",
+          "Conduct a blameless root-cause review and strengthen isolating OT/SCADA control networks from corporate IT networks via firewalls",
+          "Hide the incident metrics so dashboards look unchanged"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_098",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Scada technology. Question #98",
+        "correct_answer": "Conduct a blameless root-cause review and strengthen isolating OT/SCADA control networks from corporate IT networks via firewalls",
+        "explanation": "Blameless postmortems turn hardening SCADA networks with DMZ segmentation and strict access controls incidents into durable improvements in isolating OT/SCADA control networks from corporate IT networks via firewalls.",
         "keywords": [
           "scada",
-          "advanced",
-          "strategic",
-          "complex"
+          "postmortem"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "SCAD_ADVANCED_099",
-        "type": "open",
+        "id": "TECH_SCADA_ADV_10",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Assess the security implications of using Scada in production systems. Question #99",
-        "keywords": [
-          "scada",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which outcome best demonstrates senior mastery of SCADA Systems?",
+        "options": [
+          "Sustaining high alarm response rate and telemetry uptime at scale while proactively preventing hardening SCADA networks with DMZ segmentation and strict access controls",
+          "Requiring constant heroic firefighting to keep basic workflows alive",
+          "Delivering one-off results that cannot be repeated by the rest of the team",
+          "Ignoring evolving requirements once initial setup is finished"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "SCAD_ADVANCED_100",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Scada contributes to organizational success in complex scenarios. Question #100",
+        "correct_answer": "Sustaining high alarm response rate and telemetry uptime at scale while proactively preventing hardening SCADA networks with DMZ segmentation and strict access controls",
+        "explanation": "Senior mastery means repeatable excellence in alarm response rate and telemetry uptime and resilience against hardening SCADA networks with DMZ segmentation and strict access controls.",
         "keywords": [
           "scada",
-          "advanced",
-          "strategic",
-          "complex"
+          "senior-mastery"
         ],
         "track": "technical",
         "round_type": "mcq"

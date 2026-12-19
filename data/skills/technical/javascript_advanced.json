@@ -17,7 +17,13 @@
         ],
         "correct_answer": "'let' has block scope, 'var' has function scope",
         "explanation": "The 'let' keyword has block scope, while 'var' has function scope and is hoisted.",
-        "keywords": ["javascript", "let", "var", "scope", "hoisting"],
+        "keywords": [
+          "javascript",
+          "let",
+          "var",
+          "scope",
+          "hoisting"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -34,7 +40,12 @@
         ],
         "correct_answer": "The object that owns the current code",
         "explanation": "The 'this' keyword refers to the object that owns the current code, depending on how the function is called.",
-        "keywords": ["javascript", "this", "context", "object"],
+        "keywords": [
+          "javascript",
+          "this",
+          "context",
+          "object"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -51,7 +62,12 @@
         ],
         "correct_answer": "A function that has access to variables in its outer scope",
         "explanation": "A closure is a function that has access to variables in its outer (enclosing) scope even after the outer function has returned.",
-        "keywords": ["javascript", "closure", "scope", "function"],
+        "keywords": [
+          "javascript",
+          "closure",
+          "scope",
+          "function"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -68,7 +84,12 @@
         ],
         "correct_answer": "To enable strict parsing and error handling",
         "explanation": "The 'use strict' directive enables strict mode, which provides more thorough error checking and disables certain features.",
-        "keywords": ["javascript", "strict mode", "directive", "error handling"],
+        "keywords": [
+          "javascript",
+          "strict mode",
+          "directive",
+          "error handling"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -85,7 +106,13 @@
         ],
         "correct_answer": "'===' is strict equality (no type conversion), '==' allows type conversion",
         "explanation": "Triple equals (===) checks for both value and type equality without type conversion, while double equals (==) allows type conversion.",
-        "keywords": ["javascript", "==", "===", "equality", "comparison"],
+        "keywords": [
+          "javascript",
+          "==",
+          "===",
+          "equality",
+          "comparison"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -102,7 +129,12 @@
         ],
         "correct_answer": "To create a new function with a specific 'this' value",
         "explanation": "The 'bind' method creates a new function with a specific 'this' value and optional arguments.",
-        "keywords": ["javascript", "bind", "this", "function"],
+        "keywords": [
+          "javascript",
+          "bind",
+          "this",
+          "function"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -119,7 +151,13 @@
         ],
         "correct_answer": "call() takes arguments separately, apply() takes arguments as an array",
         "explanation": "Both 'call' and 'apply' set the 'this' value, but 'call' takes arguments separately while 'apply' takes them as an array.",
-        "keywords": ["javascript", "call", "apply", "arguments", "this"],
+        "keywords": [
+          "javascript",
+          "call",
+          "apply",
+          "arguments",
+          "this"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -136,7 +174,12 @@
         ],
         "correct_answer": "To handle asynchronous operations",
         "explanation": "Promises are used to handle asynchronous operations and represent values that may be available now, in the future, or never.",
-        "keywords": ["javascript", "Promise", "asynchronous", "operations"],
+        "keywords": [
+          "javascript",
+          "Promise",
+          "asynchronous",
+          "operations"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -153,7 +196,13 @@
         ],
         "correct_answer": "'null' means no value, 'undefined' means variable declared but not assigned",
         "explanation": "'null' is an assignment value representing no value, while 'undefined' means a variable has been declared but not assigned a value.",
-        "keywords": ["javascript", "null", "undefined", "value", "assignment"],
+        "keywords": [
+          "javascript",
+          "null",
+          "undefined",
+          "value",
+          "assignment"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -170,7 +219,13 @@
         ],
         "correct_answer": "To make asynchronous code look synchronous",
         "explanation": "Async/await is syntactic sugar over promises that allows writing asynchronous code that looks synchronous.",
-        "keywords": ["javascript", "async", "await", "asynchronous", "syntax"],
+        "keywords": [
+          "javascript",
+          "async",
+          "await",
+          "asynchronous",
+          "syntax"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -187,7 +242,12 @@
         ],
         "correct_answer": "Moving variable and function declarations to the top of their scope",
         "explanation": "Hoisting is JavaScript's default behavior of moving declarations to the top of the scope.",
-        "keywords": ["javascript", "hoisting", "declaration", "scope"],
+        "keywords": [
+          "javascript",
+          "hoisting",
+          "declaration",
+          "scope"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -204,7 +264,13 @@
         ],
         "correct_answer": "map returns a new array, forEach returns undefined",
         "explanation": "map() returns a new array with transformed elements, while forEach() executes a function for each element and returns undefined.",
-        "keywords": ["javascript", "forEach", "map", "array", "methods"],
+        "keywords": [
+          "javascript",
+          "forEach",
+          "map",
+          "array",
+          "methods"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -221,7 +287,13 @@
         ],
         "correct_answer": "To expand iterables into individual elements",
         "explanation": "The spread operator (...) expands iterables like arrays or objects into individual elements.",
-        "keywords": ["javascript", "spread operator", "expand", "iterable", "..."],
+        "keywords": [
+          "javascript",
+          "spread operator",
+          "expand",
+          "iterable",
+          "..."
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -238,7 +310,12 @@
         ],
         "correct_answer": "A function that always returns the same output for the same input and has no side effects",
         "explanation": "A pure function always returns the same output for the same input and has no side effects.",
-        "keywords": ["javascript", "pure function", "output", "side effects"],
+        "keywords": [
+          "javascript",
+          "pure function",
+          "output",
+          "side effects"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -255,7 +332,13 @@
         ],
         "correct_answer": "Immediately Invoked Function Expression - to execute a function immediately",
         "explanation": "IIFE (Immediately Invoked Function Expression) is a function that runs as soon as it's defined.",
-        "keywords": ["javascript", "IIFE", "immediately", "function", "expression"],
+        "keywords": [
+          "javascript",
+          "IIFE",
+          "immediately",
+          "function",
+          "expression"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -272,7 +355,13 @@
         ],
         "correct_answer": "const cannot be reassigned, let can be reassigned",
         "explanation": "Variables declared with 'const' cannot be reassigned, while those with 'let' can be reassigned.",
-        "keywords": ["javascript", "const", "let", "reassignment", "variables"],
+        "keywords": [
+          "javascript",
+          "const",
+          "let",
+          "reassignment",
+          "variables"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -289,7 +378,13 @@
         ],
         "correct_answer": "To add properties and methods to objects",
         "explanation": "The prototype property allows adding properties and methods to object constructors.",
-        "keywords": ["javascript", "prototype", "properties", "methods", "objects"],
+        "keywords": [
+          "javascript",
+          "prototype",
+          "properties",
+          "methods",
+          "objects"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -306,7 +401,13 @@
         ],
         "correct_answer": "for...in iterates over property names, for...of iterates over values",
         "explanation": "for...in iterates over property names (keys), while for...of iterates over property values.",
-        "keywords": ["javascript", "for...in", "for...of", "loops", "iteration"],
+        "keywords": [
+          "javascript",
+          "for...in",
+          "for...of",
+          "loops",
+          "iteration"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -323,7 +424,13 @@
         ],
         "correct_answer": "To reduce an array to a single value",
         "explanation": "The reduce() method reduces an array to a single value by running a function for each array element.",
-        "keywords": ["javascript", "reduce", "array", "single value", "method"],
+        "keywords": [
+          "javascript",
+          "reduce",
+          "array",
+          "single value",
+          "method"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -340,7 +447,13 @@
         ],
         "correct_answer": "The mechanism that handles asynchronous callbacks",
         "explanation": "The event loop is the mechanism that monitors the call stack and callback queue to execute asynchronous callbacks.",
-        "keywords": ["javascript", "event loop", "asynchronous", "callbacks", "mechanism"],
+        "keywords": [
+          "javascript",
+          "event loop",
+          "asynchronous",
+          "callbacks",
+          "mechanism"
+        ],
         "track": "technical",
         "round_type": "mcq"
       }
@@ -359,7 +472,13 @@
         ],
         "correct_answer": "Microtasks are executed before macrotasks in each event loop iteration",
         "explanation": "Microtasks (like Promise callbacks) are executed before macrotasks (like setTimeout) in each event loop iteration.",
-        "keywords": ["javascript", "microtasks", "macrotasks", "event loop", "callbacks"],
+        "keywords": [
+          "javascript",
+          "microtasks",
+          "macrotasks",
+          "event loop",
+          "callbacks"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -376,7 +495,13 @@
         ],
         "correct_answer": "To create unique identifiers",
         "explanation": "Symbol is a primitive data type that creates unique and immutable values, often used as object property keys.",
-        "keywords": ["javascript", "Symbol", "primitive", "unique", "identifiers"],
+        "keywords": [
+          "javascript",
+          "Symbol",
+          "primitive",
+          "unique",
+          "identifiers"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -393,7 +518,13 @@
         ],
         "correct_answer": "Object.create() creates an object with specified prototype, new creates instance of constructor",
         "explanation": "Object.create() creates a new object with the specified prototype, while 'new Constructor()' creates an instance and calls the constructor.",
-        "keywords": ["javascript", "Object.create", "new", "constructor", "prototype"],
+        "keywords": [
+          "javascript",
+          "Object.create",
+          "new",
+          "constructor",
+          "prototype"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -410,7 +541,13 @@
         ],
         "correct_answer": "To create objects that can intercept and redefine fundamental operations",
         "explanation": "Proxy objects allow intercepting and redefining fundamental operations for other objects.",
-        "keywords": ["javascript", "Proxy", "intercept", "operations", "redefine"],
+        "keywords": [
+          "javascript",
+          "Proxy",
+          "intercept",
+          "operations",
+          "redefine"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -427,7 +564,13 @@
         ],
         "correct_answer": "Debounce delays execution until after stops, throttle limits frequency",
         "explanation": "Debounce waits until activity stops before executing, while throttle limits how often a function can run.",
-        "keywords": ["javascript", "debounce", "throttle", "execution", "frequency"],
+        "keywords": [
+          "javascript",
+          "debounce",
+          "throttle",
+          "execution",
+          "frequency"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -444,7 +587,13 @@
         ],
         "correct_answer": "To hold references that don't prevent garbage collection",
         "explanation": "WeakMap and WeakSet hold weak references to objects, which don't prevent garbage collection of those objects.",
-        "keywords": ["javascript", "WeakMap", "WeakSet", "weak references", "garbage collection"],
+        "keywords": [
+          "javascript",
+          "WeakMap",
+          "WeakSet",
+          "weak references",
+          "garbage collection"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -461,7 +610,13 @@
         ],
         "correct_answer": "freeze prevents all changes, seal prevents adding/removing properties",
         "explanation": "Object.freeze() prevents all changes to an object, while Object.seal() prevents adding or removing properties but allows modifying existing ones.",
-        "keywords": ["javascript", "Object.freeze", "Object.seal", "changes", "properties"],
+        "keywords": [
+          "javascript",
+          "Object.freeze",
+          "Object.seal",
+          "changes",
+          "properties"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -478,7 +633,13 @@
         ],
         "correct_answer": "To create functions that can pause and resume execution",
         "explanation": "Generators are functions that can pause and resume execution, allowing for custom iteration.",
-        "keywords": ["javascript", "generators", "pause", "resume", "execution"],
+        "keywords": [
+          "javascript",
+          "generators",
+          "pause",
+          "resume",
+          "execution"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -495,7 +656,12 @@
         ],
         "correct_answer": "Declaration is hoisted, expression is not",
         "explanation": "Function declarations are hoisted and can be called before they're defined, while function expressions cannot.",
-        "keywords": ["javascript", "function declaration", "function expression", "hoisting"],
+        "keywords": [
+          "javascript",
+          "function declaration",
+          "function expression",
+          "hoisting"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -512,7 +678,13 @@
         ],
         "correct_answer": "To automatically handle promises and return a promise",
         "explanation": "The 'async' keyword automatically wraps the function's return value in a Promise and allows using 'await' inside.",
-        "keywords": ["javascript", "async", "promise", "await", "function"],
+        "keywords": [
+          "javascript",
+          "async",
+          "promise",
+          "await",
+          "function"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -529,7 +701,13 @@
         ],
         "correct_answer": "keys() returns keys, values() returns values, entries() returns key-value pairs",
         "explanation": "Object.keys() returns an array of keys, Object.values() returns an array of values, and Object.entries() returns key-value pairs.",
-        "keywords": ["javascript", "Object.keys", "Object.values", "Object.entries", "properties"],
+        "keywords": [
+          "javascript",
+          "Object.keys",
+          "Object.values",
+          "Object.entries",
+          "properties"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -546,7 +724,14 @@
         ],
         "correct_answer": "To extract values from arrays and objects into distinct variables",
         "explanation": "Destructuring assignment allows extracting values from arrays or properties from objects into distinct variables.",
-        "keywords": ["javascript", "destructuring", "assignment", "extract", "arrays", "objects"],
+        "keywords": [
+          "javascript",
+          "destructuring",
+          "assignment",
+          "extract",
+          "arrays",
+          "objects"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -563,7 +748,13 @@
         ],
         "correct_answer": "Call stack tracks function calls, callback queue holds async callbacks",
         "explanation": "The call stack tracks active function calls, while the callback queue holds completed async operations waiting to be executed.",
-        "keywords": ["javascript", "call stack", "callback queue", "function", "async"],
+        "keywords": [
+          "javascript",
+          "call stack",
+          "callback queue",
+          "function",
+          "async"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -580,7 +771,13 @@
         ],
         "correct_answer": "To define a property on an object with specific characteristics",
         "explanation": "Object.defineProperty() defines a new property or modifies an existing one with specific characteristics.",
-        "keywords": ["javascript", "Object.defineProperty", "property", "characteristics", "define"],
+        "keywords": [
+          "javascript",
+          "Object.defineProperty",
+          "property",
+          "characteristics",
+          "define"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -597,7 +794,14 @@
         ],
         "correct_answer": "map transforms, filter selects, reduce combines into single value",
         "explanation": "map() transforms each element, filter() selects elements based on condition, reduce() combines elements into a single value.",
-        "keywords": ["javascript", "map", "filter", "reduce", "methods", "array"],
+        "keywords": [
+          "javascript",
+          "map",
+          "filter",
+          "reduce",
+          "methods",
+          "array"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -614,7 +818,13 @@
         ],
         "correct_answer": "To create strings with embedded expressions and multiline support",
         "explanation": "Template literals allow embedding expressions in strings and support multiline strings using backticks.",
-        "keywords": ["javascript", "template literals", "strings", "expressions", "multiline"],
+        "keywords": [
+          "javascript",
+          "template literals",
+          "strings",
+          "expressions",
+          "multiline"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -631,7 +841,14 @@
         ],
         "correct_answer": "=== is strict, == allows type conversion, Object.is() handles special cases like NaN",
         "explanation": "=== is strict equality, == allows type conversion, and Object.is() handles special cases like NaN and -0/+0.",
-        "keywords": ["javascript", "==", "===", "Object.is", "equality", "comparison"],
+        "keywords": [
+          "javascript",
+          "==",
+          "===",
+          "Object.is",
+          "equality",
+          "comparison"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -648,7 +865,13 @@
         ],
         "correct_answer": "To iterate over async data",
         "explanation": "Async iterators and for await...of allow iterating over asynchronous data sources.",
-        "keywords": ["javascript", "async iterator", "for await...of", "asynchronous", "iteration"],
+        "keywords": [
+          "javascript",
+          "async iterator",
+          "for await...of",
+          "asynchronous",
+          "iteration"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -665,7 +888,14 @@
         ],
         "correct_answer": "Different ways to create objects with different characteristics",
         "explanation": "All three are patterns for creating objects, each with different syntax and characteristics.",
-        "keywords": ["javascript", "constructor", "class", "factory function", "objects", "patterns"],
+        "keywords": [
+          "javascript",
+          "constructor",
+          "class",
+          "factory function",
+          "objects",
+          "patterns"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
@@ -682,189 +912,216 @@
         ],
         "correct_answer": "To provide methods for interceptable JavaScript operations",
         "explanation": "The Reflect API provides methods for interceptable JavaScript operations, often used with Proxies.",
-        "keywords": ["javascript", "Reflect", "API", "operations", "Proxy"],
+        "keywords": [
+          "javascript",
+          "Reflect",
+          "API",
+          "operations",
+          "Proxy"
+        ],
         "track": "technical",
         "round_type": "mcq"
       }
     ],
     "advanced": [
       {
-        "id": "JSADV_ADVANCED_001",
-        "type": "open",
+        "id": "TECH_JAVASCRIPT_ADV_01",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Explain JavaScript's execution context and call stack in detail. How does scope resolution work in nested functions?",
-        "keywords": ["javascript", "execution context", "call stack", "scope resolution", "nested functions"],
+        "question": "Which complex challenge is characteristic of senior-level JavaScript?",
+        "options": [
+          "Preventing memory leaks from detached dom nodes and uncleaned closures",
+          "Tuning high-volume noisy log sources and optimizing siem query performance",
+          "Handling partial failures, eventual consistency, and distributed dead-letter queues",
+          "Preventing repeat breakdowns by updating sops and training after resolution"
+        ],
+        "correct_answer": "Preventing memory leaks from detached dom nodes and uncleaned closures",
+        "explanation": "At an advanced level, JavaScript involves resolving preventing memory leaks from detached DOM nodes and uncleaned closures.",
+        "keywords": [
+          "javascript",
+          "advanced",
+          "challenge"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "JSADV_ADVANCED_002",
-        "type": "open",
+        "id": "TECH_JAVASCRIPT_ADV_02",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Describe JavaScript's memory management and garbage collection. How do circular references affect memory usage?",
-        "keywords": ["javascript", "memory management", "garbage collection", "circular references", "memory"],
+        "question": "When confronted with preventing memory leaks from detached DOM nodes and uncleaned closures in JavaScript, what is the strongest architectural or strategic response?",
+        "options": [
+          "Apply temporary surface patches without measuring downstream effects",
+          "Ignore the warning signs until a major failure forces an emergency halt",
+          "Address root causes systematically using using strict equality (===), const/let, and proper error handling in async flows and verify via First Contentful Paint and event loop lag",
+          "Add unmonitored complexity without clear ownership"
+        ],
+        "correct_answer": "Address root causes systematically using using strict equality (===), const/let, and proper error handling in async flows and verify via First Contentful Paint and event loop lag",
+        "explanation": "Senior execution resolves preventing memory leaks from detached DOM nodes and uncleaned closures at the root while measuring First Contentful Paint and event loop lag.",
+        "keywords": [
+          "javascript",
+          "strategy"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "JSADV_ADVANCED_003",
-        "type": "open",
+        "id": "TECH_JAVASCRIPT_ADV_03",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the JavaScript event loop with respect to promises, async/await, and microtasks. How do they interact?",
-        "keywords": ["javascript", "event loop", "promises", "async/await", "microtasks", "execution"],
+        "question": "How does preventing memory leaks from detached DOM nodes and uncleaned closures impact overall outcomes if left unaddressed in JavaScript?",
+        "options": [
+          "It automatically improves reliability over time",
+          "It simplifies maintenance by removing guardrails",
+          "It degrades First Contentful Paint and event loop lag and undermines adding interactive behavior to web browsers and building Node.js servers",
+          "It only affects cosmetic details with zero operational risk"
+        ],
+        "correct_answer": "It degrades First Contentful Paint and event loop lag and undermines adding interactive behavior to web browsers and building Node.js servers",
+        "explanation": "Unresolved preventing memory leaks from detached DOM nodes and uncleaned closures directly harms First Contentful Paint and event loop lag and compromises adding interactive behavior to web browsers and building Node.js servers.",
+        "keywords": [
+          "javascript",
+          "risk"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "JSADV_ADVANCED_004",
-        "type": "open",
+        "id": "TECH_JAVASCRIPT_ADV_04",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Explain JavaScript's prototype chain and inheritance model. How does it differ from classical inheritance?",
-        "keywords": ["javascript", "prototype chain", "inheritance", "classical inheritance", "objects"],
+        "question": "In high-stakes environments, how should a lead practitioner govern JavaScript?",
+        "options": [
+          "Optimize exclusively for short-term speed regardless of failure risk",
+          "Establish measurable guardrails around First Contentful Paint and event loop lag and audit using strict equality (===), const/let, and proper error handling in async flows",
+          "Eliminate retrospectives to save meeting time",
+          "Mandate manual sign-offs for every minor change without automation"
+        ],
+        "correct_answer": "Establish measurable guardrails around First Contentful Paint and event loop lag and audit using strict equality (===), const/let, and proper error handling in async flows",
+        "explanation": "Strong governance pairs using strict equality (===), const/let, and proper error handling in async flows with continuous tracking of First Contentful Paint and event loop lag.",
+        "keywords": [
+          "javascript",
+          "governance"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "JSADV_ADVANCED_005",
-        "type": "open",
+        "id": "TECH_JAVASCRIPT_ADV_05",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Describe JavaScript's module systems: CommonJS, AMD, and ES6 modules. What are the differences and use cases?",
-        "keywords": ["javascript", "modules", "CommonJS", "AMD", "ES6", "import", "export"],
+        "question": "Which advanced integration pattern elevates JavaScript across an organization?",
+        "options": [
+          "Replacing structured standards with ad-hoc tribal knowledge",
+          "Siloing {name} knowledge with a single individual",
+          "Combining closures, Promises, and async/await on the event loop with automated feedback loops on First Contentful Paint and event loop lag",
+          "Deferring all quality checks until after customer impact"
+        ],
+        "correct_answer": "Combining closures, Promises, and async/await on the event loop with automated feedback loops on First Contentful Paint and event loop lag",
+        "explanation": "High-maturity organizations connect closures, Promises, and async/await on the event loop to continuous First Contentful Paint and event loop lag feedback.",
+        "keywords": [
+          "javascript",
+          "maturity"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "JSADV_ADVANCED_006",
-        "type": "open",
+        "id": "TECH_JAVASCRIPT_ADV_06",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Explain JavaScript's type coercion rules and the abstract equality comparison algorithm. When do type conversions occur?",
-        "keywords": ["javascript", "type coercion", "equality", "comparison", "algorithm", "conversion"],
+        "question": "When mentoring a team on JavaScript, which principle should you emphasize most?",
+        "options": [
+          "Avoiding cross-functional reviews to move faster",
+          "Treating symptoms quickly instead of investigating root causes",
+          "Using strict equality (===), const/let, and proper error handling in async flows as the safeguard against preventing memory leaks from detached DOM nodes and uncleaned closures",
+          "Never questioning legacy conventions even when requirements change"
+        ],
+        "correct_answer": "Using strict equality (===), const/let, and proper error handling in async flows as the safeguard against preventing memory leaks from detached DOM nodes and uncleaned closures",
+        "explanation": "Emphasizing using strict equality (===), const/let, and proper error handling in async flows equips teams to prevent preventing memory leaks from detached DOM nodes and uncleaned closures.",
+        "keywords": [
+          "javascript",
+          "mentoring"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "JSADV_ADVANCED_007",
-        "type": "open",
+        "id": "TECH_JAVASCRIPT_ADV_07",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze JavaScript's functional programming concepts: immutability, higher-order functions, and composition. How are they implemented?",
-        "keywords": ["javascript", "functional programming", "immutability", "higher-order", "composition"],
+        "question": "If two senior proposals for JavaScript conflict, how should you decide between them?",
+        "options": [
+          "Evaluate both objectively against First Contentful Paint and event loop lag, risks of preventing memory leaks from detached DOM nodes and uncleaned closures, and adding interactive behavior to web browsers and building Node.js servers",
+          "Select whichever proposal has the longest slide deck",
+          "Choose the newest trend without checking fit or risk",
+          "Avoid deciding and run both incompatible approaches simultaneously"
+        ],
+        "correct_answer": "Evaluate both objectively against First Contentful Paint and event loop lag, risks of preventing memory leaks from detached DOM nodes and uncleaned closures, and adding interactive behavior to web browsers and building Node.js servers",
+        "explanation": "Objective evaluation weighs First Contentful Paint and event loop lag, preventing memory leaks from detached DOM nodes and uncleaned closures risk, and alignment with adding interactive behavior to web browsers and building Node.js servers.",
+        "keywords": [
+          "javascript",
+          "decision-making"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "JSADV_ADVANCED_008",
-        "type": "open",
+        "id": "TECH_JAVASCRIPT_ADV_08",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Describe JavaScript's performance optimization techniques: event delegation, virtual DOM, and memory optimization strategies.",
-        "keywords": ["javascript", "performance", "optimization", "event delegation", "virtual DOM", "memory"],
+        "question": "What is the subtle risk of over-engineering JavaScript?",
+        "options": [
+          "Reducing error rates faster than planned",
+          "Making workflows too simple and easy to maintain",
+          "Achieving excessively clear documentation for new team members",
+          "Introducing unnecessary friction while failing to improve First Contentful Paint and event loop lag or adding interactive behavior to web browsers and building Node.js servers"
+        ],
+        "correct_answer": "Introducing unnecessary friction while failing to improve First Contentful Paint and event loop lag or adding interactive behavior to web browsers and building Node.js servers",
+        "explanation": "Over-engineering adds complexity without proportional gains in First Contentful Paint and event loop lag or adding interactive behavior to web browsers and building Node.js servers.",
+        "keywords": [
+          "javascript",
+          "over-engineering"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "JSADV_ADVANCED_009",
-        "type": "open",
+        "id": "TECH_JAVASCRIPT_ADV_09",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Explain JavaScript's error handling mechanisms and debugging strategies. How do you handle errors in asynchronous code?",
-        "keywords": ["javascript", "error handling", "debugging", "asynchronous", "try-catch", "promises"],
+        "question": "After an incident involving preventing memory leaks from detached DOM nodes and uncleaned closures in JavaScript, what should happen next?",
+        "options": [
+          "Blame a single contributor without improving the underlying workflow",
+          "Hide the incident metrics so dashboards look unchanged",
+          "Stop using {tools} altogether without a replacement plan",
+          "Conduct a blameless root-cause review and strengthen using strict equality (===), const/let, and proper error handling in async flows"
+        ],
+        "correct_answer": "Conduct a blameless root-cause review and strengthen using strict equality (===), const/let, and proper error handling in async flows",
+        "explanation": "Blameless postmortems turn preventing memory leaks from detached DOM nodes and uncleaned closures incidents into durable improvements in using strict equality (===), const/let, and proper error handling in async flows.",
+        "keywords": [
+          "javascript",
+          "postmortem"
+        ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "JSADV_ADVANCED_0010",
-        "type": "open",
+        "id": "TECH_JAVASCRIPT_ADV_10",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze JavaScript's security model: XSS, CSRF, and other common vulnerabilities. How can they be prevented?",
-        "keywords": ["javascript", "security", "XSS", "CSRF", "vulnerabilities", "prevention"],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "JSADV_ADVANCED_0011",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe JavaScript's testing strategies: unit testing, integration testing, and end-to-end testing. What tools are available?",
-        "keywords": ["javascript", "testing", "unit", "integration", "end-to-end", "tools"],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "JSADV_ADVANCED_0012",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain JavaScript's compilation and optimization by the V8 engine. How does Just-In-Time compilation work?",
-        "keywords": ["javascript", "V8", "compilation", "optimization", "JIT", "engine"],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "JSADV_ADVANCED_0013",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze JavaScript's concurrency model with Web Workers. How do they differ from the main thread model?",
-        "keywords": ["javascript", "Web Workers", "concurrency", "thread", "parallelism", "main thread"],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "JSADV_ADVANCED_0014",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe JavaScript's internationalization and localization features. How do you handle different languages and regions?",
-        "keywords": ["javascript", "internationalization", "localization", "i18n", "l10n", "languages"],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "JSADV_ADVANCED_0015",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain JavaScript's design patterns: Module, Factory, Observer, and Singleton. When should each be used?",
-        "keywords": ["javascript", "design patterns", "Module", "Factory", "Observer", "Singleton"],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "JSADV_ADVANCED_0016",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze JavaScript's data structures and algorithms implementation. How do they compare to other languages?",
-        "keywords": ["javascript", "data structures", "algorithms", "implementation", "comparison"],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "JSADV_ADVANCED_0017",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe JavaScript's functional reactive programming concepts. How do libraries like RxJS implement these concepts?",
-        "keywords": ["javascript", "reactive programming", "functional", "RxJS", "observables", "streams"],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "JSADV_ADVANCED_0018",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain JavaScript's dependency injection patterns and inversion of control. How are they implemented in frameworks?",
-        "keywords": ["javascript", "dependency injection", "IoC", "patterns", "frameworks", "inversion of control"],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "JSADV_ADVANCED_0019",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze JavaScript's state management solutions: Redux, Context API, and MobX. What are their trade-offs?",
-        "keywords": ["javascript", "state management", "Redux", "Context API", "MobX", "trade-offs"],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "JSADV_ADVANCED_0020",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe JavaScript's profiling and debugging tools. How do you identify and fix performance bottlenecks?",
-        "keywords": ["javascript", "profiling", "debugging", "tools", "performance", "bottlenecks"],
+        "question": "Which outcome best demonstrates senior mastery of JavaScript?",
+        "options": [
+          "Requiring constant heroic firefighting to keep basic workflows alive",
+          "Ignoring evolving requirements once initial setup is finished",
+          "Delivering one-off results that cannot be repeated by the rest of the team",
+          "Sustaining high First Contentful Paint and event loop lag at scale while proactively preventing preventing memory leaks from detached DOM nodes and uncleaned closures"
+        ],
+        "correct_answer": "Sustaining high First Contentful Paint and event loop lag at scale while proactively preventing preventing memory leaks from detached DOM nodes and uncleaned closures",
+        "explanation": "Senior mastery means repeatable excellence in First Contentful Paint and event loop lag and resilience against preventing memory leaks from detached DOM nodes and uncleaned closures.",
+        "keywords": [
+          "javascript",
+          "senior-mastery"
+        ],
         "track": "technical",
         "round_type": "mcq"
       }

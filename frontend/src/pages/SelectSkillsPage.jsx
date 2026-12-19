@@ -42,7 +42,7 @@ const SelectSkillsPage = () => {
           return;
         }
 
-        const data = await skillService.getSkills(selectedJobRoleString);
+        const data = await skillService.getSkills(selectedJobRoleString, selectedCategory);
         console.log('Skills data received:', data); // Debug log
         setSkills(data);
       } catch (err) {
@@ -85,19 +85,30 @@ const SelectSkillsPage = () => {
         console.warn('Could not parse user from localStorage');
       }
 
+      const isTechnical = selectedCategory.toLowerCase() === 'technical';
+      const resolvedAssessmentType = isTechnical ? 'technical' : 'soft-skills';
+      const resolvedTrack = isTechnical ? 'technical' : 'nonTechnical';
+
+      // Persist selected skills & track settings cleanly; clear any stale assessmentId
+      localStorage.setItem('selectedSkills', JSON.stringify(selectedSkills));
+      localStorage.setItem('assessmentType', resolvedAssessmentType);
+      localStorage.setItem('track', resolvedTrack);
+      localStorage.removeItem('assessmentId');
+
       console.log('Generating assessment with:', {
         userId,
-        jobRole: selectedJobRole,
+        jobRole: selectedJobRoleName,
         selectedSkills,
-        assessmentType,
-        track
+        assessmentType: resolvedAssessmentType,
+        track: resolvedTrack
       });
 
       // Generate assessment questions
       const response = await assessmentService.generateQuestions(
         userId,
         selectedJobRoleName,
-        selectedSkills
+        selectedSkills,
+        !isTechnical
       );
 
       console.log('Assessment generation response:', response);
@@ -114,8 +125,7 @@ const SelectSkillsPage = () => {
       localStorage.setItem('assessmentId', response.assessmentId);
 
       // Navigate directly to assessment page
-      const selectedCategory = localStorage.getItem('selectedCategory') || 'Technical';
-      if (selectedCategory.toLowerCase() === 'technical') {
+      if (isTechnical) {
         navigate('/technical-assessment');
       } else {
         navigate('/non-technical-assessment');
@@ -153,7 +163,7 @@ const SelectSkillsPage = () => {
             skills.map((skill, index) => (
               <SkillChip
                 key={index}
-                skill={skill.name}
+                skill={skill.displayName || skill.name.replace(/_/g, ' ')}
                 isSelected={selectedSkills.includes(skill.name)}
                 onClick={() => handleSkillToggle(skill.name)}
               />

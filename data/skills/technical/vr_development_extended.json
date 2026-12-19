@@ -1,1705 +1,209 @@
 {
-  "skill_name": "Vr Development Extended",
-  "skill_id": "vr_development_extended",
-  "description": "Comprehensive Vr Development concepts and applications with extensive question coverage",
+  "skill_name": "VR Development",
+  "skill_id": "vr_development",
+  "track": "technical",
+  "description": "Technical assessment questions for VR Development",
   "questions": {
     "easy": [
       {
-        "id": "VR_D_EASY_001",
+        "id": "TECH_VR_DEVELOPMENT_EASY_01",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What are the basic components of Vr Development? Question #1",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What is the primary purpose of VR Development?",
         "options": [
-          "Option A for question 1",
-          "Option B for question 1",
-          "Option C for question 1",
-          "Option D for question 1"
+          "Exposing stateless http resources for client-server communication",
+          "Building immersive virtual reality experiences with head/hand tracking and spatial ui",
+          "Identifying technical threats, estimating likelihood/impact, and prioritizing controls",
+          "Preventing software defects through robust engineering processes and quality gates"
         ],
-        "correct_answer": "Option A for question 1",
-        "explanation": "This is the explanation for question 1."
-      },
-      {
-        "id": "VR_D_EASY_002",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Vr Development? Question #2",
+        "correct_answer": "Building immersive virtual reality experiences with head/hand tracking and spatial ui",
+        "explanation": "VR Development focuses on building immersive virtual reality experiences with head/hand tracking and spatial UI.",
         "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
+          "vr_development",
+          "fundamentals",
+          "purpose"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VR_D_EASY_003",
+        "id": "TECH_VR_DEVELOPMENT_EASY_02",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the primary purpose of Vr Development? Question #3",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which tools, elements, or concepts are most directly associated with VR Development?",
         "options": [
-          "Option A for question 3",
-          "Option B for question 3",
-          "Option C for question 3",
-          "Option D for question 3"
+          "OpenXR, Unity/Unreal XR, and stereoscopic rendering",
+          "Arrays, Linked Lists, Hash Maps, Trees, and Graphs",
+          "Object, Block, and File storage tiers",
+          "OAuth 2.0, OIDC, JWT, MFA, and Password Hashing"
         ],
-        "correct_answer": "Option A for question 3",
-        "explanation": "This is the explanation for question 3."
-      },
-      {
-        "id": "VR_D_EASY_004",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Vr Development? Question #4",
+        "correct_answer": "OpenXR, Unity/Unreal XR, and stereoscopic rendering",
+        "explanation": "VR Development commonly relies on OpenXR, Unity/Unreal XR, and stereoscopic rendering.",
         "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
+          "vr_development",
+          "tools",
+          "basics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VR_D_EASY_005",
+        "id": "TECH_VR_DEVELOPMENT_EASY_03",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "How does Vr Development benefit software development? Question #5",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which foundational concept is central to understanding VR Development?",
         "options": [
-          "Option A for question 5",
-          "Option B for question 5",
-          "Option C for question 5",
-          "Option D for question 5"
+          "Confidentiality, integrity, and availability (cia triad) and phishing defense",
+          "Querying clean metrics, avoiding double-counting joins, and clear formatting",
+          "Append-only partitioned logs enabling pub-sub and replayable event streams",
+          "6dof tracking, stereoscopic cameras, and diegetic spatial interfaces"
         ],
-        "correct_answer": "Option A for question 5",
-        "explanation": "This is the explanation for question 5."
-      },
-      {
-        "id": "VR_D_EASY_006",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Vr Development? Question #6",
+        "correct_answer": "6dof tracking, stereoscopic cameras, and diegetic spatial interfaces",
+        "explanation": "A core foundation of VR Development is 6DoF tracking, stereoscopic cameras, and diegetic spatial interfaces.",
         "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
+          "vr_development",
+          "core",
+          "concept"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VR_D_EASY_007",
+        "id": "TECH_VR_DEVELOPMENT_EASY_04",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the basic concept of Vr Development? Question #7",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which practice is recommended as a standard best practice in VR Development?",
         "options": [
-          "Option A for question 7",
-          "Option B for question 7",
-          "Option C for question 7",
-          "Option D for question 7"
+          "Confirming the fix with the user and documenting the solution in the help center",
+          "Keeping interrupt service routines (isrs) short and marking shared flags volatile",
+          "Using battle-tested libraries and independent security audits before locking user funds",
+          "Minimizing motion-to-photon latency and avoiding forced camera movement"
         ],
-        "correct_answer": "Option A for question 7",
-        "explanation": "This is the explanation for question 7."
-      },
-      {
-        "id": "VR_D_EASY_008",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Vr Development? Question #8",
+        "correct_answer": "Minimizing motion-to-photon latency and avoiding forced camera movement",
+        "explanation": "In VR Development, minimizing motion-to-photon latency and avoiding forced camera movement helps ensure consistent, reliable outcomes.",
         "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
+          "vr_development",
+          "best-practice"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VR_D_EASY_009",
+        "id": "TECH_VR_DEVELOPMENT_EASY_05",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the main advantage of using Vr Development? Question #9",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which metric or standard is commonly tracked to evaluate success in VR Development?",
         "options": [
-          "Option A for question 9",
-          "Option B for question 9",
-          "Option C for question 9",
-          "Option D for question 9"
+          "Elasticity and sla uptime",
+          "Cluster throughput and hdfs replication health",
+          "Wcag aa compliance and axe-core zero violations",
+          "Frame rate stability and motion-to-photon latency"
         ],
-        "correct_answer": "Option A for question 9",
-        "explanation": "This is the explanation for question 9."
-      },
-      {
-        "id": "VR_D_EASY_010",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Vr Development? Question #10",
+        "correct_answer": "Frame rate stability and motion-to-photon latency",
+        "explanation": "Frame rate stability and motion-to-photon latency is a standard indicator used to assess VR Development.",
         "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
+          "vr_development",
+          "metrics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VR_D_EASY_011",
+        "id": "TECH_VR_DEVELOPMENT_EASY_06",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of these is a common use case for Vr Development? Question #11",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When starting a task involving VR Development, what should you prioritize first?",
         "options": [
-          "Option A for question 11",
-          "Option B for question 11",
-          "Option C for question 11",
-          "Option D for question 11"
+          "Skipping validation and ignoring frame rate stability and motion-to-photon latency",
+          "Replacing OpenXR, Unity/Unreal XR, and stereoscopic rendering with unverified manual guesswork",
+          "Applying random changes without checking requirements or inputs",
+          "Understanding 6DoF tracking, stereoscopic cameras, and diegetic spatial interfaces and applying minimizing motion-to-photon latency and avoiding forced camera movement"
         ],
-        "correct_answer": "Option A for question 11",
-        "explanation": "This is the explanation for question 11."
-      },
-      {
-        "id": "VR_D_EASY_012",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Vr Development benefit software development? Question #12",
+        "correct_answer": "Understanding 6DoF tracking, stereoscopic cameras, and diegetic spatial interfaces and applying minimizing motion-to-photon latency and avoiding forced camera movement",
+        "explanation": "Effective work in VR Development starts with understanding 6DoF tracking, stereoscopic cameras, and diegetic spatial interfaces and following minimizing motion-to-photon latency and avoiding forced camera movement.",
         "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
+          "vr_development",
+          "getting-started"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VR_D_EASY_013",
+        "id": "TECH_VR_DEVELOPMENT_EASY_07",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of these is a common use case for Vr Development? Question #13",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "In a team setting, why is VR Development valuable?",
         "options": [
-          "Option A for question 13",
-          "Option B for question 13",
-          "Option C for question 13",
-          "Option D for question 13"
+          "It guarantees zero planning is ever required on a project",
+          "It replaces all testing, verification, and peer review",
+          "It directly supports building immersive virtual reality experiences with head/hand tracking and spatial UI",
+          "It eliminates the need for any communication or documentation"
         ],
-        "correct_answer": "Option A for question 13",
-        "explanation": "This is the explanation for question 13."
-      },
-      {
-        "id": "VR_D_EASY_014",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Vr Development? Question #14",
+        "correct_answer": "It directly supports building immersive virtual reality experiences with head/hand tracking and spatial UI",
+        "explanation": "Teams rely on VR Development specifically because it enables building immersive virtual reality experiences with head/hand tracking and spatial UI.",
         "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
+          "vr_development",
+          "team-value"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VR_D_EASY_015",
+        "id": "TECH_VR_DEVELOPMENT_EASY_08",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the basic concept of Vr Development? Question #15",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which statement accurately describes a basic building block of VR Development?",
         "options": [
-          "Option A for question 15",
-          "Option B for question 15",
-          "Option C for question 15",
-          "Option D for question 15"
+          "It avoids OpenXR, Unity/Unreal XR, and stereoscopic rendering completely in favor of undocumented shortcuts",
+          "It combines OpenXR, Unity/Unreal XR, and stereoscopic rendering to achieve building immersive virtual reality experiences with head/hand tracking and spatial UI",
+          "It operates without any structured rules, inputs, or feedback",
+          "It is only useful when frame rate stability and motion-to-photon latency is completely ignored"
         ],
-        "correct_answer": "Option A for question 15",
-        "explanation": "This is the explanation for question 15."
-      },
-      {
-        "id": "VR_D_EASY_016",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Vr Development? Question #16",
+        "correct_answer": "It combines OpenXR, Unity/Unreal XR, and stereoscopic rendering to achieve building immersive virtual reality experiences with head/hand tracking and spatial UI",
+        "explanation": "VR Development uses OpenXR, Unity/Unreal XR, and stereoscopic rendering in a structured way to achieve building immersive virtual reality experiences with head/hand tracking and spatial UI.",
         "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
+          "vr_development",
+          "building-blocks"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VR_D_EASY_017",
+        "id": "TECH_VR_DEVELOPMENT_EASY_09",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What does Vr Development stand for? Question #17",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What indicates a healthy baseline implementation of VR Development?",
         "options": [
-          "Option A for question 17",
-          "Option B for question 17",
-          "Option C for question 17",
-          "Option D for question 17"
+          "Bypassing quality checks to rush initial delivery",
+          "Leaving configurations and expectations undocumented",
+          "Consistent use of minimizing motion-to-photon latency and avoiding forced camera movement with positive frame rate stability and motion-to-photon latency",
+          "Frequent ad-hoc fixes without tracking root causes"
         ],
-        "correct_answer": "Option A for question 17",
-        "explanation": "This is the explanation for question 17."
-      },
-      {
-        "id": "VR_D_EASY_018",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Vr Development? Question #18",
+        "correct_answer": "Consistent use of minimizing motion-to-photon latency and avoiding forced camera movement with positive frame rate stability and motion-to-photon latency",
+        "explanation": "A strong baseline in VR Development demonstrates minimizing motion-to-photon latency and avoiding forced camera movement and healthy frame rate stability and motion-to-photon latency.",
         "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
+          "vr_development",
+          "baseline"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VR_D_EASY_019",
+        "id": "TECH_VR_DEVELOPMENT_EASY_10",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What are the basic components of Vr Development? Question #19",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which of the following would be considered a common beginner mistake in VR Development?",
         "options": [
-          "Option A for question 19",
-          "Option B for question 19",
-          "Option C for question 19",
-          "Option D for question 19"
-        ],
-        "correct_answer": "Option A for question 19",
-        "explanation": "This is the explanation for question 19."
-      },
-      {
-        "id": "VR_D_EASY_020",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Vr Development? Question #20",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_EASY_021",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Vr Development? Question #21",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 21",
-          "Option B for question 21",
-          "Option C for question 21",
-          "Option D for question 21"
-        ],
-        "correct_answer": "Option A for question 21",
-        "explanation": "This is the explanation for question 21."
-      },
-      {
-        "id": "VR_D_EASY_022",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Vr Development? Question #22",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_EASY_023",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Vr Development benefit software development? Question #23",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 23",
-          "Option B for question 23",
-          "Option C for question 23",
-          "Option D for question 23"
-        ],
-        "correct_answer": "Option A for question 23",
-        "explanation": "This is the explanation for question 23."
-      },
-      {
-        "id": "VR_D_EASY_024",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Vr Development? Question #24",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_EASY_025",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Vr Development benefit software development? Question #25",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 25",
-          "Option B for question 25",
-          "Option C for question 25",
-          "Option D for question 25"
-        ],
-        "correct_answer": "Option A for question 25",
-        "explanation": "This is the explanation for question 25."
-      },
-      {
-        "id": "VR_D_EASY_026",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Vr Development? Question #26",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_EASY_027",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Vr Development benefit software development? Question #27",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 27",
-          "Option B for question 27",
-          "Option C for question 27",
-          "Option D for question 27"
-        ],
-        "correct_answer": "Option A for question 27",
-        "explanation": "This is the explanation for question 27."
-      },
-      {
-        "id": "VR_D_EASY_028",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Vr Development? Question #28",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_EASY_029",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Vr Development benefit software development? Question #29",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 29",
-          "Option B for question 29",
-          "Option C for question 29",
-          "Option D for question 29"
-        ],
-        "correct_answer": "Option A for question 29",
-        "explanation": "This is the explanation for question 29."
-      },
-      {
-        "id": "VR_D_EASY_030",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Vr Development? Question #30",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_EASY_031",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Vr Development? Question #31",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 31",
-          "Option B for question 31",
-          "Option C for question 31",
-          "Option D for question 31"
-        ],
-        "correct_answer": "Option A for question 31",
-        "explanation": "This is the explanation for question 31."
-      },
-      {
-        "id": "VR_D_EASY_032",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Vr Development? Question #32",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_EASY_033",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Vr Development? Question #33",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 33",
-          "Option B for question 33",
-          "Option C for question 33",
-          "Option D for question 33"
-        ],
-        "correct_answer": "Option A for question 33",
-        "explanation": "This is the explanation for question 33."
-      },
-      {
-        "id": "VR_D_EASY_034",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Vr Development? Question #34",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_EASY_035",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Vr Development? Question #35",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 35",
-          "Option B for question 35",
-          "Option C for question 35",
-          "Option D for question 35"
-        ],
-        "correct_answer": "Option A for question 35",
-        "explanation": "This is the explanation for question 35."
-      },
-      {
-        "id": "VR_D_EASY_036",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Vr Development? Question #36",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_EASY_037",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Vr Development? Question #37",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 37",
-          "Option B for question 37",
-          "Option C for question 37",
-          "Option D for question 37"
-        ],
-        "correct_answer": "Option A for question 37",
-        "explanation": "This is the explanation for question 37."
-      },
-      {
-        "id": "VR_D_EASY_038",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Vr Development benefit software development? Question #38",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_EASY_039",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Vr Development? Question #39",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 39",
-          "Option B for question 39",
-          "Option C for question 39",
-          "Option D for question 39"
-        ],
-        "correct_answer": "Option A for question 39",
-        "explanation": "This is the explanation for question 39."
-      },
-      {
-        "id": "VR_D_EASY_040",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Vr Development? Question #40",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_EASY_041",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Vr Development? Question #41",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 41",
-          "Option B for question 41",
-          "Option C for question 41",
-          "Option D for question 41"
-        ],
-        "correct_answer": "Option A for question 41",
-        "explanation": "This is the explanation for question 41."
-      },
-      {
-        "id": "VR_D_EASY_042",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Vr Development? Question #42",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_EASY_043",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Vr Development? Question #43",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 43",
-          "Option B for question 43",
-          "Option C for question 43",
-          "Option D for question 43"
-        ],
-        "correct_answer": "Option A for question 43",
-        "explanation": "This is the explanation for question 43."
-      },
-      {
-        "id": "VR_D_EASY_044",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Vr Development stand for? Question #44",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_EASY_045",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Vr Development? Question #45",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 45",
-          "Option B for question 45",
-          "Option C for question 45",
-          "Option D for question 45"
-        ],
-        "correct_answer": "Option A for question 45",
-        "explanation": "This is the explanation for question 45."
-      },
-      {
-        "id": "VR_D_EASY_046",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Vr Development? Question #46",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_EASY_047",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Vr Development? Question #47",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 47",
-          "Option B for question 47",
-          "Option C for question 47",
-          "Option D for question 47"
-        ],
-        "correct_answer": "Option A for question 47",
-        "explanation": "This is the explanation for question 47."
-      },
-      {
-        "id": "VR_D_EASY_048",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Vr Development? Question #48",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_EASY_049",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Vr Development? Question #49",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 49",
-          "Option B for question 49",
-          "Option C for question 49",
-          "Option D for question 49"
-        ],
-        "correct_answer": "Option A for question 49",
-        "explanation": "This is the explanation for question 49."
-      },
-      {
-        "id": "VR_D_EASY_050",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Vr Development? Question #50",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_EASY_051",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Vr Development? Question #51",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 51",
-          "Option B for question 51",
-          "Option C for question 51",
-          "Option D for question 51"
-        ],
-        "correct_answer": "Option A for question 51",
-        "explanation": "This is the explanation for question 51."
-      },
-      {
-        "id": "VR_D_EASY_052",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Vr Development? Question #52",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_EASY_053",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Vr Development? Question #53",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 53",
-          "Option B for question 53",
-          "Option C for question 53",
-          "Option D for question 53"
-        ],
-        "correct_answer": "Option A for question 53",
-        "explanation": "This is the explanation for question 53."
-      },
-      {
-        "id": "VR_D_EASY_054",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Vr Development? Question #54",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_EASY_055",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Vr Development? Question #55",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 55",
-          "Option B for question 55",
-          "Option C for question 55",
-          "Option D for question 55"
-        ],
-        "correct_answer": "Option A for question 55",
-        "explanation": "This is the explanation for question 55."
-      },
-      {
-        "id": "VR_D_EASY_056",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Vr Development stand for? Question #56",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_EASY_057",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Vr Development? Question #57",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 57",
-          "Option B for question 57",
-          "Option C for question 57",
-          "Option D for question 57"
-        ],
-        "correct_answer": "Option A for question 57",
-        "explanation": "This is the explanation for question 57."
-      },
-      {
-        "id": "VR_D_EASY_058",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Vr Development? Question #58",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_EASY_059",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Vr Development? Question #59",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 59",
-          "Option B for question 59",
-          "Option C for question 59",
-          "Option D for question 59"
-        ],
-        "correct_answer": "Option A for question 59",
-        "explanation": "This is the explanation for question 59."
-      },
-      {
-        "id": "VR_D_EASY_060",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Vr Development? Question #60",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_EASY_061",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Vr Development? Question #61",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 61",
-          "Option B for question 61",
-          "Option C for question 61",
-          "Option D for question 61"
-        ],
-        "correct_answer": "Option A for question 61",
-        "explanation": "This is the explanation for question 61."
-      },
-      {
-        "id": "VR_D_EASY_062",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Vr Development? Question #62",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_EASY_063",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Vr Development? Question #63",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 63",
-          "Option B for question 63",
-          "Option C for question 63",
-          "Option D for question 63"
-        ],
-        "correct_answer": "Option A for question 63",
-        "explanation": "This is the explanation for question 63."
-      },
-      {
-        "id": "VR_D_EASY_064",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Vr Development? Question #64",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_EASY_065",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Vr Development? Question #65",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 65",
-          "Option B for question 65",
-          "Option C for question 65",
-          "Option D for question 65"
-        ],
-        "correct_answer": "Option A for question 65",
-        "explanation": "This is the explanation for question 65."
-      },
-      {
-        "id": "VR_D_EASY_066",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Vr Development? Question #66",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_EASY_067",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Vr Development? Question #67",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 67",
-          "Option B for question 67",
-          "Option C for question 67",
-          "Option D for question 67"
-        ],
-        "correct_answer": "Option A for question 67",
-        "explanation": "This is the explanation for question 67."
-      },
-      {
-        "id": "VR_D_EASY_068",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Vr Development stand for? Question #68",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_EASY_069",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Vr Development? Question #69",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 69",
-          "Option B for question 69",
-          "Option C for question 69",
-          "Option D for question 69"
-        ],
-        "correct_answer": "Option A for question 69",
-        "explanation": "This is the explanation for question 69."
-      },
-      {
-        "id": "VR_D_EASY_070",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Vr Development? Question #70",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_EASY_071",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Vr Development benefit software development? Question #71",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 71",
-          "Option B for question 71",
-          "Option C for question 71",
-          "Option D for question 71"
-        ],
-        "correct_answer": "Option A for question 71",
-        "explanation": "This is the explanation for question 71."
-      },
-      {
-        "id": "VR_D_EASY_072",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Vr Development? Question #72",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_EASY_073",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Vr Development? Question #73",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 73",
-          "Option B for question 73",
-          "Option C for question 73",
-          "Option D for question 73"
-        ],
-        "correct_answer": "Option A for question 73",
-        "explanation": "This is the explanation for question 73."
-      },
-      {
-        "id": "VR_D_EASY_074",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Vr Development benefit software development? Question #74",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_EASY_075",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Vr Development? Question #75",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 75",
-          "Option B for question 75",
-          "Option C for question 75",
-          "Option D for question 75"
-        ],
-        "correct_answer": "Option A for question 75",
-        "explanation": "This is the explanation for question 75."
-      },
-      {
-        "id": "VR_D_EASY_076",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Vr Development benefit software development? Question #76",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_EASY_077",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Vr Development benefit software development? Question #77",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 77",
-          "Option B for question 77",
-          "Option C for question 77",
-          "Option D for question 77"
-        ],
-        "correct_answer": "Option A for question 77",
-        "explanation": "This is the explanation for question 77."
-      },
-      {
-        "id": "VR_D_EASY_078",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Vr Development? Question #78",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_EASY_079",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Vr Development? Question #79",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 79",
-          "Option B for question 79",
-          "Option C for question 79",
-          "Option D for question 79"
-        ],
-        "correct_answer": "Option A for question 79",
-        "explanation": "This is the explanation for question 79."
-      },
-      {
-        "id": "VR_D_EASY_080",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Vr Development? Question #80",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_EASY_081",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Vr Development? Question #81",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 81",
-          "Option B for question 81",
-          "Option C for question 81",
-          "Option D for question 81"
-        ],
-        "correct_answer": "Option A for question 81",
-        "explanation": "This is the explanation for question 81."
-      },
-      {
-        "id": "VR_D_EASY_082",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Vr Development? Question #82",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_EASY_083",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Vr Development stand for? Question #83",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 83",
-          "Option B for question 83",
-          "Option C for question 83",
-          "Option D for question 83"
-        ],
-        "correct_answer": "Option A for question 83",
-        "explanation": "This is the explanation for question 83."
-      },
-      {
-        "id": "VR_D_EASY_084",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Vr Development? Question #84",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_EASY_085",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Vr Development? Question #85",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 85",
-          "Option B for question 85",
-          "Option C for question 85",
-          "Option D for question 85"
-        ],
-        "correct_answer": "Option A for question 85",
-        "explanation": "This is the explanation for question 85."
-      },
-      {
-        "id": "VR_D_EASY_086",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Vr Development? Question #86",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_EASY_087",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Vr Development? Question #87",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 87",
-          "Option B for question 87",
-          "Option C for question 87",
-          "Option D for question 87"
-        ],
-        "correct_answer": "Option A for question 87",
-        "explanation": "This is the explanation for question 87."
-      },
-      {
-        "id": "VR_D_EASY_088",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Vr Development benefit software development? Question #88",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_EASY_089",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Vr Development? Question #89",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 89",
-          "Option B for question 89",
-          "Option C for question 89",
-          "Option D for question 89"
-        ],
-        "correct_answer": "Option A for question 89",
-        "explanation": "This is the explanation for question 89."
-      },
-      {
-        "id": "VR_D_EASY_090",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Vr Development? Question #90",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_EASY_091",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Vr Development? Question #91",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 91",
-          "Option B for question 91",
-          "Option C for question 91",
-          "Option D for question 91"
-        ],
-        "correct_answer": "Option A for question 91",
-        "explanation": "This is the explanation for question 91."
-      },
-      {
-        "id": "VR_D_EASY_092",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Vr Development? Question #92",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_EASY_093",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Vr Development? Question #93",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 93",
-          "Option B for question 93",
-          "Option C for question 93",
-          "Option D for question 93"
-        ],
-        "correct_answer": "Option A for question 93",
-        "explanation": "This is the explanation for question 93."
-      },
-      {
-        "id": "VR_D_EASY_094",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Vr Development? Question #94",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_EASY_095",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Vr Development? Question #95",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 95",
-          "Option B for question 95",
-          "Option C for question 95",
-          "Option D for question 95"
-        ],
-        "correct_answer": "Option A for question 95",
-        "explanation": "This is the explanation for question 95."
-      },
-      {
-        "id": "VR_D_EASY_096",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Vr Development? Question #96",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_EASY_097",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Vr Development? Question #97",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 97",
-          "Option B for question 97",
-          "Option C for question 97",
-          "Option D for question 97"
-        ],
-        "correct_answer": "Option A for question 97",
-        "explanation": "This is the explanation for question 97."
-      },
-      {
-        "id": "VR_D_EASY_098",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Vr Development? Question #98",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_EASY_099",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Vr Development? Question #99",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 99",
-          "Option B for question 99",
-          "Option C for question 99",
-          "Option D for question 99"
-        ],
-        "correct_answer": "Option A for question 99",
-        "explanation": "This is the explanation for question 99."
-      },
-      {
-        "id": "VR_D_EASY_100",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Vr Development? Question #100",
-        "keywords": [
-          "vr development",
-          "basic",
-          "fundamental"
+          "Monitoring frame rate stability and motion-to-photon latency to confirm outcomes",
+          "Carefully utilizing OpenXR, Unity/Unreal XR, and stereoscopic rendering according to established standards",
+          "Aligning deliverables with building immersive virtual reality experiences with head/hand tracking and spatial UI",
+          "Neglecting 6DoF tracking, stereoscopic cameras, and diegetic spatial interfaces and failing to apply minimizing motion-to-photon latency and avoiding forced camera movement"
+        ],
+        "correct_answer": "Neglecting 6DoF tracking, stereoscopic cameras, and diegetic spatial interfaces and failing to apply minimizing motion-to-photon latency and avoiding forced camera movement",
+        "explanation": "Beginners often overlook 6DoF tracking, stereoscopic cameras, and diegetic spatial interfaces or skip minimizing motion-to-photon latency and avoiding forced camera movement, causing preventable errors.",
+        "keywords": [
+          "vr_development",
+          "mistakes"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -1707,1701 +211,202 @@
     ],
     "medium": [
       {
-        "id": "VR_D_MEDIUM_001",
+        "id": "TECH_VR_DEVELOPMENT_MED_01",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What best practices should be followed for Vr Development? Question #1",
+        "question": "Which intermediate technique or mechanism is essential for effective VR Development?",
+        "options": [
+          "Reentrancy guards, checks-effects-interactions pattern, and openzeppelin libraries",
+          "Locomotion comfort options (teleport/snap turn) and hand-physics interactions",
+          "802.1q trunk ports, spanning tree protocol (stp) loop prevention, and port security",
+          "Stateful connection tracking, nat rules, and application-layer inspection (waf)"
+        ],
+        "correct_answer": "Locomotion comfort options (teleport/snap turn) and hand-physics interactions",
+        "explanation": "At an intermediate level, VR Development requires mastering locomotion comfort options (teleport/snap turn) and hand-physics interactions.",
         "keywords": [
-          "vr development",
+          "vr_development",
           "intermediate",
-          "application"
+          "technique"
         ],
         "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 1",
-          "Option B for medium question 1",
-          "Option C for medium question 1",
-          "Option D for medium question 1"
-        ],
-        "correct_answer": "Option B for medium question 1",
-        "explanation": "This is the explanation for medium question 1."
+        "round_type": "mcq"
       },
       {
-        "id": "VR_D_MEDIUM_002",
-        "type": "open",
+        "id": "TECH_VR_DEVELOPMENT_MED_02",
+        "type": "mcq",
         "difficulty": "medium",
-        "question": "When should you use Vr Development in a project? Question #2",
+        "question": "When applying VR Development to a real project, how does locomotion comfort options (teleport/snap turn) and hand-physics interactions help?",
+        "options": [
+          "It improves reliability and supports building immersive virtual reality experiences with head/hand tracking and spatial UI",
+          "It intentionally increases complexity with no measurable benefit",
+          "It removes the need to measure frame rate stability and motion-to-photon latency",
+          "It prevents other team members from reviewing your work"
+        ],
+        "correct_answer": "It improves reliability and supports building immersive virtual reality experiences with head/hand tracking and spatial UI",
+        "explanation": "Using locomotion comfort options (teleport/snap turn) and hand-physics interactions strengthens execution and directly supports building immersive virtual reality experiences with head/hand tracking and spatial UI.",
         "keywords": [
-          "vr development",
-          "intermediate",
+          "vr_development",
           "application"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VR_D_MEDIUM_003",
+        "id": "TECH_VR_DEVELOPMENT_MED_03",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How can you optimize Vr Development for better results? Question #3",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "If quality drops during a VR Development workflow, what is the most effective diagnostic step?",
         "options": [
-          "Option A for medium question 3",
-          "Option B for medium question 3",
-          "Option C for medium question 3",
-          "Option D for medium question 3"
+          "Ignore edge cases since they rarely occur in testing",
+          "Proceed to final delivery without investigating the cause",
+          "Review how OpenXR, Unity/Unreal XR, and stereoscopic rendering are applied and verify frame rate stability and motion-to-photon latency",
+          "Disable logging and metrics to speed up execution"
         ],
-        "correct_answer": "Option B for medium question 3",
-        "explanation": "This is the explanation for medium question 3."
-      },
-      {
-        "id": "VR_D_MEDIUM_004",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Vr Development? Question #4",
+        "correct_answer": "Review how OpenXR, Unity/Unreal XR, and stereoscopic rendering are applied and verify frame rate stability and motion-to-photon latency",
+        "explanation": "Checking OpenXR, Unity/Unreal XR, and stereoscopic rendering usage and frame rate stability and motion-to-photon latency quickly isolates where VR Development is failing.",
         "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
+          "vr_development",
+          "diagnostics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VR_D_MEDIUM_005",
+        "id": "TECH_VR_DEVELOPMENT_MED_04",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "In what situations should Vr Development be avoided? Question #5",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "How do OpenXR, Unity/Unreal XR, and stereoscopic rendering relate to locomotion comfort options (teleport/snap turn) and hand-physics interactions in VR Development?",
         "options": [
-          "Option A for medium question 5",
-          "Option B for medium question 5",
-          "Option C for medium question 5",
-          "Option D for medium question 5"
+          "OpenXR, Unity/Unreal XR, and stereoscopic rendering provide the concrete foundation for executing locomotion comfort options (teleport/snap turn) and hand-physics interactions",
+          "Neither has any impact on project outcomes",
+          "They are mutually exclusive and cannot be used together",
+          "OpenXR, Unity/Unreal XR, and stereoscopic rendering only apply after locomotion comfort options (teleport/snap turn) and hand-physics interactions is removed"
         ],
-        "correct_answer": "Option B for medium question 5",
-        "explanation": "This is the explanation for medium question 5."
-      },
-      {
-        "id": "VR_D_MEDIUM_006",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Vr Development compare to alternative approaches? Question #6",
+        "correct_answer": "OpenXR, Unity/Unreal XR, and stereoscopic rendering provide the concrete foundation for executing locomotion comfort options (teleport/snap turn) and hand-physics interactions",
+        "explanation": "Practitioners use OpenXR, Unity/Unreal XR, and stereoscopic rendering to implement locomotion comfort options (teleport/snap turn) and hand-physics interactions effectively.",
         "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
+          "vr_development",
+          "integration"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VR_D_MEDIUM_007",
+        "id": "TECH_VR_DEVELOPMENT_MED_05",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "In what situations should Vr Development be avoided? Question #7",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which approach best prevents recurring mistakes in VR Development?",
         "options": [
-          "Option A for medium question 7",
-          "Option B for medium question 7",
-          "Option C for medium question 7",
-          "Option D for medium question 7"
+          "Relying solely on memory during high-pressure deadlines",
+          "Standardizing minimizing motion-to-photon latency and avoiding forced camera movement and tracking frame rate stability and motion-to-photon latency consistently",
+          "Skipping peer review whenever timelines are tight",
+          "Making undocumented changes directly in final deliverables"
         ],
-        "correct_answer": "Option B for medium question 7",
-        "explanation": "This is the explanation for medium question 7."
-      },
-      {
-        "id": "VR_D_MEDIUM_008",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Vr Development in a project? Question #8",
+        "correct_answer": "Standardizing minimizing motion-to-photon latency and avoiding forced camera movement and tracking frame rate stability and motion-to-photon latency consistently",
+        "explanation": "Consistent minimizing motion-to-photon latency and avoiding forced camera movement paired with frame rate stability and motion-to-photon latency tracking prevents repeat defects.",
         "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
+          "vr_development",
+          "quality"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VR_D_MEDIUM_009",
+        "id": "TECH_VR_DEVELOPMENT_MED_06",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the performance considerations for Vr Development? Question #9",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which scenario shows proper intermediate mastery of VR Development?",
         "options": [
-          "Option A for medium question 9",
-          "Option B for medium question 9",
-          "Option C for medium question 9",
-          "Option D for medium question 9"
+          "Applying locomotion comfort options (teleport/snap turn) and hand-physics interactions while upholding minimizing motion-to-photon latency and avoiding forced camera movement",
+          "Working in isolation without validating assumptions",
+          "Optimizing vanity outputs while ignoring core stakeholder needs",
+          "Copying unverified templates without adapting them to requirements"
         ],
-        "correct_answer": "Option B for medium question 9",
-        "explanation": "This is the explanation for medium question 9."
-      },
-      {
-        "id": "VR_D_MEDIUM_010",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Vr Development? Question #10",
+        "correct_answer": "Applying locomotion comfort options (teleport/snap turn) and hand-physics interactions while upholding minimizing motion-to-photon latency and avoiding forced camera movement",
+        "explanation": "Intermediate proficiency combines locomotion comfort options (teleport/snap turn) and hand-physics interactions with minimizing motion-to-photon latency and avoiding forced camera movement.",
         "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
+          "vr_development",
+          "mastery"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VR_D_MEDIUM_011",
+        "id": "TECH_VR_DEVELOPMENT_MED_07",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are common pitfalls when using Vr Development? Question #11",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When scaling VR Development across a growing team, what becomes most critical?",
         "options": [
-          "Option A for medium question 11",
-          "Option B for medium question 11",
-          "Option C for medium question 11",
-          "Option D for medium question 11"
+          "Hiding {metric} results from contributors",
+          "Removing all automated or peer verification steps",
+          "Allowing every team member to invent incompatible conventions",
+          "Clear standards around 6DoF tracking, stereoscopic cameras, and diegetic spatial interfaces and minimizing motion-to-photon latency and avoiding forced camera movement"
         ],
-        "correct_answer": "Option B for medium question 11",
-        "explanation": "This is the explanation for medium question 11."
-      },
-      {
-        "id": "VR_D_MEDIUM_012",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Vr Development? Question #12",
+        "correct_answer": "Clear standards around 6DoF tracking, stereoscopic cameras, and diegetic spatial interfaces and minimizing motion-to-photon latency and avoiding forced camera movement",
+        "explanation": "Scaling VR Development depends on shared standards for 6DoF tracking, stereoscopic cameras, and diegetic spatial interfaces and minimizing motion-to-photon latency and avoiding forced camera movement.",
         "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
+          "vr_development",
+          "scaling"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VR_D_MEDIUM_013",
+        "id": "TECH_VR_DEVELOPMENT_MED_08",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How can you optimize Vr Development for better results? Question #13",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "During a review of VR Development deliverables, which question is most important to ask?",
         "options": [
-          "Option A for medium question 13",
-          "Option B for medium question 13",
-          "Option C for medium question 13",
-          "Option D for medium question 13"
+          "Does this satisfy minimizing motion-to-photon latency and avoiding forced camera movement and measurably improve frame rate stability and motion-to-photon latency?",
+          "Can we ship this without checking edge cases or requirements?",
+          "Which verification steps can be skipped permanently?",
+          "How can we avoid documenting the rationale behind key choices?"
         ],
-        "correct_answer": "Option B for medium question 13",
-        "explanation": "This is the explanation for medium question 13."
-      },
-      {
-        "id": "VR_D_MEDIUM_014",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Vr Development compare to alternative approaches? Question #14",
+        "correct_answer": "Does this satisfy minimizing motion-to-photon latency and avoiding forced camera movement and measurably improve frame rate stability and motion-to-photon latency?",
+        "explanation": "Effective reviews verify adherence to minimizing motion-to-photon latency and avoiding forced camera movement and impact on frame rate stability and motion-to-photon latency.",
         "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
+          "vr_development",
+          "review"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VR_D_MEDIUM_015",
+        "id": "TECH_VR_DEVELOPMENT_MED_09",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are common pitfalls when using Vr Development? Question #15",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which trade-off must practitioners manage regularly in VR Development?",
         "options": [
-          "Option A for medium question 15",
-          "Option B for medium question 15",
-          "Option C for medium question 15",
-          "Option D for medium question 15"
+          "Deciding whether to track any requirements at all",
+          "Balancing delivery speed against minimizing motion-to-photon latency and avoiding forced camera movement and frame rate stability and motion-to-photon latency",
+          "Choosing between accurate results and complete guesswork",
+          "Avoiding all collaboration with adjacent roles"
         ],
-        "correct_answer": "Option B for medium question 15",
-        "explanation": "This is the explanation for medium question 15."
-      },
-      {
-        "id": "VR_D_MEDIUM_016",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Vr Development integrate with other technologies? Question #16",
+        "correct_answer": "Balancing delivery speed against minimizing motion-to-photon latency and avoiding forced camera movement and frame rate stability and motion-to-photon latency",
+        "explanation": "Real-world VR Development requires balancing speed with minimizing motion-to-photon latency and avoiding forced camera movement and strong frame rate stability and motion-to-photon latency.",
         "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
+          "vr_development",
+          "tradeoffs"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VR_D_MEDIUM_017",
+        "id": "TECH_VR_DEVELOPMENT_MED_10",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Vr Development integrate with other technologies? Question #17",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What distinguishes an intermediate VR Development practitioner from a beginner?",
         "options": [
-          "Option A for medium question 17",
-          "Option B for medium question 17",
-          "Option C for medium question 17",
-          "Option D for medium question 17"
-        ],
-        "correct_answer": "Option B for medium question 17",
-        "explanation": "This is the explanation for medium question 17."
-      },
-      {
-        "id": "VR_D_MEDIUM_018",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Vr Development in a real-world scenario? Question #18",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_MEDIUM_019",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Vr Development? Question #19",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 19",
-          "Option B for medium question 19",
-          "Option C for medium question 19",
-          "Option D for medium question 19"
-        ],
-        "correct_answer": "Option B for medium question 19",
-        "explanation": "This is the explanation for medium question 19."
-      },
-      {
-        "id": "VR_D_MEDIUM_020",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Vr Development? Question #20",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_MEDIUM_021",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Vr Development in a real-world scenario? Question #21",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 21",
-          "Option B for medium question 21",
-          "Option C for medium question 21",
-          "Option D for medium question 21"
-        ],
-        "correct_answer": "Option B for medium question 21",
-        "explanation": "This is the explanation for medium question 21."
-      },
-      {
-        "id": "VR_D_MEDIUM_022",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Vr Development? Question #22",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_MEDIUM_023",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Vr Development? Question #23",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 23",
-          "Option B for medium question 23",
-          "Option C for medium question 23",
-          "Option D for medium question 23"
-        ],
-        "correct_answer": "Option B for medium question 23",
-        "explanation": "This is the explanation for medium question 23."
-      },
-      {
-        "id": "VR_D_MEDIUM_024",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Vr Development integrate with other technologies? Question #24",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_MEDIUM_025",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Vr Development integrate with other technologies? Question #25",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 25",
-          "Option B for medium question 25",
-          "Option C for medium question 25",
-          "Option D for medium question 25"
-        ],
-        "correct_answer": "Option B for medium question 25",
-        "explanation": "This is the explanation for medium question 25."
-      },
-      {
-        "id": "VR_D_MEDIUM_026",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Vr Development? Question #26",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_MEDIUM_027",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Vr Development for better results? Question #27",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 27",
-          "Option B for medium question 27",
-          "Option C for medium question 27",
-          "Option D for medium question 27"
-        ],
-        "correct_answer": "Option B for medium question 27",
-        "explanation": "This is the explanation for medium question 27."
-      },
-      {
-        "id": "VR_D_MEDIUM_028",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Vr Development for better results? Question #28",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_MEDIUM_029",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Vr Development? Question #29",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 29",
-          "Option B for medium question 29",
-          "Option C for medium question 29",
-          "Option D for medium question 29"
-        ],
-        "correct_answer": "Option B for medium question 29",
-        "explanation": "This is the explanation for medium question 29."
-      },
-      {
-        "id": "VR_D_MEDIUM_030",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Vr Development? Question #30",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_MEDIUM_031",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Vr Development integrate with other technologies? Question #31",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 31",
-          "Option B for medium question 31",
-          "Option C for medium question 31",
-          "Option D for medium question 31"
-        ],
-        "correct_answer": "Option B for medium question 31",
-        "explanation": "This is the explanation for medium question 31."
-      },
-      {
-        "id": "VR_D_MEDIUM_032",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Vr Development? Question #32",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_MEDIUM_033",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Vr Development in a real-world scenario? Question #33",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 33",
-          "Option B for medium question 33",
-          "Option C for medium question 33",
-          "Option D for medium question 33"
-        ],
-        "correct_answer": "Option B for medium question 33",
-        "explanation": "This is the explanation for medium question 33."
-      },
-      {
-        "id": "VR_D_MEDIUM_034",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Vr Development? Question #34",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_MEDIUM_035",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Vr Development? Question #35",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 35",
-          "Option B for medium question 35",
-          "Option C for medium question 35",
-          "Option D for medium question 35"
-        ],
-        "correct_answer": "Option B for medium question 35",
-        "explanation": "This is the explanation for medium question 35."
-      },
-      {
-        "id": "VR_D_MEDIUM_036",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Vr Development compare to alternative approaches? Question #36",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_MEDIUM_037",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Vr Development? Question #37",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 37",
-          "Option B for medium question 37",
-          "Option C for medium question 37",
-          "Option D for medium question 37"
-        ],
-        "correct_answer": "Option B for medium question 37",
-        "explanation": "This is the explanation for medium question 37."
-      },
-      {
-        "id": "VR_D_MEDIUM_038",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Vr Development? Question #38",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_MEDIUM_039",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Vr Development compare to alternative approaches? Question #39",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 39",
-          "Option B for medium question 39",
-          "Option C for medium question 39",
-          "Option D for medium question 39"
-        ],
-        "correct_answer": "Option B for medium question 39",
-        "explanation": "This is the explanation for medium question 39."
-      },
-      {
-        "id": "VR_D_MEDIUM_040",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Vr Development? Question #40",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_MEDIUM_041",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Vr Development? Question #41",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 41",
-          "Option B for medium question 41",
-          "Option C for medium question 41",
-          "Option D for medium question 41"
-        ],
-        "correct_answer": "Option B for medium question 41",
-        "explanation": "This is the explanation for medium question 41."
-      },
-      {
-        "id": "VR_D_MEDIUM_042",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Vr Development? Question #42",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_MEDIUM_043",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Vr Development? Question #43",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 43",
-          "Option B for medium question 43",
-          "Option C for medium question 43",
-          "Option D for medium question 43"
-        ],
-        "correct_answer": "Option B for medium question 43",
-        "explanation": "This is the explanation for medium question 43."
-      },
-      {
-        "id": "VR_D_MEDIUM_044",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Vr Development? Question #44",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_MEDIUM_045",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Vr Development? Question #45",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 45",
-          "Option B for medium question 45",
-          "Option C for medium question 45",
-          "Option D for medium question 45"
-        ],
-        "correct_answer": "Option B for medium question 45",
-        "explanation": "This is the explanation for medium question 45."
-      },
-      {
-        "id": "VR_D_MEDIUM_046",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Vr Development? Question #46",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_MEDIUM_047",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Vr Development? Question #47",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 47",
-          "Option B for medium question 47",
-          "Option C for medium question 47",
-          "Option D for medium question 47"
-        ],
-        "correct_answer": "Option B for medium question 47",
-        "explanation": "This is the explanation for medium question 47."
-      },
-      {
-        "id": "VR_D_MEDIUM_048",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Vr Development compare to alternative approaches? Question #48",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_MEDIUM_049",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Vr Development for better results? Question #49",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 49",
-          "Option B for medium question 49",
-          "Option C for medium question 49",
-          "Option D for medium question 49"
-        ],
-        "correct_answer": "Option B for medium question 49",
-        "explanation": "This is the explanation for medium question 49."
-      },
-      {
-        "id": "VR_D_MEDIUM_050",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Vr Development for better results? Question #50",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_MEDIUM_051",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Vr Development? Question #51",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 51",
-          "Option B for medium question 51",
-          "Option C for medium question 51",
-          "Option D for medium question 51"
-        ],
-        "correct_answer": "Option B for medium question 51",
-        "explanation": "This is the explanation for medium question 51."
-      },
-      {
-        "id": "VR_D_MEDIUM_052",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Vr Development for better results? Question #52",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_MEDIUM_053",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Vr Development? Question #53",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 53",
-          "Option B for medium question 53",
-          "Option C for medium question 53",
-          "Option D for medium question 53"
-        ],
-        "correct_answer": "Option B for medium question 53",
-        "explanation": "This is the explanation for medium question 53."
-      },
-      {
-        "id": "VR_D_MEDIUM_054",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Vr Development? Question #54",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_MEDIUM_055",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Vr Development? Question #55",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 55",
-          "Option B for medium question 55",
-          "Option C for medium question 55",
-          "Option D for medium question 55"
-        ],
-        "correct_answer": "Option B for medium question 55",
-        "explanation": "This is the explanation for medium question 55."
-      },
-      {
-        "id": "VR_D_MEDIUM_056",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Vr Development in a real-world scenario? Question #56",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_MEDIUM_057",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Vr Development? Question #57",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 57",
-          "Option B for medium question 57",
-          "Option C for medium question 57",
-          "Option D for medium question 57"
-        ],
-        "correct_answer": "Option B for medium question 57",
-        "explanation": "This is the explanation for medium question 57."
-      },
-      {
-        "id": "VR_D_MEDIUM_058",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Vr Development in a project? Question #58",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_MEDIUM_059",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Vr Development in a real-world scenario? Question #59",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 59",
-          "Option B for medium question 59",
-          "Option C for medium question 59",
-          "Option D for medium question 59"
-        ],
-        "correct_answer": "Option B for medium question 59",
-        "explanation": "This is the explanation for medium question 59."
-      },
-      {
-        "id": "VR_D_MEDIUM_060",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Vr Development be avoided? Question #60",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_MEDIUM_061",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Vr Development? Question #61",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 61",
-          "Option B for medium question 61",
-          "Option C for medium question 61",
-          "Option D for medium question 61"
-        ],
-        "correct_answer": "Option B for medium question 61",
-        "explanation": "This is the explanation for medium question 61."
-      },
-      {
-        "id": "VR_D_MEDIUM_062",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Vr Development? Question #62",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_MEDIUM_063",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Vr Development? Question #63",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 63",
-          "Option B for medium question 63",
-          "Option C for medium question 63",
-          "Option D for medium question 63"
-        ],
-        "correct_answer": "Option B for medium question 63",
-        "explanation": "This is the explanation for medium question 63."
-      },
-      {
-        "id": "VR_D_MEDIUM_064",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Vr Development be avoided? Question #64",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_MEDIUM_065",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Vr Development? Question #65",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 65",
-          "Option B for medium question 65",
-          "Option C for medium question 65",
-          "Option D for medium question 65"
-        ],
-        "correct_answer": "Option B for medium question 65",
-        "explanation": "This is the explanation for medium question 65."
-      },
-      {
-        "id": "VR_D_MEDIUM_066",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Vr Development be avoided? Question #66",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_MEDIUM_067",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Vr Development? Question #67",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 67",
-          "Option B for medium question 67",
-          "Option C for medium question 67",
-          "Option D for medium question 67"
-        ],
-        "correct_answer": "Option B for medium question 67",
-        "explanation": "This is the explanation for medium question 67."
-      },
-      {
-        "id": "VR_D_MEDIUM_068",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Vr Development? Question #68",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_MEDIUM_069",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Vr Development? Question #69",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 69",
-          "Option B for medium question 69",
-          "Option C for medium question 69",
-          "Option D for medium question 69"
-        ],
-        "correct_answer": "Option B for medium question 69",
-        "explanation": "This is the explanation for medium question 69."
-      },
-      {
-        "id": "VR_D_MEDIUM_070",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Vr Development be avoided? Question #70",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_MEDIUM_071",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Vr Development? Question #71",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 71",
-          "Option B for medium question 71",
-          "Option C for medium question 71",
-          "Option D for medium question 71"
-        ],
-        "correct_answer": "Option B for medium question 71",
-        "explanation": "This is the explanation for medium question 71."
-      },
-      {
-        "id": "VR_D_MEDIUM_072",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Vr Development? Question #72",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_MEDIUM_073",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Vr Development? Question #73",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 73",
-          "Option B for medium question 73",
-          "Option C for medium question 73",
-          "Option D for medium question 73"
-        ],
-        "correct_answer": "Option B for medium question 73",
-        "explanation": "This is the explanation for medium question 73."
-      },
-      {
-        "id": "VR_D_MEDIUM_074",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Vr Development? Question #74",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_MEDIUM_075",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Vr Development? Question #75",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 75",
-          "Option B for medium question 75",
-          "Option C for medium question 75",
-          "Option D for medium question 75"
-        ],
-        "correct_answer": "Option B for medium question 75",
-        "explanation": "This is the explanation for medium question 75."
-      },
-      {
-        "id": "VR_D_MEDIUM_076",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Vr Development? Question #76",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_MEDIUM_077",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Vr Development? Question #77",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 77",
-          "Option B for medium question 77",
-          "Option C for medium question 77",
-          "Option D for medium question 77"
-        ],
-        "correct_answer": "Option B for medium question 77",
-        "explanation": "This is the explanation for medium question 77."
-      },
-      {
-        "id": "VR_D_MEDIUM_078",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Vr Development integrate with other technologies? Question #78",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_MEDIUM_079",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Vr Development? Question #79",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 79",
-          "Option B for medium question 79",
-          "Option C for medium question 79",
-          "Option D for medium question 79"
-        ],
-        "correct_answer": "Option B for medium question 79",
-        "explanation": "This is the explanation for medium question 79."
-      },
-      {
-        "id": "VR_D_MEDIUM_080",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Vr Development? Question #80",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_MEDIUM_081",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Vr Development in a project? Question #81",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 81",
-          "Option B for medium question 81",
-          "Option C for medium question 81",
-          "Option D for medium question 81"
-        ],
-        "correct_answer": "Option B for medium question 81",
-        "explanation": "This is the explanation for medium question 81."
-      },
-      {
-        "id": "VR_D_MEDIUM_082",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Vr Development integrate with other technologies? Question #82",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_MEDIUM_083",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Vr Development in a project? Question #83",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 83",
-          "Option B for medium question 83",
-          "Option C for medium question 83",
-          "Option D for medium question 83"
-        ],
-        "correct_answer": "Option B for medium question 83",
-        "explanation": "This is the explanation for medium question 83."
-      },
-      {
-        "id": "VR_D_MEDIUM_084",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Vr Development compare to alternative approaches? Question #84",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_MEDIUM_085",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Vr Development? Question #85",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 85",
-          "Option B for medium question 85",
-          "Option C for medium question 85",
-          "Option D for medium question 85"
-        ],
-        "correct_answer": "Option B for medium question 85",
-        "explanation": "This is the explanation for medium question 85."
-      },
-      {
-        "id": "VR_D_MEDIUM_086",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Vr Development in a project? Question #86",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_MEDIUM_087",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Vr Development in a real-world scenario? Question #87",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 87",
-          "Option B for medium question 87",
-          "Option C for medium question 87",
-          "Option D for medium question 87"
-        ],
-        "correct_answer": "Option B for medium question 87",
-        "explanation": "This is the explanation for medium question 87."
-      },
-      {
-        "id": "VR_D_MEDIUM_088",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Vr Development? Question #88",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_MEDIUM_089",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Vr Development in a project? Question #89",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 89",
-          "Option B for medium question 89",
-          "Option C for medium question 89",
-          "Option D for medium question 89"
-        ],
-        "correct_answer": "Option B for medium question 89",
-        "explanation": "This is the explanation for medium question 89."
-      },
-      {
-        "id": "VR_D_MEDIUM_090",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Vr Development? Question #90",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_MEDIUM_091",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Vr Development compare to alternative approaches? Question #91",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 91",
-          "Option B for medium question 91",
-          "Option C for medium question 91",
-          "Option D for medium question 91"
-        ],
-        "correct_answer": "Option B for medium question 91",
-        "explanation": "This is the explanation for medium question 91."
-      },
-      {
-        "id": "VR_D_MEDIUM_092",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Vr Development for better results? Question #92",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_MEDIUM_093",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Vr Development in a project? Question #93",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 93",
-          "Option B for medium question 93",
-          "Option C for medium question 93",
-          "Option D for medium question 93"
-        ],
-        "correct_answer": "Option B for medium question 93",
-        "explanation": "This is the explanation for medium question 93."
-      },
-      {
-        "id": "VR_D_MEDIUM_094",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Vr Development in a project? Question #94",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_MEDIUM_095",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Vr Development integrate with other technologies? Question #95",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 95",
-          "Option B for medium question 95",
-          "Option C for medium question 95",
-          "Option D for medium question 95"
-        ],
-        "correct_answer": "Option B for medium question 95",
-        "explanation": "This is the explanation for medium question 95."
-      },
-      {
-        "id": "VR_D_MEDIUM_096",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Vr Development be avoided? Question #96",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_MEDIUM_097",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Vr Development? Question #97",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 97",
-          "Option B for medium question 97",
-          "Option C for medium question 97",
-          "Option D for medium question 97"
-        ],
-        "correct_answer": "Option B for medium question 97",
-        "explanation": "This is the explanation for medium question 97."
-      },
-      {
-        "id": "VR_D_MEDIUM_098",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Vr Development for better results? Question #98",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_MEDIUM_099",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Vr Development? Question #99",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 99",
-          "Option B for medium question 99",
-          "Option C for medium question 99",
-          "Option D for medium question 99"
-        ],
-        "correct_answer": "Option B for medium question 99",
-        "explanation": "This is the explanation for medium question 99."
-      },
-      {
-        "id": "VR_D_MEDIUM_100",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Vr Development? Question #100",
-        "keywords": [
-          "vr development",
-          "intermediate",
-          "application"
+          "Memorizing buzzwords without applying them to real workflows",
+          "Fluency with locomotion comfort options (teleport/snap turn) and hand-physics interactions and proactive handling of edge cases",
+          "Applying one rigid template regardless of context",
+          "Avoiding feedback so work appears complete faster"
+        ],
+        "correct_answer": "Fluency with locomotion comfort options (teleport/snap turn) and hand-physics interactions and proactive handling of edge cases",
+        "explanation": "Intermediate practitioners apply locomotion comfort options (teleport/snap turn) and hand-physics interactions thoughtfully to handle real-world edge cases.",
+        "keywords": [
+          "vr_development",
+          "proficiency"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -3409,1401 +414,202 @@
     ],
     "advanced": [
       {
-        "id": "VR_D_ADVANCED_001",
-        "type": "open",
+        "id": "TECH_VR_DEVELOPMENT_ADV_01",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Vr Development technology. Question #1",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_002",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Vr Development. Question #2",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_003",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Vr Development implementations. Question #3",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_004",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Vr Development in high-volume applications. Question #4",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_005",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Vr Development contributes to organizational success in complex scenarios. Question #5",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_006",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Vr Development in high-volume applications. Question #6",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_007",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Vr Development in high-volume applications. Question #7",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_008",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Vr Development in high-volume applications. Question #8",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_009",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Vr Development. Question #9",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_010",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Vr Development in high-volume applications. Question #10",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_011",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Vr Development in production systems. Question #11",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_012",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Vr Development in high-volume applications. Question #12",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_013",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Vr Development and their trade-offs. Question #13",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_014",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Vr Development implementations. Question #14",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_015",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Vr Development contributes to organizational success in complex scenarios. Question #15",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_016",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Vr Development and their trade-offs. Question #16",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_017",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Vr Development. Question #17",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_018",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Vr Development. Question #18",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_019",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Vr Development technology. Question #19",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_020",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Vr Development technology. Question #20",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_021",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Vr Development and their trade-offs. Question #21",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_022",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Vr Development and their trade-offs. Question #22",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_023",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Vr Development in enterprise environments. Question #23",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_024",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Vr Development in enterprise environments. Question #24",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_025",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Vr Development implementations. Question #25",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_026",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Vr Development in enterprise environments. Question #26",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_027",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Vr Development in high-volume applications. Question #27",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_028",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Vr Development in an organization. Question #28",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_029",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Vr Development. Question #29",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_030",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Vr Development in high-volume applications. Question #30",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_031",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Vr Development. Question #31",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_032",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Vr Development technology. Question #32",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_033",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Vr Development implementations. Question #33",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_034",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Vr Development. Question #34",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_035",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Vr Development and their trade-offs. Question #35",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_036",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Vr Development and their trade-offs. Question #36",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_037",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Vr Development technology. Question #37",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_038",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Vr Development in high-volume applications. Question #38",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_039",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Vr Development and related technologies. Question #39",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_040",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Vr Development and their trade-offs. Question #40",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_041",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Vr Development and their trade-offs. Question #41",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_042",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Vr Development implementations. Question #42",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_043",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Vr Development in an organization. Question #43",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_044",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Vr Development and related technologies. Question #44",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_045",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Vr Development and their trade-offs. Question #45",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_046",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Vr Development in high-volume applications. Question #46",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_047",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Vr Development and their trade-offs. Question #47",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_048",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Vr Development and their trade-offs. Question #48",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_049",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Vr Development in an organization. Question #49",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_050",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Vr Development and related technologies. Question #50",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_051",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Vr Development technology. Question #51",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_052",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Vr Development contributes to organizational success in complex scenarios. Question #52",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_053",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Vr Development and related technologies. Question #53",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_054",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Vr Development and related technologies. Question #54",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_055",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Vr Development and related technologies. Question #55",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_056",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Vr Development implementations. Question #56",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_057",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Vr Development and their trade-offs. Question #57",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_058",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Vr Development and their trade-offs. Question #58",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_059",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Vr Development in production systems. Question #59",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_060",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Vr Development in enterprise environments. Question #60",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_061",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Vr Development. Question #61",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_062",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Vr Development in high-volume applications. Question #62",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_063",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Vr Development and related technologies. Question #63",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_064",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Vr Development implementations. Question #64",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_065",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Vr Development in enterprise environments. Question #65",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_066",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Vr Development implementations. Question #66",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_067",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Vr Development. Question #67",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_068",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Vr Development contributes to organizational success in complex scenarios. Question #68",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_069",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Vr Development. Question #69",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_070",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Vr Development. Question #70",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_071",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Vr Development technology. Question #71",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_072",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Vr Development in high-volume applications. Question #72",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_073",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Vr Development in an organization. Question #73",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_074",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Vr Development and their trade-offs. Question #74",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_075",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Vr Development implementations. Question #75",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_076",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Vr Development in high-volume applications. Question #76",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_077",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Vr Development in enterprise environments. Question #77",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_078",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Vr Development technology. Question #78",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_079",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Vr Development in enterprise environments. Question #79",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_080",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Vr Development in an organization. Question #80",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_081",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Vr Development and their trade-offs. Question #81",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which complex challenge is characteristic of senior-level VR Development?",
+        "options": [
+          "Resolving multi-executive international calendar deadlocks gracefully",
+          "Maintaining locked 90+ fps with single-pass instanced rendering to prevent motion sickness",
+          "Resolving deadlocks, replication lag, and storage i/o bottlenecks under peak load",
+          "Managing breaking changes, backward compatibility, and distributed gateway policies"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_082",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Vr Development in an organization. Question #82",
+        "correct_answer": "Maintaining locked 90+ fps with single-pass instanced rendering to prevent motion sickness",
+        "explanation": "At an advanced level, VR Development involves resolving maintaining locked 90+ FPS with single-pass instanced rendering to prevent motion sickness.",
         "keywords": [
-          "vr development",
+          "vr_development",
           "advanced",
-          "strategic",
-          "complex"
+          "challenge"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VR_D_ADVANCED_083",
-        "type": "open",
+        "id": "TECH_VR_DEVELOPMENT_ADV_02",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Describe how Vr Development contributes to organizational success in complex scenarios. Question #83",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When confronted with maintaining locked 90+ FPS with single-pass instanced rendering to prevent motion sickness in VR Development, what is the strongest architectural or strategic response?",
+        "options": [
+          "Add unmonitored complexity without clear ownership",
+          "Address root causes systematically using minimizing motion-to-photon latency and avoiding forced camera movement and verify via frame rate stability and motion-to-photon latency",
+          "Apply temporary surface patches without measuring downstream effects",
+          "Ignore the warning signs until a major failure forces an emergency halt"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_084",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Vr Development and related technologies. Question #84",
+        "correct_answer": "Address root causes systematically using minimizing motion-to-photon latency and avoiding forced camera movement and verify via frame rate stability and motion-to-photon latency",
+        "explanation": "Senior execution resolves maintaining locked 90+ FPS with single-pass instanced rendering to prevent motion sickness at the root while measuring frame rate stability and motion-to-photon latency.",
         "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
+          "vr_development",
+          "strategy"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VR_D_ADVANCED_085",
-        "type": "open",
+        "id": "TECH_VR_DEVELOPMENT_ADV_03",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Vr Development in enterprise environments. Question #85",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "How does maintaining locked 90+ FPS with single-pass instanced rendering to prevent motion sickness impact overall outcomes if left unaddressed in VR Development?",
+        "options": [
+          "It only affects cosmetic details with zero operational risk",
+          "It automatically improves reliability over time",
+          "It degrades frame rate stability and motion-to-photon latency and undermines building immersive virtual reality experiences with head/hand tracking and spatial UI",
+          "It simplifies maintenance by removing guardrails"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_086",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Vr Development in high-volume applications. Question #86",
+        "correct_answer": "It degrades frame rate stability and motion-to-photon latency and undermines building immersive virtual reality experiences with head/hand tracking and spatial UI",
+        "explanation": "Unresolved maintaining locked 90+ FPS with single-pass instanced rendering to prevent motion sickness directly harms frame rate stability and motion-to-photon latency and compromises building immersive virtual reality experiences with head/hand tracking and spatial UI.",
         "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
+          "vr_development",
+          "risk"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VR_D_ADVANCED_087",
-        "type": "open",
+        "id": "TECH_VR_DEVELOPMENT_ADV_04",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Explain the complex interactions between Vr Development and related technologies. Question #87",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "In high-stakes environments, how should a lead practitioner govern VR Development?",
+        "options": [
+          "Optimize exclusively for short-term speed regardless of failure risk",
+          "Eliminate retrospectives to save meeting time",
+          "Establish measurable guardrails around frame rate stability and motion-to-photon latency and audit minimizing motion-to-photon latency and avoiding forced camera movement",
+          "Mandate manual sign-offs for every minor change without automation"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_088",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Vr Development contributes to organizational success in complex scenarios. Question #88",
+        "correct_answer": "Establish measurable guardrails around frame rate stability and motion-to-photon latency and audit minimizing motion-to-photon latency and avoiding forced camera movement",
+        "explanation": "Strong governance pairs minimizing motion-to-photon latency and avoiding forced camera movement with continuous tracking of frame rate stability and motion-to-photon latency.",
         "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
+          "vr_development",
+          "governance"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VR_D_ADVANCED_089",
-        "type": "open",
+        "id": "TECH_VR_DEVELOPMENT_ADV_05",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Describe how Vr Development contributes to organizational success in complex scenarios. Question #89",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which advanced integration pattern elevates VR Development across an organization?",
+        "options": [
+          "Siloing {name} knowledge with a single individual",
+          "Combining locomotion comfort options (teleport/snap turn) and hand-physics interactions with automated feedback loops on frame rate stability and motion-to-photon latency",
+          "Deferring all quality checks until after customer impact",
+          "Replacing structured standards with ad-hoc tribal knowledge"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_090",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Vr Development and related technologies. Question #90",
+        "correct_answer": "Combining locomotion comfort options (teleport/snap turn) and hand-physics interactions with automated feedback loops on frame rate stability and motion-to-photon latency",
+        "explanation": "High-maturity organizations connect locomotion comfort options (teleport/snap turn) and hand-physics interactions to continuous frame rate stability and motion-to-photon latency feedback.",
         "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
+          "vr_development",
+          "maturity"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VR_D_ADVANCED_091",
-        "type": "open",
+        "id": "TECH_VR_DEVELOPMENT_ADV_06",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Assess the security implications of using Vr Development in production systems. Question #91",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When mentoring a team on VR Development, which principle should you emphasize most?",
+        "options": [
+          "Treating symptoms quickly instead of investigating root causes",
+          "Never questioning legacy conventions even when requirements change",
+          "Avoiding cross-functional reviews to move faster",
+          "Minimizing motion-to-photon latency and avoiding forced camera movement as the safeguard against maintaining locked 90+ FPS with single-pass instanced rendering to prevent motion sickness"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_092",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Vr Development in production systems. Question #92",
+        "correct_answer": "Minimizing motion-to-photon latency and avoiding forced camera movement as the safeguard against maintaining locked 90+ FPS with single-pass instanced rendering to prevent motion sickness",
+        "explanation": "Emphasizing minimizing motion-to-photon latency and avoiding forced camera movement equips teams to prevent maintaining locked 90+ FPS with single-pass instanced rendering to prevent motion sickness.",
         "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
+          "vr_development",
+          "mentoring"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VR_D_ADVANCED_093",
-        "type": "open",
+        "id": "TECH_VR_DEVELOPMENT_ADV_07",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Vr Development and their trade-offs. Question #93",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "If two senior proposals for VR Development conflict, how should you decide between them?",
+        "options": [
+          "Choose the newest trend without checking fit or risk",
+          "Select whichever proposal has the longest slide deck",
+          "Evaluate both objectively against frame rate stability and motion-to-photon latency, risks of maintaining locked 90+ FPS with single-pass instanced rendering to prevent motion sickness, and building immersive virtual reality experiences with head/hand tracking and spatial UI",
+          "Avoid deciding and run both incompatible approaches simultaneously"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_094",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Vr Development. Question #94",
+        "correct_answer": "Evaluate both objectively against frame rate stability and motion-to-photon latency, risks of maintaining locked 90+ FPS with single-pass instanced rendering to prevent motion sickness, and building immersive virtual reality experiences with head/hand tracking and spatial UI",
+        "explanation": "Objective evaluation weighs frame rate stability and motion-to-photon latency, maintaining locked 90+ FPS with single-pass instanced rendering to prevent motion sickness risk, and alignment with building immersive virtual reality experiences with head/hand tracking and spatial UI.",
         "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
+          "vr_development",
+          "decision-making"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VR_D_ADVANCED_095",
-        "type": "open",
+        "id": "TECH_VR_DEVELOPMENT_ADV_08",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Vr Development in high-volume applications. Question #95",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "What is the subtle risk of over-engineering VR Development?",
+        "options": [
+          "Achieving excessively clear documentation for new team members",
+          "Reducing error rates faster than planned",
+          "Making workflows too simple and easy to maintain",
+          "Introducing unnecessary friction while failing to improve frame rate stability and motion-to-photon latency or building immersive virtual reality experiences with head/hand tracking and spatial UI"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_096",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Vr Development in high-volume applications. Question #96",
+        "correct_answer": "Introducing unnecessary friction while failing to improve frame rate stability and motion-to-photon latency or building immersive virtual reality experiences with head/hand tracking and spatial UI",
+        "explanation": "Over-engineering adds complexity without proportional gains in frame rate stability and motion-to-photon latency or building immersive virtual reality experiences with head/hand tracking and spatial UI.",
         "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
+          "vr_development",
+          "over-engineering"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VR_D_ADVANCED_097",
-        "type": "open",
+        "id": "TECH_VR_DEVELOPMENT_ADV_09",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Vr Development in high-volume applications. Question #97",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "After an incident involving maintaining locked 90+ FPS with single-pass instanced rendering to prevent motion sickness in VR Development, what should happen next?",
+        "options": [
+          "Stop using {tools} altogether without a replacement plan",
+          "Blame a single contributor without improving the underlying workflow",
+          "Hide the incident metrics so dashboards look unchanged",
+          "Conduct a blameless root-cause review and strengthen minimizing motion-to-photon latency and avoiding forced camera movement"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_098",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Vr Development and related technologies. Question #98",
+        "correct_answer": "Conduct a blameless root-cause review and strengthen minimizing motion-to-photon latency and avoiding forced camera movement",
+        "explanation": "Blameless postmortems turn maintaining locked 90+ FPS with single-pass instanced rendering to prevent motion sickness incidents into durable improvements in minimizing motion-to-photon latency and avoiding forced camera movement.",
         "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
+          "vr_development",
+          "postmortem"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "VR_D_ADVANCED_099",
-        "type": "open",
+        "id": "TECH_VR_DEVELOPMENT_ADV_10",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Explain the complex interactions between Vr Development and related technologies. Question #99",
-        "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which outcome best demonstrates senior mastery of VR Development?",
+        "options": [
+          "Ignoring evolving requirements once initial setup is finished",
+          "Delivering one-off results that cannot be repeated by the rest of the team",
+          "Sustaining high frame rate stability and motion-to-photon latency at scale while proactively preventing maintaining locked 90+ FPS with single-pass instanced rendering to prevent motion sickness",
+          "Requiring constant heroic firefighting to keep basic workflows alive"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "VR_D_ADVANCED_100",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Vr Development in an organization. Question #100",
+        "correct_answer": "Sustaining high frame rate stability and motion-to-photon latency at scale while proactively preventing maintaining locked 90+ FPS with single-pass instanced rendering to prevent motion sickness",
+        "explanation": "Senior mastery means repeatable excellence in frame rate stability and motion-to-photon latency and resilience against maintaining locked 90+ FPS with single-pass instanced rendering to prevent motion sickness.",
         "keywords": [
-          "vr development",
-          "advanced",
-          "strategic",
-          "complex"
+          "vr_development",
+          "senior-mastery"
         ],
         "track": "technical",
         "round_type": "mcq"

@@ -119,31 +119,19 @@ const RealTimeDashboard = () => {
   };
 
   const calculateOverallScore = () => {
-    if (!results || !Array.isArray(results.questions)) {
+    if (results && typeof results.overallScore === 'number') {
+      return Math.round(results.overallScore);
+    }
+    if (!results || !Array.isArray(results.questions) || results.questions.length === 0) {
       return 0;
     }
 
-    const attemptedQuestions = results.questions.filter((question) => {
-      return (
-        question.isAnswered === true ||
-        (
-          question.userAnswer !== undefined &&
-          question.userAnswer !== null &&
-          String(question.userAnswer).trim() !== ''
-        )
-      );
-    });
-
-    if (attemptedQuestions.length === 0) {
-      return 0;
-    }
-
-    const correctAnswers = attemptedQuestions.filter(
+    const correctAnswers = results.questions.filter(
       (question) => question.isCorrect === true
     ).length;
 
     return Math.round(
-      (correctAnswers / attemptedQuestions.length) * 100
+      (correctAnswers / results.questions.length) * 100
     );
   };
 
@@ -350,10 +338,12 @@ const groupQuestionsByTypeAndLevel = () => {
         className={`border rounded-lg p-4 mb-4 ${
           !hasAnswer
             ? 'border-orange-300 bg-orange-50'
-            : 'bg-white border-[#E2E2E6]'
+            : question.isCorrect
+            ? 'border-green-200 bg-white'
+            : 'border-red-200 bg-white'
         }`}
       >
-        <div className="flex justify-between items-start mb-3">
+        <div className="flex flex-wrap justify-between items-start gap-2 mb-3">
           <h4 className="font-semibold text-[#1A1A1E]">
             Question {index + 1}:{' '}
             {question.question ||
@@ -361,7 +351,10 @@ const groupQuestionsByTypeAndLevel = () => {
               'Unknown Question'}
           </h4>
 
-          <div className="flex gap-2">
+          <div className="flex flex-wrap gap-2">
+            <span className="px-2 py-1 rounded text-xs font-medium bg-blue-100 text-blue-800 capitalize">
+              {(question.codingSkill || question.skill || 'general').replace(/_/g, ' ')}
+            </span>
             {!hasAnswer && (
               <span className="px-2 py-1 rounded text-xs font-semibold bg-orange-100 text-orange-800">
                 Not Answered
@@ -382,26 +375,69 @@ const groupQuestionsByTypeAndLevel = () => {
           </div>
         </div>
 
-        {hasAnswer && (
+        {Array.isArray(question.options) && question.options.length > 0 && (
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-2 mb-3">
+            {question.options.map((opt, oIdx) => {
+              const isUserChoice = userAnswer === opt;
+              const isRight = question.correct_answer === opt;
+              return (
+                <div
+                  key={oIdx}
+                  className={`px-3 py-2 rounded border text-sm ${
+                    isRight
+                      ? 'border-green-500 bg-green-50 text-green-900 font-medium'
+                      : isUserChoice
+                      ? 'border-red-400 bg-red-50 text-red-900'
+                      : 'border-gray-200 bg-gray-50 text-gray-700'
+                  }`}
+                >
+                  {opt}
+                  {isRight && <span className="ml-2 text-xs font-bold">(Correct)</span>}
+                  {isUserChoice && !isRight && <span className="ml-2 text-xs font-bold">(Your Choice)</span>}
+                </div>
+              );
+            })}
+          </div>
+        )}
+
+        {hasAnswer ? (
           <div className="mb-3">
             <p className="text-sm font-medium mb-1 text-[#5E5E61]">
               Your Answer:
             </p>
-
-            <div className="p-3 rounded bg-gray-50 whitespace-pre-wrap">
+            <div className="p-3 rounded bg-gray-50 whitespace-pre-wrap font-mono text-sm">
               {userAnswer}
             </div>
           </div>
-        )}
-
-        {!hasAnswer && (
+        ) : (
           <div className="mb-3">
             <p className="text-sm font-medium mb-1 text-[#5E5E61]">
               Status:
             </p>
-
-            <div className="p-3 rounded bg-orange-100 text-orange-800">
+            <div className="p-3 rounded bg-orange-100 text-orange-800 text-sm">
               Not answered yet
+            </div>
+          </div>
+        )}
+
+        {question.correct_answer && (
+          <div className="mb-3">
+            <p className="text-sm font-medium mb-1 text-green-700">
+              Correct Answer:
+            </p>
+            <div className="p-2.5 rounded bg-green-50 text-green-900 text-sm font-medium">
+              {question.correct_answer}
+            </div>
+          </div>
+        )}
+
+        {question.explanation && (
+          <div className="mb-3">
+            <p className="text-sm font-medium mb-1 text-blue-800">
+              Explanation:
+            </p>
+            <div className="p-3 rounded bg-blue-50 text-sm text-[#1A1A1E]">
+              {question.explanation}
             </div>
           </div>
         )}
@@ -409,10 +445,10 @@ const groupQuestionsByTypeAndLevel = () => {
         {question.analysis && (
           <div>
             <p className="text-sm font-medium mb-1 text-[#5E5E61]">
-              Feedback:
+              Feedback{question.analysis.score !== undefined ? ` (Score: ${question.analysis.score}%)` : ''}:
             </p>
 
-            <div className="p-3 rounded bg-blue-50 text-sm">
+            <div className="p-3 rounded bg-gray-100 text-sm">
               {question.analysis.feedback ||
                 'No feedback available'}
             </div>
@@ -423,6 +459,9 @@ const groupQuestionsByTypeAndLevel = () => {
   };
 
   const groupedQuestions = groupQuestionsByTypeAndLevel();
+  const trackType = (results?.track || results?.assessmentType || '').toLowerCase();
+  const isTechTrack = trackType === 'technical' || trackType === 'both' || !trackType;
+  const isNonTechTrack = trackType === 'nontechnical' || trackType === 'soft-skills' || trackType === 'both';
 
   return (
     <div className="max-w-6xl mx-auto p-6">
@@ -582,10 +621,11 @@ const groupQuestionsByTypeAndLevel = () => {
       </div>
 
       {/* Technical Questions */}
+      {isTechTrack && (
       <div className="rounded-lg p-6 mb-8 bg-white border border-[#E2E2E6]">
 
         <h2 className="text-2xl font-bold mb-6 text-[#1A1A1E]">
-          💻 Technical Assessment Questions
+          💻 Technical Assessment Questions & Answers
         </h2>
 
         {['easy', 'medium', 'advanced'].map((level) => {
@@ -619,12 +659,14 @@ const groupQuestionsByTypeAndLevel = () => {
           )}
 
       </div>
+      )}
 
       {/* Coding Questions */}
+      {isTechTrack && (
       <div className="rounded-lg p-6 mb-8 bg-white border border-[#E2E2E6]">
 
         <h2 className="text-2xl font-bold mb-6 text-[#1A1A1E]">
-          ⌨️ Coding Assessment Questions
+          ⌨️ Coding Assessment Questions & Answers
         </h2>
 
         {['easy', 'medium', 'advanced'].map((level) => {
@@ -658,8 +700,10 @@ const groupQuestionsByTypeAndLevel = () => {
           )}
 
       </div>
+      )}
 
       {/* HR Questions */}
+      {isNonTechTrack && (
       <div className="rounded-lg p-6 mb-8 bg-white border border-[#E2E2E6]">
 
         <h2 className="text-2xl font-bold mb-6 text-[#1A1A1E]">
@@ -697,12 +741,14 @@ const groupQuestionsByTypeAndLevel = () => {
           )}
 
       </div>
+      )}
 
       {/* Non-Technical Questions */}
+      {isNonTechTrack && (
       <div className="rounded-lg p-6 mb-8 bg-white border border-[#E2E2E6]">
 
         <h2 className="text-2xl font-bold mb-6 text-[#1A1A1E]">
-          🧠 Non-Technical Assessment Questions
+          🧠 Non-Technical Assessment Questions & Answers
         </h2>
 
         {['easy', 'medium', 'advanced'].map((level) => {
@@ -737,6 +783,98 @@ const groupQuestionsByTypeAndLevel = () => {
           )}
 
       </div>
+      )}
+
+      {/* Technical Upskilling Plan, Projects & Resources */}
+      {isTechTrack && results?.analysis?.technical && (
+      <div className="rounded-lg p-6 mb-8 bg-white border border-[#E2E2E6]">
+        <h2 className="text-2xl font-bold mb-6 text-[#1A1A1E]">
+          🚀 Technical Upskilling Plan & Resources
+        </h2>
+
+        {Array.isArray(results.analysis.technical.roadmap) && results.analysis.technical.roadmap.length > 0 && (
+          <div className="mb-6">
+            <h3 className="text-xl font-semibold mb-3 text-[#6C63FF]">Technical Upskilling Plan</h3>
+            <div className="space-y-2.5">
+              {results.analysis.technical.roadmap.map((step, idx) => (
+                <div key={idx} className="flex items-start">
+                  <div className="flex-shrink-0 w-7 h-7 rounded-full flex items-center justify-center mr-3 bg-[#6C63FF] text-white text-sm font-bold">
+                    {idx + 1}
+                  </div>
+                  <div className="p-3 rounded-lg bg-[#6c63ff]/10 flex-1 text-[#1A1A1E] text-sm">
+                    {step}
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {Array.isArray(results.analysis.technical.projects) && results.analysis.technical.projects.length > 0 && (
+          <div className="mb-6">
+            <h3 className="text-xl font-semibold mb-3 text-[#6C63FF]">Recommended Technical Projects</h3>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+              {results.analysis.technical.projects.map((proj, idx) => (
+                <div key={idx} className="p-3 rounded-lg border border-[#E2E2E6] bg-gray-50 text-sm font-medium text-[#1A1A1E]">
+                  {proj}
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {Array.isArray(results.analysis.technical.resources) && results.analysis.technical.resources.length > 0 && (
+          <div>
+            <h3 className="text-xl font-semibold mb-3 text-[#6C63FF]">Technical Resources</h3>
+            <div className="flex flex-wrap gap-2.5">
+              {results.analysis.technical.resources.map((res, idx) => (
+                <span key={idx} className="px-3 py-2 rounded-lg bg-[#6c63ff]/10 text-[#6C63FF] text-sm font-medium">
+                  {res}
+                </span>
+              ))}
+            </div>
+          </div>
+        )}
+      </div>
+      )}
+
+      {/* Non-Technical Upskilling Plan & Resources */}
+      {isNonTechTrack && results?.analysis?.nonTechnical && (
+      <div className="rounded-lg p-6 mb-8 bg-white border border-[#E2E2E6]">
+        <h2 className="text-2xl font-bold mb-6 text-[#1A1A1E]">
+          📚 Upskilling Plan & Resources
+        </h2>
+        {Array.isArray(results.analysis.nonTechnical.roadmap) && results.analysis.nonTechnical.roadmap.length > 0 && (
+          <div className="mb-6">
+            <h3 className="text-xl font-semibold mb-3 text-[#2ECC71]">Upskilling Plan</h3>
+            <div className="space-y-2.5">
+              {results.analysis.nonTechnical.roadmap.map((step, idx) => (
+                <div key={idx} className="flex items-start">
+                  <div className="flex-shrink-0 w-7 h-7 rounded-full flex items-center justify-center mr-3 bg-[#2ECC71] text-white text-sm font-bold">
+                    {idx + 1}
+                  </div>
+                  <div className="p-3 rounded-lg bg-[#2ecc71]/10 flex-1 text-[#1A1A1E] text-sm">
+                    {step}
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+        {Array.isArray(results.analysis.nonTechnical.resources) && results.analysis.nonTechnical.resources.length > 0 && (
+          <div>
+            <h3 className="text-xl font-semibold mb-3 text-[#2ECC71]">Recommended Resources</h3>
+            <div className="flex flex-wrap gap-2.5">
+              {results.analysis.nonTechnical.resources.map((res, idx) => (
+                <span key={idx} className="px-3 py-2 rounded-lg bg-[#2ecc71]/10 text-[#27ae60] text-sm font-medium">
+                  {res}
+                </span>
+              ))}
+            </div>
+          </div>
+        )}
+      </div>
+      )}
 
       {/* Action Buttons */}
       <div className="text-center">
@@ -749,10 +887,17 @@ const groupQuestionsByTypeAndLevel = () => {
         </button>
 
         <button
-          onClick={() => navigate('/assessment-results')}
+          onClick={() => navigate('/final-result')}
           className="px-8 py-4 rounded-lg font-semibold text-lg transition shadow-lg transform hover:scale-105 bg-gradient-to-r from-[#2ECC71] to-[#27ae60] text-white mr-4 mb-4"
         >
-          View Detailed Results
+          View Results Summary
+        </button>
+
+        <button
+          onClick={() => navigate('/chatbot')}
+          className="px-8 py-4 rounded-lg font-semibold text-lg transition shadow-lg transform hover:scale-105 bg-gradient-to-r from-[#8E44AD] to-[#9B59B6] text-white mr-4 mb-4"
+        >
+          Career Guidance Chatbot
         </button>
 
       </div>

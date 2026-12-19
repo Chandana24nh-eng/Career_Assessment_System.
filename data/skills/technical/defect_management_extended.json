@@ -1,1705 +1,209 @@
 {
-  "skill_name": "Defect Management Extended",
-  "skill_id": "defect_management_extended",
-  "description": "Comprehensive Defect Management concepts and applications with extensive question coverage",
+  "skill_name": "Defect Management",
+  "skill_id": "defect_management",
+  "track": "technical",
+  "description": "Technical assessment questions for Defect Management",
   "questions": {
     "easy": [
       {
-        "id": "DEFE_EASY_001",
+        "id": "TECH_DEFECT_MANAGEMENT_EASY_01",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "In which scenario would you typically use Defect Management? Question #1",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What is the primary purpose of Defect Management?",
         "options": [
-          "Option A for question 1",
-          "Option B for question 1",
-          "Option C for question 1",
-          "Option D for question 1"
+          "Logging, triaging, prioritizing, and verifying resolution of software bugs",
+          "Leveraging ides, debuggers, linters, and browser devtools to ship quality software faster",
+          "Querying, filtering, joining, and managing structured data in relational databases",
+          "Building functional-oop distributed data pipelines like apache spark"
         ],
-        "correct_answer": "Option A for question 1",
-        "explanation": "This is the explanation for question 1."
-      },
-      {
-        "id": "DEFE_EASY_002",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Defect Management? Question #2",
+        "correct_answer": "Logging, triaging, prioritizing, and verifying resolution of software bugs",
+        "explanation": "Defect Management focuses on logging, triaging, prioritizing, and verifying resolution of software bugs.",
         "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
+          "defect_management",
+          "fundamentals",
+          "purpose"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEFE_EASY_003",
+        "id": "TECH_DEFECT_MANAGEMENT_EASY_02",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What does Defect Management stand for? Question #3",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which tools, elements, or concepts are most directly associated with Defect Management?",
         "options": [
-          "Option A for question 3",
-          "Option B for question 3",
-          "Option C for question 3",
-          "Option D for question 3"
+          "Bug Lifecycle, Severity vs Priority, and Triage",
+          "MAC Tables, VLANs, Trunking (802.1Q), and STP",
+          "case classes, traits, and pattern matching",
+          "RFPs, Vendor Evaluation, Purchase Orders, and Total Cost of Ownership"
         ],
-        "correct_answer": "Option A for question 3",
-        "explanation": "This is the explanation for question 3."
-      },
-      {
-        "id": "DEFE_EASY_004",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Defect Management? Question #4",
+        "correct_answer": "Bug Lifecycle, Severity vs Priority, and Triage",
+        "explanation": "Defect Management commonly relies on Bug Lifecycle, Severity vs Priority, and Triage.",
         "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
+          "defect_management",
+          "tools",
+          "basics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEFE_EASY_005",
+        "id": "TECH_DEFECT_MANAGEMENT_EASY_03",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What does Defect Management stand for? Question #5",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which foundational concept is central to understanding Defect Management?",
         "options": [
-          "Option A for question 5",
-          "Option B for question 5",
-          "Option C for question 5",
-          "Option D for question 5"
+          "Distinguishing severity (technical impact) from priority (business urgency)",
+          "Listing potential failure points and rating their likelihood and business impact",
+          "Wallet-based identity, decentralized storage (ipfs), and on-chain verification",
+          "Passing structured .net objects rather than raw text between cmdlets"
         ],
-        "correct_answer": "Option A for question 5",
-        "explanation": "This is the explanation for question 5."
-      },
-      {
-        "id": "DEFE_EASY_006",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Defect Management? Question #6",
+        "correct_answer": "Distinguishing severity (technical impact) from priority (business urgency)",
+        "explanation": "A core foundation of Defect Management is distinguishing Severity (technical impact) from Priority (business urgency).",
         "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
+          "defect_management",
+          "core",
+          "concept"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEFE_EASY_007",
+        "id": "TECH_DEFECT_MANAGEMENT_EASY_04",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the primary purpose of Defect Management? Question #7",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which practice is recommended as a standard best practice in Defect Management?",
         "options": [
-          "Option A for question 7",
-          "Option B for question 7",
-          "Option C for question 7",
-          "Option D for question 7"
+          "Displaying clear human-readable transaction details before requesting wallet signatures",
+          "Using tf.data caching and prefetch(autotune) to keep gpus fed",
+          "Always verifying visitor identity and notifying hosts before granting building access",
+          "Providing minimal reproducible examples and environment details on every ticket"
         ],
-        "correct_answer": "Option A for question 7",
-        "explanation": "This is the explanation for question 7."
-      },
-      {
-        "id": "DEFE_EASY_008",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Defect Management benefit software development? Question #8",
+        "correct_answer": "Providing minimal reproducible examples and environment details on every ticket",
+        "explanation": "In Defect Management, providing minimal reproducible examples and environment details on every ticket helps ensure consistent, reliable outcomes.",
         "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
+          "defect_management",
+          "best-practice"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEFE_EASY_009",
+        "id": "TECH_DEFECT_MANAGEMENT_EASY_05",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the main advantage of using Defect Management? Question #9",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which metric or standard is commonly tracked to evaluate success in Defect Management?",
         "options": [
-          "Option A for question 9",
-          "Option B for question 9",
-          "Option C for question 9",
-          "Option D for question 9"
+          "Residual risk reduction",
+          "Defect turnaround time",
+          "Mttd (mean time to detect) and slo compliance",
+          "Map (mean average precision) and fps"
         ],
-        "correct_answer": "Option A for question 9",
-        "explanation": "This is the explanation for question 9."
-      },
-      {
-        "id": "DEFE_EASY_010",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Defect Management? Question #10",
+        "correct_answer": "Defect turnaround time",
+        "explanation": "Defect turnaround time is a standard indicator used to assess Defect Management.",
         "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
+          "defect_management",
+          "metrics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEFE_EASY_011",
+        "id": "TECH_DEFECT_MANAGEMENT_EASY_06",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of these is a common use case for Defect Management? Question #11",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When starting a task involving Defect Management, what should you prioritize first?",
         "options": [
-          "Option A for question 11",
-          "Option B for question 11",
-          "Option C for question 11",
-          "Option D for question 11"
+          "Replacing Bug Lifecycle, Severity vs Priority, and Triage with unverified manual guesswork",
+          "Applying random changes without checking requirements or inputs",
+          "Skipping validation and ignoring defect turnaround time",
+          "Understanding distinguishing Severity (technical impact) from Priority (business urgency) and applying providing minimal reproducible examples and environment details on every ticket"
         ],
-        "correct_answer": "Option A for question 11",
-        "explanation": "This is the explanation for question 11."
-      },
-      {
-        "id": "DEFE_EASY_012",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Defect Management? Question #12",
+        "correct_answer": "Understanding distinguishing Severity (technical impact) from Priority (business urgency) and applying providing minimal reproducible examples and environment details on every ticket",
+        "explanation": "Effective work in Defect Management starts with understanding distinguishing Severity (technical impact) from Priority (business urgency) and following providing minimal reproducible examples and environment details on every ticket.",
         "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
+          "defect_management",
+          "getting-started"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEFE_EASY_013",
+        "id": "TECH_DEFECT_MANAGEMENT_EASY_07",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What does Defect Management stand for? Question #13",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "In a team setting, why is Defect Management valuable?",
         "options": [
-          "Option A for question 13",
-          "Option B for question 13",
-          "Option C for question 13",
-          "Option D for question 13"
+          "It eliminates the need for any communication or documentation",
+          "It directly supports logging, triaging, prioritizing, and verifying resolution of software bugs",
+          "It guarantees zero planning is ever required on a project",
+          "It replaces all testing, verification, and peer review"
         ],
-        "correct_answer": "Option A for question 13",
-        "explanation": "This is the explanation for question 13."
-      },
-      {
-        "id": "DEFE_EASY_014",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Defect Management? Question #14",
+        "correct_answer": "It directly supports logging, triaging, prioritizing, and verifying resolution of software bugs",
+        "explanation": "Teams rely on Defect Management specifically because it enables logging, triaging, prioritizing, and verifying resolution of software bugs.",
         "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
+          "defect_management",
+          "team-value"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEFE_EASY_015",
+        "id": "TECH_DEFECT_MANAGEMENT_EASY_08",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What are the basic components of Defect Management? Question #15",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which statement accurately describes a basic building block of Defect Management?",
         "options": [
-          "Option A for question 15",
-          "Option B for question 15",
-          "Option C for question 15",
-          "Option D for question 15"
+          "It avoids Bug Lifecycle, Severity vs Priority, and Triage completely in favor of undocumented shortcuts",
+          "It operates without any structured rules, inputs, or feedback",
+          "It is only useful when defect turnaround time is completely ignored",
+          "It combines Bug Lifecycle, Severity vs Priority, and Triage to achieve logging, triaging, prioritizing, and verifying resolution of software bugs"
         ],
-        "correct_answer": "Option A for question 15",
-        "explanation": "This is the explanation for question 15."
-      },
-      {
-        "id": "DEFE_EASY_016",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Defect Management? Question #16",
+        "correct_answer": "It combines Bug Lifecycle, Severity vs Priority, and Triage to achieve logging, triaging, prioritizing, and verifying resolution of software bugs",
+        "explanation": "Defect Management uses Bug Lifecycle, Severity vs Priority, and Triage in a structured way to achieve logging, triaging, prioritizing, and verifying resolution of software bugs.",
         "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
+          "defect_management",
+          "building-blocks"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEFE_EASY_017",
+        "id": "TECH_DEFECT_MANAGEMENT_EASY_09",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "How does Defect Management benefit software development? Question #17",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What indicates a healthy baseline implementation of Defect Management?",
         "options": [
-          "Option A for question 17",
-          "Option B for question 17",
-          "Option C for question 17",
-          "Option D for question 17"
+          "Frequent ad-hoc fixes without tracking root causes",
+          "Consistent use of providing minimal reproducible examples and environment details on every ticket with positive defect turnaround time",
+          "Bypassing quality checks to rush initial delivery",
+          "Leaving configurations and expectations undocumented"
         ],
-        "correct_answer": "Option A for question 17",
-        "explanation": "This is the explanation for question 17."
-      },
-      {
-        "id": "DEFE_EASY_018",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Defect Management? Question #18",
+        "correct_answer": "Consistent use of providing minimal reproducible examples and environment details on every ticket with positive defect turnaround time",
+        "explanation": "A strong baseline in Defect Management demonstrates providing minimal reproducible examples and environment details on every ticket and healthy defect turnaround time.",
         "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
+          "defect_management",
+          "baseline"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEFE_EASY_019",
+        "id": "TECH_DEFECT_MANAGEMENT_EASY_10",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of these is a common use case for Defect Management? Question #19",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which of the following would be considered a common beginner mistake in Defect Management?",
         "options": [
-          "Option A for question 19",
-          "Option B for question 19",
-          "Option C for question 19",
-          "Option D for question 19"
-        ],
-        "correct_answer": "Option A for question 19",
-        "explanation": "This is the explanation for question 19."
-      },
-      {
-        "id": "DEFE_EASY_020",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Defect Management? Question #20",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_EASY_021",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Defect Management? Question #21",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 21",
-          "Option B for question 21",
-          "Option C for question 21",
-          "Option D for question 21"
-        ],
-        "correct_answer": "Option A for question 21",
-        "explanation": "This is the explanation for question 21."
-      },
-      {
-        "id": "DEFE_EASY_022",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Defect Management stand for? Question #22",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_EASY_023",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Defect Management stand for? Question #23",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 23",
-          "Option B for question 23",
-          "Option C for question 23",
-          "Option D for question 23"
-        ],
-        "correct_answer": "Option A for question 23",
-        "explanation": "This is the explanation for question 23."
-      },
-      {
-        "id": "DEFE_EASY_024",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Defect Management? Question #24",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_EASY_025",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Defect Management? Question #25",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 25",
-          "Option B for question 25",
-          "Option C for question 25",
-          "Option D for question 25"
-        ],
-        "correct_answer": "Option A for question 25",
-        "explanation": "This is the explanation for question 25."
-      },
-      {
-        "id": "DEFE_EASY_026",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Defect Management? Question #26",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_EASY_027",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Defect Management benefit software development? Question #27",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 27",
-          "Option B for question 27",
-          "Option C for question 27",
-          "Option D for question 27"
-        ],
-        "correct_answer": "Option A for question 27",
-        "explanation": "This is the explanation for question 27."
-      },
-      {
-        "id": "DEFE_EASY_028",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Defect Management? Question #28",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_EASY_029",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Defect Management? Question #29",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 29",
-          "Option B for question 29",
-          "Option C for question 29",
-          "Option D for question 29"
-        ],
-        "correct_answer": "Option A for question 29",
-        "explanation": "This is the explanation for question 29."
-      },
-      {
-        "id": "DEFE_EASY_030",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Defect Management? Question #30",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_EASY_031",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Defect Management? Question #31",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 31",
-          "Option B for question 31",
-          "Option C for question 31",
-          "Option D for question 31"
-        ],
-        "correct_answer": "Option A for question 31",
-        "explanation": "This is the explanation for question 31."
-      },
-      {
-        "id": "DEFE_EASY_032",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Defect Management? Question #32",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_EASY_033",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Defect Management? Question #33",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 33",
-          "Option B for question 33",
-          "Option C for question 33",
-          "Option D for question 33"
-        ],
-        "correct_answer": "Option A for question 33",
-        "explanation": "This is the explanation for question 33."
-      },
-      {
-        "id": "DEFE_EASY_034",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Defect Management? Question #34",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_EASY_035",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Defect Management? Question #35",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 35",
-          "Option B for question 35",
-          "Option C for question 35",
-          "Option D for question 35"
-        ],
-        "correct_answer": "Option A for question 35",
-        "explanation": "This is the explanation for question 35."
-      },
-      {
-        "id": "DEFE_EASY_036",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Defect Management benefit software development? Question #36",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_EASY_037",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Defect Management? Question #37",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 37",
-          "Option B for question 37",
-          "Option C for question 37",
-          "Option D for question 37"
-        ],
-        "correct_answer": "Option A for question 37",
-        "explanation": "This is the explanation for question 37."
-      },
-      {
-        "id": "DEFE_EASY_038",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Defect Management? Question #38",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_EASY_039",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Defect Management? Question #39",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 39",
-          "Option B for question 39",
-          "Option C for question 39",
-          "Option D for question 39"
-        ],
-        "correct_answer": "Option A for question 39",
-        "explanation": "This is the explanation for question 39."
-      },
-      {
-        "id": "DEFE_EASY_040",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Defect Management? Question #40",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_EASY_041",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Defect Management? Question #41",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 41",
-          "Option B for question 41",
-          "Option C for question 41",
-          "Option D for question 41"
-        ],
-        "correct_answer": "Option A for question 41",
-        "explanation": "This is the explanation for question 41."
-      },
-      {
-        "id": "DEFE_EASY_042",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Defect Management? Question #42",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_EASY_043",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Defect Management? Question #43",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 43",
-          "Option B for question 43",
-          "Option C for question 43",
-          "Option D for question 43"
-        ],
-        "correct_answer": "Option A for question 43",
-        "explanation": "This is the explanation for question 43."
-      },
-      {
-        "id": "DEFE_EASY_044",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Defect Management? Question #44",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_EASY_045",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Defect Management? Question #45",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 45",
-          "Option B for question 45",
-          "Option C for question 45",
-          "Option D for question 45"
-        ],
-        "correct_answer": "Option A for question 45",
-        "explanation": "This is the explanation for question 45."
-      },
-      {
-        "id": "DEFE_EASY_046",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Defect Management? Question #46",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_EASY_047",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Defect Management? Question #47",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 47",
-          "Option B for question 47",
-          "Option C for question 47",
-          "Option D for question 47"
-        ],
-        "correct_answer": "Option A for question 47",
-        "explanation": "This is the explanation for question 47."
-      },
-      {
-        "id": "DEFE_EASY_048",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Defect Management? Question #48",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_EASY_049",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Defect Management? Question #49",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 49",
-          "Option B for question 49",
-          "Option C for question 49",
-          "Option D for question 49"
-        ],
-        "correct_answer": "Option A for question 49",
-        "explanation": "This is the explanation for question 49."
-      },
-      {
-        "id": "DEFE_EASY_050",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Defect Management benefit software development? Question #50",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_EASY_051",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Defect Management? Question #51",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 51",
-          "Option B for question 51",
-          "Option C for question 51",
-          "Option D for question 51"
-        ],
-        "correct_answer": "Option A for question 51",
-        "explanation": "This is the explanation for question 51."
-      },
-      {
-        "id": "DEFE_EASY_052",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Defect Management? Question #52",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_EASY_053",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Defect Management stand for? Question #53",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 53",
-          "Option B for question 53",
-          "Option C for question 53",
-          "Option D for question 53"
-        ],
-        "correct_answer": "Option A for question 53",
-        "explanation": "This is the explanation for question 53."
-      },
-      {
-        "id": "DEFE_EASY_054",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Defect Management? Question #54",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_EASY_055",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Defect Management? Question #55",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 55",
-          "Option B for question 55",
-          "Option C for question 55",
-          "Option D for question 55"
-        ],
-        "correct_answer": "Option A for question 55",
-        "explanation": "This is the explanation for question 55."
-      },
-      {
-        "id": "DEFE_EASY_056",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Defect Management? Question #56",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_EASY_057",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Defect Management? Question #57",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 57",
-          "Option B for question 57",
-          "Option C for question 57",
-          "Option D for question 57"
-        ],
-        "correct_answer": "Option A for question 57",
-        "explanation": "This is the explanation for question 57."
-      },
-      {
-        "id": "DEFE_EASY_058",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Defect Management? Question #58",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_EASY_059",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Defect Management? Question #59",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 59",
-          "Option B for question 59",
-          "Option C for question 59",
-          "Option D for question 59"
-        ],
-        "correct_answer": "Option A for question 59",
-        "explanation": "This is the explanation for question 59."
-      },
-      {
-        "id": "DEFE_EASY_060",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Defect Management? Question #60",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_EASY_061",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Defect Management? Question #61",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 61",
-          "Option B for question 61",
-          "Option C for question 61",
-          "Option D for question 61"
-        ],
-        "correct_answer": "Option A for question 61",
-        "explanation": "This is the explanation for question 61."
-      },
-      {
-        "id": "DEFE_EASY_062",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Defect Management? Question #62",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_EASY_063",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Defect Management stand for? Question #63",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 63",
-          "Option B for question 63",
-          "Option C for question 63",
-          "Option D for question 63"
-        ],
-        "correct_answer": "Option A for question 63",
-        "explanation": "This is the explanation for question 63."
-      },
-      {
-        "id": "DEFE_EASY_064",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Defect Management benefit software development? Question #64",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_EASY_065",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Defect Management? Question #65",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 65",
-          "Option B for question 65",
-          "Option C for question 65",
-          "Option D for question 65"
-        ],
-        "correct_answer": "Option A for question 65",
-        "explanation": "This is the explanation for question 65."
-      },
-      {
-        "id": "DEFE_EASY_066",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Defect Management? Question #66",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_EASY_067",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Defect Management? Question #67",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 67",
-          "Option B for question 67",
-          "Option C for question 67",
-          "Option D for question 67"
-        ],
-        "correct_answer": "Option A for question 67",
-        "explanation": "This is the explanation for question 67."
-      },
-      {
-        "id": "DEFE_EASY_068",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Defect Management? Question #68",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_EASY_069",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Defect Management? Question #69",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 69",
-          "Option B for question 69",
-          "Option C for question 69",
-          "Option D for question 69"
-        ],
-        "correct_answer": "Option A for question 69",
-        "explanation": "This is the explanation for question 69."
-      },
-      {
-        "id": "DEFE_EASY_070",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Defect Management? Question #70",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_EASY_071",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Defect Management? Question #71",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 71",
-          "Option B for question 71",
-          "Option C for question 71",
-          "Option D for question 71"
-        ],
-        "correct_answer": "Option A for question 71",
-        "explanation": "This is the explanation for question 71."
-      },
-      {
-        "id": "DEFE_EASY_072",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Defect Management? Question #72",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_EASY_073",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Defect Management? Question #73",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 73",
-          "Option B for question 73",
-          "Option C for question 73",
-          "Option D for question 73"
-        ],
-        "correct_answer": "Option A for question 73",
-        "explanation": "This is the explanation for question 73."
-      },
-      {
-        "id": "DEFE_EASY_074",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Defect Management stand for? Question #74",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_EASY_075",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Defect Management stand for? Question #75",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 75",
-          "Option B for question 75",
-          "Option C for question 75",
-          "Option D for question 75"
-        ],
-        "correct_answer": "Option A for question 75",
-        "explanation": "This is the explanation for question 75."
-      },
-      {
-        "id": "DEFE_EASY_076",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Defect Management? Question #76",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_EASY_077",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Defect Management? Question #77",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 77",
-          "Option B for question 77",
-          "Option C for question 77",
-          "Option D for question 77"
-        ],
-        "correct_answer": "Option A for question 77",
-        "explanation": "This is the explanation for question 77."
-      },
-      {
-        "id": "DEFE_EASY_078",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Defect Management? Question #78",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_EASY_079",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Defect Management benefit software development? Question #79",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 79",
-          "Option B for question 79",
-          "Option C for question 79",
-          "Option D for question 79"
-        ],
-        "correct_answer": "Option A for question 79",
-        "explanation": "This is the explanation for question 79."
-      },
-      {
-        "id": "DEFE_EASY_080",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Defect Management stand for? Question #80",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_EASY_081",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Defect Management? Question #81",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 81",
-          "Option B for question 81",
-          "Option C for question 81",
-          "Option D for question 81"
-        ],
-        "correct_answer": "Option A for question 81",
-        "explanation": "This is the explanation for question 81."
-      },
-      {
-        "id": "DEFE_EASY_082",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Defect Management? Question #82",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_EASY_083",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Defect Management? Question #83",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 83",
-          "Option B for question 83",
-          "Option C for question 83",
-          "Option D for question 83"
-        ],
-        "correct_answer": "Option A for question 83",
-        "explanation": "This is the explanation for question 83."
-      },
-      {
-        "id": "DEFE_EASY_084",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Defect Management benefit software development? Question #84",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_EASY_085",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Defect Management? Question #85",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 85",
-          "Option B for question 85",
-          "Option C for question 85",
-          "Option D for question 85"
-        ],
-        "correct_answer": "Option A for question 85",
-        "explanation": "This is the explanation for question 85."
-      },
-      {
-        "id": "DEFE_EASY_086",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Defect Management? Question #86",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_EASY_087",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Defect Management? Question #87",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 87",
-          "Option B for question 87",
-          "Option C for question 87",
-          "Option D for question 87"
-        ],
-        "correct_answer": "Option A for question 87",
-        "explanation": "This is the explanation for question 87."
-      },
-      {
-        "id": "DEFE_EASY_088",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Defect Management? Question #88",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_EASY_089",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Defect Management? Question #89",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 89",
-          "Option B for question 89",
-          "Option C for question 89",
-          "Option D for question 89"
-        ],
-        "correct_answer": "Option A for question 89",
-        "explanation": "This is the explanation for question 89."
-      },
-      {
-        "id": "DEFE_EASY_090",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Defect Management stand for? Question #90",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_EASY_091",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Defect Management stand for? Question #91",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 91",
-          "Option B for question 91",
-          "Option C for question 91",
-          "Option D for question 91"
-        ],
-        "correct_answer": "Option A for question 91",
-        "explanation": "This is the explanation for question 91."
-      },
-      {
-        "id": "DEFE_EASY_092",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Defect Management stand for? Question #92",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_EASY_093",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Defect Management? Question #93",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 93",
-          "Option B for question 93",
-          "Option C for question 93",
-          "Option D for question 93"
-        ],
-        "correct_answer": "Option A for question 93",
-        "explanation": "This is the explanation for question 93."
-      },
-      {
-        "id": "DEFE_EASY_094",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Defect Management stand for? Question #94",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_EASY_095",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Defect Management? Question #95",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 95",
-          "Option B for question 95",
-          "Option C for question 95",
-          "Option D for question 95"
-        ],
-        "correct_answer": "Option A for question 95",
-        "explanation": "This is the explanation for question 95."
-      },
-      {
-        "id": "DEFE_EASY_096",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Defect Management? Question #96",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_EASY_097",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Defect Management? Question #97",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 97",
-          "Option B for question 97",
-          "Option C for question 97",
-          "Option D for question 97"
-        ],
-        "correct_answer": "Option A for question 97",
-        "explanation": "This is the explanation for question 97."
-      },
-      {
-        "id": "DEFE_EASY_098",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Defect Management? Question #98",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_EASY_099",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Defect Management stand for? Question #99",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 99",
-          "Option B for question 99",
-          "Option C for question 99",
-          "Option D for question 99"
-        ],
-        "correct_answer": "Option A for question 99",
-        "explanation": "This is the explanation for question 99."
-      },
-      {
-        "id": "DEFE_EASY_100",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Defect Management? Question #100",
-        "keywords": [
-          "defect management",
-          "basic",
-          "fundamental"
+          "Carefully utilizing Bug Lifecycle, Severity vs Priority, and Triage according to established standards",
+          "Aligning deliverables with logging, triaging, prioritizing, and verifying resolution of software bugs",
+          "Monitoring defect turnaround time to confirm outcomes",
+          "Neglecting distinguishing Severity (technical impact) from Priority (business urgency) and failing to apply providing minimal reproducible examples and environment details on every ticket"
+        ],
+        "correct_answer": "Neglecting distinguishing Severity (technical impact) from Priority (business urgency) and failing to apply providing minimal reproducible examples and environment details on every ticket",
+        "explanation": "Beginners often overlook distinguishing Severity (technical impact) from Priority (business urgency) or skip providing minimal reproducible examples and environment details on every ticket, causing preventable errors.",
+        "keywords": [
+          "defect_management",
+          "mistakes"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -1707,1701 +211,202 @@
     ],
     "medium": [
       {
-        "id": "DEFE_MEDIUM_001",
+        "id": "TECH_DEFECT_MANAGEMENT_MED_01",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "In what situations should Defect Management be avoided? Question #1",
+        "question": "Which intermediate technique or mechanism is essential for effective Defect Management?",
+        "options": [
+          "Defining quality gates, code review standards, and release readiness criteria",
+          "Reproducing bugs, assigning owners, and verifying fixes before closing",
+          "Graph traversals (bfs/dfs, dijkstra), greedy strategies, and memoization",
+          "Screen-reader announcements, aria live regions, and accessible form error association"
+        ],
+        "correct_answer": "Reproducing bugs, assigning owners, and verifying fixes before closing",
+        "explanation": "At an intermediate level, Defect Management requires mastering reproducing bugs, assigning owners, and verifying fixes before closing.",
         "keywords": [
-          "defect management",
+          "defect_management",
           "intermediate",
-          "application"
+          "technique"
         ],
         "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 1",
-          "Option B for medium question 1",
-          "Option C for medium question 1",
-          "Option D for medium question 1"
-        ],
-        "correct_answer": "Option B for medium question 1",
-        "explanation": "This is the explanation for medium question 1."
+        "round_type": "mcq"
       },
       {
-        "id": "DEFE_MEDIUM_002",
-        "type": "open",
+        "id": "TECH_DEFECT_MANAGEMENT_MED_02",
+        "type": "mcq",
         "difficulty": "medium",
-        "question": "When should you use Defect Management in a project? Question #2",
+        "question": "When applying Defect Management to a real project, how does reproducing bugs help?",
+        "options": [
+          "It improves reliability and supports logging, triaging, prioritizing, and verifying resolution of software bugs",
+          "It removes the need to measure defect turnaround time",
+          "It intentionally increases complexity with no measurable benefit",
+          "It prevents other team members from reviewing your work"
+        ],
+        "correct_answer": "It improves reliability and supports logging, triaging, prioritizing, and verifying resolution of software bugs",
+        "explanation": "Using reproducing bugs strengthens execution and directly supports logging, triaging, prioritizing, and verifying resolution of software bugs.",
         "keywords": [
-          "defect management",
-          "intermediate",
+          "defect_management",
           "application"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEFE_MEDIUM_003",
+        "id": "TECH_DEFECT_MANAGEMENT_MED_03",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Defect Management compare to alternative approaches? Question #3",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "If quality drops during a Defect Management workflow, what is the most effective diagnostic step?",
         "options": [
-          "Option A for medium question 3",
-          "Option B for medium question 3",
-          "Option C for medium question 3",
-          "Option D for medium question 3"
+          "Review how Bug Lifecycle, Severity vs Priority, and Triage are applied and verify defect turnaround time",
+          "Proceed to final delivery without investigating the cause",
+          "Disable logging and metrics to speed up execution",
+          "Ignore edge cases since they rarely occur in testing"
         ],
-        "correct_answer": "Option B for medium question 3",
-        "explanation": "This is the explanation for medium question 3."
-      },
-      {
-        "id": "DEFE_MEDIUM_004",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Defect Management? Question #4",
+        "correct_answer": "Review how Bug Lifecycle, Severity vs Priority, and Triage are applied and verify defect turnaround time",
+        "explanation": "Checking Bug Lifecycle, Severity vs Priority, and Triage usage and defect turnaround time quickly isolates where Defect Management is failing.",
         "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
+          "defect_management",
+          "diagnostics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEFE_MEDIUM_005",
+        "id": "TECH_DEFECT_MANAGEMENT_MED_04",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How can you optimize Defect Management for better results? Question #5",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "How do Bug Lifecycle, Severity vs Priority, and Triage relate to reproducing bugs in Defect Management?",
         "options": [
-          "Option A for medium question 5",
-          "Option B for medium question 5",
-          "Option C for medium question 5",
-          "Option D for medium question 5"
+          "Neither has any impact on project outcomes",
+          "Bug Lifecycle, Severity vs Priority, and Triage only apply after reproducing bugs is removed",
+          "Bug Lifecycle, Severity vs Priority, and Triage provide the concrete foundation for executing reproducing bugs",
+          "They are mutually exclusive and cannot be used together"
         ],
-        "correct_answer": "Option B for medium question 5",
-        "explanation": "This is the explanation for medium question 5."
-      },
-      {
-        "id": "DEFE_MEDIUM_006",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Defect Management compare to alternative approaches? Question #6",
+        "correct_answer": "Bug Lifecycle, Severity vs Priority, and Triage provide the concrete foundation for executing reproducing bugs",
+        "explanation": "Practitioners use Bug Lifecycle, Severity vs Priority, and Triage to implement reproducing bugs effectively.",
         "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
+          "defect_management",
+          "integration"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEFE_MEDIUM_007",
+        "id": "TECH_DEFECT_MANAGEMENT_MED_05",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How would you implement Defect Management in a real-world scenario? Question #7",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which approach best prevents recurring mistakes in Defect Management?",
         "options": [
-          "Option A for medium question 7",
-          "Option B for medium question 7",
-          "Option C for medium question 7",
-          "Option D for medium question 7"
+          "Relying solely on memory during high-pressure deadlines",
+          "Skipping peer review whenever timelines are tight",
+          "Standardizing providing minimal reproducible examples and environment details on every ticket and tracking defect turnaround time consistently",
+          "Making undocumented changes directly in final deliverables"
         ],
-        "correct_answer": "Option B for medium question 7",
-        "explanation": "This is the explanation for medium question 7."
-      },
-      {
-        "id": "DEFE_MEDIUM_008",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Defect Management? Question #8",
+        "correct_answer": "Standardizing providing minimal reproducible examples and environment details on every ticket and tracking defect turnaround time consistently",
+        "explanation": "Consistent providing minimal reproducible examples and environment details on every ticket paired with defect turnaround time tracking prevents repeat defects.",
         "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
+          "defect_management",
+          "quality"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEFE_MEDIUM_009",
+        "id": "TECH_DEFECT_MANAGEMENT_MED_06",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What best practices should be followed for Defect Management? Question #9",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which scenario shows proper intermediate mastery of Defect Management?",
         "options": [
-          "Option A for medium question 9",
-          "Option B for medium question 9",
-          "Option C for medium question 9",
-          "Option D for medium question 9"
+          "Copying unverified templates without adapting them to requirements",
+          "Working in isolation without validating assumptions",
+          "Applying reproducing bugs, assigning owners, and verifying fixes before closing while upholding providing minimal reproducible examples and environment details on every ticket",
+          "Optimizing vanity outputs while ignoring core stakeholder needs"
         ],
-        "correct_answer": "Option B for medium question 9",
-        "explanation": "This is the explanation for medium question 9."
-      },
-      {
-        "id": "DEFE_MEDIUM_010",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Defect Management? Question #10",
+        "correct_answer": "Applying reproducing bugs, assigning owners, and verifying fixes before closing while upholding providing minimal reproducible examples and environment details on every ticket",
+        "explanation": "Intermediate proficiency combines reproducing bugs, assigning owners, and verifying fixes before closing with providing minimal reproducible examples and environment details on every ticket.",
         "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
+          "defect_management",
+          "mastery"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEFE_MEDIUM_011",
+        "id": "TECH_DEFECT_MANAGEMENT_MED_07",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How can you optimize Defect Management for better results? Question #11",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When scaling Defect Management across a growing team, what becomes most critical?",
         "options": [
-          "Option A for medium question 11",
-          "Option B for medium question 11",
-          "Option C for medium question 11",
-          "Option D for medium question 11"
+          "Clear standards around distinguishing Severity (technical impact) from Priority (business urgency) and providing minimal reproducible examples and environment details on every ticket",
+          "Hiding {metric} results from contributors",
+          "Removing all automated or peer verification steps",
+          "Allowing every team member to invent incompatible conventions"
         ],
-        "correct_answer": "Option B for medium question 11",
-        "explanation": "This is the explanation for medium question 11."
-      },
-      {
-        "id": "DEFE_MEDIUM_012",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Defect Management in a real-world scenario? Question #12",
+        "correct_answer": "Clear standards around distinguishing Severity (technical impact) from Priority (business urgency) and providing minimal reproducible examples and environment details on every ticket",
+        "explanation": "Scaling Defect Management depends on shared standards for distinguishing Severity (technical impact) from Priority (business urgency) and providing minimal reproducible examples and environment details on every ticket.",
         "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
+          "defect_management",
+          "scaling"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEFE_MEDIUM_013",
+        "id": "TECH_DEFECT_MANAGEMENT_MED_08",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How can you optimize Defect Management for better results? Question #13",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "During a review of Defect Management deliverables, which question is most important to ask?",
         "options": [
-          "Option A for medium question 13",
-          "Option B for medium question 13",
-          "Option C for medium question 13",
-          "Option D for medium question 13"
+          "Which verification steps can be skipped permanently?",
+          "Does this satisfy providing minimal reproducible examples and environment details on every ticket and measurably improve defect turnaround time?",
+          "Can we ship this without checking edge cases or requirements?",
+          "How can we avoid documenting the rationale behind key choices?"
         ],
-        "correct_answer": "Option B for medium question 13",
-        "explanation": "This is the explanation for medium question 13."
-      },
-      {
-        "id": "DEFE_MEDIUM_014",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Defect Management? Question #14",
+        "correct_answer": "Does this satisfy providing minimal reproducible examples and environment details on every ticket and measurably improve defect turnaround time?",
+        "explanation": "Effective reviews verify adherence to providing minimal reproducible examples and environment details on every ticket and impact on defect turnaround time.",
         "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
+          "defect_management",
+          "review"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEFE_MEDIUM_015",
+        "id": "TECH_DEFECT_MANAGEMENT_MED_09",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How would you implement Defect Management in a real-world scenario? Question #15",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which trade-off must practitioners manage regularly in Defect Management?",
         "options": [
-          "Option A for medium question 15",
-          "Option B for medium question 15",
-          "Option C for medium question 15",
-          "Option D for medium question 15"
+          "Avoiding all collaboration with adjacent roles",
+          "Balancing delivery speed against providing minimal reproducible examples and environment details on every ticket and defect turnaround time",
+          "Deciding whether to track any requirements at all",
+          "Choosing between accurate results and complete guesswork"
         ],
-        "correct_answer": "Option B for medium question 15",
-        "explanation": "This is the explanation for medium question 15."
-      },
-      {
-        "id": "DEFE_MEDIUM_016",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Defect Management be avoided? Question #16",
+        "correct_answer": "Balancing delivery speed against providing minimal reproducible examples and environment details on every ticket and defect turnaround time",
+        "explanation": "Real-world Defect Management requires balancing speed with providing minimal reproducible examples and environment details on every ticket and strong defect turnaround time.",
         "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
+          "defect_management",
+          "tradeoffs"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEFE_MEDIUM_017",
+        "id": "TECH_DEFECT_MANAGEMENT_MED_10",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the key challenges when working with Defect Management? Question #17",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What distinguishes an intermediate Defect Management practitioner from a beginner?",
         "options": [
-          "Option A for medium question 17",
-          "Option B for medium question 17",
-          "Option C for medium question 17",
-          "Option D for medium question 17"
-        ],
-        "correct_answer": "Option B for medium question 17",
-        "explanation": "This is the explanation for medium question 17."
-      },
-      {
-        "id": "DEFE_MEDIUM_018",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Defect Management? Question #18",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_MEDIUM_019",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Defect Management be avoided? Question #19",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 19",
-          "Option B for medium question 19",
-          "Option C for medium question 19",
-          "Option D for medium question 19"
-        ],
-        "correct_answer": "Option B for medium question 19",
-        "explanation": "This is the explanation for medium question 19."
-      },
-      {
-        "id": "DEFE_MEDIUM_020",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Defect Management compare to alternative approaches? Question #20",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_MEDIUM_021",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Defect Management compare to alternative approaches? Question #21",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 21",
-          "Option B for medium question 21",
-          "Option C for medium question 21",
-          "Option D for medium question 21"
-        ],
-        "correct_answer": "Option B for medium question 21",
-        "explanation": "This is the explanation for medium question 21."
-      },
-      {
-        "id": "DEFE_MEDIUM_022",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Defect Management in a real-world scenario? Question #22",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_MEDIUM_023",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Defect Management? Question #23",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 23",
-          "Option B for medium question 23",
-          "Option C for medium question 23",
-          "Option D for medium question 23"
-        ],
-        "correct_answer": "Option B for medium question 23",
-        "explanation": "This is the explanation for medium question 23."
-      },
-      {
-        "id": "DEFE_MEDIUM_024",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Defect Management in a real-world scenario? Question #24",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_MEDIUM_025",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Defect Management integrate with other technologies? Question #25",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 25",
-          "Option B for medium question 25",
-          "Option C for medium question 25",
-          "Option D for medium question 25"
-        ],
-        "correct_answer": "Option B for medium question 25",
-        "explanation": "This is the explanation for medium question 25."
-      },
-      {
-        "id": "DEFE_MEDIUM_026",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Defect Management for better results? Question #26",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_MEDIUM_027",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Defect Management be avoided? Question #27",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 27",
-          "Option B for medium question 27",
-          "Option C for medium question 27",
-          "Option D for medium question 27"
-        ],
-        "correct_answer": "Option B for medium question 27",
-        "explanation": "This is the explanation for medium question 27."
-      },
-      {
-        "id": "DEFE_MEDIUM_028",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Defect Management integrate with other technologies? Question #28",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_MEDIUM_029",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Defect Management for better results? Question #29",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 29",
-          "Option B for medium question 29",
-          "Option C for medium question 29",
-          "Option D for medium question 29"
-        ],
-        "correct_answer": "Option B for medium question 29",
-        "explanation": "This is the explanation for medium question 29."
-      },
-      {
-        "id": "DEFE_MEDIUM_030",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Defect Management? Question #30",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_MEDIUM_031",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Defect Management? Question #31",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 31",
-          "Option B for medium question 31",
-          "Option C for medium question 31",
-          "Option D for medium question 31"
-        ],
-        "correct_answer": "Option B for medium question 31",
-        "explanation": "This is the explanation for medium question 31."
-      },
-      {
-        "id": "DEFE_MEDIUM_032",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Defect Management? Question #32",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_MEDIUM_033",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Defect Management integrate with other technologies? Question #33",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 33",
-          "Option B for medium question 33",
-          "Option C for medium question 33",
-          "Option D for medium question 33"
-        ],
-        "correct_answer": "Option B for medium question 33",
-        "explanation": "This is the explanation for medium question 33."
-      },
-      {
-        "id": "DEFE_MEDIUM_034",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Defect Management in a real-world scenario? Question #34",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_MEDIUM_035",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Defect Management be avoided? Question #35",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 35",
-          "Option B for medium question 35",
-          "Option C for medium question 35",
-          "Option D for medium question 35"
-        ],
-        "correct_answer": "Option B for medium question 35",
-        "explanation": "This is the explanation for medium question 35."
-      },
-      {
-        "id": "DEFE_MEDIUM_036",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Defect Management compare to alternative approaches? Question #36",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_MEDIUM_037",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Defect Management in a real-world scenario? Question #37",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 37",
-          "Option B for medium question 37",
-          "Option C for medium question 37",
-          "Option D for medium question 37"
-        ],
-        "correct_answer": "Option B for medium question 37",
-        "explanation": "This is the explanation for medium question 37."
-      },
-      {
-        "id": "DEFE_MEDIUM_038",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Defect Management for better results? Question #38",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_MEDIUM_039",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Defect Management for better results? Question #39",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 39",
-          "Option B for medium question 39",
-          "Option C for medium question 39",
-          "Option D for medium question 39"
-        ],
-        "correct_answer": "Option B for medium question 39",
-        "explanation": "This is the explanation for medium question 39."
-      },
-      {
-        "id": "DEFE_MEDIUM_040",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Defect Management compare to alternative approaches? Question #40",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_MEDIUM_041",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Defect Management? Question #41",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 41",
-          "Option B for medium question 41",
-          "Option C for medium question 41",
-          "Option D for medium question 41"
-        ],
-        "correct_answer": "Option B for medium question 41",
-        "explanation": "This is the explanation for medium question 41."
-      },
-      {
-        "id": "DEFE_MEDIUM_042",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Defect Management in a project? Question #42",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_MEDIUM_043",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Defect Management integrate with other technologies? Question #43",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 43",
-          "Option B for medium question 43",
-          "Option C for medium question 43",
-          "Option D for medium question 43"
-        ],
-        "correct_answer": "Option B for medium question 43",
-        "explanation": "This is the explanation for medium question 43."
-      },
-      {
-        "id": "DEFE_MEDIUM_044",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Defect Management integrate with other technologies? Question #44",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_MEDIUM_045",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Defect Management be avoided? Question #45",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 45",
-          "Option B for medium question 45",
-          "Option C for medium question 45",
-          "Option D for medium question 45"
-        ],
-        "correct_answer": "Option B for medium question 45",
-        "explanation": "This is the explanation for medium question 45."
-      },
-      {
-        "id": "DEFE_MEDIUM_046",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Defect Management integrate with other technologies? Question #46",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_MEDIUM_047",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Defect Management in a project? Question #47",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 47",
-          "Option B for medium question 47",
-          "Option C for medium question 47",
-          "Option D for medium question 47"
-        ],
-        "correct_answer": "Option B for medium question 47",
-        "explanation": "This is the explanation for medium question 47."
-      },
-      {
-        "id": "DEFE_MEDIUM_048",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Defect Management in a real-world scenario? Question #48",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_MEDIUM_049",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Defect Management? Question #49",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 49",
-          "Option B for medium question 49",
-          "Option C for medium question 49",
-          "Option D for medium question 49"
-        ],
-        "correct_answer": "Option B for medium question 49",
-        "explanation": "This is the explanation for medium question 49."
-      },
-      {
-        "id": "DEFE_MEDIUM_050",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Defect Management? Question #50",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_MEDIUM_051",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Defect Management in a project? Question #51",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 51",
-          "Option B for medium question 51",
-          "Option C for medium question 51",
-          "Option D for medium question 51"
-        ],
-        "correct_answer": "Option B for medium question 51",
-        "explanation": "This is the explanation for medium question 51."
-      },
-      {
-        "id": "DEFE_MEDIUM_052",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Defect Management? Question #52",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_MEDIUM_053",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Defect Management be avoided? Question #53",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 53",
-          "Option B for medium question 53",
-          "Option C for medium question 53",
-          "Option D for medium question 53"
-        ],
-        "correct_answer": "Option B for medium question 53",
-        "explanation": "This is the explanation for medium question 53."
-      },
-      {
-        "id": "DEFE_MEDIUM_054",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Defect Management compare to alternative approaches? Question #54",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_MEDIUM_055",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Defect Management? Question #55",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 55",
-          "Option B for medium question 55",
-          "Option C for medium question 55",
-          "Option D for medium question 55"
-        ],
-        "correct_answer": "Option B for medium question 55",
-        "explanation": "This is the explanation for medium question 55."
-      },
-      {
-        "id": "DEFE_MEDIUM_056",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Defect Management? Question #56",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_MEDIUM_057",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Defect Management in a real-world scenario? Question #57",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 57",
-          "Option B for medium question 57",
-          "Option C for medium question 57",
-          "Option D for medium question 57"
-        ],
-        "correct_answer": "Option B for medium question 57",
-        "explanation": "This is the explanation for medium question 57."
-      },
-      {
-        "id": "DEFE_MEDIUM_058",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Defect Management for better results? Question #58",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_MEDIUM_059",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Defect Management in a project? Question #59",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 59",
-          "Option B for medium question 59",
-          "Option C for medium question 59",
-          "Option D for medium question 59"
-        ],
-        "correct_answer": "Option B for medium question 59",
-        "explanation": "This is the explanation for medium question 59."
-      },
-      {
-        "id": "DEFE_MEDIUM_060",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Defect Management compare to alternative approaches? Question #60",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_MEDIUM_061",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Defect Management integrate with other technologies? Question #61",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 61",
-          "Option B for medium question 61",
-          "Option C for medium question 61",
-          "Option D for medium question 61"
-        ],
-        "correct_answer": "Option B for medium question 61",
-        "explanation": "This is the explanation for medium question 61."
-      },
-      {
-        "id": "DEFE_MEDIUM_062",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Defect Management compare to alternative approaches? Question #62",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_MEDIUM_063",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Defect Management for better results? Question #63",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 63",
-          "Option B for medium question 63",
-          "Option C for medium question 63",
-          "Option D for medium question 63"
-        ],
-        "correct_answer": "Option B for medium question 63",
-        "explanation": "This is the explanation for medium question 63."
-      },
-      {
-        "id": "DEFE_MEDIUM_064",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Defect Management compare to alternative approaches? Question #64",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_MEDIUM_065",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Defect Management? Question #65",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 65",
-          "Option B for medium question 65",
-          "Option C for medium question 65",
-          "Option D for medium question 65"
-        ],
-        "correct_answer": "Option B for medium question 65",
-        "explanation": "This is the explanation for medium question 65."
-      },
-      {
-        "id": "DEFE_MEDIUM_066",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Defect Management? Question #66",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_MEDIUM_067",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Defect Management for better results? Question #67",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 67",
-          "Option B for medium question 67",
-          "Option C for medium question 67",
-          "Option D for medium question 67"
-        ],
-        "correct_answer": "Option B for medium question 67",
-        "explanation": "This is the explanation for medium question 67."
-      },
-      {
-        "id": "DEFE_MEDIUM_068",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Defect Management? Question #68",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_MEDIUM_069",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Defect Management? Question #69",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 69",
-          "Option B for medium question 69",
-          "Option C for medium question 69",
-          "Option D for medium question 69"
-        ],
-        "correct_answer": "Option B for medium question 69",
-        "explanation": "This is the explanation for medium question 69."
-      },
-      {
-        "id": "DEFE_MEDIUM_070",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Defect Management in a project? Question #70",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_MEDIUM_071",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Defect Management be avoided? Question #71",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 71",
-          "Option B for medium question 71",
-          "Option C for medium question 71",
-          "Option D for medium question 71"
-        ],
-        "correct_answer": "Option B for medium question 71",
-        "explanation": "This is the explanation for medium question 71."
-      },
-      {
-        "id": "DEFE_MEDIUM_072",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Defect Management? Question #72",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_MEDIUM_073",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Defect Management integrate with other technologies? Question #73",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 73",
-          "Option B for medium question 73",
-          "Option C for medium question 73",
-          "Option D for medium question 73"
-        ],
-        "correct_answer": "Option B for medium question 73",
-        "explanation": "This is the explanation for medium question 73."
-      },
-      {
-        "id": "DEFE_MEDIUM_074",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Defect Management for better results? Question #74",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_MEDIUM_075",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Defect Management? Question #75",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 75",
-          "Option B for medium question 75",
-          "Option C for medium question 75",
-          "Option D for medium question 75"
-        ],
-        "correct_answer": "Option B for medium question 75",
-        "explanation": "This is the explanation for medium question 75."
-      },
-      {
-        "id": "DEFE_MEDIUM_076",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Defect Management? Question #76",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_MEDIUM_077",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Defect Management? Question #77",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 77",
-          "Option B for medium question 77",
-          "Option C for medium question 77",
-          "Option D for medium question 77"
-        ],
-        "correct_answer": "Option B for medium question 77",
-        "explanation": "This is the explanation for medium question 77."
-      },
-      {
-        "id": "DEFE_MEDIUM_078",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Defect Management for better results? Question #78",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_MEDIUM_079",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Defect Management for better results? Question #79",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 79",
-          "Option B for medium question 79",
-          "Option C for medium question 79",
-          "Option D for medium question 79"
-        ],
-        "correct_answer": "Option B for medium question 79",
-        "explanation": "This is the explanation for medium question 79."
-      },
-      {
-        "id": "DEFE_MEDIUM_080",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Defect Management integrate with other technologies? Question #80",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_MEDIUM_081",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Defect Management? Question #81",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 81",
-          "Option B for medium question 81",
-          "Option C for medium question 81",
-          "Option D for medium question 81"
-        ],
-        "correct_answer": "Option B for medium question 81",
-        "explanation": "This is the explanation for medium question 81."
-      },
-      {
-        "id": "DEFE_MEDIUM_082",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Defect Management integrate with other technologies? Question #82",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_MEDIUM_083",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Defect Management? Question #83",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 83",
-          "Option B for medium question 83",
-          "Option C for medium question 83",
-          "Option D for medium question 83"
-        ],
-        "correct_answer": "Option B for medium question 83",
-        "explanation": "This is the explanation for medium question 83."
-      },
-      {
-        "id": "DEFE_MEDIUM_084",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Defect Management be avoided? Question #84",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_MEDIUM_085",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Defect Management be avoided? Question #85",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 85",
-          "Option B for medium question 85",
-          "Option C for medium question 85",
-          "Option D for medium question 85"
-        ],
-        "correct_answer": "Option B for medium question 85",
-        "explanation": "This is the explanation for medium question 85."
-      },
-      {
-        "id": "DEFE_MEDIUM_086",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Defect Management compare to alternative approaches? Question #86",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_MEDIUM_087",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Defect Management compare to alternative approaches? Question #87",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 87",
-          "Option B for medium question 87",
-          "Option C for medium question 87",
-          "Option D for medium question 87"
-        ],
-        "correct_answer": "Option B for medium question 87",
-        "explanation": "This is the explanation for medium question 87."
-      },
-      {
-        "id": "DEFE_MEDIUM_088",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Defect Management? Question #88",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_MEDIUM_089",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Defect Management in a real-world scenario? Question #89",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 89",
-          "Option B for medium question 89",
-          "Option C for medium question 89",
-          "Option D for medium question 89"
-        ],
-        "correct_answer": "Option B for medium question 89",
-        "explanation": "This is the explanation for medium question 89."
-      },
-      {
-        "id": "DEFE_MEDIUM_090",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Defect Management be avoided? Question #90",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_MEDIUM_091",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Defect Management? Question #91",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 91",
-          "Option B for medium question 91",
-          "Option C for medium question 91",
-          "Option D for medium question 91"
-        ],
-        "correct_answer": "Option B for medium question 91",
-        "explanation": "This is the explanation for medium question 91."
-      },
-      {
-        "id": "DEFE_MEDIUM_092",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Defect Management? Question #92",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_MEDIUM_093",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Defect Management? Question #93",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 93",
-          "Option B for medium question 93",
-          "Option C for medium question 93",
-          "Option D for medium question 93"
-        ],
-        "correct_answer": "Option B for medium question 93",
-        "explanation": "This is the explanation for medium question 93."
-      },
-      {
-        "id": "DEFE_MEDIUM_094",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Defect Management compare to alternative approaches? Question #94",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_MEDIUM_095",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Defect Management? Question #95",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 95",
-          "Option B for medium question 95",
-          "Option C for medium question 95",
-          "Option D for medium question 95"
-        ],
-        "correct_answer": "Option B for medium question 95",
-        "explanation": "This is the explanation for medium question 95."
-      },
-      {
-        "id": "DEFE_MEDIUM_096",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Defect Management in a real-world scenario? Question #96",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_MEDIUM_097",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Defect Management in a project? Question #97",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 97",
-          "Option B for medium question 97",
-          "Option C for medium question 97",
-          "Option D for medium question 97"
-        ],
-        "correct_answer": "Option B for medium question 97",
-        "explanation": "This is the explanation for medium question 97."
-      },
-      {
-        "id": "DEFE_MEDIUM_098",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Defect Management compare to alternative approaches? Question #98",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_MEDIUM_099",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Defect Management? Question #99",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 99",
-          "Option B for medium question 99",
-          "Option C for medium question 99",
-          "Option D for medium question 99"
-        ],
-        "correct_answer": "Option B for medium question 99",
-        "explanation": "This is the explanation for medium question 99."
-      },
-      {
-        "id": "DEFE_MEDIUM_100",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Defect Management? Question #100",
-        "keywords": [
-          "defect management",
-          "intermediate",
-          "application"
+          "Memorizing buzzwords without applying them to real workflows",
+          "Avoiding feedback so work appears complete faster",
+          "Applying one rigid template regardless of context",
+          "Fluency with reproducing bugs, assigning owners, and verifying fixes before closing and proactive handling of edge cases"
+        ],
+        "correct_answer": "Fluency with reproducing bugs, assigning owners, and verifying fixes before closing and proactive handling of edge cases",
+        "explanation": "Intermediate practitioners apply reproducing bugs, assigning owners, and verifying fixes before closing thoughtfully to handle real-world edge cases.",
+        "keywords": [
+          "defect_management",
+          "proficiency"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -3409,1401 +414,202 @@
     ],
     "advanced": [
       {
-        "id": "DEFE_ADVANCED_001",
-        "type": "open",
+        "id": "TECH_DEFECT_MANAGEMENT_ADV_01",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Defect Management and their trade-offs. Question #1",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_002",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Defect Management and related technologies. Question #2",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_003",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Defect Management in production systems. Question #3",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_004",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Defect Management contributes to organizational success in complex scenarios. Question #4",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_005",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Defect Management and related technologies. Question #5",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_006",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Defect Management in an organization. Question #6",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_007",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Defect Management and related technologies. Question #7",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_008",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Defect Management in an organization. Question #8",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_009",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Defect Management in an organization. Question #9",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_010",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Defect Management and their trade-offs. Question #10",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_011",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Defect Management in high-volume applications. Question #11",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_012",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Defect Management and their trade-offs. Question #12",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_013",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Defect Management in an organization. Question #13",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_014",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Defect Management in high-volume applications. Question #14",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_015",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Defect Management in high-volume applications. Question #15",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_016",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Defect Management technology. Question #16",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_017",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Defect Management implementations. Question #17",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_018",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Defect Management and their trade-offs. Question #18",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_019",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Defect Management. Question #19",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_020",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Defect Management in high-volume applications. Question #20",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_021",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Defect Management in an organization. Question #21",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_022",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Defect Management in high-volume applications. Question #22",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_023",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Defect Management and their trade-offs. Question #23",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_024",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Defect Management and their trade-offs. Question #24",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_025",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Defect Management and related technologies. Question #25",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_026",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Defect Management in an organization. Question #26",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_027",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Defect Management. Question #27",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_028",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Defect Management in production systems. Question #28",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_029",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Defect Management in enterprise environments. Question #29",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_030",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Defect Management and their trade-offs. Question #30",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_031",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Defect Management contributes to organizational success in complex scenarios. Question #31",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_032",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Defect Management in high-volume applications. Question #32",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_033",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Defect Management contributes to organizational success in complex scenarios. Question #33",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_034",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Defect Management and their trade-offs. Question #34",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_035",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Defect Management and related technologies. Question #35",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_036",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Defect Management technology. Question #36",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_037",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Defect Management contributes to organizational success in complex scenarios. Question #37",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_038",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Defect Management technology. Question #38",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_039",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Defect Management and their trade-offs. Question #39",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_040",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Defect Management implementations. Question #40",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_041",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Defect Management in enterprise environments. Question #41",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_042",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Defect Management and related technologies. Question #42",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_043",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Defect Management and their trade-offs. Question #43",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_044",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Defect Management in high-volume applications. Question #44",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_045",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Defect Management and their trade-offs. Question #45",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_046",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Defect Management in production systems. Question #46",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_047",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Defect Management contributes to organizational success in complex scenarios. Question #47",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_048",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Defect Management in enterprise environments. Question #48",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_049",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Defect Management in high-volume applications. Question #49",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_050",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Defect Management contributes to organizational success in complex scenarios. Question #50",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_051",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Defect Management in production systems. Question #51",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_052",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Defect Management and related technologies. Question #52",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_053",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Defect Management in high-volume applications. Question #53",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_054",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Defect Management in an organization. Question #54",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_055",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Defect Management contributes to organizational success in complex scenarios. Question #55",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_056",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Defect Management in high-volume applications. Question #56",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_057",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Defect Management in production systems. Question #57",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_058",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Defect Management contributes to organizational success in complex scenarios. Question #58",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_059",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Defect Management in high-volume applications. Question #59",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_060",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Defect Management. Question #60",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_061",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Defect Management technology. Question #61",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_062",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Defect Management and their trade-offs. Question #62",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_063",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Defect Management and their trade-offs. Question #63",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_064",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Defect Management and their trade-offs. Question #64",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_065",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Defect Management in enterprise environments. Question #65",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_066",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Defect Management in production systems. Question #66",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_067",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Defect Management. Question #67",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_068",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Defect Management in an organization. Question #68",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_069",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Defect Management contributes to organizational success in complex scenarios. Question #69",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_070",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Defect Management in an organization. Question #70",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_071",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Defect Management and related technologies. Question #71",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_072",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Defect Management in production systems. Question #72",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_073",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Defect Management in an organization. Question #73",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_074",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Defect Management in enterprise environments. Question #74",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_075",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Defect Management in high-volume applications. Question #75",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_076",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Defect Management in production systems. Question #76",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_077",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Defect Management and related technologies. Question #77",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_078",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Defect Management and their trade-offs. Question #78",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_079",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Defect Management in production systems. Question #79",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_080",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Defect Management technology. Question #80",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_081",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Defect Management in high-volume applications. Question #81",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which complex challenge is characteristic of senior-level Defect Management?",
+        "options": [
+          "Analyzing defect root causes to prevent recurring classes of bugs",
+          "Eliminating unnecessary re-renders, stale closures, and bundle bloat",
+          "Preventing buffer overflows, dangling pointers, and undefined behavior",
+          "Identifying subtle friction points in multi-step onboarding or complex forms"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_082",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Defect Management implementations. Question #82",
+        "correct_answer": "Analyzing defect root causes to prevent recurring classes of bugs",
+        "explanation": "At an advanced level, Defect Management involves resolving analyzing defect root causes to prevent recurring classes of bugs.",
         "keywords": [
-          "defect management",
+          "defect_management",
           "advanced",
-          "strategic",
-          "complex"
+          "challenge"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEFE_ADVANCED_083",
-        "type": "open",
+        "id": "TECH_DEFECT_MANAGEMENT_ADV_02",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Defect Management in high-volume applications. Question #83",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When confronted with analyzing defect root causes to prevent recurring classes of bugs in Defect Management, what is the strongest architectural or strategic response?",
+        "options": [
+          "Apply temporary surface patches without measuring downstream effects",
+          "Add unmonitored complexity without clear ownership",
+          "Address root causes systematically using providing minimal reproducible examples and environment details on every ticket and verify via defect turnaround time",
+          "Ignore the warning signs until a major failure forces an emergency halt"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_084",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Defect Management technology. Question #84",
+        "correct_answer": "Address root causes systematically using providing minimal reproducible examples and environment details on every ticket and verify via defect turnaround time",
+        "explanation": "Senior execution resolves analyzing defect root causes to prevent recurring classes of bugs at the root while measuring defect turnaround time.",
         "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
+          "defect_management",
+          "strategy"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEFE_ADVANCED_085",
-        "type": "open",
+        "id": "TECH_DEFECT_MANAGEMENT_ADV_03",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Explain the complex interactions between Defect Management and related technologies. Question #85",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "How does analyzing defect root causes to prevent recurring classes of bugs impact overall outcomes if left unaddressed in Defect Management?",
+        "options": [
+          "It only affects cosmetic details with zero operational risk",
+          "It simplifies maintenance by removing guardrails",
+          "It degrades defect turnaround time and undermines logging, triaging, prioritizing, and verifying resolution of software bugs",
+          "It automatically improves reliability over time"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_086",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Defect Management contributes to organizational success in complex scenarios. Question #86",
+        "correct_answer": "It degrades defect turnaround time and undermines logging, triaging, prioritizing, and verifying resolution of software bugs",
+        "explanation": "Unresolved analyzing defect root causes to prevent recurring classes of bugs directly harms defect turnaround time and compromises logging, triaging, prioritizing, and verifying resolution of software bugs.",
         "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
+          "defect_management",
+          "risk"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEFE_ADVANCED_087",
-        "type": "open",
+        "id": "TECH_DEFECT_MANAGEMENT_ADV_04",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Assess the security implications of using Defect Management in production systems. Question #87",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "In high-stakes environments, how should a lead practitioner govern Defect Management?",
+        "options": [
+          "Mandate manual sign-offs for every minor change without automation",
+          "Eliminate retrospectives to save meeting time",
+          "Establish measurable guardrails around defect turnaround time and audit providing minimal reproducible examples and environment details on every ticket",
+          "Optimize exclusively for short-term speed regardless of failure risk"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_088",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Defect Management and their trade-offs. Question #88",
+        "correct_answer": "Establish measurable guardrails around defect turnaround time and audit providing minimal reproducible examples and environment details on every ticket",
+        "explanation": "Strong governance pairs providing minimal reproducible examples and environment details on every ticket with continuous tracking of defect turnaround time.",
         "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
+          "defect_management",
+          "governance"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEFE_ADVANCED_089",
-        "type": "open",
+        "id": "TECH_DEFECT_MANAGEMENT_ADV_05",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Defect Management and their trade-offs. Question #89",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which advanced integration pattern elevates Defect Management across an organization?",
+        "options": [
+          "Siloing {name} knowledge with a single individual",
+          "Combining reproducing bugs, assigning owners, and verifying fixes before closing with automated feedback loops on defect turnaround time",
+          "Deferring all quality checks until after customer impact",
+          "Replacing structured standards with ad-hoc tribal knowledge"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_090",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Defect Management implementations. Question #90",
+        "correct_answer": "Combining reproducing bugs, assigning owners, and verifying fixes before closing with automated feedback loops on defect turnaround time",
+        "explanation": "High-maturity organizations connect reproducing bugs, assigning owners, and verifying fixes before closing to continuous defect turnaround time feedback.",
         "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
+          "defect_management",
+          "maturity"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEFE_ADVANCED_091",
-        "type": "open",
+        "id": "TECH_DEFECT_MANAGEMENT_ADV_06",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Defect Management implementations. Question #91",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When mentoring a team on Defect Management, which principle should you emphasize most?",
+        "options": [
+          "Providing minimal reproducible examples and environment details on every ticket as the safeguard against analyzing defect root causes to prevent recurring classes of bugs",
+          "Never questioning legacy conventions even when requirements change",
+          "Avoiding cross-functional reviews to move faster",
+          "Treating symptoms quickly instead of investigating root causes"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_092",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Defect Management contributes to organizational success in complex scenarios. Question #92",
+        "correct_answer": "Providing minimal reproducible examples and environment details on every ticket as the safeguard against analyzing defect root causes to prevent recurring classes of bugs",
+        "explanation": "Emphasizing providing minimal reproducible examples and environment details on every ticket equips teams to prevent analyzing defect root causes to prevent recurring classes of bugs.",
         "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
+          "defect_management",
+          "mentoring"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEFE_ADVANCED_093",
-        "type": "open",
+        "id": "TECH_DEFECT_MANAGEMENT_ADV_07",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Defect Management in an organization. Question #93",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "If two senior proposals for Defect Management conflict, how should you decide between them?",
+        "options": [
+          "Evaluate both objectively against defect turnaround time, risks of analyzing defect root causes to prevent recurring classes of bugs, and logging, triaging, prioritizing, and verifying resolution of software bugs",
+          "Choose the newest trend without checking fit or risk",
+          "Select whichever proposal has the longest slide deck",
+          "Avoid deciding and run both incompatible approaches simultaneously"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_094",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Defect Management contributes to organizational success in complex scenarios. Question #94",
+        "correct_answer": "Evaluate both objectively against defect turnaround time, risks of analyzing defect root causes to prevent recurring classes of bugs, and logging, triaging, prioritizing, and verifying resolution of software bugs",
+        "explanation": "Objective evaluation weighs defect turnaround time, analyzing defect root causes to prevent recurring classes of bugs risk, and alignment with logging, triaging, prioritizing, and verifying resolution of software bugs.",
         "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
+          "defect_management",
+          "decision-making"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEFE_ADVANCED_095",
-        "type": "open",
+        "id": "TECH_DEFECT_MANAGEMENT_ADV_08",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Defect Management technology. Question #95",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "What is the subtle risk of over-engineering Defect Management?",
+        "options": [
+          "Introducing unnecessary friction while failing to improve defect turnaround time or logging, triaging, prioritizing, and verifying resolution of software bugs",
+          "Reducing error rates faster than planned",
+          "Achieving excessively clear documentation for new team members",
+          "Making workflows too simple and easy to maintain"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_096",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Defect Management technology. Question #96",
+        "correct_answer": "Introducing unnecessary friction while failing to improve defect turnaround time or logging, triaging, prioritizing, and verifying resolution of software bugs",
+        "explanation": "Over-engineering adds complexity without proportional gains in defect turnaround time or logging, triaging, prioritizing, and verifying resolution of software bugs.",
         "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
+          "defect_management",
+          "over-engineering"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEFE_ADVANCED_097",
-        "type": "open",
+        "id": "TECH_DEFECT_MANAGEMENT_ADV_09",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Assess the security implications of using Defect Management in production systems. Question #97",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "After an incident involving analyzing defect root causes to prevent recurring classes of bugs in Defect Management, what should happen next?",
+        "options": [
+          "Blame a single contributor without improving the underlying workflow",
+          "Hide the incident metrics so dashboards look unchanged",
+          "Conduct a blameless root-cause review and strengthen providing minimal reproducible examples and environment details on every ticket",
+          "Stop using {tools} altogether without a replacement plan"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_098",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Defect Management. Question #98",
+        "correct_answer": "Conduct a blameless root-cause review and strengthen providing minimal reproducible examples and environment details on every ticket",
+        "explanation": "Blameless postmortems turn analyzing defect root causes to prevent recurring classes of bugs incidents into durable improvements in providing minimal reproducible examples and environment details on every ticket.",
         "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
+          "defect_management",
+          "postmortem"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEFE_ADVANCED_099",
-        "type": "open",
+        "id": "TECH_DEFECT_MANAGEMENT_ADV_10",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Defect Management in enterprise environments. Question #99",
-        "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which outcome best demonstrates senior mastery of Defect Management?",
+        "options": [
+          "Sustaining high defect turnaround time at scale while proactively preventing analyzing defect root causes to prevent recurring classes of bugs",
+          "Delivering one-off results that cannot be repeated by the rest of the team",
+          "Ignoring evolving requirements once initial setup is finished",
+          "Requiring constant heroic firefighting to keep basic workflows alive"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEFE_ADVANCED_100",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Defect Management in an organization. Question #100",
+        "correct_answer": "Sustaining high defect turnaround time at scale while proactively preventing analyzing defect root causes to prevent recurring classes of bugs",
+        "explanation": "Senior mastery means repeatable excellence in defect turnaround time and resilience against analyzing defect root causes to prevent recurring classes of bugs.",
         "keywords": [
-          "defect management",
-          "advanced",
-          "strategic",
-          "complex"
+          "defect_management",
+          "senior-mastery"
         ],
         "track": "technical",
         "round_type": "mcq"

@@ -5,327 +5,366 @@ import os
 
 bp = Blueprint('chatbot', __name__, url_prefix='/api/chatbot')
 
-# Simple chatbot responses
-responses = {
-    'greeting': [
-        "Hello! I'm your career assessment assistant. How can I help you today?",
-        "Hi there! I'm here to help you with your career development. What would you like to know?",
-        "Welcome! I can help you understand your assessment results and suggest career paths."
-    ],
-    'skills': [
-        "Based on your assessment, you have strong skills in Python and JavaScript. Consider focusing on full-stack development roles.",
-        "Your communication skills are excellent! You might want to consider project management or leadership roles.",
-        "I noticed you scored well in data analysis. Data scientist or business analyst roles might be a good fit."
-    ],
-    'jobs': [
-        "Based on your skills, I recommend looking into Software Engineer, Data Analyst, or Product Manager roles.",
-        "Your skill set aligns well with Full Stack Developer and DevOps Engineer positions.",
-        "Considering your strengths, you might excel in roles like Technical Lead or Engineering Manager."
-    ],
-    'improvement': [
-        "To improve your skills, I suggest taking online courses and working on personal projects.",
-        "Practice coding challenges daily and contribute to open-source projects to enhance your skills.",
-        "Join professional communities and attend workshops to stay updated with industry trends."
-    ],
-    'default': [
-        "I can help you understand your assessment results, suggest career paths, and recommend skill improvements. Try asking about:\n- Assessment structure\n- Technical vs non-technical assessments\n- Job matches for your skills\n- Skill improvement recommendations",
-        "Ask me about suitable job roles, skills to improve, or learning resources. For example:\n- 'What jobs match my skills in Java?'\n- 'Tell me about Data Analyst roles'\n- 'How is the assessment structured?'",
-        "I'm here to guide you in your career development journey. You can ask me about:\n- Assessment format (easy, medium, advanced levels)\n- Technical coding assessments\n- Non-technical soft skills assessments\n- Career recommendations based on your skills"
-    ]
-}
+PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-def get_chatbot_response(message, context=None):
-    """Generate a chatbot response based on the user message and context"""
-    message = message.lower()
 
-    # Check if the message is outside the career scope
-    career_related_keywords = ['career', 'job', 'skill', 'assessment', 'role', 'position', 'interview', 'resume', 'cv', 'profile', 'qualification', 'experience', 'qualification', 'field', 'industry', 'profession', 'employment', 'hire', 'recruit', 'talent', 'candidate', 'applicant', 'hiring', 'recruiting', 'work', 'company', 'salary', 'package', 'benefits', 'growth', 'promotion', 'advancement', 'path', 'development', 'training', 'learning', 'education', 'course', 'certification', 'tech', 'technology', 'programming', 'coding', 'software', 'developer', 'engineer', 'analyst', 'manager', 'leader', 'project', 'product', 'data', 'design', 'marketing', 'sales', 'finance', 'hr', 'human resources', 'marketing', 'business', 'strategy', 'consultant', 'consulting']
+def _load_all_roles():
+    roles = []
+    for fname in ("technical.json", "non_technical.json"):
+        fpath = os.path.join(PROJECT_ROOT, "data", "job_roles", fname)
+        try:
+            with open(fpath, "r", encoding="utf-8") as f:
+                data = json.load(f)
+                roles.extend(data.get("roles", []))
+        except Exception:
+            pass
+    return roles
 
-    # Check if message contains career-related keywords
-    is_career_related = any(keyword in message for keyword in career_related_keywords)
 
-    # If message is not career-related, return a focused response
-    if not is_career_related and len(message.strip()) > 0:
-        return "I can only help with career-related questions. I can assist you with questions about job roles, skills assessment, career paths, and professional development. Please ask career-focused questions."
-
-    # Check for job role skill requirements queries
-    job_roles_keywords = ['software engineer', 'data analyst', 'product manager', 'project manager', 'data scientist', 'ui/ux designer', 'devops engineer', 'full stack developer', 'backend developer', 'frontend developer', 'qa engineer', 'business analyst', 'hr manager', 'marketing manager', 'sales manager', 'financial analyst', 'cybersecurity analyst', 'cloud engineer', 'machine learning engineer', 'system architect', 'technical lead', 'engineering manager', 'scrum master', 'product owner']
-
-    for job_role in job_roles_keywords:
-        if job_role in message:
-            # Return skills required for the job role
-            skills_mapping = {
-                'software engineer': ['Python', 'JavaScript', 'Java', 'C++', 'Data Structures', 'Algorithms', 'System Design', 'Git', 'SQL', 'Testing'],
-                'data analyst': ['SQL', 'Python', 'R', 'Excel', 'Statistics', 'Data Visualization', 'Power BI', 'Tableau', 'Pandas', 'Communication'],
-                'product manager': ['Leadership', 'Communication', 'Strategic Thinking', 'User Research', 'Product Design', 'Agile Methodology', 'Data Analysis', 'Stakeholder Management', 'Project Management'],
-                'project manager': ['Project Planning', 'Leadership', 'Communication', 'Risk Management', 'Budget Management', 'Team Management', 'Agile/Scrum', 'Stakeholder Management', 'Time Management'],
-                'data scientist': ['Python', 'R', 'Statistics', 'Machine Learning', 'SQL', 'Data Visualization', 'Deep Learning', 'Pandas', 'NumPy', 'Communication'],
-                'ui/ux designer': ['User Research', 'Prototyping', 'UI Design', 'UX Design', 'Figma', 'Adobe XD', 'User Testing', 'Information Architecture', 'Interaction Design'],
-                'devops engineer': ['Docker', 'Kubernetes', 'AWS', 'Azure', 'CI/CD', 'Linux', 'Terraform', 'Monitoring', 'Scripting', 'Cloud Architecture'],
-                'full stack developer': ['JavaScript', 'React', 'Node.js', 'Python', 'Django', 'SQL', 'HTML', 'CSS', 'REST APIs', 'Database Design'],
-                'backend developer': ['Python', 'Java', 'Node.js', 'C#', 'SQL', 'NoSQL', 'REST APIs', 'Microservices', 'Database Design', 'System Architecture'],
-                'frontend developer': ['JavaScript', 'React', 'Vue', 'Angular', 'HTML', 'CSS', 'TypeScript', 'Responsive Design', 'CSS Frameworks', 'API Integration'],
-                'qa engineer': ['Testing', 'Automation', 'Selenium', 'JIRA', 'Manual Testing', 'Test Planning', 'Bug Tracking', 'Performance Testing', 'Security Testing', 'Agile Methodology'],
-                'business analyst': ['Requirements Analysis', 'Process Modeling', 'Stakeholder Management', 'Data Analysis', 'Documentation', 'Communication', 'SQL', 'Agile Methodology', 'Project Management'],
-                'hr manager': ['Recruitment', 'Employee Relations', 'Performance Management', 'Compensation', 'Training', 'Compliance', 'Communication', 'Conflict Resolution', 'HR Policies'],
-                'marketing manager': ['Digital Marketing', 'Content Strategy', 'SEO/SEM', 'Social Media', 'Analytics', 'Brand Management', 'Campaign Management', 'Market Research', 'Communication'],
-                'sales manager': ['Sales Strategy', 'Lead Generation', 'Relationship Building', 'Negotiation', 'CRM', 'Forecasting', 'Team Management', 'Market Analysis', 'Communication'],
-                'financial analyst': ['Financial Modeling', 'Excel', 'Data Analysis', 'Accounting', 'Forecasting', 'Budgeting', 'Valuation', 'Market Research', 'PowerPoint', 'Communication'],
-                'cybersecurity analyst': ['Network Security', 'Risk Assessment', 'Incident Response', 'SIEM', 'Vulnerability Assessment', 'Firewalls', 'Encryption', 'Compliance', 'Threat Analysis'],
-                'cloud engineer': ['AWS', 'Azure', 'GCP', 'Docker', 'Kubernetes', 'Terraform', 'CI/CD', 'Monitoring', 'Serverless', 'Cloud Architecture'],
-                'machine learning engineer': ['Python', 'Machine Learning', 'Deep Learning', 'TensorFlow', 'PyTorch', 'Data Preprocessing', 'Model Deployment', 'Statistics', 'NLP', 'Computer Vision'],
-                'system architect': ['System Design', 'Microservices', 'Cloud Architecture', 'Security', 'Performance', 'Scalability', 'Database Design', 'Integration', 'Documentation'],
-                'technical lead': ['Technical Leadership', 'Team Management', 'Architecture', 'Code Review', 'Mentoring', 'Agile Methodology', 'System Design', 'Problem Solving'],
-                'engineering manager': ['Team Management', 'Technical Leadership', 'Project Planning', 'Hiring', 'Performance Management', 'Strategic Planning', 'Stakeholder Management'],
-                'scrum master': ['Agile Methodology', 'Scrum Framework', 'Facilitation', 'Coaching', 'Sprint Planning', 'Stakeholder Management', 'Conflict Resolution', 'Continuous Improvement'],
-                'product owner': ['Product Strategy', 'Requirements Management', 'Stakeholder Management', 'Agile Methodology', 'User Stories', 'Prioritization', 'Market Analysis', 'Communication']
-            }
-
-            required_skills = skills_mapping.get(job_role, ['Not specified'])
-            return f"Skills required for {job_role.title()} role:\n- " + "\n- ".join(required_skills)
-
-    # Check for skill-specific queries using the skills dataset
-    skills_dataset_path = os.path.join(os.path.dirname(os.path.dirname(__file__)), 'data', 'skills.json')
+def _load_skills_catalog():
+    spath = os.path.join(PROJECT_ROOT, "data", "skills.json")
     try:
-        with open(skills_dataset_path, 'r') as f:
-            skills_data = json.load(f)
+        with open(spath, "r", encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return []
 
-        # Extract skill names from the dataset
-        skill_names = [skill['skill_name'].lower() for skill in skills_data]
 
-        # Check if the message contains a skill name from the dataset
-        for skill in skill_names:
-            if skill in message:
-                # Find the skill in the dataset
-                skill_info = next((s for s in skills_data if s['skill_name'].lower() == skill), None)
-                if skill_info:
-                    skill_name = skill_info['skill_name']
-                    skill_type = skill_info['skill_type']
-                    difficulty = skill_info['difficulty_level']
-                    related_roles = skill_info.get('related_roles', [])[:5]  # Get top 5 related roles
+def _parse_job_role_name(raw_role):
+    if not raw_role:
+        return ""
+    if isinstance(raw_role, dict):
+        return raw_role.get("job_role_name") or raw_role.get("name") or ""
+    s = str(raw_role).strip()
+    if s.startswith("{"):
+        try:
+            obj = json.loads(s)
+            if isinstance(obj, dict):
+                return obj.get("job_role_name") or obj.get("name") or s
+        except Exception:
+            pass
+    return s
 
-                    response = f"{skill_name.title()} is a {skill_type} skill with {difficulty} difficulty level.\n\n"
-                    response += f"Careers related to {skill_name}:\n"
-                    for role in related_roles:
-                        response += f"- {role}\n"
 
-                    return response
-    except FileNotFoundError:
-        print("Skills dataset not found")
-    except json.JSONDecodeError:
-        print("Error reading skills dataset")
+def _get_real_assessment(assessment_id):
+    if not assessment_id:
+        return None
+    try:
+        from .questions_api import get_assessment_record
+        return get_assessment_record(assessment_id)
+    except Exception:
+        return None
 
-    # Check for general career path queries
-    if any(word in message for word in ['career path', 'career option', 'career guidance', 'career advice', 'career direction']):
-        return "I can help with career guidance! Here are some common career paths:\n\n" + \
-               "Technical: Software Engineer → Senior Engineer → Tech Lead → Engineering Manager\n" + \
-               "Product: Product Manager → Senior PM → Director of Product → VP of Product\n" + \
-               "Data: Data Analyst → Data Scientist → Senior Data Scientist → Data Science Manager\n" + \
-               "Management: Individual Contributor → Team Lead → Manager → Senior Manager"
-
-    # Check for salary-related queries
-    if any(word in message for word in ['salary', 'package', 'pay', 'compensation', 'income']):
-        return "Salary varies by role, experience, location, and company. Generally:\n\n" + \
-               "- Entry level (0-2 years): $50K-80K\n" + \
-               "- Mid level (3-5 years): $80K-130K\n" + \
-               "- Senior level (6+ years): $130K-200K+\n\n" + \
-               "Salaries can be higher in tech hubs like SF, NYC, or Seattle. Consider equity compensation too."
-
-    # Check for skill development queries
-    if any(word in message for word in ['learn', 'improve', 'develop', 'enhance', 'master', 'study']):
-        return "To develop your skills:\n\n" + \
-               "1. Take online courses (Coursera, Udemy, edX)\n" + \
-               "2. Practice with hands-on projects\n" + \
-               "3. Contribute to open-source projects\n" + \
-               "4. Join professional communities\n" + \
-               "5. Attend workshops and conferences\n" + \
-               "6. Find a mentor in your field"
-
-    # Check for interview preparation queries
-    if any(word in message for word in ['interview', 'interview prep', 'prepare for interview', 'interview tips']):
-        return "For interview preparation:\n\n" + \
-               "Technical roles: Practice coding problems, system design, and technical concepts\n" + \
-               "Non-technical roles: Prepare STAR method examples, research the company, practice behavioral questions\n\n" + \
-               "General tips: Research the company, prepare questions to ask, practice common questions, dress appropriately, and follow up with a thank you note."
-
-    # Check for certification queries
-    if any(word in message for word in ['certification', 'certificate', 'certified']):
-        return "Popular certifications by field:\n\n" + \
-               "Cloud: AWS, Azure, GCP certifications\n" + \
-               "Project Management: PMP, Scrum Master\n" + \
-               "Data: Google Data Analytics, IBM Data Science\n" + \
-               "Security: CISSP, CEH, CompTIA Security+\n" + \
-               "DevOps: Docker, Kubernetes, Terraform certifications"
-
-    # If we have context with assessment results, provide more personalized responses
-    if context and 'assessmentId' in context:
-        # Get assessment data from context
-        assessment_id = context.get('assessmentId', '')
-        job_role = context.get('jobRole', '')
-        skills = context.get('skills', [])
-        resume_data = context.get('resumeData', {})
-
-        # Handle specific queries with context
-        if 'skill' in message:
-            if skills:
-                strong_skills = [skill for skill in skills if len(skill) > 0]
-                if strong_skills:
-                    return f"Based on your assessment, your strongest skills are: {', '.join(strong_skills[:3])}. These skills align well with roles like {job_role or 'specialist positions'}."
-
-            # If resume data is available, use it to answer skill questions
-            if resume_data and 'skills' in resume_data:
-                resume_skills = resume_data.get('skills', [])
-                if resume_skills:
-                    return f"Based on your resume, your skills include: {', '.join(resume_skills[:5])}. These skills align well with roles in {job_role or 'your field'}."
-            return random.choice(responses['skills'])
-        elif any(word in message for word in ['job', 'role', 'career']):
-            if job_role:
-                return f"Based on your skills and assessment, I recommend considering roles related to {job_role}. Your profile shows a strong match for this career path."
-            return random.choice(responses['jobs'])
-        elif any(word in message for word in ['improve', 'learn', 'better', 'weak']):
-            if skills and len(skills) > 1:
-                # Suggest improving the last skill as an example
-                skill_to_improve = skills[-1] if skills else "technical skills"
-                return f"To improve your {skill_to_improve}, I recommend taking online courses, practicing with hands-on projects, and joining professional communities."
-
-            # If resume data is available, use it to suggest improvements
-            if resume_data and 'skills' in resume_data:
-                resume_skills = resume_data.get('skills', [])
-                if resume_skills:
-                    return f"Based on your resume skills ({', '.join(resume_skills[:3])}), I recommend focusing on {resume_skills[-1] if resume_skills else 'technical skills'} to enhance your profile."
-            return random.choice(responses['improvement'])
-        elif any(word in message for word in ['result', 'score', 'performance']):
-            return f"I can see you've completed an assessment for the role of {job_role or 'a professional position'}. Your skills in {', '.join(skills[:2])} show strong potential. Would you like specific advice on any of these areas?"
-        elif 'resume' in message or 'profile' in message:
-            if resume_data:
-                skills_str = ', '.join(resume_data.get('skills', [])[:3])
-                experience = resume_data.get('experience_years', 0)
-                job_matches = resume_data.get('job_matches', [])
-
-                response = f"Based on your resume:\n"
-                response += f"- Skills: {skills_str or 'No skills detected'}\n"
-                response += f"- Experience: {experience} years\n"
-                if job_matches:
-                    top_match = job_matches[0] if job_matches else {}
-                    response += f"- Best match: {top_match.get('role', 'No matches found')}\n"
-                response += f"\nYou can ask me specific questions about job roles based on your resume!"
-
-                return response
-            else:
-                return "I don't have your resume data yet. Please upload your resume to get personalized insights."
-        elif any(word in message for word in ['match', 'job match', 'suitable']):
-            if resume_data and 'job_matches' in resume_data:
-                job_matches = resume_data.get('job_matches', [])
-                if job_matches:
-                    response = "Based on your resume, here are the best job matches:\n"
-                    for match in job_matches[:3]:  # Show top 3 matches
-                        response += f"- {match.get('role', 'N/A')} ({match.get('match_percentage', 0)}% match)\n"
-                        if match.get('missing_skills'):
-                            response += f"  Missing skills: {', '.join(match.get('missing_skills')[:3])}\n"
-                    return response
-            return random.choice(responses['jobs'])
-
-    # Handle specific queries about assessment structure
-    if any(word in message for word in ['assessment', 'structure', 'format']):
-        return "Our assessment follows this structure:\n\n**Easy Level**: 25-30 multiple choice questions (MCQ)\n**Medium Level**: 25-30 MCQ + open-ended questions\n**Advanced Level**: 25-30 open-ended questions\n\nFor technical assessments: 4-5 coding questions per level (all open-ended)\nFor non-technical assessments: 4-5 soft skills questions per level (all open-ended)"
-
-    if any(word in message for word in ['technical', 'coding']):
-        return "Technical assessments include:\n- Easy Level: 25-30 MCQ questions\n- Medium Level: 25-30 MCQ + open-ended questions\n- Advanced Level: 25-30 open-ended questions\nPlus 4-5 coding challenges per level (all open-ended)"
-
-    if any(word in message for word in ['non technical', 'soft skill', 'softskill']):
-        return "Non-technical assessments include:\n- Easy Level: 25-30 MCQ questions\n- Medium Level: 25-30 MCQ + open-ended questions\n- Advanced Level: 25-30 open-ended questions\nPlus 4-5 soft skills scenarios per level (all open-ended)"
-
-    if 'datascience' in message or 'data science' in message:
-        return "For Data Science roles, our assessment covers:\n- Technical skills: Python, R, SQL, Machine Learning, Statistics\n- Non-technical skills: Communication, Problem Solving, Business Acumen\n\nEach level has 25-30 general questions plus 4-5 specialized questions per category."
-
-    if 'java' in message:
-        return "For Java roles, our assessment covers:\n- Technical skills: Core Java, Spring Framework, Database concepts, OOP\n- Non-technical skills: Team Collaboration, Problem Solving, Communication\n\nEach level has 25-30 general questions plus 4-5 coding challenges per level."
-
-    if any(word in message for word in ['match', 'job match', 'suitable']):
-        return "To find suitable jobs for your skills, I recommend completing an assessment first. Based on your performance, we'll match you with roles like:\n- Software Engineer (for technical skills)\n- Data Analyst (for data skills)\n- Project Manager (for leadership skills)\n- Business Analyst (for analytical skills)"
-
-    # Default responses for general queries
-    if any(word in message for word in ['hello', 'hi', 'hey']):
-        return random.choice(responses['greeting'])
-    elif 'skill' in message:
-        return random.choice(responses['skills'])
-    elif any(word in message for word in ['job', 'role', 'career']):
-        return random.choice(responses['jobs'])
-    elif any(word in message for word in ['improve', 'learn', 'better']):
-        return random.choice(responses['improvement'])
-    else:
-        return random.choice(responses['default'])
 
 def analyze_skills_in_real_time(assessment_id):
-    """Analyze skills in real-time based on current assessment progress"""
-    # In a real implementation, this would connect to the questions API
-    # to get current assessment data
+    """Analyze skills in real-time based on stored assessment progress & answers."""
+    asmt = _get_real_assessment(assessment_id)
+    if not asmt:
+        return {
+            "found": False,
+            "strong_skills": [],
+            "improvement_areas": [],
+            "progress": 0,
+            "overall_score": 0,
+            "job_role": "",
+            "selected_skills": [],
+        }
 
-    # For demonstration, we'll return mock data
+    answers = asmt.get("answers", {})
+    coding_analysis = asmt.get("codingAnalysis", {})
+    soft_analysis = asmt.get("softSkillsAnalysis", {})
+
+    total_q = 0
+    answered_q = 0
+    correct_q = 0
+    per_skill = {}
+
+    for section in ("general", "coding", "softSkills", "hr", "voice_hr"):
+        sec_data = asmt.get(section) or {}
+        for lvl in ("easy", "medium", "advanced"):
+            for q in sec_data.get(lvl, []):
+                total_q += 1
+                qid = q.get("id")
+                ans = answers.get(qid)
+                is_ans = qid in answers and ans is not None and str(ans).strip() != ""
+                is_ok = False
+                if is_ans:
+                    answered_q += 1
+                    if "options" in q and "correct_answer" in q:
+                        is_ok = ans == q["correct_answer"]
+                    elif qid in coding_analysis:
+                        is_ok = coding_analysis[qid].get("score", 0) >= 60
+                    elif qid in soft_analysis:
+                        is_ok = soft_analysis[qid].get("score", 0) >= 60
+                if is_ok:
+                    correct_q += 1
+
+                sk = q.get("codingSkill") or q.get("skill") or "general"
+                if sk not in ("general", "hr", "voice_hr", "soft-skills"):
+                    st = per_skill.setdefault(sk, {"ok": 0, "tot": 0})
+                    st["tot"] += 1
+                    if is_ok:
+                        st["ok"] += 1
+
+    strong = []
+    weak = []
+    for sk, st in per_skill.items():
+        pct = int(round((st["ok"] / st["tot"]) * 100)) if st["tot"] else 0
+        label = f"{sk.replace('_', ' ').title()} ({pct}%)"
+        if pct >= 70:
+            strong.append(label)
+        else:
+            weak.append(label)
+
+    progress = int(round((answered_q / total_q) * 100)) if total_q else 0
+    overall = int(round((correct_q / total_q) * 100)) if total_q else 0
     return {
-        "strong_skills": ["Communication", "Problem Solving", "Leadership"],
-        "improvement_areas": ["Technical Skills", "Data Analysis", "Project Management"],
-        "progress": 75,
-        "estimated_completion": "2 days"
+        "found": True,
+        "strong_skills": strong,
+        "improvement_areas": weak,
+        "progress": progress,
+        "overall_score": overall,
+        "answered": answered_q,
+        "total": total_q,
+        "job_role": asmt.get("jobRole", ""),
+        "selected_skills": asmt.get("selectedSkills", []),
     }
 
 
-def get_skill_gap_analysis(user_id):
-    """Get skill gap analysis for the user based on their assessment results"""
-    # In a real implementation, this would connect to the database
-    # to get user's assessment results and compare with job requirements
+def get_skill_gap_analysis(user_id, assessment_id=None, context=None):
+    """Build real skill gap analysis from the active assessment and job-role catalog."""
+    context = context or {}
+    rt = analyze_skills_in_real_time(assessment_id)
+    roles = _load_all_roles()
 
-    # For demonstration, we'll return mock data
+    target_role = _parse_job_role_name(context.get("jobRole")) or rt.get("job_role") or "Software Engineer"
+    user_skills = context.get("skills") or rt.get("selected_skills") or []
+    resume_skills = (context.get("resumeData") or {}).get("skills", [])
+    combined_skills = list(dict.fromkeys([str(s).strip().lower().replace(" ", "_") for s in (user_skills + resume_skills) if s]))
+
+    matched_role = next((r for r in roles if r["job_role_name"].lower() == target_role.lower()), None)
+    if not matched_role and roles:
+        matched_role = roles[0]
+
+    detailed_gaps = []
+    recommended_paths = []
+    if matched_role:
+        req = matched_role.get("required_skills", [])
+        missing = [s for s in req if s.lower() not in combined_skills]
+        weak_names = [w.split(" (")[0].lower().replace(" ", "_") for w in rt.get("improvement_areas", [])]
+        focus = list(dict.fromkeys(missing + weak_names))
+        detailed_gaps.append({
+            "job_role": matched_role["job_role_name"],
+            "missing_skills": [s.replace("_", " ").title() for s in focus[:6]],
+            "what_to_improve": [f"Practice {s.replace('_', ' ').title()} concepts and projects" for s in focus[:4]] or ["Maintain current strong mastery across required skills"],
+        })
+        for sk in focus[:4]:
+            pretty = sk.replace("_", " ").title()
+            recommended_paths.append({
+                "skill": pretty,
+                "resources": [f"{pretty} Official Docs", f"Hands-on {pretty} Practice Problems", f"{pretty} Mini-Project"],
+                "time_estimate": "2-4 weeks",
+            })
+
     return {
         "user_id": user_id,
+        "target_role": target_role,
         "overall_analysis": {
-            "total_skills_assessed": 15,
-            "strong_skills": 8,
-            "skills_needing_improvement": 5,
-            "weak_skills": 2
+            "total_skills_assessed": len(combined_skills) or len(rt.get("strong_skills", [])) + len(rt.get("improvement_areas", [])),
+            "strong_skills": rt.get("strong_skills", []),
+            "skills_needing_improvement": rt.get("improvement_areas", []),
+            "overall_score": rt.get("overall_score", 0),
         },
-        "detailed_gaps": [
-            {
-                "job_role": "Software Engineer",
-                "missing_skills": ["React", "Node.js", "System Design"],
-                "what_to_improve": ["Learn React fundamentals", "Practice Node.js development", "Study system design concepts"]
-            },
-            {
-                "job_role": "Data Analyst",
-                "missing_skills": ["SQL", "Data Visualization", "Statistics"],
-                "what_to_improve": ["Practice SQL queries", "Learn data visualization tools", "Strengthen statistics knowledge"]
-            },
-            {
-                "job_role": "Project Manager",
-                "missing_skills": ["Agile Methodology", "Risk Management", "Stakeholder Management"],
-                "what_to_improve": ["Get Agile certification", "Study risk management frameworks", "Learn stakeholder engagement techniques"]
-            }
-        ],
-        "recommended_learning_paths": [
-            {
-                "skill": "React",
-                "resources": ["React official documentation", "React courses on Coursera", "React projects on GitHub"],
-                "time_estimate": "4-6 weeks"
-            },
-            {
-                "skill": "SQL",
-                "resources": ["SQLZoo.net", "W3Schools SQL tutorial", "SQL practice on HackerRank"],
-                "time_estimate": "2-3 weeks"
-            }
-        ]
+        "detailed_gaps": detailed_gaps,
+        "recommended_learning_paths": recommended_paths,
     }
+
+
+def get_chatbot_response(message, context=None):
+    """Generate a helpful, context-aware career guidance response."""
+    context = context or {}
+    msg_raw = (message or "").strip()
+    msg = msg_raw.lower()
+
+    # 1. Greetings & Help (handle BEFORE career keyword filter!)
+    if any(msg == g or msg.startswith(g + " ") for g in ("hi", "hello", "hey", "good morning", "good evening", "help", "what can you do")):
+        job_role = _parse_job_role_name(context.get("jobRole"))
+        role_hint = f" I see you're exploring **{job_role}**." if job_role else ""
+        return (
+            f"Hello! I'm your Career Guidance Assistant.{role_hint} Here's what I can help you with:\n"
+            "- **Job Role Requirements**: e.g., 'What skills are needed for Data Scientist?'\n"
+            "- **Skill Insights & Upskilling**: e.g., 'How can I improve Python?' or 'Recommend resources for SQL'\n"
+            "- **Skill Gap Analysis**: Click 'Analyze Skill Gaps' or ask 'Analyze my skill gaps'\n"
+            "- **Assessment Results & Guidance**: e.g., 'How did I perform on my assessment?'\n"
+            "- **Resume & Interview Tips**: Upload your resume or ask about interview prep!"
+        )
+
+    # 2. Assessment structure queries
+    if any(w in msg for w in ("assessment", "structure", "format", "how does the test work", "levels")):
+        if any(w in msg for w in ("score", "result", "perform", "did i do", "my progress")):
+            rt = analyze_skills_in_real_time(context.get("assessmentId"))
+            if rt["found"]:
+                return (
+                    f"Here is your live assessment snapshot for **{rt['job_role'] or 'your role'}**:\n"
+                    f"- **Progress**: {rt['answered']}/{rt['total']} questions answered ({rt['progress']}%)\n"
+                    f"- **Current Score**: {rt['overall_score']}%\n"
+                    f"- **Strong Skills**: {', '.join(rt['strong_skills']) or 'Keep answering to build strengths'}\n"
+                    f"- **Areas to Improve**: {', '.join(rt['improvement_areas']) or 'None flagged yet'}\n\n"
+                    "Visit **Results** or **Dashboard -> View Answers** for question-by-question explanations and your upskilling plan!"
+                )
+        return (
+            "Each assessment has 3 difficulty levels (**Easy**, **Medium**, **Advanced**):\n"
+            "- **Technical Assessments**: Domain MCQs + hands-on **Coding Tasks** at every difficulty level.\n"
+            "- **Non-Technical Assessments**: Domain MCQs + Soft Skills scenarios + HR & Voice HR questions.\n\n"
+            "After submitting, you get detailed View Answers feedback, a Technical Upskilling Plan, Learning Resources, and Career Recommendations."
+        )
+
+    # 3. Real-time score / performance / results queries
+    if any(w in msg for w in ("score", "result", "performance", "how did i do", "my answers", "dashboard")):
+        rt = analyze_skills_in_real_time(context.get("assessmentId"))
+        if rt["found"]:
+            return (
+                f"For your **{rt['job_role']}** assessment:\n"
+                f"- **Answered**: {rt['answered']} / {rt['total']} questions\n"
+                f"- **Score**: {rt['overall_score']}%\n"
+                f"- **Strong Areas**: {', '.join(rt['strong_skills']) or 'Complete more questions to measure'}\n"
+                f"- **Improvement Focus**: {', '.join(rt['improvement_areas']) or 'Great work so far!'}\n\n"
+                "Open **View My Answers** on the Results page to inspect each answer and explanation."
+            )
+        return "Once you start or submit an assessment, I can break down your scores, strong skills, and personalized upskilling plan here!"
+
+    # 4. Job role requirements lookup from real dataset (all 150 roles!)
+    roles = _load_all_roles()
+    # Sort longest role names first so 'Senior Software Engineer' matches before 'Software Engineer'
+    roles_sorted = sorted(roles, key=lambda r: len(r.get("job_role_name", "")), reverse=True)
+    for role in roles_sorted:
+        rname = role.get("job_role_name", "")
+        if rname and rname.lower() in msg:
+            req_skills = [s.replace("_", " ").title() for s in role.get("required_skills", [])]
+            cat = role.get("category", "technical").title()
+            lvl = role.get("experience_level", "mid").title()
+            return (
+                f"**{rname}** ({cat} • {lvl} Level)\n\n"
+                f"**Key Required Skills ({len(req_skills)})**:\n- " + "\n- ".join(req_skills) +
+                f"\n\nTip: Select **{rname}** on the Job Roles page to take an assessment tailored to these skills!"
+            )
+
+    # 5. Resume insights
+    resume_data = context.get("resumeData") or {}
+    if ("resume" in msg or "cv" in msg) and resume_data:
+        skills_str = ", ".join(s.replace("_", " ").title() for s in resume_data.get("skills", [])[:8]) or "None detected"
+        exp = resume_data.get("experience_years", 0)
+        track = resume_data.get("suggested_track", "Technical")
+        matches = resume_data.get("job_matches", [])[:3]
+        resp = (
+            f"**Resume Insights**:\n"
+            f"- **Detected Skills**: {skills_str}\n"
+            f"- **Estimated Experience**: {exp} years\n"
+            f"- **Suggested Track**: {track}\n"
+        )
+        if matches:
+            resp += "\n**Top Job Matches**:\n"
+            for m in matches:
+                missing = ", ".join(s.replace("_", " ").title() for s in m.get("missing_skills", [])[:3])
+                resp += f"- {m.get('role')} ({m.get('match_percentage')}% match)" + (f" — Missing: {missing}" if missing else "") + "\n"
+        return resp
+    if "resume" in msg or "cv" in msg:
+        return "Click **Upload Resume** above to upload a PDF or DOCX resume. I will extract your skills, suggest the best assessment track, and match you to job roles!"
+
+    # 6. Skill-specific lookup from data/skills.json
+    skills_catalog = _load_skills_catalog()
+    for sk in sorted(skills_catalog, key=lambda x: len(x.get("skill_name", "")), reverse=True):
+        sname = sk.get("skill_name", "").lower()
+        if sname and len(sname) >= 2 and sname in msg:
+            stype = sk.get("skill_type", "technical")
+            diff = sk.get("difficulty_level", "intermediate")
+            related = sk.get("related_roles", [])[:5]
+            return (
+                f"**{sname.replace('_', ' ').title()}** is a **{stype}** skill ({diff} level).\n\n"
+                f"**Related Job Roles**:\n- " + "\n- ".join(related) +
+                f"\n\n**How to Improve**: Practice real-world problems, review documentation, and take the {sname.replace('_', ' ').title()} assessment to benchmark your level."
+            )
+
+    # 7. Upskilling / Resources / Improvement
+    if any(w in msg for w in ("improve", "upskill", "resource", "learn", "roadmap", "study", "course", "project")):
+        job_role = _parse_job_role_name(context.get("jobRole"))
+        user_skills = context.get("skills") or []
+        rt = analyze_skills_in_real_time(context.get("assessmentId"))
+        focus_skills = rt.get("improvement_areas") or [s.replace("_", " ").title() for s in user_skills[:3]]
+        focus_txt = ", ".join(focus_skills) if focus_skills else "your target role skills"
+        return (
+            f"**Recommended Upskilling Plan{f' for {job_role}' if job_role else ''}**:\n"
+            f"1. **Focus Areas**: Strengthen {focus_txt}.\n"
+            "2. **Practice Daily**: Solve coding & scenario challenges progressively from Easy -> Medium -> Advanced.\n"
+            "3. **Build Portfolio Projects**: Apply concepts in an end-to-end project with automated tests.\n"
+            "4. **Resources**: Official docs, freeCodeCamp, Coursera, LeetCode/HackerRank, and Mode SQL.\n\n"
+            "After submitting your assessment, your full **Technical Upskilling Plan** and **Technical Resources** appear on the Results Dashboard!"
+        )
+
+    # 8. Career paths / job match / interview / salary / certifications
+    if any(w in msg for w in ("career path", "career option", "career guidance", "career advice", "job match", "suitable", "job", "role", "career")):
+        job_role = _parse_job_role_name(context.get("jobRole"))
+        user_skills = context.get("skills") or []
+        if job_role or user_skills:
+            return (
+                f"Based on your focus on **{job_role or 'your selected track'}**"
+                + (f" and skills ({', '.join(s.replace('_', ' ').title() for s in user_skills[:4])})" if user_skills else "")
+                + ":\n- Complete the assessment to unlock exact match percentages across 150 technical & non-technical roles.\n"
+                  "- Typical growth path: Junior -> Mid-Level -> Senior -> Lead / Architect or Manager."
+            )
+        return (
+            "Common Career Growth Paths:\n"
+            "- **Technical**: Software Engineer -> Senior Engineer -> Tech Lead -> Principal / Architect\n"
+            "- **Data & AI**: Data Analyst -> Data Scientist -> ML Engineer -> Lead AI Architect\n"
+            "- **Product & Management**: Business Analyst -> Product/Project Manager -> Director"
+        )
+
+    if any(w in msg for w in ("interview", "prep", "tips")):
+        return (
+            "**Interview Preparation Guide**:\n"
+            "- **Technical**: Practice Easy/Medium/Advanced MCQs, write clean code with edge-case checks, and explain time/space complexity.\n"
+            "- **Behavioral / HR**: Use the **STAR** method (Situation, Task, Action, Result) with concrete metrics."
+        )
+
+    if any(w in msg for w in ("salary", "package", "pay", "compensation")):
+        return (
+            "Compensation varies by role, location, and skill depth:\n"
+            "- **Entry (0-2 yrs)**: Foundational execution & strong problem-solving\n"
+            "- **Mid (3-5 yrs)**: Independent system/project ownership\n"
+            "- **Senior (6+ yrs)**: Architecture, cross-team leadership & measurable impact"
+        )
+
+    if any(w in msg for w in ("certification", "certificate")):
+        return (
+            "High-impact certifications by track:\n"
+            "- **Cloud/DevOps**: AWS Solutions Architect, Azure Administrator, CKA (Kubernetes)\n"
+            "- **Security**: CompTIA Security+, CEH, CISSP\n"
+            "- **Management**: PMP, Certified ScrumMaster (CSM)"
+        )
+
+    # 9. Context-aware helpful fallback instead of rejecting valid user queries
+    job_role = _parse_job_role_name(context.get("jobRole"))
+    return (
+        f"I'm your Career Guidance Assistant{f' (helping with {job_role})' if job_role else ''}. "
+        "You can ask me:\n"
+        "- *'What skills are needed for Software Engineer?'* (works for any of our 150 roles)\n"
+        "- *'Analyze my skill gaps'*\n"
+        "- *'How did I score on my assessment?'*\n"
+        "- *'Give me an upskilling plan and resources for Python and SQL'*\n"
+        "- *'Upload my resume'* to match roles!"
+    )
+
 
 @bp.route('/message', methods=['POST'])
 def chatbot_message():
     """Handle chatbot messages"""
-    data = request.get_json()
+    data = request.get_json(force=True, silent=True) or {}
     user_message = data.get('message', '')
     assessment_id = data.get('assessmentId', '')
 
     if not user_message:
         return jsonify({'error': 'Message is required'}), 400
 
-    # Create context for the chatbot
     context = {
         'assessmentId': assessment_id,
         'jobRole': data.get('jobRole', ''),
@@ -333,107 +372,63 @@ def chatbot_message():
     }
 
     bot_response = get_chatbot_response(user_message, context)
-
     return jsonify({
         'userMessage': user_message,
         'botResponse': bot_response,
         'assessmentId': assessment_id
     })
 
+
 @bp.route('/interact', methods=['POST'])
 def chatbot_interact():
-    """Handle advanced chatbot interactions with real-time analysis"""
-    data = request.get_json()
+    """Handle advanced chatbot interactions with real-time assessment & skill-gap analysis"""
+    data = request.get_json(force=True, silent=True) or {}
     user_message = data.get('message', '')
     user_id = data.get('userId', 'anonymous')
-    context = data.get('context', {})
+    context = data.get('context', {}) or {}
 
     if not user_message:
         return jsonify({'error': 'Message is required'}), 400
 
-    # Handle specific skill gap analysis request
-    if 'skill gap' in user_message.lower() or 'gap analysis' in user_message.lower() or 'analyze gaps' in user_message.lower():
-        skill_gap_data = get_skill_gap_analysis(user_id)
+    msg_lower = user_message.lower()
+    assessment_id = context.get('assessmentId', '')
 
-        response = f"## Skill Gap Analysis for User: {user_id}\n\n"
-        response += f"**Overall Assessment**:\n"
-        response += f"- Total Skills Assessed: {skill_gap_data['overall_analysis']['total_skills_assessed']}\n"
-        response += f"- Strong Skills: {skill_gap_data['overall_analysis']['strong_skills']}\n"
-        response += f"- Skills Needing Improvement: {skill_gap_data['overall_analysis']['skills_needing_improvement']}\n"
-        response += f"- Weak Skills: {skill_gap_data['overall_analysis']['weak_skills']}\n\n"
-        response += f"**Detailed Skill Gaps**:\n"
-        for gap in skill_gap_data['detailed_gaps']:
-            response += f"\n**{gap['job_role']}**:\n"
-            response += f"  - Missing Skills: {', '.join(gap['missing_skills'])}\n"
-            response += f"  - What to Improve: {', '.join(gap['what_to_improve'])}\n"
+    if any(k in msg_lower for k in ('skill gap', 'gap analysis', 'analyze gaps', 'analyze my skill')):
+        gap = get_skill_gap_analysis(user_id, assessment_id, context)
+        oa = gap['overall_analysis']
+        response = f"## Skill Gap Analysis ({gap['target_role']})\n\n"
+        response += f"- **Skills Tracked**: {oa['total_skills_assessed']}\n"
+        if oa['overall_score']:
+            response += f"- **Current Assessment Score**: {oa['overall_score']}%\n"
+        if oa['strong_skills']:
+            response += f"- **Strong Skills**: {', '.join(oa['strong_skills'])}\n"
+        if oa['skills_needing_improvement']:
+            response += f"- **Needs Improvement**: {', '.join(oa['skills_needing_improvement'])}\n"
 
-        response += f"\n**Recommended Learning Paths**:\n"
-        for path in skill_gap_data['recommended_learning_paths']:
-            response += f"\n**{path['skill']}**:\n"
-            response += f"  - Resources: {', '.join(path['resources'])}\n"
-            response += f"  - Time Estimate: {path['time_estimate']}\n"
+        if gap['detailed_gaps']:
+            response += "\n**Role Readiness Gaps**:\n"
+            for g in gap['detailed_gaps']:
+                response += f"- **{g['job_role']}**:\n"
+                if g['missing_skills']:
+                    response += f"  - Missing/Weak Skills: {', '.join(g['missing_skills'])}\n"
+                response += f"  - Next Steps: {', '.join(g['what_to_improve'])}\n"
 
-        response += f"\nWould you like specific guidance on any of these skills or job roles?"
+        if gap['recommended_learning_paths']:
+            response += "\n**Recommended Upskilling Paths**:\n"
+            for p in gap['recommended_learning_paths']:
+                response += f"- **{p['skill']}** ({p['time_estimate']}): {', '.join(p['resources'])}\n"
 
         return jsonify({'response': response})
 
-    # If we have resume data in context, provide resume-based insights
-    resume_data = context.get('resumeData', {})
-    if 'resume' in user_message.lower() or 'profile' in user_message.lower() or 'skills' in user_message.lower():
-        if resume_data:
-            skills_str = ', '.join(resume_data.get('skills', [])[:5])
-            experience = resume_data.get('experience_years', 0)
-            suggested_track = resume_data.get('suggested_track', 'Not determined')
-            job_matches = resume_data.get('job_matches', [])[:3]
-
-            response = f"Based on your resume:\n\n"
-            response += f"**Skills Identified**: {skills_str or 'No skills detected'}\n"
-            response += f"**Years of Experience**: {experience}\n"
-            response += f"**Suggested Assessment Track**: {suggested_track}\n\n"
-
-            if job_matches:
-                response += f"**Recommended Job Matches**:\n"
-                for i, match in enumerate(job_matches, 1):
-                    response += f"{i}. {match.get('role', 'N/A')} ({match.get('match_percentage', 0)}% match)\n"
-                    if match.get('missing_skills'):
-                        response += f"   Missing: {', '.join(match['missing_skills'][:3])}\n"
-
-            return jsonify({'response': response})
-
-    # If we have an assessment ID, get real-time analysis
-    assessment_id = context.get('assessmentId', '')
-    if assessment_id:
-        # Get real-time skill analysis
-        skill_analysis = analyze_skills_in_real_time(assessment_id)
-
-        # Enhance response with real-time data
-        if 'skill' in user_message.lower() or 'improve' in user_message.lower():
-            response = f"Based on your real-time assessment progress:\n\n"
-            response += f"**Strong Skills**: {', '.join(skill_analysis['strong_skills'])}\n"
-            response += f"**Areas for Improvement**: {', '.join(skill_analysis['improvement_areas'])}\n"
-            response += f"**Progress**: {skill_analysis['progress']}% complete\n\n"
-            response += "Focus on strengthening your technical skills and data analysis capabilities for better results."
-            return jsonify({'response': response})
-        elif 'job' in user_message.lower() or 'career' in user_message.lower():
-            job_role = context.get('jobRole', 'Professional')
-            response = f"Based on your current assessment as a {job_role}:\n\n"
-            response += f"Your skills in {', '.join(skill_analysis['strong_skills'][:2])} show strong potential.\n"
-            response += f"With your current progress, you could be ready for entry-level positions in {job_role} roles in approximately {skill_analysis['estimated_completion']}.\n\n"
-            response += "To accelerate your career path, focus on the improvement areas we've identified."
-            return jsonify({'response': response})
-
-    # Default response using context
     bot_response = get_chatbot_response(user_message, context)
-
     return jsonify({'response': bot_response})
 
 
 @bp.route('/skill-gap-analysis', methods=['POST'])
 def get_skill_gap_analysis_route():
     """Get skill gap analysis for a user"""
-    data = request.get_json()
+    data = request.get_json(force=True, silent=True) or {}
     user_id = data.get('userId', 'anonymous')
-
-    skill_gap_data = get_skill_gap_analysis(user_id)
-
-    return jsonify(skill_gap_data)
+    assessment_id = data.get('assessmentId')
+    context = data.get('context', {})
+    return jsonify(get_skill_gap_analysis(user_id, assessment_id, context))

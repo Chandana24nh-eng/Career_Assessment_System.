@@ -1,1705 +1,209 @@
 {
-  "skill_name": "Configuration Extended",
-  "skill_id": "configuration_extended",
-  "description": "Comprehensive Configuration concepts and applications with extensive question coverage",
+  "skill_name": "System Configuration",
+  "skill_id": "configuration",
+  "track": "technical",
+  "description": "Technical assessment questions for System Configuration",
   "questions": {
     "easy": [
       {
-        "id": "CONF_EASY_001",
+        "id": "TECH_CONFIGURATION_EASY_01",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What are the basic components of Configuration? Question #1",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What is the primary purpose of System Configuration?",
         "options": [
-          "Option A for question 1",
-          "Option B for question 1",
-          "Option C for question 1",
-          "Option D for question 1"
+          "Organizing data in memory for efficient lookup, insertion, traversal, and updates",
+          "Setting up software, network, and os parameters accurately and securely",
+          "Maintaining tamper-evident decentralized ledgers verified by cryptographic consensus",
+          "Governing end-to-end organizational workflows for consistent quality and agility"
         ],
-        "correct_answer": "Option A for question 1",
-        "explanation": "This is the explanation for question 1."
-      },
-      {
-        "id": "CONF_EASY_002",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Configuration? Question #2",
+        "correct_answer": "Setting up software, network, and os parameters accurately and securely",
+        "explanation": "System Configuration focuses on setting up software, network, and OS parameters accurately and securely.",
         "keywords": [
           "configuration",
-          "basic",
-          "fundamental"
+          "fundamentals",
+          "purpose"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_EASY_003",
+        "id": "TECH_CONFIGURATION_EASY_02",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Configuration? Question #3",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which tools, elements, or concepts are most directly associated with System Configuration?",
         "options": [
-          "Option A for question 3",
-          "Option B for question 3",
-          "Option C for question 3",
-          "Option D for question 3"
+          "env files, YAML/JSON configs, and environment separation",
+          "bash, chmod/chown, ps/top, grep, and systemd",
+          "Resistors, Capacitors, Transistors, and Oscilloscopes",
+          "VM instances, Machine Types, Persistent Disks, and Firewall Rules"
         ],
-        "correct_answer": "Option A for question 3",
-        "explanation": "This is the explanation for question 3."
-      },
-      {
-        "id": "CONF_EASY_004",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Configuration benefit software development? Question #4",
+        "correct_answer": "env files, YAML/JSON configs, and environment separation",
+        "explanation": "System Configuration commonly relies on env files, YAML/JSON configs, and environment separation.",
         "keywords": [
           "configuration",
-          "basic",
-          "fundamental"
+          "tools",
+          "basics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_EASY_005",
+        "id": "TECH_CONFIGURATION_EASY_03",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the basic concept of Configuration? Question #5",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which foundational concept is central to understanding System Configuration?",
         "options": [
-          "Option A for question 5",
-          "Option B for question 5",
-          "Option C for question 5",
-          "Option D for question 5"
+          "Separating configuration from application code (12-factor app)",
+          "Following test scripts vs exploratory testing to catch ux and logic bugs",
+          "Relational tables, primary/foreign keys, and acid transactions",
+          "11 nines durability, flat key-value object storage, and s3 standard vs glacier"
         ],
-        "correct_answer": "Option A for question 5",
-        "explanation": "This is the explanation for question 5."
-      },
-      {
-        "id": "CONF_EASY_006",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Configuration? Question #6",
+        "correct_answer": "Separating configuration from application code (12-factor app)",
+        "explanation": "A core foundation of System Configuration is separating configuration from application code (12-Factor App).",
         "keywords": [
           "configuration",
-          "basic",
-          "fundamental"
+          "core",
+          "concept"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_EASY_007",
+        "id": "TECH_CONFIGURATION_EASY_04",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the basic concept of Configuration? Question #7",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which practice is recommended as a standard best practice in System Configuration?",
         "options": [
-          "Option A for question 7",
-          "Option B for question 7",
-          "Option C for question 7",
-          "Option D for question 7"
+          "Validating required environment variables on app startup and never committing secrets",
+          "Decoupling code deployment from feature release using feature flags",
+          "Purging unused styles in production and preserving wai-aria semantics",
+          "Virtualizing long lists and offloading heavy animations to the ui thread"
         ],
-        "correct_answer": "Option A for question 7",
-        "explanation": "This is the explanation for question 7."
-      },
-      {
-        "id": "CONF_EASY_008",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Configuration? Question #8",
+        "correct_answer": "Validating required environment variables on app startup and never committing secrets",
+        "explanation": "In System Configuration, validating required environment variables on app startup and never committing secrets helps ensure consistent, reliable outcomes.",
         "keywords": [
           "configuration",
-          "basic",
-          "fundamental"
+          "best-practice"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_EASY_009",
+        "id": "TECH_CONFIGURATION_EASY_05",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of these is a common use case for Configuration? Question #9",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which metric or standard is commonly tracked to evaluate success in System Configuration?",
         "options": [
-          "Option A for question 9",
-          "Option B for question 9",
-          "Option C for question 9",
-          "Option D for question 9"
+          "Doc usefulness and reduced repeat questions",
+          "Frame forwarding rate and zero l2 loops",
+          "Config-related incident rate",
+          "Query latency and storage efficiency"
         ],
-        "correct_answer": "Option A for question 9",
-        "explanation": "This is the explanation for question 9."
-      },
-      {
-        "id": "CONF_EASY_010",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Configuration? Question #10",
+        "correct_answer": "Config-related incident rate",
+        "explanation": "Config-related incident rate is a standard indicator used to assess System Configuration.",
         "keywords": [
           "configuration",
-          "basic",
-          "fundamental"
+          "metrics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_EASY_011",
+        "id": "TECH_CONFIGURATION_EASY_06",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of these is a common use case for Configuration? Question #11",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When starting a task involving System Configuration, what should you prioritize first?",
         "options": [
-          "Option A for question 11",
-          "Option B for question 11",
-          "Option C for question 11",
-          "Option D for question 11"
+          "Understanding separating configuration from application code (12-Factor App) and applying validating required environment variables on app startup and never committing secrets",
+          "Skipping validation and ignoring config-related incident rate",
+          "Applying random changes without checking requirements or inputs",
+          "Replacing env files, YAML/JSON configs, and environment separation with unverified manual guesswork"
         ],
-        "correct_answer": "Option A for question 11",
-        "explanation": "This is the explanation for question 11."
-      },
-      {
-        "id": "CONF_EASY_012",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Configuration? Question #12",
+        "correct_answer": "Understanding separating configuration from application code (12-Factor App) and applying validating required environment variables on app startup and never committing secrets",
+        "explanation": "Effective work in System Configuration starts with understanding separating configuration from application code (12-Factor App) and following validating required environment variables on app startup and never committing secrets.",
         "keywords": [
           "configuration",
-          "basic",
-          "fundamental"
+          "getting-started"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_EASY_013",
+        "id": "TECH_CONFIGURATION_EASY_07",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of these is a common use case for Configuration? Question #13",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "In a team setting, why is System Configuration valuable?",
         "options": [
-          "Option A for question 13",
-          "Option B for question 13",
-          "Option C for question 13",
-          "Option D for question 13"
+          "It guarantees zero planning is ever required on a project",
+          "It eliminates the need for any communication or documentation",
+          "It replaces all testing, verification, and peer review",
+          "It directly supports setting up software, network, and OS parameters accurately and securely"
         ],
-        "correct_answer": "Option A for question 13",
-        "explanation": "This is the explanation for question 13."
-      },
-      {
-        "id": "CONF_EASY_014",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Configuration? Question #14",
+        "correct_answer": "It directly supports setting up software, network, and OS parameters accurately and securely",
+        "explanation": "Teams rely on System Configuration specifically because it enables setting up software, network, and OS parameters accurately and securely.",
         "keywords": [
           "configuration",
-          "basic",
-          "fundamental"
+          "team-value"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_EASY_015",
+        "id": "TECH_CONFIGURATION_EASY_08",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the basic concept of Configuration? Question #15",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which statement accurately describes a basic building block of System Configuration?",
         "options": [
-          "Option A for question 15",
-          "Option B for question 15",
-          "Option C for question 15",
-          "Option D for question 15"
+          "It combines env files, YAML/JSON configs, and environment separation to achieve setting up software, network, and OS parameters accurately and securely",
+          "It is only useful when config-related incident rate is completely ignored",
+          "It operates without any structured rules, inputs, or feedback",
+          "It avoids env files, YAML/JSON configs, and environment separation completely in favor of undocumented shortcuts"
         ],
-        "correct_answer": "Option A for question 15",
-        "explanation": "This is the explanation for question 15."
-      },
-      {
-        "id": "CONF_EASY_016",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Configuration? Question #16",
+        "correct_answer": "It combines env files, YAML/JSON configs, and environment separation to achieve setting up software, network, and OS parameters accurately and securely",
+        "explanation": "System Configuration uses env files, YAML/JSON configs, and environment separation in a structured way to achieve setting up software, network, and OS parameters accurately and securely.",
         "keywords": [
           "configuration",
-          "basic",
-          "fundamental"
+          "building-blocks"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_EASY_017",
+        "id": "TECH_CONFIGURATION_EASY_09",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the basic concept of Configuration? Question #17",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What indicates a healthy baseline implementation of System Configuration?",
         "options": [
-          "Option A for question 17",
-          "Option B for question 17",
-          "Option C for question 17",
-          "Option D for question 17"
+          "Bypassing quality checks to rush initial delivery",
+          "Frequent ad-hoc fixes without tracking root causes",
+          "Consistent use of validating required environment variables on app startup and never committing secrets with positive config-related incident rate",
+          "Leaving configurations and expectations undocumented"
         ],
-        "correct_answer": "Option A for question 17",
-        "explanation": "This is the explanation for question 17."
-      },
-      {
-        "id": "CONF_EASY_018",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Configuration? Question #18",
+        "correct_answer": "Consistent use of validating required environment variables on app startup and never committing secrets with positive config-related incident rate",
+        "explanation": "A strong baseline in System Configuration demonstrates validating required environment variables on app startup and never committing secrets and healthy config-related incident rate.",
         "keywords": [
           "configuration",
-          "basic",
-          "fundamental"
+          "baseline"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_EASY_019",
+        "id": "TECH_CONFIGURATION_EASY_10",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the main advantage of using Configuration? Question #19",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which of the following would be considered a common beginner mistake in System Configuration?",
         "options": [
-          "Option A for question 19",
-          "Option B for question 19",
-          "Option C for question 19",
-          "Option D for question 19"
+          "Aligning deliverables with setting up software, network, and OS parameters accurately and securely",
+          "Monitoring config-related incident rate to confirm outcomes",
+          "Neglecting separating configuration from application code (12-Factor App) and failing to apply validating required environment variables on app startup and never committing secrets",
+          "Carefully utilizing env files, YAML/JSON configs, and environment separation according to established standards"
         ],
-        "correct_answer": "Option A for question 19",
-        "explanation": "This is the explanation for question 19."
-      },
-      {
-        "id": "CONF_EASY_020",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Configuration? Question #20",
+        "correct_answer": "Neglecting separating configuration from application code (12-Factor App) and failing to apply validating required environment variables on app startup and never committing secrets",
+        "explanation": "Beginners often overlook separating configuration from application code (12-Factor App) or skip validating required environment variables on app startup and never committing secrets, causing preventable errors.",
         "keywords": [
           "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_021",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Configuration? Question #21",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 21",
-          "Option B for question 21",
-          "Option C for question 21",
-          "Option D for question 21"
-        ],
-        "correct_answer": "Option A for question 21",
-        "explanation": "This is the explanation for question 21."
-      },
-      {
-        "id": "CONF_EASY_022",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Configuration? Question #22",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_023",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Configuration? Question #23",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 23",
-          "Option B for question 23",
-          "Option C for question 23",
-          "Option D for question 23"
-        ],
-        "correct_answer": "Option A for question 23",
-        "explanation": "This is the explanation for question 23."
-      },
-      {
-        "id": "CONF_EASY_024",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Configuration? Question #24",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_025",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Configuration? Question #25",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 25",
-          "Option B for question 25",
-          "Option C for question 25",
-          "Option D for question 25"
-        ],
-        "correct_answer": "Option A for question 25",
-        "explanation": "This is the explanation for question 25."
-      },
-      {
-        "id": "CONF_EASY_026",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Configuration? Question #26",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_027",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Configuration? Question #27",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 27",
-          "Option B for question 27",
-          "Option C for question 27",
-          "Option D for question 27"
-        ],
-        "correct_answer": "Option A for question 27",
-        "explanation": "This is the explanation for question 27."
-      },
-      {
-        "id": "CONF_EASY_028",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Configuration? Question #28",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_029",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Configuration? Question #29",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 29",
-          "Option B for question 29",
-          "Option C for question 29",
-          "Option D for question 29"
-        ],
-        "correct_answer": "Option A for question 29",
-        "explanation": "This is the explanation for question 29."
-      },
-      {
-        "id": "CONF_EASY_030",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Configuration? Question #30",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_031",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Configuration? Question #31",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 31",
-          "Option B for question 31",
-          "Option C for question 31",
-          "Option D for question 31"
-        ],
-        "correct_answer": "Option A for question 31",
-        "explanation": "This is the explanation for question 31."
-      },
-      {
-        "id": "CONF_EASY_032",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Configuration? Question #32",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_033",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Configuration? Question #33",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 33",
-          "Option B for question 33",
-          "Option C for question 33",
-          "Option D for question 33"
-        ],
-        "correct_answer": "Option A for question 33",
-        "explanation": "This is the explanation for question 33."
-      },
-      {
-        "id": "CONF_EASY_034",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Configuration? Question #34",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_035",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Configuration? Question #35",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 35",
-          "Option B for question 35",
-          "Option C for question 35",
-          "Option D for question 35"
-        ],
-        "correct_answer": "Option A for question 35",
-        "explanation": "This is the explanation for question 35."
-      },
-      {
-        "id": "CONF_EASY_036",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Configuration? Question #36",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_037",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Configuration stand for? Question #37",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 37",
-          "Option B for question 37",
-          "Option C for question 37",
-          "Option D for question 37"
-        ],
-        "correct_answer": "Option A for question 37",
-        "explanation": "This is the explanation for question 37."
-      },
-      {
-        "id": "CONF_EASY_038",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Configuration benefit software development? Question #38",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_039",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Configuration? Question #39",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 39",
-          "Option B for question 39",
-          "Option C for question 39",
-          "Option D for question 39"
-        ],
-        "correct_answer": "Option A for question 39",
-        "explanation": "This is the explanation for question 39."
-      },
-      {
-        "id": "CONF_EASY_040",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Configuration? Question #40",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_041",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Configuration stand for? Question #41",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 41",
-          "Option B for question 41",
-          "Option C for question 41",
-          "Option D for question 41"
-        ],
-        "correct_answer": "Option A for question 41",
-        "explanation": "This is the explanation for question 41."
-      },
-      {
-        "id": "CONF_EASY_042",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Configuration stand for? Question #42",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_043",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Configuration? Question #43",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 43",
-          "Option B for question 43",
-          "Option C for question 43",
-          "Option D for question 43"
-        ],
-        "correct_answer": "Option A for question 43",
-        "explanation": "This is the explanation for question 43."
-      },
-      {
-        "id": "CONF_EASY_044",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Configuration? Question #44",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_045",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Configuration? Question #45",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 45",
-          "Option B for question 45",
-          "Option C for question 45",
-          "Option D for question 45"
-        ],
-        "correct_answer": "Option A for question 45",
-        "explanation": "This is the explanation for question 45."
-      },
-      {
-        "id": "CONF_EASY_046",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Configuration? Question #46",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_047",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Configuration? Question #47",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 47",
-          "Option B for question 47",
-          "Option C for question 47",
-          "Option D for question 47"
-        ],
-        "correct_answer": "Option A for question 47",
-        "explanation": "This is the explanation for question 47."
-      },
-      {
-        "id": "CONF_EASY_048",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Configuration? Question #48",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_049",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Configuration stand for? Question #49",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 49",
-          "Option B for question 49",
-          "Option C for question 49",
-          "Option D for question 49"
-        ],
-        "correct_answer": "Option A for question 49",
-        "explanation": "This is the explanation for question 49."
-      },
-      {
-        "id": "CONF_EASY_050",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Configuration benefit software development? Question #50",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_051",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Configuration? Question #51",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 51",
-          "Option B for question 51",
-          "Option C for question 51",
-          "Option D for question 51"
-        ],
-        "correct_answer": "Option A for question 51",
-        "explanation": "This is the explanation for question 51."
-      },
-      {
-        "id": "CONF_EASY_052",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Configuration? Question #52",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_053",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Configuration? Question #53",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 53",
-          "Option B for question 53",
-          "Option C for question 53",
-          "Option D for question 53"
-        ],
-        "correct_answer": "Option A for question 53",
-        "explanation": "This is the explanation for question 53."
-      },
-      {
-        "id": "CONF_EASY_054",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Configuration? Question #54",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_055",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Configuration benefit software development? Question #55",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 55",
-          "Option B for question 55",
-          "Option C for question 55",
-          "Option D for question 55"
-        ],
-        "correct_answer": "Option A for question 55",
-        "explanation": "This is the explanation for question 55."
-      },
-      {
-        "id": "CONF_EASY_056",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Configuration? Question #56",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_057",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Configuration? Question #57",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 57",
-          "Option B for question 57",
-          "Option C for question 57",
-          "Option D for question 57"
-        ],
-        "correct_answer": "Option A for question 57",
-        "explanation": "This is the explanation for question 57."
-      },
-      {
-        "id": "CONF_EASY_058",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Configuration? Question #58",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_059",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Configuration? Question #59",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 59",
-          "Option B for question 59",
-          "Option C for question 59",
-          "Option D for question 59"
-        ],
-        "correct_answer": "Option A for question 59",
-        "explanation": "This is the explanation for question 59."
-      },
-      {
-        "id": "CONF_EASY_060",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Configuration? Question #60",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_061",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Configuration? Question #61",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 61",
-          "Option B for question 61",
-          "Option C for question 61",
-          "Option D for question 61"
-        ],
-        "correct_answer": "Option A for question 61",
-        "explanation": "This is the explanation for question 61."
-      },
-      {
-        "id": "CONF_EASY_062",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Configuration? Question #62",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_063",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Configuration? Question #63",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 63",
-          "Option B for question 63",
-          "Option C for question 63",
-          "Option D for question 63"
-        ],
-        "correct_answer": "Option A for question 63",
-        "explanation": "This is the explanation for question 63."
-      },
-      {
-        "id": "CONF_EASY_064",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Configuration? Question #64",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_065",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Configuration? Question #65",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 65",
-          "Option B for question 65",
-          "Option C for question 65",
-          "Option D for question 65"
-        ],
-        "correct_answer": "Option A for question 65",
-        "explanation": "This is the explanation for question 65."
-      },
-      {
-        "id": "CONF_EASY_066",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Configuration? Question #66",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_067",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Configuration? Question #67",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 67",
-          "Option B for question 67",
-          "Option C for question 67",
-          "Option D for question 67"
-        ],
-        "correct_answer": "Option A for question 67",
-        "explanation": "This is the explanation for question 67."
-      },
-      {
-        "id": "CONF_EASY_068",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Configuration stand for? Question #68",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_069",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Configuration? Question #69",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 69",
-          "Option B for question 69",
-          "Option C for question 69",
-          "Option D for question 69"
-        ],
-        "correct_answer": "Option A for question 69",
-        "explanation": "This is the explanation for question 69."
-      },
-      {
-        "id": "CONF_EASY_070",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Configuration? Question #70",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_071",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Configuration? Question #71",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 71",
-          "Option B for question 71",
-          "Option C for question 71",
-          "Option D for question 71"
-        ],
-        "correct_answer": "Option A for question 71",
-        "explanation": "This is the explanation for question 71."
-      },
-      {
-        "id": "CONF_EASY_072",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Configuration? Question #72",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_073",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Configuration? Question #73",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 73",
-          "Option B for question 73",
-          "Option C for question 73",
-          "Option D for question 73"
-        ],
-        "correct_answer": "Option A for question 73",
-        "explanation": "This is the explanation for question 73."
-      },
-      {
-        "id": "CONF_EASY_074",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Configuration? Question #74",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_075",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Configuration? Question #75",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 75",
-          "Option B for question 75",
-          "Option C for question 75",
-          "Option D for question 75"
-        ],
-        "correct_answer": "Option A for question 75",
-        "explanation": "This is the explanation for question 75."
-      },
-      {
-        "id": "CONF_EASY_076",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Configuration? Question #76",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_077",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Configuration stand for? Question #77",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 77",
-          "Option B for question 77",
-          "Option C for question 77",
-          "Option D for question 77"
-        ],
-        "correct_answer": "Option A for question 77",
-        "explanation": "This is the explanation for question 77."
-      },
-      {
-        "id": "CONF_EASY_078",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Configuration benefit software development? Question #78",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_079",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Configuration? Question #79",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 79",
-          "Option B for question 79",
-          "Option C for question 79",
-          "Option D for question 79"
-        ],
-        "correct_answer": "Option A for question 79",
-        "explanation": "This is the explanation for question 79."
-      },
-      {
-        "id": "CONF_EASY_080",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Configuration? Question #80",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_081",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Configuration? Question #81",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 81",
-          "Option B for question 81",
-          "Option C for question 81",
-          "Option D for question 81"
-        ],
-        "correct_answer": "Option A for question 81",
-        "explanation": "This is the explanation for question 81."
-      },
-      {
-        "id": "CONF_EASY_082",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Configuration? Question #82",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_083",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Configuration stand for? Question #83",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 83",
-          "Option B for question 83",
-          "Option C for question 83",
-          "Option D for question 83"
-        ],
-        "correct_answer": "Option A for question 83",
-        "explanation": "This is the explanation for question 83."
-      },
-      {
-        "id": "CONF_EASY_084",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Configuration? Question #84",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_085",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Configuration? Question #85",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 85",
-          "Option B for question 85",
-          "Option C for question 85",
-          "Option D for question 85"
-        ],
-        "correct_answer": "Option A for question 85",
-        "explanation": "This is the explanation for question 85."
-      },
-      {
-        "id": "CONF_EASY_086",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Configuration? Question #86",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_087",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Configuration? Question #87",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 87",
-          "Option B for question 87",
-          "Option C for question 87",
-          "Option D for question 87"
-        ],
-        "correct_answer": "Option A for question 87",
-        "explanation": "This is the explanation for question 87."
-      },
-      {
-        "id": "CONF_EASY_088",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Configuration? Question #88",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_089",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Configuration? Question #89",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 89",
-          "Option B for question 89",
-          "Option C for question 89",
-          "Option D for question 89"
-        ],
-        "correct_answer": "Option A for question 89",
-        "explanation": "This is the explanation for question 89."
-      },
-      {
-        "id": "CONF_EASY_090",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Configuration? Question #90",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_091",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Configuration? Question #91",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 91",
-          "Option B for question 91",
-          "Option C for question 91",
-          "Option D for question 91"
-        ],
-        "correct_answer": "Option A for question 91",
-        "explanation": "This is the explanation for question 91."
-      },
-      {
-        "id": "CONF_EASY_092",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Configuration? Question #92",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_093",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Configuration? Question #93",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 93",
-          "Option B for question 93",
-          "Option C for question 93",
-          "Option D for question 93"
-        ],
-        "correct_answer": "Option A for question 93",
-        "explanation": "This is the explanation for question 93."
-      },
-      {
-        "id": "CONF_EASY_094",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Configuration? Question #94",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_095",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Configuration? Question #95",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 95",
-          "Option B for question 95",
-          "Option C for question 95",
-          "Option D for question 95"
-        ],
-        "correct_answer": "Option A for question 95",
-        "explanation": "This is the explanation for question 95."
-      },
-      {
-        "id": "CONF_EASY_096",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Configuration? Question #96",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_097",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Configuration? Question #97",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 97",
-          "Option B for question 97",
-          "Option C for question 97",
-          "Option D for question 97"
-        ],
-        "correct_answer": "Option A for question 97",
-        "explanation": "This is the explanation for question 97."
-      },
-      {
-        "id": "CONF_EASY_098",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Configuration benefit software development? Question #98",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_099",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Configuration? Question #99",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 99",
-          "Option B for question 99",
-          "Option C for question 99",
-          "Option D for question 99"
-        ],
-        "correct_answer": "Option A for question 99",
-        "explanation": "This is the explanation for question 99."
-      },
-      {
-        "id": "CONF_EASY_100",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Configuration? Question #100",
-        "keywords": [
-          "configuration",
-          "basic",
-          "fundamental"
+          "mistakes"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -1707,1701 +211,202 @@
     ],
     "medium": [
       {
-        "id": "CONF_MEDIUM_001",
+        "id": "TECH_CONFIGURATION_MED_01",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What best practices should be followed for Configuration? Question #1",
+        "question": "Which intermediate technique or mechanism is essential for effective System Configuration?",
+        "options": [
+          "Incremental builds, build caching, and automated artifact versioning",
+          "Pid control, slam localization/mapping, and ros topic pub/sub messaging",
+          "Feature flags, schema validation at startup, and secret injection",
+          "Automating policy-as-code checks in ci/cd and regional data residency controls"
+        ],
+        "correct_answer": "Feature flags, schema validation at startup, and secret injection",
+        "explanation": "At an intermediate level, System Configuration requires mastering feature flags, schema validation at startup, and secret injection.",
         "keywords": [
           "configuration",
           "intermediate",
-          "application"
+          "technique"
         ],
         "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 1",
-          "Option B for medium question 1",
-          "Option C for medium question 1",
-          "Option D for medium question 1"
-        ],
-        "correct_answer": "Option B for medium question 1",
-        "explanation": "This is the explanation for medium question 1."
+        "round_type": "mcq"
       },
       {
-        "id": "CONF_MEDIUM_002",
-        "type": "open",
+        "id": "TECH_CONFIGURATION_MED_02",
+        "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Configuration integrate with other technologies? Question #2",
+        "question": "When applying System Configuration to a real project, how does feature flags help?",
+        "options": [
+          "It prevents other team members from reviewing your work",
+          "It intentionally increases complexity with no measurable benefit",
+          "It improves reliability and supports setting up software, network, and OS parameters accurately and securely",
+          "It removes the need to measure config-related incident rate"
+        ],
+        "correct_answer": "It improves reliability and supports setting up software, network, and OS parameters accurately and securely",
+        "explanation": "Using feature flags strengthens execution and directly supports setting up software, network, and OS parameters accurately and securely.",
         "keywords": [
           "configuration",
-          "intermediate",
           "application"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_MEDIUM_003",
+        "id": "TECH_CONFIGURATION_MED_03",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How would you implement Configuration in a real-world scenario? Question #3",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "If quality drops during a System Configuration workflow, what is the most effective diagnostic step?",
         "options": [
-          "Option A for medium question 3",
-          "Option B for medium question 3",
-          "Option C for medium question 3",
-          "Option D for medium question 3"
+          "Disable logging and metrics to speed up execution",
+          "Review how env files, YAML/JSON configs, and environment separation are applied and verify config-related incident rate",
+          "Proceed to final delivery without investigating the cause",
+          "Ignore edge cases since they rarely occur in testing"
         ],
-        "correct_answer": "Option B for medium question 3",
-        "explanation": "This is the explanation for medium question 3."
-      },
-      {
-        "id": "CONF_MEDIUM_004",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Configuration compare to alternative approaches? Question #4",
+        "correct_answer": "Review how env files, YAML/JSON configs, and environment separation are applied and verify config-related incident rate",
+        "explanation": "Checking env files, YAML/JSON configs, and environment separation usage and config-related incident rate quickly isolates where System Configuration is failing.",
         "keywords": [
           "configuration",
-          "intermediate",
-          "application"
+          "diagnostics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_MEDIUM_005",
+        "id": "TECH_CONFIGURATION_MED_04",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What best practices should be followed for Configuration? Question #5",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "How do env files, YAML/JSON configs, and environment separation relate to feature flags in System Configuration?",
         "options": [
-          "Option A for medium question 5",
-          "Option B for medium question 5",
-          "Option C for medium question 5",
-          "Option D for medium question 5"
+          "They are mutually exclusive and cannot be used together",
+          "env files, YAML/JSON configs, and environment separation only apply after feature flags is removed",
+          "env files, YAML/JSON configs, and environment separation provide the concrete foundation for executing feature flags",
+          "Neither has any impact on project outcomes"
         ],
-        "correct_answer": "Option B for medium question 5",
-        "explanation": "This is the explanation for medium question 5."
-      },
-      {
-        "id": "CONF_MEDIUM_006",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Configuration? Question #6",
+        "correct_answer": "env files, YAML/JSON configs, and environment separation provide the concrete foundation for executing feature flags",
+        "explanation": "Practitioners use env files, YAML/JSON configs, and environment separation to implement feature flags effectively.",
         "keywords": [
           "configuration",
-          "intermediate",
-          "application"
+          "integration"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_MEDIUM_007",
+        "id": "TECH_CONFIGURATION_MED_05",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What best practices should be followed for Configuration? Question #7",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which approach best prevents recurring mistakes in System Configuration?",
         "options": [
-          "Option A for medium question 7",
-          "Option B for medium question 7",
-          "Option C for medium question 7",
-          "Option D for medium question 7"
+          "Making undocumented changes directly in final deliverables",
+          "Skipping peer review whenever timelines are tight",
+          "Relying solely on memory during high-pressure deadlines",
+          "Standardizing validating required environment variables on app startup and never committing secrets and tracking config-related incident rate consistently"
         ],
-        "correct_answer": "Option B for medium question 7",
-        "explanation": "This is the explanation for medium question 7."
-      },
-      {
-        "id": "CONF_MEDIUM_008",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Configuration? Question #8",
+        "correct_answer": "Standardizing validating required environment variables on app startup and never committing secrets and tracking config-related incident rate consistently",
+        "explanation": "Consistent validating required environment variables on app startup and never committing secrets paired with config-related incident rate tracking prevents repeat defects.",
         "keywords": [
           "configuration",
-          "intermediate",
-          "application"
+          "quality"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_MEDIUM_009",
+        "id": "TECH_CONFIGURATION_MED_06",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "In what situations should Configuration be avoided? Question #9",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which scenario shows proper intermediate mastery of System Configuration?",
         "options": [
-          "Option A for medium question 9",
-          "Option B for medium question 9",
-          "Option C for medium question 9",
-          "Option D for medium question 9"
+          "Copying unverified templates without adapting them to requirements",
+          "Working in isolation without validating assumptions",
+          "Applying feature flags, schema validation at startup, and secret injection while upholding validating required environment variables on app startup and never committing secrets",
+          "Optimizing vanity outputs while ignoring core stakeholder needs"
         ],
-        "correct_answer": "Option B for medium question 9",
-        "explanation": "This is the explanation for medium question 9."
-      },
-      {
-        "id": "CONF_MEDIUM_010",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Configuration for better results? Question #10",
+        "correct_answer": "Applying feature flags, schema validation at startup, and secret injection while upholding validating required environment variables on app startup and never committing secrets",
+        "explanation": "Intermediate proficiency combines feature flags, schema validation at startup, and secret injection with validating required environment variables on app startup and never committing secrets.",
         "keywords": [
           "configuration",
-          "intermediate",
-          "application"
+          "mastery"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_MEDIUM_011",
+        "id": "TECH_CONFIGURATION_MED_07",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Configuration integrate with other technologies? Question #11",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When scaling System Configuration across a growing team, what becomes most critical?",
         "options": [
-          "Option A for medium question 11",
-          "Option B for medium question 11",
-          "Option C for medium question 11",
-          "Option D for medium question 11"
+          "Allowing every team member to invent incompatible conventions",
+          "Clear standards around separating configuration from application code (12-Factor App) and validating required environment variables on app startup and never committing secrets",
+          "Removing all automated or peer verification steps",
+          "Hiding {metric} results from contributors"
         ],
-        "correct_answer": "Option B for medium question 11",
-        "explanation": "This is the explanation for medium question 11."
-      },
-      {
-        "id": "CONF_MEDIUM_012",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Configuration compare to alternative approaches? Question #12",
+        "correct_answer": "Clear standards around separating configuration from application code (12-Factor App) and validating required environment variables on app startup and never committing secrets",
+        "explanation": "Scaling System Configuration depends on shared standards for separating configuration from application code (12-Factor App) and validating required environment variables on app startup and never committing secrets.",
         "keywords": [
           "configuration",
-          "intermediate",
-          "application"
+          "scaling"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_MEDIUM_013",
+        "id": "TECH_CONFIGURATION_MED_08",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "In what situations should Configuration be avoided? Question #13",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "During a review of System Configuration deliverables, which question is most important to ask?",
         "options": [
-          "Option A for medium question 13",
-          "Option B for medium question 13",
-          "Option C for medium question 13",
-          "Option D for medium question 13"
+          "Can we ship this without checking edge cases or requirements?",
+          "Does this satisfy validating required environment variables on app startup and never committing secrets and measurably improve config-related incident rate?",
+          "How can we avoid documenting the rationale behind key choices?",
+          "Which verification steps can be skipped permanently?"
         ],
-        "correct_answer": "Option B for medium question 13",
-        "explanation": "This is the explanation for medium question 13."
-      },
-      {
-        "id": "CONF_MEDIUM_014",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Configuration? Question #14",
+        "correct_answer": "Does this satisfy validating required environment variables on app startup and never committing secrets and measurably improve config-related incident rate?",
+        "explanation": "Effective reviews verify adherence to validating required environment variables on app startup and never committing secrets and impact on config-related incident rate.",
         "keywords": [
           "configuration",
-          "intermediate",
-          "application"
+          "review"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_MEDIUM_015",
+        "id": "TECH_CONFIGURATION_MED_09",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are common pitfalls when using Configuration? Question #15",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which trade-off must practitioners manage regularly in System Configuration?",
         "options": [
-          "Option A for medium question 15",
-          "Option B for medium question 15",
-          "Option C for medium question 15",
-          "Option D for medium question 15"
+          "Deciding whether to track any requirements at all",
+          "Balancing delivery speed against validating required environment variables on app startup and never committing secrets and config-related incident rate",
+          "Choosing between accurate results and complete guesswork",
+          "Avoiding all collaboration with adjacent roles"
         ],
-        "correct_answer": "Option B for medium question 15",
-        "explanation": "This is the explanation for medium question 15."
-      },
-      {
-        "id": "CONF_MEDIUM_016",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Configuration in a project? Question #16",
+        "correct_answer": "Balancing delivery speed against validating required environment variables on app startup and never committing secrets and config-related incident rate",
+        "explanation": "Real-world System Configuration requires balancing speed with validating required environment variables on app startup and never committing secrets and strong config-related incident rate.",
         "keywords": [
           "configuration",
-          "intermediate",
-          "application"
+          "tradeoffs"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_MEDIUM_017",
+        "id": "TECH_CONFIGURATION_MED_10",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How would you implement Configuration in a real-world scenario? Question #17",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What distinguishes an intermediate System Configuration practitioner from a beginner?",
         "options": [
-          "Option A for medium question 17",
-          "Option B for medium question 17",
-          "Option C for medium question 17",
-          "Option D for medium question 17"
+          "Applying one rigid template regardless of context",
+          "Fluency with feature flags, schema validation at startup, and secret injection and proactive handling of edge cases",
+          "Avoiding feedback so work appears complete faster",
+          "Memorizing buzzwords without applying them to real workflows"
         ],
-        "correct_answer": "Option B for medium question 17",
-        "explanation": "This is the explanation for medium question 17."
-      },
-      {
-        "id": "CONF_MEDIUM_018",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Configuration? Question #18",
+        "correct_answer": "Fluency with feature flags, schema validation at startup, and secret injection and proactive handling of edge cases",
+        "explanation": "Intermediate practitioners apply feature flags, schema validation at startup, and secret injection thoughtfully to handle real-world edge cases.",
         "keywords": [
           "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_019",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Configuration? Question #19",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 19",
-          "Option B for medium question 19",
-          "Option C for medium question 19",
-          "Option D for medium question 19"
-        ],
-        "correct_answer": "Option B for medium question 19",
-        "explanation": "This is the explanation for medium question 19."
-      },
-      {
-        "id": "CONF_MEDIUM_020",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Configuration? Question #20",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_021",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Configuration in a real-world scenario? Question #21",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 21",
-          "Option B for medium question 21",
-          "Option C for medium question 21",
-          "Option D for medium question 21"
-        ],
-        "correct_answer": "Option B for medium question 21",
-        "explanation": "This is the explanation for medium question 21."
-      },
-      {
-        "id": "CONF_MEDIUM_022",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Configuration? Question #22",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_023",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Configuration integrate with other technologies? Question #23",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 23",
-          "Option B for medium question 23",
-          "Option C for medium question 23",
-          "Option D for medium question 23"
-        ],
-        "correct_answer": "Option B for medium question 23",
-        "explanation": "This is the explanation for medium question 23."
-      },
-      {
-        "id": "CONF_MEDIUM_024",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Configuration? Question #24",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_025",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Configuration for better results? Question #25",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 25",
-          "Option B for medium question 25",
-          "Option C for medium question 25",
-          "Option D for medium question 25"
-        ],
-        "correct_answer": "Option B for medium question 25",
-        "explanation": "This is the explanation for medium question 25."
-      },
-      {
-        "id": "CONF_MEDIUM_026",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Configuration? Question #26",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_027",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Configuration be avoided? Question #27",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 27",
-          "Option B for medium question 27",
-          "Option C for medium question 27",
-          "Option D for medium question 27"
-        ],
-        "correct_answer": "Option B for medium question 27",
-        "explanation": "This is the explanation for medium question 27."
-      },
-      {
-        "id": "CONF_MEDIUM_028",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Configuration in a project? Question #28",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_029",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Configuration? Question #29",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 29",
-          "Option B for medium question 29",
-          "Option C for medium question 29",
-          "Option D for medium question 29"
-        ],
-        "correct_answer": "Option B for medium question 29",
-        "explanation": "This is the explanation for medium question 29."
-      },
-      {
-        "id": "CONF_MEDIUM_030",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Configuration in a real-world scenario? Question #30",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_031",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Configuration? Question #31",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 31",
-          "Option B for medium question 31",
-          "Option C for medium question 31",
-          "Option D for medium question 31"
-        ],
-        "correct_answer": "Option B for medium question 31",
-        "explanation": "This is the explanation for medium question 31."
-      },
-      {
-        "id": "CONF_MEDIUM_032",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Configuration? Question #32",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_033",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Configuration for better results? Question #33",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 33",
-          "Option B for medium question 33",
-          "Option C for medium question 33",
-          "Option D for medium question 33"
-        ],
-        "correct_answer": "Option B for medium question 33",
-        "explanation": "This is the explanation for medium question 33."
-      },
-      {
-        "id": "CONF_MEDIUM_034",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Configuration? Question #34",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_035",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Configuration for better results? Question #35",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 35",
-          "Option B for medium question 35",
-          "Option C for medium question 35",
-          "Option D for medium question 35"
-        ],
-        "correct_answer": "Option B for medium question 35",
-        "explanation": "This is the explanation for medium question 35."
-      },
-      {
-        "id": "CONF_MEDIUM_036",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Configuration for better results? Question #36",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_037",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Configuration for better results? Question #37",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 37",
-          "Option B for medium question 37",
-          "Option C for medium question 37",
-          "Option D for medium question 37"
-        ],
-        "correct_answer": "Option B for medium question 37",
-        "explanation": "This is the explanation for medium question 37."
-      },
-      {
-        "id": "CONF_MEDIUM_038",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Configuration integrate with other technologies? Question #38",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_039",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Configuration in a real-world scenario? Question #39",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 39",
-          "Option B for medium question 39",
-          "Option C for medium question 39",
-          "Option D for medium question 39"
-        ],
-        "correct_answer": "Option B for medium question 39",
-        "explanation": "This is the explanation for medium question 39."
-      },
-      {
-        "id": "CONF_MEDIUM_040",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Configuration? Question #40",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_041",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Configuration? Question #41",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 41",
-          "Option B for medium question 41",
-          "Option C for medium question 41",
-          "Option D for medium question 41"
-        ],
-        "correct_answer": "Option B for medium question 41",
-        "explanation": "This is the explanation for medium question 41."
-      },
-      {
-        "id": "CONF_MEDIUM_042",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Configuration? Question #42",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_043",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Configuration in a real-world scenario? Question #43",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 43",
-          "Option B for medium question 43",
-          "Option C for medium question 43",
-          "Option D for medium question 43"
-        ],
-        "correct_answer": "Option B for medium question 43",
-        "explanation": "This is the explanation for medium question 43."
-      },
-      {
-        "id": "CONF_MEDIUM_044",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Configuration? Question #44",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_045",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Configuration in a project? Question #45",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 45",
-          "Option B for medium question 45",
-          "Option C for medium question 45",
-          "Option D for medium question 45"
-        ],
-        "correct_answer": "Option B for medium question 45",
-        "explanation": "This is the explanation for medium question 45."
-      },
-      {
-        "id": "CONF_MEDIUM_046",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Configuration in a project? Question #46",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_047",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Configuration be avoided? Question #47",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 47",
-          "Option B for medium question 47",
-          "Option C for medium question 47",
-          "Option D for medium question 47"
-        ],
-        "correct_answer": "Option B for medium question 47",
-        "explanation": "This is the explanation for medium question 47."
-      },
-      {
-        "id": "CONF_MEDIUM_048",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Configuration integrate with other technologies? Question #48",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_049",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Configuration compare to alternative approaches? Question #49",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 49",
-          "Option B for medium question 49",
-          "Option C for medium question 49",
-          "Option D for medium question 49"
-        ],
-        "correct_answer": "Option B for medium question 49",
-        "explanation": "This is the explanation for medium question 49."
-      },
-      {
-        "id": "CONF_MEDIUM_050",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Configuration? Question #50",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_051",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Configuration? Question #51",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 51",
-          "Option B for medium question 51",
-          "Option C for medium question 51",
-          "Option D for medium question 51"
-        ],
-        "correct_answer": "Option B for medium question 51",
-        "explanation": "This is the explanation for medium question 51."
-      },
-      {
-        "id": "CONF_MEDIUM_052",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Configuration be avoided? Question #52",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_053",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Configuration? Question #53",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 53",
-          "Option B for medium question 53",
-          "Option C for medium question 53",
-          "Option D for medium question 53"
-        ],
-        "correct_answer": "Option B for medium question 53",
-        "explanation": "This is the explanation for medium question 53."
-      },
-      {
-        "id": "CONF_MEDIUM_054",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Configuration be avoided? Question #54",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_055",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Configuration? Question #55",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 55",
-          "Option B for medium question 55",
-          "Option C for medium question 55",
-          "Option D for medium question 55"
-        ],
-        "correct_answer": "Option B for medium question 55",
-        "explanation": "This is the explanation for medium question 55."
-      },
-      {
-        "id": "CONF_MEDIUM_056",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Configuration? Question #56",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_057",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Configuration in a project? Question #57",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 57",
-          "Option B for medium question 57",
-          "Option C for medium question 57",
-          "Option D for medium question 57"
-        ],
-        "correct_answer": "Option B for medium question 57",
-        "explanation": "This is the explanation for medium question 57."
-      },
-      {
-        "id": "CONF_MEDIUM_058",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Configuration? Question #58",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_059",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Configuration in a real-world scenario? Question #59",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 59",
-          "Option B for medium question 59",
-          "Option C for medium question 59",
-          "Option D for medium question 59"
-        ],
-        "correct_answer": "Option B for medium question 59",
-        "explanation": "This is the explanation for medium question 59."
-      },
-      {
-        "id": "CONF_MEDIUM_060",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Configuration? Question #60",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_061",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Configuration? Question #61",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 61",
-          "Option B for medium question 61",
-          "Option C for medium question 61",
-          "Option D for medium question 61"
-        ],
-        "correct_answer": "Option B for medium question 61",
-        "explanation": "This is the explanation for medium question 61."
-      },
-      {
-        "id": "CONF_MEDIUM_062",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Configuration for better results? Question #62",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_063",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Configuration be avoided? Question #63",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 63",
-          "Option B for medium question 63",
-          "Option C for medium question 63",
-          "Option D for medium question 63"
-        ],
-        "correct_answer": "Option B for medium question 63",
-        "explanation": "This is the explanation for medium question 63."
-      },
-      {
-        "id": "CONF_MEDIUM_064",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Configuration integrate with other technologies? Question #64",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_065",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Configuration? Question #65",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 65",
-          "Option B for medium question 65",
-          "Option C for medium question 65",
-          "Option D for medium question 65"
-        ],
-        "correct_answer": "Option B for medium question 65",
-        "explanation": "This is the explanation for medium question 65."
-      },
-      {
-        "id": "CONF_MEDIUM_066",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Configuration? Question #66",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_067",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Configuration in a real-world scenario? Question #67",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 67",
-          "Option B for medium question 67",
-          "Option C for medium question 67",
-          "Option D for medium question 67"
-        ],
-        "correct_answer": "Option B for medium question 67",
-        "explanation": "This is the explanation for medium question 67."
-      },
-      {
-        "id": "CONF_MEDIUM_068",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Configuration integrate with other technologies? Question #68",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_069",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Configuration integrate with other technologies? Question #69",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 69",
-          "Option B for medium question 69",
-          "Option C for medium question 69",
-          "Option D for medium question 69"
-        ],
-        "correct_answer": "Option B for medium question 69",
-        "explanation": "This is the explanation for medium question 69."
-      },
-      {
-        "id": "CONF_MEDIUM_070",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Configuration? Question #70",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_071",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Configuration? Question #71",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 71",
-          "Option B for medium question 71",
-          "Option C for medium question 71",
-          "Option D for medium question 71"
-        ],
-        "correct_answer": "Option B for medium question 71",
-        "explanation": "This is the explanation for medium question 71."
-      },
-      {
-        "id": "CONF_MEDIUM_072",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Configuration in a real-world scenario? Question #72",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_073",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Configuration be avoided? Question #73",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 73",
-          "Option B for medium question 73",
-          "Option C for medium question 73",
-          "Option D for medium question 73"
-        ],
-        "correct_answer": "Option B for medium question 73",
-        "explanation": "This is the explanation for medium question 73."
-      },
-      {
-        "id": "CONF_MEDIUM_074",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Configuration in a project? Question #74",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_075",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Configuration? Question #75",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 75",
-          "Option B for medium question 75",
-          "Option C for medium question 75",
-          "Option D for medium question 75"
-        ],
-        "correct_answer": "Option B for medium question 75",
-        "explanation": "This is the explanation for medium question 75."
-      },
-      {
-        "id": "CONF_MEDIUM_076",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Configuration be avoided? Question #76",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_077",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Configuration compare to alternative approaches? Question #77",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 77",
-          "Option B for medium question 77",
-          "Option C for medium question 77",
-          "Option D for medium question 77"
-        ],
-        "correct_answer": "Option B for medium question 77",
-        "explanation": "This is the explanation for medium question 77."
-      },
-      {
-        "id": "CONF_MEDIUM_078",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Configuration for better results? Question #78",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_079",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Configuration? Question #79",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 79",
-          "Option B for medium question 79",
-          "Option C for medium question 79",
-          "Option D for medium question 79"
-        ],
-        "correct_answer": "Option B for medium question 79",
-        "explanation": "This is the explanation for medium question 79."
-      },
-      {
-        "id": "CONF_MEDIUM_080",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Configuration in a project? Question #80",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_081",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Configuration for better results? Question #81",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 81",
-          "Option B for medium question 81",
-          "Option C for medium question 81",
-          "Option D for medium question 81"
-        ],
-        "correct_answer": "Option B for medium question 81",
-        "explanation": "This is the explanation for medium question 81."
-      },
-      {
-        "id": "CONF_MEDIUM_082",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Configuration for better results? Question #82",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_083",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Configuration? Question #83",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 83",
-          "Option B for medium question 83",
-          "Option C for medium question 83",
-          "Option D for medium question 83"
-        ],
-        "correct_answer": "Option B for medium question 83",
-        "explanation": "This is the explanation for medium question 83."
-      },
-      {
-        "id": "CONF_MEDIUM_084",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Configuration integrate with other technologies? Question #84",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_085",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Configuration be avoided? Question #85",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 85",
-          "Option B for medium question 85",
-          "Option C for medium question 85",
-          "Option D for medium question 85"
-        ],
-        "correct_answer": "Option B for medium question 85",
-        "explanation": "This is the explanation for medium question 85."
-      },
-      {
-        "id": "CONF_MEDIUM_086",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Configuration compare to alternative approaches? Question #86",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_087",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Configuration? Question #87",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 87",
-          "Option B for medium question 87",
-          "Option C for medium question 87",
-          "Option D for medium question 87"
-        ],
-        "correct_answer": "Option B for medium question 87",
-        "explanation": "This is the explanation for medium question 87."
-      },
-      {
-        "id": "CONF_MEDIUM_088",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Configuration? Question #88",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_089",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Configuration in a real-world scenario? Question #89",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 89",
-          "Option B for medium question 89",
-          "Option C for medium question 89",
-          "Option D for medium question 89"
-        ],
-        "correct_answer": "Option B for medium question 89",
-        "explanation": "This is the explanation for medium question 89."
-      },
-      {
-        "id": "CONF_MEDIUM_090",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Configuration be avoided? Question #90",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_091",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Configuration for better results? Question #91",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 91",
-          "Option B for medium question 91",
-          "Option C for medium question 91",
-          "Option D for medium question 91"
-        ],
-        "correct_answer": "Option B for medium question 91",
-        "explanation": "This is the explanation for medium question 91."
-      },
-      {
-        "id": "CONF_MEDIUM_092",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Configuration? Question #92",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_093",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Configuration? Question #93",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 93",
-          "Option B for medium question 93",
-          "Option C for medium question 93",
-          "Option D for medium question 93"
-        ],
-        "correct_answer": "Option B for medium question 93",
-        "explanation": "This is the explanation for medium question 93."
-      },
-      {
-        "id": "CONF_MEDIUM_094",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Configuration in a real-world scenario? Question #94",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_095",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Configuration integrate with other technologies? Question #95",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 95",
-          "Option B for medium question 95",
-          "Option C for medium question 95",
-          "Option D for medium question 95"
-        ],
-        "correct_answer": "Option B for medium question 95",
-        "explanation": "This is the explanation for medium question 95."
-      },
-      {
-        "id": "CONF_MEDIUM_096",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Configuration in a project? Question #96",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_097",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Configuration compare to alternative approaches? Question #97",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 97",
-          "Option B for medium question 97",
-          "Option C for medium question 97",
-          "Option D for medium question 97"
-        ],
-        "correct_answer": "Option B for medium question 97",
-        "explanation": "This is the explanation for medium question 97."
-      },
-      {
-        "id": "CONF_MEDIUM_098",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Configuration compare to alternative approaches? Question #98",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_099",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Configuration in a project? Question #99",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 99",
-          "Option B for medium question 99",
-          "Option C for medium question 99",
-          "Option D for medium question 99"
-        ],
-        "correct_answer": "Option B for medium question 99",
-        "explanation": "This is the explanation for medium question 99."
-      },
-      {
-        "id": "CONF_MEDIUM_100",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Configuration? Question #100",
-        "keywords": [
-          "configuration",
-          "intermediate",
-          "application"
+          "proficiency"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -3409,1401 +414,202 @@
     ],
     "advanced": [
       {
-        "id": "CONF_ADVANCED_001",
-        "type": "open",
+        "id": "TECH_CONFIGURATION_ADV_01",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Assess the security implications of using Configuration in production systems. Question #1",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_002",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Configuration in an organization. Question #2",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_003",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Configuration and related technologies. Question #3",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_004",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Configuration. Question #4",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_005",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Configuration in an organization. Question #5",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_006",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Configuration and their trade-offs. Question #6",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_007",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Configuration implementations. Question #7",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_008",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Configuration contributes to organizational success in complex scenarios. Question #8",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_009",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Configuration in enterprise environments. Question #9",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_010",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Configuration in an organization. Question #10",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_011",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Configuration in high-volume applications. Question #11",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_012",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Configuration contributes to organizational success in complex scenarios. Question #12",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_013",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Configuration. Question #13",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_014",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Configuration in production systems. Question #14",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_015",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Configuration technology. Question #15",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_016",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Configuration. Question #16",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_017",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Configuration. Question #17",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_018",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Configuration and their trade-offs. Question #18",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_019",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Configuration technology. Question #19",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_020",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Configuration in enterprise environments. Question #20",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_021",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Configuration implementations. Question #21",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_022",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Configuration. Question #22",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_023",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Configuration and related technologies. Question #23",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_024",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Configuration and related technologies. Question #24",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_025",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Configuration implementations. Question #25",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_026",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Configuration technology. Question #26",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_027",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Configuration in enterprise environments. Question #27",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_028",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Configuration in an organization. Question #28",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_029",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Configuration and related technologies. Question #29",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_030",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Configuration and their trade-offs. Question #30",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_031",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Configuration technology. Question #31",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_032",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Configuration in enterprise environments. Question #32",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_033",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Configuration technology. Question #33",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_034",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Configuration. Question #34",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_035",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Configuration technology. Question #35",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_036",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Configuration in an organization. Question #36",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_037",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Configuration in high-volume applications. Question #37",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_038",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Configuration and related technologies. Question #38",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_039",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Configuration in high-volume applications. Question #39",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_040",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Configuration in high-volume applications. Question #40",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_041",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Configuration. Question #41",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_042",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Configuration in production systems. Question #42",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_043",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Configuration contributes to organizational success in complex scenarios. Question #43",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_044",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Configuration technology. Question #44",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_045",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Configuration in high-volume applications. Question #45",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_046",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Configuration. Question #46",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_047",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Configuration. Question #47",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_048",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Configuration in enterprise environments. Question #48",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_049",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Configuration contributes to organizational success in complex scenarios. Question #49",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_050",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Configuration and their trade-offs. Question #50",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_051",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Configuration contributes to organizational success in complex scenarios. Question #51",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_052",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Configuration and related technologies. Question #52",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_053",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Configuration and their trade-offs. Question #53",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_054",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Configuration. Question #54",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_055",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Configuration in production systems. Question #55",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_056",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Configuration technology. Question #56",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_057",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Configuration and related technologies. Question #57",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_058",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Configuration contributes to organizational success in complex scenarios. Question #58",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_059",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Configuration in an organization. Question #59",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_060",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Configuration and related technologies. Question #60",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_061",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Configuration in high-volume applications. Question #61",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_062",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Configuration in enterprise environments. Question #62",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which complex challenge is characteristic of senior-level System Configuration?",
+        "options": [
+          "Minimizing rpc round-trips and protecting users against blind-signing phishing",
+          "Preventing memory leaks from detached dom nodes and uncleaned closures",
+          "Preventing misconfigured production rollouts with automated config validation",
+          "Breaking retain cycles with weak/unowned references and ensuring actor isolation"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_063",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Configuration and related technologies. Question #63",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_064",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Configuration technology. Question #64",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_065",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Configuration in high-volume applications. Question #65",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_066",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Configuration in an organization. Question #66",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_067",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Configuration and related technologies. Question #67",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_068",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Configuration. Question #68",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_069",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Configuration contributes to organizational success in complex scenarios. Question #69",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_070",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Configuration in high-volume applications. Question #70",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_071",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Configuration and their trade-offs. Question #71",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_072",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Configuration. Question #72",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_073",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Configuration and their trade-offs. Question #73",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_074",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Configuration technology. Question #74",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_075",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Configuration in an organization. Question #75",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_076",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Configuration in high-volume applications. Question #76",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_077",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Configuration in enterprise environments. Question #77",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_078",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Configuration technology. Question #78",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_079",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Configuration. Question #79",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_080",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Configuration in an organization. Question #80",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_081",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Configuration implementations. Question #81",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_082",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Configuration. Question #82",
+        "correct_answer": "Preventing misconfigured production rollouts with automated config validation",
+        "explanation": "At an advanced level, System Configuration involves resolving preventing misconfigured production rollouts with automated config validation.",
         "keywords": [
           "configuration",
           "advanced",
-          "strategic",
-          "complex"
+          "challenge"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_ADVANCED_083",
-        "type": "open",
+        "id": "TECH_CONFIGURATION_ADV_02",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Configuration and their trade-offs. Question #83",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When confronted with preventing misconfigured production rollouts with automated config validation in System Configuration, what is the strongest architectural or strategic response?",
+        "options": [
+          "Ignore the warning signs until a major failure forces an emergency halt",
+          "Apply temporary surface patches without measuring downstream effects",
+          "Address root causes systematically using validating required environment variables on app startup and never committing secrets and verify via config-related incident rate",
+          "Add unmonitored complexity without clear ownership"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_084",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Configuration and related technologies. Question #84",
+        "correct_answer": "Address root causes systematically using validating required environment variables on app startup and never committing secrets and verify via config-related incident rate",
+        "explanation": "Senior execution resolves preventing misconfigured production rollouts with automated config validation at the root while measuring config-related incident rate.",
         "keywords": [
           "configuration",
-          "advanced",
-          "strategic",
-          "complex"
+          "strategy"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_ADVANCED_085",
-        "type": "open",
+        "id": "TECH_CONFIGURATION_ADV_03",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Configuration in enterprise environments. Question #85",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "How does preventing misconfigured production rollouts with automated config validation impact overall outcomes if left unaddressed in System Configuration?",
+        "options": [
+          "It simplifies maintenance by removing guardrails",
+          "It only affects cosmetic details with zero operational risk",
+          "It degrades config-related incident rate and undermines setting up software, network, and OS parameters accurately and securely",
+          "It automatically improves reliability over time"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_086",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Configuration. Question #86",
+        "correct_answer": "It degrades config-related incident rate and undermines setting up software, network, and OS parameters accurately and securely",
+        "explanation": "Unresolved preventing misconfigured production rollouts with automated config validation directly harms config-related incident rate and compromises setting up software, network, and OS parameters accurately and securely.",
         "keywords": [
           "configuration",
-          "advanced",
-          "strategic",
-          "complex"
+          "risk"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_ADVANCED_087",
-        "type": "open",
+        "id": "TECH_CONFIGURATION_ADV_04",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Configuration implementations. Question #87",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "In high-stakes environments, how should a lead practitioner govern System Configuration?",
+        "options": [
+          "Optimize exclusively for short-term speed regardless of failure risk",
+          "Establish measurable guardrails around config-related incident rate and audit validating required environment variables on app startup and never committing secrets",
+          "Eliminate retrospectives to save meeting time",
+          "Mandate manual sign-offs for every minor change without automation"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_088",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Configuration and related technologies. Question #88",
+        "correct_answer": "Establish measurable guardrails around config-related incident rate and audit validating required environment variables on app startup and never committing secrets",
+        "explanation": "Strong governance pairs validating required environment variables on app startup and never committing secrets with continuous tracking of config-related incident rate.",
         "keywords": [
           "configuration",
-          "advanced",
-          "strategic",
-          "complex"
+          "governance"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_ADVANCED_089",
-        "type": "open",
+        "id": "TECH_CONFIGURATION_ADV_05",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Configuration in an organization. Question #89",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which advanced integration pattern elevates System Configuration across an organization?",
+        "options": [
+          "Combining feature flags, schema validation at startup, and secret injection with automated feedback loops on config-related incident rate",
+          "Replacing structured standards with ad-hoc tribal knowledge",
+          "Deferring all quality checks until after customer impact",
+          "Siloing {name} knowledge with a single individual"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_090",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Configuration implementations. Question #90",
+        "correct_answer": "Combining feature flags, schema validation at startup, and secret injection with automated feedback loops on config-related incident rate",
+        "explanation": "High-maturity organizations connect feature flags, schema validation at startup, and secret injection to continuous config-related incident rate feedback.",
         "keywords": [
           "configuration",
-          "advanced",
-          "strategic",
-          "complex"
+          "maturity"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_ADVANCED_091",
-        "type": "open",
+        "id": "TECH_CONFIGURATION_ADV_06",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Configuration. Question #91",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When mentoring a team on System Configuration, which principle should you emphasize most?",
+        "options": [
+          "Validating required environment variables on app startup and never committing secrets as the safeguard against preventing misconfigured production rollouts with automated config validation",
+          "Treating symptoms quickly instead of investigating root causes",
+          "Never questioning legacy conventions even when requirements change",
+          "Avoiding cross-functional reviews to move faster"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_092",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Configuration implementations. Question #92",
+        "correct_answer": "Validating required environment variables on app startup and never committing secrets as the safeguard against preventing misconfigured production rollouts with automated config validation",
+        "explanation": "Emphasizing validating required environment variables on app startup and never committing secrets equips teams to prevent preventing misconfigured production rollouts with automated config validation.",
         "keywords": [
           "configuration",
-          "advanced",
-          "strategic",
-          "complex"
+          "mentoring"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_ADVANCED_093",
-        "type": "open",
+        "id": "TECH_CONFIGURATION_ADV_07",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Configuration technology. Question #93",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "If two senior proposals for System Configuration conflict, how should you decide between them?",
+        "options": [
+          "Evaluate both objectively against config-related incident rate, risks of preventing misconfigured production rollouts with automated config validation, and setting up software, network, and OS parameters accurately and securely",
+          "Select whichever proposal has the longest slide deck",
+          "Avoid deciding and run both incompatible approaches simultaneously",
+          "Choose the newest trend without checking fit or risk"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_094",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Configuration and their trade-offs. Question #94",
+        "correct_answer": "Evaluate both objectively against config-related incident rate, risks of preventing misconfigured production rollouts with automated config validation, and setting up software, network, and OS parameters accurately and securely",
+        "explanation": "Objective evaluation weighs config-related incident rate, preventing misconfigured production rollouts with automated config validation risk, and alignment with setting up software, network, and OS parameters accurately and securely.",
         "keywords": [
           "configuration",
-          "advanced",
-          "strategic",
-          "complex"
+          "decision-making"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_ADVANCED_095",
-        "type": "open",
+        "id": "TECH_CONFIGURATION_ADV_08",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Configuration. Question #95",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "What is the subtle risk of over-engineering System Configuration?",
+        "options": [
+          "Introducing unnecessary friction while failing to improve config-related incident rate or setting up software, network, and OS parameters accurately and securely",
+          "Reducing error rates faster than planned",
+          "Achieving excessively clear documentation for new team members",
+          "Making workflows too simple and easy to maintain"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_096",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Configuration and related technologies. Question #96",
+        "correct_answer": "Introducing unnecessary friction while failing to improve config-related incident rate or setting up software, network, and OS parameters accurately and securely",
+        "explanation": "Over-engineering adds complexity without proportional gains in config-related incident rate or setting up software, network, and OS parameters accurately and securely.",
         "keywords": [
           "configuration",
-          "advanced",
-          "strategic",
-          "complex"
+          "over-engineering"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_ADVANCED_097",
-        "type": "open",
+        "id": "TECH_CONFIGURATION_ADV_09",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Configuration. Question #97",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "After an incident involving preventing misconfigured production rollouts with automated config validation in System Configuration, what should happen next?",
+        "options": [
+          "Conduct a blameless root-cause review and strengthen validating required environment variables on app startup and never committing secrets",
+          "Stop using {tools} altogether without a replacement plan",
+          "Hide the incident metrics so dashboards look unchanged",
+          "Blame a single contributor without improving the underlying workflow"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_098",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Configuration in high-volume applications. Question #98",
+        "correct_answer": "Conduct a blameless root-cause review and strengthen validating required environment variables on app startup and never committing secrets",
+        "explanation": "Blameless postmortems turn preventing misconfigured production rollouts with automated config validation incidents into durable improvements in validating required environment variables on app startup and never committing secrets.",
         "keywords": [
           "configuration",
-          "advanced",
-          "strategic",
-          "complex"
+          "postmortem"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_ADVANCED_099",
-        "type": "open",
+        "id": "TECH_CONFIGURATION_ADV_10",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Configuration in high-volume applications. Question #99",
-        "keywords": [
-          "configuration",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which outcome best demonstrates senior mastery of System Configuration?",
+        "options": [
+          "Sustaining high config-related incident rate at scale while proactively preventing preventing misconfigured production rollouts with automated config validation",
+          "Ignoring evolving requirements once initial setup is finished",
+          "Delivering one-off results that cannot be repeated by the rest of the team",
+          "Requiring constant heroic firefighting to keep basic workflows alive"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_100",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Configuration in an organization. Question #100",
+        "correct_answer": "Sustaining high config-related incident rate at scale while proactively preventing preventing misconfigured production rollouts with automated config validation",
+        "explanation": "Senior mastery means repeatable excellence in config-related incident rate and resilience against preventing misconfigured production rollouts with automated config validation.",
         "keywords": [
           "configuration",
-          "advanced",
-          "strategic",
-          "complex"
+          "senior-mastery"
         ],
         "track": "technical",
         "round_type": "mcq"

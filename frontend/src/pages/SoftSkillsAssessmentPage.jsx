@@ -72,7 +72,12 @@ const SoftSkillsAssessmentPage = () => {
       setHrQuestions(hr);
       setVoiceHrQuestions(voiceHr);
       setCurrentLevel(level);
-      setCurrentPhase('general'); // Start with general questions
+      const initialPhase =
+        general.length > 0 ? 'general' :
+        softSkills.length > 0 ? 'softSkills' :
+        hr.length > 0 ? 'hr' :
+        voiceHr.length > 0 ? 'voice_hr' : 'general';
+      setCurrentPhase(initialPhase);
       setCurrentQuestionIndex(0);
       setLoading(false);
 
@@ -326,9 +331,15 @@ const SoftSkillsAssessmentPage = () => {
               className="px-6 py-3 rounded-lg font-semibold transition shadow-lg transform hover:scale-105"
               style={{ background: 'linear-gradient(90deg, #2ECC71, #27ae60)', color: '#FFFFFF' }}
             >
-              {currentPhase === 'voice_hr' && currentQuestionIndex === voiceHrQuestions.length - 1 && currentLevel === 'advanced'
-                ? 'Submit Assessment →'
-                : 'Next Question →'}
+              {(() => {
+                const isLastQuestionInPhase = currentQuestionIndex === currentQuestions.length - 1;
+                const hasMorePhasesInLevel =
+                  (currentPhase === 'general' && (softSkillsQuestions.length > 0 || hrQuestions.length > 0 || voiceHrQuestions.length > 0)) ||
+                  (currentPhase === 'softSkills' && (hrQuestions.length > 0 || voiceHrQuestions.length > 0)) ||
+                  (currentPhase === 'hr' && voiceHrQuestions.length > 0);
+                const isFinalQuestion = currentLevel === 'advanced' && isLastQuestionInPhase && !hasMorePhasesInLevel;
+                return isFinalQuestion ? 'Submit Assessment →' : 'Next Question →';
+              })()}
             </button>
           </div>
         </div>

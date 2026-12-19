@@ -1,4 +1,6 @@
 import React, { useState, useEffect } from 'react';
+const API_BASE_URL =
+  import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000/api';
 
 const RealTimeDashboard = ({ userId }) => {
   const [dashboardData, setDashboardData] = useState(null);
@@ -10,7 +12,7 @@ const RealTimeDashboard = ({ userId }) => {
   const fetchDashboardData = async () => {
     try {
       setLoading(true);
-      const response = await fetch(`http://localhost:5000/api/dashboard/refresh-dashboard/${userId}`);
+      const response = await fetch(`${API_BASE_URL}/dashboard/refresh-dashboard/${userId}`);
       if (!response.ok) {
         throw new Error(`HTTP error! status: ${response.status}`);
       }
@@ -65,31 +67,28 @@ const RealTimeDashboard = ({ userId }) => {
           <div className="mt-4 md:mt-0 flex space-x-2">
             <button
               onClick={() => setActiveTab('overview')}
-              className={`px-4 py-2 rounded-lg transition-colors ${
-                activeTab === 'overview'
-                  ? 'bg-blue-600 text-white'
-                  : 'bg-gray-200 text-gray-700 hover:bg-gray-300'
-              }`}
+              className={`px-4 py-2 rounded-lg transition-colors ${activeTab === 'overview'
+                ? 'bg-blue-600 text-white'
+                : 'bg-gray-200 text-gray-700 hover:bg-gray-300'
+                }`}
             >
               Overview
             </button>
             <button
               onClick={() => setActiveTab('skills')}
-              className={`px-4 py-2 rounded-lg transition-colors ${
-                activeTab === 'skills'
-                  ? 'bg-blue-600 text-white'
-                  : 'bg-gray-200 text-gray-700 hover:bg-gray-300'
-              }`}
+              className={`px-4 py-2 rounded-lg transition-colors ${activeTab === 'skills'
+                ? 'bg-blue-600 text-white'
+                : 'bg-gray-200 text-gray-700 hover:bg-gray-300'
+                }`}
             >
               Skills Analysis
             </button>
             <button
               onClick={() => setActiveTab('jobs')}
-              className={`px-4 py-2 rounded-lg transition-colors ${
-                activeTab === 'jobs'
-                  ? 'bg-blue-600 text-white'
-                  : 'bg-gray-200 text-gray-700 hover:bg-gray-300'
-              }`}
+              className={`px-4 py-2 rounded-lg transition-colors ${activeTab === 'jobs'
+                ? 'bg-blue-600 text-white'
+                : 'bg-gray-200 text-gray-700 hover:bg-gray-300'
+                }`}
             >
               Job Matches
             </button>
@@ -309,11 +308,10 @@ const RealTimeDashboard = ({ userId }) => {
                   <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-500">{skill.correct}</td>
                   <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-500">{skill.percentage}%</td>
                   <td className="px-6 py-4 whitespace-nowrap">
-                    <span className={`px-2 inline-flex text-xs leading-5 font-semibold rounded-full ${
-                      skill.status === 'Strength' ? 'bg-green-100 text-green-800' :
+                    <span className={`px-2 inline-flex text-xs leading-5 font-semibold rounded-full ${skill.status === 'Strength' ? 'bg-green-100 text-green-800' :
                       skill.status === 'Needs Improvement' ? 'bg-yellow-100 text-yellow-800' :
-                      'bg-red-100 text-red-800'
-                    }`}>
+                        'bg-red-100 text-red-800'
+                      }`}>
                       {skill.status}
                     </span>
                   </td>
@@ -348,21 +346,19 @@ const RealTimeDashboard = ({ userId }) => {
                       <span className="mr-2">{job.match_percentage}%</span>
                       <div className="w-16 bg-gray-200 rounded-full h-2">
                         <div
-                          className={`h-2 rounded-full ${
-                            job.match_percentage >= 70 ? 'bg-green-600' :
+                          className={`h-2 rounded-full ${job.match_percentage >= 70 ? 'bg-green-600' :
                             job.match_percentage >= 50 ? 'bg-yellow-500' : 'bg-red-600'
-                          }`}
+                            }`}
                           style={{ width: `${job.match_percentage}%` }}
                         ></div>
                       </div>
                     </div>
                   </td>
                   <td className="px-6 py-4 whitespace-nowrap">
-                    <span className={`px-2 inline-flex text-xs leading-5 font-semibold rounded-full ${
-                      job.eligible === '✅ Yes' ? 'bg-green-100 text-green-800' :
+                    <span className={`px-2 inline-flex text-xs leading-5 font-semibold rounded-full ${job.eligible === '✅ Yes' ? 'bg-green-100 text-green-800' :
                       job.eligible === '⚠️ Partial' ? 'bg-yellow-100 text-yellow-800' :
-                      'bg-red-100 text-red-800'
-                    }`}>
+                        'bg-red-100 text-red-800'
+                      }`}>
                       {job.eligible}
                     </span>
                   </td>

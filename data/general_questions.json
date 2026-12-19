@@ -2,7 +2,7 @@
   "questions": {
     "easy": [
       {
-        "id": "GQ_EASY_001",
+        "id": "GQ_TECH_E1",
         "type": "mcq",
         "difficulty": "easy",
         "question": "What does HTML stand for?",
@@ -10,640 +10,541 @@
           "Hyper Text Markup Language",
           "High Tech Modern Language",
           "Home Tool Markup Language",
-          "Hyperlink and Text Markup Language"
+          "Hyperlink and Text Management Language"
         ],
         "correct_answer": "Hyper Text Markup Language",
-        "keywords": ["html", "web", "markup"],
+        "explanation": "HTML stands for Hyper Text Markup Language, the standard markup for web documents.",
         "track": "technical"
       },
       {
-        "id": "GQ_EASY_002",
+        "id": "GQ_TECH_E2",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of the following is a programming language?",
+        "question": "Which data structure follows the FIFO (First In, First Out) principle?",
         "options": [
-          "HTML",
-          "CSS",
-          "JavaScript",
-          "XML"
+          "Queue",
+          "Stack",
+          "Binary Tree",
+          "Hash Table"
         ],
-        "correct_answer": "JavaScript",
-        "keywords": ["programming", "javascript", "web"],
+        "correct_answer": "Queue",
+        "explanation": "In a queue, the first element added is the first element removed.",
         "track": "technical"
       },
       {
-        "id": "GQ_EASY_003",
+        "id": "GQ_TECH_E3",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the primary purpose of CSS?",
+        "question": "Which HTTP method is primarily used to retrieve a resource without modifying it?",
         "options": [
-          "To structure web content",
-          "To add interactivity to websites",
-          "To style web pages",
-          "To store data in databases"
+          "GET",
+          "POST",
+          "DELETE",
+          "PATCH"
         ],
-        "correct_answer": "To style web pages",
-        "keywords": ["css", "styling", "web"],
+        "correct_answer": "GET",
+        "explanation": "GET requests retrieve representations of resources and should be safe and idempotent.",
         "track": "technical"
       },
       {
-        "id": "GQ_EASY_006",
+        "id": "GQ_TECH_E4",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What does 'effective communication' primarily involve?",
+        "question": "What does Git primarily manage in software engineering?",
         "options": [
-          "Speaking loudly",
-          "Listening actively and expressing clearly",
-          "Using complex vocabulary",
-          "Sending frequent emails"
+          "Distributed source code version history",
+          "Database schema indexing",
+          "DNS domain resolution",
+          "Container CPU scheduling"
         ],
-        "correct_answer": "Listening actively and expressing clearly",
-        "keywords": ["communication", "effectiveness", "listening"],
+        "correct_answer": "Distributed source code version history",
+        "explanation": "Git is a distributed version control system for tracking source code changes.",
+        "track": "technical"
+      },
+      {
+        "id": "GQ_TECH_E5",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the primary purpose of a primary key in a relational database table?",
+        "options": [
+          "Uniquely identify each row in the table",
+          "Sort rows alphabetically on disk",
+          "Encrypt column values automatically",
+          "Compress duplicate text fields"
+        ],
+        "correct_answer": "Uniquely identify each row in the table",
+        "explanation": "A primary key enforces uniqueness and non-null identity for every record.",
+        "track": "technical"
+      },
+      {
+        "id": "GQ_TECH_E6",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which protocol encrypts web traffic between a browser and a web server?",
+        "options": [
+          "HTTPS (HTTP over TLS)",
+          "FTP",
+          "Telnet",
+          "ICMP"
+        ],
+        "correct_answer": "HTTPS (HTTP over TLS)",
+        "explanation": "HTTPS uses TLS to encrypt data in transit and verify server identity.",
+        "track": "technical"
+      },
+      {
+        "id": "GQ_NTECH_E1",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What does active listening primarily involve during a conversation?",
+        "options": [
+          "Focusing fully, asking clarifying questions, and paraphrasing understanding",
+          "Interrupting early to offer quick solutions",
+          "Checking emails while nodding periodically",
+          "Using complex jargon to sound authoritative"
+        ],
+        "correct_answer": "Focusing fully, asking clarifying questions, and paraphrasing understanding",
+        "explanation": "Active listening confirms comprehension and builds trust with the speaker.",
         "track": "non-technical"
       },
       {
-        "id": "GQ_EASY_007",
+        "id": "GQ_NTECH_E2",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of the following is an example of non-verbal communication?",
+        "question": "What is the most constructive first step when two teammates disagree on an approach?",
         "options": [
-          "Writing an email",
-          "Sending a text message",
-          "Crossing your arms during a conversation",
-          "Making a phone call"
+          "Listen to both perspectives calmly to clarify shared goals",
+          "Avoid the conversation and hope it resolves itself",
+          "Escalate immediately without discussing together",
+          "Insist on seniority to end the discussion"
         ],
-        "correct_answer": "Crossing your arms during a conversation",
-        "keywords": ["communication", "non-verbal", "body language"],
+        "correct_answer": "Listen to both perspectives calmly to clarify shared goals",
+        "explanation": "Understanding each perspective and aligning on shared goals enables collaborative resolution.",
         "track": "non-technical"
       },
       {
-        "id": "GQ_EASY_008",
+        "id": "GQ_NTECH_E3",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the best way to handle a disagreement with a colleague?",
+        "question": "What is the main purpose of setting SMART goals in a project?",
         "options": [
-          "Avoid the conversation",
-          "Raise your voice",
-          "Listen to their perspective and discuss calmly",
-          "Complain to others"
+          "Make expectations Specific, Measurable, Achievable, Relevant, and Time-bound",
+          "Eliminate all status updates completely",
+          "Allow deadlines to stay open-ended",
+          "Prevent team members from asking questions"
         ],
-        "correct_answer": "Listen to their perspective and discuss calmly",
-        "keywords": ["conflict resolution", "teamwork", "communication"],
+        "correct_answer": "Make expectations Specific, Measurable, Achievable, Relevant, and Time-bound",
+        "explanation": "SMART criteria create clear, verifiable expectations for execution.",
         "track": "non-technical"
       },
       {
-        "id": "GQ_EASY_009",
+        "id": "GQ_NTECH_E4",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What does 'time management' primarily refer to?",
+        "question": "Which practice best supports effective time management on a busy workday?",
         "options": [
-          "Working as fast as possible",
-          "Properly organizing and planning how to divide time between tasks",
-          "Working overtime",
-          "Avoiding deadlines"
+          "Prioritizing high-impact tasks and blocking focused time",
+          "Working on every incoming message the instant it arrives",
+          "Multitasking across five unrelated deliverables at once",
+          "Skipping breaks until late at night"
         ],
-        "correct_answer": "Properly organizing and planning how to divide time between tasks",
-        "keywords": ["time management", "organization", "planning"],
+        "correct_answer": "Prioritizing high-impact tasks and blocking focused time",
+        "explanation": "Prioritization and time-blocking reduce context switching and improve output quality.",
         "track": "non-technical"
       },
       {
-        "id": "GQ_EASY_010",
+        "id": "GQ_NTECH_E5",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which leadership style involves making decisions without input from team members?",
+        "question": "Why is timely, specific feedback valuable for team growth?",
         "options": [
-          "Democratic",
-          "Autocratic",
-          "Laissez-faire",
-          "Transformational"
+          "It reinforces effective behaviors and helps correct gaps early",
+          "It replaces the need for clear project goals",
+          "It is only meant for annual salary reviews",
+          "It discourages employees from trying new approaches"
         ],
-        "correct_answer": "Autocratic",
-        "keywords": ["leadership", "management", "decision making"],
+        "correct_answer": "It reinforces effective behaviors and helps correct gaps early",
+        "explanation": "Timely behavioral feedback helps people improve while work is still relevant.",
         "track": "non-technical"
       },
       {
-        "id": "GQ_EASY_011",
+        "id": "GQ_NTECH_E6",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the primary purpose of teamwork?",
+        "question": "What characterizes strong customer service when handling an urgent client issue?",
         "options": [
-          "To reduce individual responsibility",
-          "To achieve common goals more effectively",
-          "To avoid work",
-          "To compete with each other"
+          "Empathy, clear ownership, realistic timelines, and follow-through",
+          "Transferring the client across departments without notes",
+          "Deflecting blame onto internal teams",
+          "Closing the ticket before confirming resolution"
         ],
-        "correct_answer": "To achieve common goals more effectively",
-        "keywords": ["teamwork", "collaboration", "goals"],
-        "track": "non-technical"
-      },
-      {
-        "id": "GQ_EASY_012",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is NOT a component of problem-solving?",
-        "options": [
-          "Identifying the problem",
-          "Generating solutions",
-          "Avoiding the problem",
-          "Evaluating options"
-        ],
-        "correct_answer": "Avoiding the problem",
-        "keywords": ["problem-solving", "critical thinking", "analysis"],
-        "track": "non-technical"
-      },
-      {
-        "id": "GQ_EASY_013",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the best way to handle workplace conflict?",
-        "options": [
-          "Avoid it completely",
-          "Address it directly and professionally",
-          "Complain to others",
-          "Ignore it"
-        ],
-        "correct_answer": "Address it directly and professionally",
-        "keywords": ["conflict resolution", "professionalism", "communication"],
-        "track": "non-technical"
-      },
-      {
-        "id": "GQ_EASY_014",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these demonstrates adaptability?",
-        "options": [
-          "Refusing to change",
-          "Learning new skills when needed",
-          "Complaining about changes",
-          "Sticking to old methods"
-        ],
-        "correct_answer": "Learning new skills when needed",
-        "keywords": ["adaptability", "flexibility", "learning"],
-        "track": "non-technical"
-      },
-      {
-        "id": "GQ_EASY_015",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the purpose of goal-setting?",
-        "options": [
-          "To create more work",
-          "To provide direction and motivation",
-          "To make things more difficult",
-          "To limit creativity"
-        ],
-        "correct_answer": "To provide direction and motivation",
-        "keywords": ["goal-setting", "motivation", "planning"],
+        "correct_answer": "Empathy, clear ownership, realistic timelines, and follow-through",
+        "explanation": "Owning the issue with empathy and clear updates preserves client trust.",
         "track": "non-technical"
       }
     ],
     "medium": [
       {
-        "id": "GQ_MEDIUM_001",
+        "id": "GQ_TECH_M1",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "Which design pattern allows for creating families of related objects?",
+        "question": "What is the average-case time complexity of looking up a key in a hash table?",
         "options": [
-          "Observer Pattern",
-          "Factory Pattern",
-          "Strategy Pattern",
-          "Decorator Pattern"
+          "O(1)",
+          "O(log n)",
+          "O(n)",
+          "O(n log n)"
         ],
-        "correct_answer": "Factory Pattern",
-        "keywords": ["design patterns", "factory", "object creation"],
+        "correct_answer": "O(1)",
+        "explanation": "With a good hash function and load factor, hash table lookups take constant O(1) average time.",
         "track": "technical"
       },
       {
-        "id": "GQ_MEDIUM_002",
+        "id": "GQ_TECH_M2",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What is the time complexity of binary search?",
+        "question": "Which HTTP status code indicates a request succeeded and created a new resource?",
         "options": [
-          "O(n)",
-          "O(n^2)",
+          "201 Created",
+          "204 No Content",
+          "304 Not Modified",
+          "409 Conflict"
+        ],
+        "correct_answer": "201 Created",
+        "explanation": "201 Created signals that a request has been fulfilled and resulted in a new resource.",
+        "track": "technical"
+      },
+      {
+        "id": "GQ_TECH_M3",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Why should passwords be stored using salted slow hashes like bcrypt or Argon2 rather than plain SHA-256?",
+        "options": [
+          "Salting stops rainbow-table attacks and slow key stretching resists brute-force guessing",
+          "SHA-256 is reversible into plaintext",
+          "bcrypt compresses passwords to save database space",
+          "Salted hashes allow admins to email users their original password"
+        ],
+        "correct_answer": "Salting stops rainbow-table attacks and slow key stretching resists brute-force guessing",
+        "explanation": "Unique salts block precomputed tables, while deliberate work factors slow down GPU cracking.",
+        "track": "technical"
+      },
+      {
+        "id": "GQ_TECH_M4",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "In Git, what is the primary difference between `git merge` and `git rebase`?",
+        "options": [
+          "Merge preserves branch history with a merge commit; rebase replays commits linearly onto another base",
+          "Rebase deletes remote branches automatically",
+          "Merge cannot resolve conflicts",
+          "Rebase only works on untracked files"
+        ],
+        "correct_answer": "Merge preserves branch history with a merge commit; rebase replays commits linearly onto another base",
+        "explanation": "Merge records branch divergence with a merge commit, whereas rebase creates a linear commit sequence.",
+        "track": "technical"
+      },
+      {
+        "id": "GQ_TECH_M5",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What problem does a database index primarily solve, and what is its trade-off?",
+        "options": [
+          "Speeds up SELECT/WHERE lookups at the cost of extra disk space and slightly slower writes",
+          "Prevents all SQL injection vulnerabilities automatically",
+          "Eliminates the need for primary keys",
+          "Automatically shards tables across servers"
+        ],
+        "correct_answer": "Speeds up SELECT/WHERE lookups at the cost of extra disk space and slightly slower writes",
+        "explanation": "Indexes accelerate reads using B-tree/hash structures but must be updated on inserts/updates/deletes.",
+        "track": "technical"
+      },
+      {
+        "id": "GQ_TECH_M6",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What is the time complexity of binary search on a sorted array of N elements?",
+        "options": [
           "O(log n)",
-          "O(1)"
+          "O(1)",
+          "O(n)",
+          "O(n^2)"
         ],
         "correct_answer": "O(log n)",
-        "keywords": ["algorithms", "binary search", "time complexity"],
+        "explanation": "Binary search halves the remaining search space on each comparison.",
         "track": "technical"
       },
       {
-        "id": "GQ_MEDIUM_005",
+        "id": "GQ_NTECH_M1",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What is the difference between sympathy and empathy?",
+        "question": "In the STAR interview framework, what does each letter represent?",
         "options": [
-          "They are the same thing",
-          "Sympathy is feeling sorry for someone, empathy is understanding their feelings",
-          "Empathy is feeling sorry for someone, sympathy is understanding their feelings",
-          "They both involve taking action to help"
+          "Situation, Task, Action, Result",
+          "Strategy, Timeline, Analysis, Review",
+          "Scope, Target, Alignment, Risk",
+          "Summary, Topic, Argument, Resolution"
         ],
-        "correct_answer": "Sympathy is feeling sorry for someone, empathy is understanding their feelings",
-        "keywords": ["communication", "empathy", "sympathy", "emotional intelligence"],
+        "correct_answer": "Situation, Task, Action, Result",
+        "explanation": "STAR structures behavioral answers clearly around context, responsibility, actions taken, and measurable outcomes.",
         "track": "non-technical"
       },
       {
-        "id": "GQ_MEDIUM_006",
+        "id": "GQ_NTECH_M2",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What is 'emotional intelligence' primarily about?",
+        "question": "When a critical project milestone is at risk of slipping, what should a project owner do first?",
         "options": [
-          "Technical skills",
-          "Managing emotions and relationships",
-          "Physical fitness",
-          "Financial knowledge"
+          "Communicate early to stakeholders with root cause and concrete recovery options",
+          "Wait until the deadline passes before mentioning any delay",
+          "Quietly drop quality reviews to hit the date",
+          "Reassign blame in public channels"
         ],
-        "correct_answer": "Managing emotions and relationships",
-        "keywords": ["emotional intelligence", "EQ", "relationships", "self-awareness"],
+        "correct_answer": "Communicate early to stakeholders with root cause and concrete recovery options",
+        "explanation": "Early transparent communication paired with trade-off options preserves trust and allows timely adjustments.",
         "track": "non-technical"
       },
       {
-        "id": "GQ_MEDIUM_007",
+        "id": "GQ_NTECH_M3",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What is the 'halo effect' in communication?",
+        "question": "In negotiation, what is your BATNA?",
         "options": [
-          "When someone is literally surrounded by light",
-          "When one positive trait influences the perception of other traits",
-          "When someone speaks too loudly",
-          "When communication happens outdoors"
+          "Best Alternative to a Negotiated Agreement\u2014your fallback option if talks fail",
+          "Budget Allocation Target for New Accounts",
+          "Baseline Agreement Terms Needed Always",
+          "Binding Arbitration Trigger Notice"
         ],
-        "correct_answer": "When one positive trait influences the perception of other traits",
-        "keywords": ["communication", "halo effect", "perception", "bias"],
+        "correct_answer": "Best Alternative to a Negotiated Agreement\u2014your fallback option if talks fail",
+        "explanation": "Knowing your BATNA determines your walk-away point and negotiating leverage.",
         "track": "non-technical"
       },
       {
-        "id": "GQ_MEDIUM_008",
+        "id": "GQ_NTECH_M4",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What is the best approach to giving constructive feedback?",
+        "question": "How does the Eisenhower Matrix classify tasks?",
         "options": [
-          "Focus on the person's character",
-          "Be specific about behavior and its impact",
-          "Give feedback in front of others",
-          "Delay feedback as long as possible"
+          "By Urgency and Importance into four quadrants (Do, Schedule, Delegate, Eliminate)",
+          "By alphabetical order and file size",
+          "By salary grade of the requester",
+          "By time of day only"
         ],
-        "correct_answer": "Be specific about behavior and its impact",
-        "keywords": ["feedback", "communication", "constructive", "performance"],
+        "correct_answer": "By Urgency and Importance into four quadrants (Do, Schedule, Delegate, Eliminate)",
+        "explanation": "Separating urgent noise from truly important strategic work keeps focus on high-impact goals.",
         "track": "non-technical"
       },
       {
-        "id": "GQ_MEDIUM_009",
+        "id": "GQ_NTECH_M5",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What is 'active listening'?",
+        "question": "What does psychological safety in a team mean?",
         "options": [
-          "Just hearing what someone says",
-          "Paying full attention, reflecting, clarifying, and responding appropriately",
-          "Interrupting to show engagement",
-          "Only focusing on the speaker's words"
+          "Members feel safe to speak up, ask questions, and admit mistakes without fear of humiliation",
+          "No deadlines or performance standards exist",
+          "Everyone agrees on every decision without debate",
+          "Managers avoid giving constructive feedback"
         ],
-        "correct_answer": "Paying full attention, reflecting, clarifying, and responding appropriately",
-        "keywords": ["communication", "active listening", "attention", "engagement"],
+        "correct_answer": "Members feel safe to speak up, ask questions, and admit mistakes without fear of humiliation",
+        "explanation": "Psychological safety encourages candor, early risk surfacing, and rapid team learning.",
         "track": "non-technical"
       },
       {
-        "id": "GQ_MEDIUM_010",
+        "id": "GQ_NTECH_M6",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What is the difference between 'assertive' and 'aggressive' communication?",
+        "question": "Which root-cause technique asks 'Why?' iteratively to look past surface symptoms?",
         "options": [
-          "There is no difference",
-          "Assertive is expressing yourself respectfully, aggressive is disregarding others' feelings",
-          "Aggressive is expressing yourself respectfully, assertive is disregarding others' feelings",
-          "Both are positive forms of communication"
+          "The 5 Whys technique",
+          "Random sampling",
+          "Sunk-cost budgeting",
+          "Single-point estimation"
         ],
-        "correct_answer": "Assertive is expressing yourself respectfully, aggressive is disregarding others' feelings",
-        "keywords": ["communication", "assertive", "aggressive", "respect"],
-        "track": "non-technical"
-      },
-      {
-        "id": "GQ_MEDIUM_011",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What is 'cognitive load' in communication?",
-        "options": [
-          "The physical weight of communication devices",
-          "The mental effort required to process information, which can impact comprehension",
-          "The amount of information in a message",
-          "The time it takes to communicate"
-        ],
-        "correct_answer": "The mental effort required to process information, which can impact comprehension",
-        "keywords": ["communication", "cognitive load", "mental effort", "comprehension"],
-        "track": "non-technical"
-      },
-      {
-        "id": "GQ_MEDIUM_012",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What is the 'Pygmalion effect' in professional settings?",
-        "options": [
-          "When expectations lead to self-fulfilling prophecies",
-          "When people dress up for professional meetings",
-          "When communication is too formal",
-          "When people don't meet expectations"
-        ],
-        "correct_answer": "When expectations lead to self-fulfilling prophecies",
-        "keywords": ["communication", "Pygmalion effect", "expectations", "performance"],
-        "track": "non-technical"
-      },
-      {
-        "id": "GQ_MEDIUM_013",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What is 'selective perception' in communication?",
-        "options": [
-          "Only listening to certain people",
-          "The tendency to perceive what we expect to perceive based on our experiences and beliefs",
-          "Choosing which communication channels to use",
-          "Only communicating with selected individuals"
-        ],
-        "correct_answer": "The tendency to perceive what we expect to perceive based on our experiences and beliefs",
-        "keywords": ["communication", "selective perception", "bias", "interpretation"],
-        "track": "non-technical"
-      },
-      {
-        "id": "GQ_MEDIUM_014",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What is the difference between 'high-context' and 'low-context' communication cultures?",
-        "options": [
-          "High-context uses more words, low-context uses fewer words",
-          "High-context relies on context and non-verbal cues, low-context relies on explicit verbal communication",
-          "High-context is formal, low-context is informal",
-          "High-context is emotional, low-context is logical"
-        ],
-        "correct_answer": "High-context relies on context and non-verbal cues, low-context relies on explicit verbal communication",
-        "keywords": ["communication", "high-context", "low-context", "culture", "cultural communication"],
+        "correct_answer": "The 5 Whys technique",
+        "explanation": "Repeatedly asking why a symptom occurred uncovers systemic process causes.",
         "track": "non-technical"
       }
     ],
     "advanced": [
       {
-        "id": "GQ_ADVANCED_001",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the CAP theorem and its implications for distributed systems.",
-        "keywords": ["distributed systems", "cap theorem", "consistency", "availability", "partition tolerance"],
-        "track": "technical"
-      },
-      {
-        "id": "GQ_ADVANCED_002",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe the differences between horizontal and vertical scaling, and when you would use each approach.",
-        "keywords": ["scaling", "horizontal", "vertical", "architecture"],
-        "track": "technical"
-      },
-      {
-        "id": "GQ_ADVANCED_005",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the role of emotional regulation in effective communication. How do emotions influence the encoding, transmission, and decoding of messages in interpersonal communication?",
-        "keywords": ["communication", "emotional regulation", "interpersonal", "encoding", "decoding", "emotional intelligence"],
-        "track": "non-technical"
-      },
-      {
-        "id": "GQ_ADVANCED_006",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the concept of 'organizational communication climate' and its impact on employee engagement, productivity, and retention. How can leaders shape a positive communication climate?",
-        "keywords": ["communication", "organizational climate", "leadership", "engagement", "productivity", "culture"],
-        "track": "non-technical"
-      },
-      {
-        "id": "GQ_ADVANCED_007",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe the relationship between cognitive biases and communication effectiveness. How do biases like confirmation bias, anchoring, and availability heuristic affect message creation and interpretation?",
-        "keywords": ["communication", "cognitive biases", "confirmation bias", "anchoring", "availability heuristic", "perception"],
-        "track": "non-technical"
-      },
-      {
-        "id": "GQ_ADVANCED_008",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the concept of 'cultural intelligence' in communication and its importance in global business environments. How does cultural intelligence differ from cultural knowledge?",
-        "keywords": ["communication", "cultural intelligence", "global business", "cross-cultural", "diversity", "inclusion"],
-        "track": "non-technical"
-      },
-      {
-        "id": "GQ_ADVANCED_009",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the concept of 'relational dialectics' in communication. How do tensions between contradictory needs (autonomy/connection, openness/protection, novelty/predictability) affect communication in personal and professional relationships?",
-        "keywords": ["communication", "relational dialectics", "relationships", "contradictions", "tensions", "interpersonal"],
-        "track": "non-technical"
-      },
-      {
-        "id": "GQ_ADVANCED_010",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain how 'power dynamics' influence communication patterns in organizations. How do status, hierarchy, and authority affect the flow of information and decision-making processes?",
-        "keywords": ["communication", "power dynamics", "organizational communication", "hierarchy", "authority", "information flow"],
-        "track": "non-technical"
-      },
-      {
-        "id": "GQ_ADVANCED_011",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe the impact of 'nonverbal leakage' on communication authenticity. How do unconscious nonverbal cues reveal true feelings and intentions, and how can one become more aware of their own nonverbal communication?",
-        "keywords": ["communication", "nonverbal leakage", "authenticity", "body language", "deception", "awareness"],
-        "track": "non-technical"
-      },
-      {
-        "id": "GQ_ADVANCED_012",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the role of 'metacommunication' in conflict resolution. How do messages about messages influence the outcome of difficult conversations and negotiations?",
-        "keywords": ["communication", "metacommunication", "conflict resolution", "negotiation", "feedback", "communication about communication"],
-        "track": "non-technical"
-      },
-      {
-        "id": "GQ_ADVANCED_013",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the concept of 'discourse analysis' and its application in understanding power structures, social identities, and cultural norms in communication. How can analyzing language reveal hidden assumptions and biases?",
-        "keywords": ["communication", "discourse analysis", "power structures", "social identity", "language", "bias"],
-        "track": "non-technical"
-      },
-      {
-        "id": "GQ_ADVANCED_014",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze how 'groupthink' affects communication patterns in teams and organizations. What communication strategies can be employed to encourage dissent and critical thinking?",
-        "keywords": ["communication", "groupthink", "team communication", "critical thinking", "dissent", "decision-making"],
-        "track": "non-technical"
-      },
-      {
-        "id": "GQ_EASY_004",
+        "id": "GQ_TECH_A1",
         "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does CSS stand for?",
-        "options": [
-          "Cascading Style Sheets",
-          "Computer Style Sheets",
-          "Creative Style Sheets",
-          "Colorful Style Sheets"
-        ],
-        "correct_answer": "Cascading Style Sheets",
-        "keywords": ["css", "web", "styling"],
-        "track": "technical"
-      },
-      {
-        "id": "GQ_EASY_005",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a version control system?",
-        "options": [
-          "Git",
-          "HTML",
-          "CSS",
-          "JavaScript"
-        ],
-        "correct_answer": "Git",
-        "keywords": ["git", "version control", "development"],
-        "track": "technical"
-      },
-      {
-        "id": "GQ_MEDIUM_003",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What is the time complexity of accessing an element in an array by index?",
-        "options": [
-          "O(n)",
-          "O(log n)",
-          "O(1)",
-          "O(n^2)"
-        ],
-        "correct_answer": "O(1)",
-        "keywords": ["arrays", "complexity", "data structures"],
-        "track": "technical"
-      },
-      {
-        "id": "GQ_MEDIUM_004",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "Which sorting algorithm has the best average-case time complexity?",
-        "options": [
-          "Bubble Sort",
-          "Quick Sort",
-          "Selection Sort",
-          "Insertion Sort"
-        ],
-        "correct_answer": "Quick Sort",
-        "keywords": ["sorting", "algorithms", "complexity"],
-        "track": "technical"
-      },
-      {
-        "id": "GQ_ADVANCED_003",
-        "type": "open",
         "difficulty": "advanced",
-        "question": "Explain the trade-offs between using SQL and NoSQL databases in a high-traffic web application.",
-        "keywords": ["databases", "sql", "nosql", "scalability"],
+        "question": "According to the CAP theorem, during a network partition a distributed data store must choose between:",
+        "options": [
+          "Consistency (linearizability) and Availability",
+          "Compression and Authentication",
+          "CPU speed and Disk encryption",
+          "Caching and Load Balancing"
+        ],
+        "correct_answer": "Consistency (linearizability) and Availability",
+        "explanation": "When a network partition (P) occurs, nodes cannot both serve every request (A) and guarantee every read sees the latest write (C).",
         "track": "technical"
       },
       {
-        "id": "GQ_ADVANCED_004",
-        "type": "open",
+        "id": "GQ_TECH_A2",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "How would you design a system to handle millions of concurrent users? Discuss key architectural patterns and technologies.",
-        "keywords": ["system design", "scalability", "architecture"],
+        "question": "What is the N+1 query problem in ORM-backed web applications, and how is it solved?",
+        "options": [
+          "Fetching a list of N parents then firing N extra queries for children; solved with eager/batch loading (JOIN or IN)",
+          "Creating N+1 database tables for every user",
+          "Running queries without TLS certificates",
+          "Storing integer IDs as strings"
+        ],
+        "correct_answer": "Fetching a list of N parents then firing N extra queries for children; solved with eager/batch loading (JOIN or IN)",
+        "explanation": "Batching or eager-loading child records eliminates excessive database round trips.",
         "track": "technical"
+      },
+      {
+        "id": "GQ_TECH_A3",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "Why are idempotency keys critical in payment and webhook APIs?",
+        "options": [
+          "They allow clients to safely retry failed network requests without processing duplicate charges",
+          "They compress JSON payloads automatically",
+          "They bypass authentication checks for faster latency",
+          "They replace database transactions"
+        ],
+        "correct_answer": "They allow clients to safely retry failed network requests without processing duplicate charges",
+        "explanation": "Idempotency keys let servers recognize retried requests and return the original outcome safely.",
+        "track": "technical"
+      },
+      {
+        "id": "GQ_TECH_A4",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "What does a Circuit Breaker pattern prevent in a microservice architecture?",
+        "options": [
+          "Cascading thread/connection exhaustion when a downstream dependency is slow or failing",
+          "Syntax errors during TypeScript compilation",
+          "CSS layout shifts on mobile screens",
+          "Duplicate Git branch names"
+        ],
+        "correct_answer": "Cascading thread/connection exhaustion when a downstream dependency is slow or failing",
+        "explanation": "A circuit breaker fails fast once error thresholds trip, giving downstream services time to recover.",
+        "track": "technical"
+      },
+      {
+        "id": "GQ_TECH_A5",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "In machine learning, what causes 'data leakage' and why is it dangerous?",
+        "options": [
+          "Training features include future or target-derived information unavailable at inference time, inflating test metrics falsely",
+          "Using too many CPU cores during training",
+          "Saving weights in float32 instead of float16",
+          "Shuffling rows before train-test split on non-time-series data"
+        ],
+        "correct_answer": "Training features include future or target-derived information unavailable at inference time, inflating test metrics falsely",
+        "explanation": "Data leakage produces deceptive offline accuracy that collapses in real production predictions.",
+        "track": "technical"
+      },
+      {
+        "id": "GQ_TECH_A6",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "What is the purpose of a Read Replica vs Database Sharding?",
+        "options": [
+          "Read replicas scale read traffic via replication copies; sharding partitions write/storage load across independent nodes",
+          "Read replicas replace backups completely; sharding disables indexes",
+          "Both only work for in-memory caches",
+          "Sharding duplicates all rows onto every server"
+        ],
+        "correct_answer": "Read replicas scale read traffic via replication copies; sharding partitions write/storage load across independent nodes",
+        "explanation": "Replicas distribute read queries, while horizontal sharding splits data keys to scale write capacity and storage.",
+        "track": "technical"
+      },
+      {
+        "id": "GQ_NTECH_A1",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "During a major organizational change, what most reliably drives lasting adoption?",
+        "options": [
+          "Clear 'why' communication, sponsor alignment, manager enablement, and feedback loops",
+          "Sending a single policy email on launch day without training",
+          "Waiting for resistance to disappear before explaining goals",
+          "Measuring compliance only by slide-deck views"
+        ],
+        "correct_answer": "Clear 'why' communication, sponsor alignment, manager enablement, and feedback loops",
+        "explanation": "Structured change management addresses motivation, capability, and reinforcement.",
+        "track": "non-technical"
+      },
+      {
+        "id": "GQ_NTECH_A2",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "When two senior stakeholders hold conflicting goals for the same initiative, what is the strongest leadership move?",
+        "options": [
+          "Reframe around shared business outcomes, surface explicit trade-offs, and facilitate a data-backed decision",
+          "Promise both stakeholders contradictory deliverables privately",
+          "Delay the decision indefinitely until one leaves",
+          "Choose randomly without documenting rationale"
+        ],
+        "correct_answer": "Reframe around shared business outcomes, surface explicit trade-offs, and facilitate a data-backed decision",
+        "explanation": "Anchoring on shared outcomes and transparent trade-offs turns political conflict into joint problem solving.",
+        "track": "non-technical"
+      },
+      {
+        "id": "GQ_NTECH_A3",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "What is the key difference between correlation and causation in executive analytics?",
+        "options": [
+          "Correlation shows two metrics move together; causation proves changing one directly drives the other without confounders",
+          "Correlation always proves causation when sample size exceeds 100",
+          "Causation requires zero control baselines",
+          "They mean the exact same thing in business reporting"
+        ],
+        "correct_answer": "Correlation shows two metrics move together; causation proves changing one directly drives the other without confounders",
+        "explanation": "Confounding variables can correlate two metrics without one causing the other; experiments isolate causality.",
+        "track": "non-technical"
+      },
+      {
+        "id": "GQ_NTECH_A4",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "In strategic planning, why is explicitly defining what an organization will NOT do essential?",
+        "options": [
+          "It prevents resource dilution and keeps execution focused on core differentiating bets",
+          "It reduces communication with customers",
+          "It eliminates the need to monitor competitor moves",
+          "It guarantees zero operational risk"
+        ],
+        "correct_answer": "It prevents resource dilution and keeps execution focused on core differentiating bets",
+        "explanation": "Strategy requires trade-offs; trying to pursue everything weakens execution quality.",
+        "track": "non-technical"
+      },
+      {
+        "id": "GQ_NTECH_A5",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "What makes a post-incident (postmortem) review truly effective at preventing repeat failures?",
+        "options": [
+          "Blameless analysis of systemic triggers followed by tracked, owned preventive action items",
+          "Assigning blame to the last person who touched the process",
+          "Archiving the notes without updating SOPs or checklists",
+          "Only reviewing incidents that caused financial fines"
+        ],
+        "correct_answer": "Blameless analysis of systemic triggers followed by tracked, owned preventive action items",
+        "explanation": "Blameless postmortems encourage honest disclosure of systemic weaknesses so real fixes happen.",
+        "track": "non-technical"
+      },
+      {
+        "id": "GQ_NTECH_A6",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "When evaluating a strategic vendor partnership, why is Total Cost of Ownership (TCO) superior to license price alone?",
+        "options": [
+          "TCO captures implementation, training, integration, switching costs, and ongoing support alongside license fees",
+          "TCO ignores SLA penalties and support expenses",
+          "TCO only measures initial setup fees",
+          "License price always equals 100% of vendor cost"
+        ],
+        "correct_answer": "TCO captures implementation, training, integration, switching costs, and ongoing support alongside license fees",
+        "explanation": "Comparing TCO avoids hidden implementation and operational costs over the contract lifecycle.",
+        "track": "non-technical"
       }
     ]
-  },
-  "mcq": [
-    {
-      "id": "MCQ_GEN_001",
-      "type": "mcq",
-      "difficulty": "easy",
-      "question": "What is the primary purpose of an algorithm?",
-      "options": [
-        "To store data",
-        "To solve a problem in a finite number of steps",
-        "To create user interfaces",
-        "To manage databases"
-      ],
-      "answer": "To solve a problem in a finite number of steps",
-      "explanation": "An algorithm is a step-by-step procedure for solving a problem or completing a task.",
-      "track": "technical"
-    },
-    {
-      "id": "MCQ_GEN_002",
-      "type": "mcq",
-      "difficulty": "medium",
-      "question": "Which data structure uses LIFO (Last In, First Out) principle?",
-      "options": [
-        "Queue",
-        "Array",
-        "Stack",
-        "Linked List"
-      ],
-      "answer": "Stack",
-      "explanation": "A stack follows the LIFO principle where the last element added is the first one to be removed.",
-      "track": "technical"
-    },
-    {
-      "id": "MCQ_GEN_003",
-      "type": "mcq",
-      "difficulty": "hard",
-      "question": "What is the time complexity of binary search in a sorted array?",
-      "options": [
-        "O(n)",
-        "O(n^2)",
-        "O(log n)",
-        "O(1)"
-      ],
-      "answer": "O(log n)",
-      "explanation": "Binary search divides the search space in half at each step, resulting in logarithmic time complexity.",
-      "track": "technical"
-    },
-    {
-      "id": "MCQ_GEN_004",
-      "type": "mcq",
-      "difficulty": "easy",
-      "question": "What is the most important aspect of effective teamwork?",
-      "options": [
-        "Individual recognition",
-        "Clear communication and shared goals",
-        "Competition among members",
-        "Working independently"
-      ],
-      "answer": "Clear communication and shared goals",
-      "explanation": "Effective teamwork requires clear communication and alignment on shared goals to achieve success.",
-      "track": "non-technical"
-    },
-    {
-      "id": "MCQ_GEN_005",
-      "type": "mcq",
-      "difficulty": "medium",
-      "question": "How should you handle a conflict between team members?",
-      "options": [
-        "Ignore it",
-        "Take sides immediately",
-        "Facilitate a discussion to understand both perspectives",
-        "Report to management immediately"
-      ],
-      "answer": "Facilitate a discussion to understand both perspectives",
-      "explanation": "Addressing conflicts involves understanding all perspectives and facilitating resolution.",
-      "track": "non-technical"
-    },
-    {
-      "id": "MCQ_GEN_006",
-      "type": "mcq",
-      "difficulty": "hard",
-      "question": "What is the most effective approach to managing change in an organization?",
-      "options": [
-        "Enforce changes without explanation",
-        "Involve stakeholders in the change process and communicate clearly",
-        "Make changes quickly without notice",
-        "Avoid making changes"
-      ],
-      "answer": "Involve stakeholders in the change process and communicate clearly",
-      "explanation": "Successful change management involves stakeholder engagement and clear communication.",
-      "track": "non-technical"
-    }
-  ]
+  }
 }

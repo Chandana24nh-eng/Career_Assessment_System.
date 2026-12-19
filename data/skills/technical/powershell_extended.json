@@ -1,0 +1,619 @@
+{
+  "skill_name": "PowerShell",
+  "skill_id": "powershell",
+  "track": "technical",
+  "description": "Technical assessment questions for PowerShell",
+  "questions": {
+    "easy": [
+      {
+        "id": "TECH_POWERSHELL_EASY_01",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the primary purpose of PowerShell?",
+        "options": [
+          "Building autonomous physical systems that sense, plan, and act in the real world",
+          "Automating windows and cross-platform administration with object-oriented pipelines",
+          "Crafting touch-friendly, responsive interfaces tailored to small screens and gestures",
+          "Extracting structured meaning from images and video streams"
+        ],
+        "correct_answer": "Automating windows and cross-platform administration with object-oriented pipelines",
+        "explanation": "PowerShell focuses on automating Windows and cross-platform administration with object-oriented pipelines.",
+        "keywords": [
+          "powershell",
+          "fundamentals",
+          "purpose"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_POWERSHELL_EASY_02",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which tools, elements, or concepts are most directly associated with PowerShell?",
+        "options": [
+          "Reorder Point, Safety Stock, FIFO/LIFO, and ABC Analysis",
+          "SIEM alerts, EDR, IOCs, and MITRE ATT&CK",
+          "Cmdlets (Verb-Noun), Pipelines, and Scripts",
+          "Power Query, Star Schema, DAX measures, and Visualizations"
+        ],
+        "correct_answer": "Cmdlets (Verb-Noun), Pipelines, and Scripts",
+        "explanation": "PowerShell commonly relies on Cmdlets (Verb-Noun), Pipelines, and Scripts.",
+        "keywords": [
+          "powershell",
+          "tools",
+          "basics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_POWERSHELL_EASY_03",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which foundational concept is central to understanding PowerShell?",
+        "options": [
+          "Mean/median/variance, outlier detection, and trend identification",
+          "Schematic capture, footprints, trace width for current, and silkscreen labels",
+          "Passing structured .net objects rather than raw text between cmdlets",
+          "Data dictionary objects, internal tables, and modularization (subroutines/methods)"
+        ],
+        "correct_answer": "Passing structured .net objects rather than raw text between cmdlets",
+        "explanation": "A core foundation of PowerShell is passing structured .NET objects rather than raw text between cmdlets.",
+        "keywords": [
+          "powershell",
+          "core",
+          "concept"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_POWERSHELL_EASY_04",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which practice is recommended as a standard best practice in PowerShell?",
+        "options": [
+          "Confirming time zones explicitly in calendar invites and leaving transition buffers",
+          "Automating backups with verified restore drills and strict audit logging",
+          "Using approved verb-noun naming and -whatif before destructive commands",
+          "Designing mechanical, electrical, and software interfaces concurrently"
+        ],
+        "correct_answer": "Using approved verb-noun naming and -whatif before destructive commands",
+        "explanation": "In PowerShell, using approved Verb-Noun naming and -WhatIf before destructive commands helps ensure consistent, reliable outcomes.",
+        "keywords": [
+          "powershell",
+          "best-practice"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_POWERSHELL_EASY_05",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which metric or standard is commonly tracked to evaluate success in PowerShell?",
+        "options": [
+          "Script reliability and automation speed",
+          "Pod availability and scheduling latency",
+          "Handshake latency and protocol compliance",
+          "Launch time and arc retain cycle count"
+        ],
+        "correct_answer": "Script reliability and automation speed",
+        "explanation": "Script reliability and automation speed is a standard indicator used to assess PowerShell.",
+        "keywords": [
+          "powershell",
+          "metrics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_POWERSHELL_EASY_06",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "When starting a task involving PowerShell, what should you prioritize first?",
+        "options": [
+          "Skipping validation and ignoring script reliability and automation speed",
+          "Applying random changes without checking requirements or inputs",
+          "Replacing Cmdlets (Verb-Noun), Pipelines, and Scripts with unverified manual guesswork",
+          "Understanding passing structured .NET objects rather than raw text between cmdlets and applying using approved Verb-Noun naming and -WhatIf before destructive commands"
+        ],
+        "correct_answer": "Understanding passing structured .NET objects rather than raw text between cmdlets and applying using approved Verb-Noun naming and -WhatIf before destructive commands",
+        "explanation": "Effective work in PowerShell starts with understanding passing structured .NET objects rather than raw text between cmdlets and following using approved Verb-Noun naming and -WhatIf before destructive commands.",
+        "keywords": [
+          "powershell",
+          "getting-started"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_POWERSHELL_EASY_07",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "In a team setting, why is PowerShell valuable?",
+        "options": [
+          "It directly supports automating Windows and cross-platform administration with object-oriented pipelines",
+          "It eliminates the need for any communication or documentation",
+          "It replaces all testing, verification, and peer review",
+          "It guarantees zero planning is ever required on a project"
+        ],
+        "correct_answer": "It directly supports automating Windows and cross-platform administration with object-oriented pipelines",
+        "explanation": "Teams rely on PowerShell specifically because it enables automating Windows and cross-platform administration with object-oriented pipelines.",
+        "keywords": [
+          "powershell",
+          "team-value"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_POWERSHELL_EASY_08",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which statement accurately describes a basic building block of PowerShell?",
+        "options": [
+          "It avoids Cmdlets (Verb-Noun), Pipelines, and Scripts completely in favor of undocumented shortcuts",
+          "It operates without any structured rules, inputs, or feedback",
+          "It combines Cmdlets (Verb-Noun), Pipelines, and Scripts to achieve automating Windows and cross-platform administration with object-oriented pipelines",
+          "It is only useful when script reliability and automation speed is completely ignored"
+        ],
+        "correct_answer": "It combines Cmdlets (Verb-Noun), Pipelines, and Scripts to achieve automating Windows and cross-platform administration with object-oriented pipelines",
+        "explanation": "PowerShell uses Cmdlets (Verb-Noun), Pipelines, and Scripts in a structured way to achieve automating Windows and cross-platform administration with object-oriented pipelines.",
+        "keywords": [
+          "powershell",
+          "building-blocks"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_POWERSHELL_EASY_09",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What indicates a healthy baseline implementation of PowerShell?",
+        "options": [
+          "Leaving configurations and expectations undocumented",
+          "Bypassing quality checks to rush initial delivery",
+          "Consistent use of using approved Verb-Noun naming and -WhatIf before destructive commands with positive script reliability and automation speed",
+          "Frequent ad-hoc fixes without tracking root causes"
+        ],
+        "correct_answer": "Consistent use of using approved Verb-Noun naming and -WhatIf before destructive commands with positive script reliability and automation speed",
+        "explanation": "A strong baseline in PowerShell demonstrates using approved Verb-Noun naming and -WhatIf before destructive commands and healthy script reliability and automation speed.",
+        "keywords": [
+          "powershell",
+          "baseline"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_POWERSHELL_EASY_10",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which of the following would be considered a common beginner mistake in PowerShell?",
+        "options": [
+          "Neglecting passing structured .NET objects rather than raw text between cmdlets and failing to apply using approved Verb-Noun naming and -WhatIf before destructive commands",
+          "Aligning deliverables with automating Windows and cross-platform administration with object-oriented pipelines",
+          "Monitoring script reliability and automation speed to confirm outcomes",
+          "Carefully utilizing Cmdlets (Verb-Noun), Pipelines, and Scripts according to established standards"
+        ],
+        "correct_answer": "Neglecting passing structured .NET objects rather than raw text between cmdlets and failing to apply using approved Verb-Noun naming and -WhatIf before destructive commands",
+        "explanation": "Beginners often overlook passing structured .NET objects rather than raw text between cmdlets or skip using approved Verb-Noun naming and -WhatIf before destructive commands, causing preventable errors.",
+        "keywords": [
+          "powershell",
+          "mistakes"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ],
+    "medium": [
+      {
+        "id": "TECH_POWERSHELL_MED_01",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which intermediate technique or mechanism is essential for effective PowerShell?",
+        "options": [
+          "Optimizing load consolidation, carrier slas, and cold-chain/special handling",
+          "Where-object, select-object, error handling (try/catch), and remote sessions (winrm)",
+          "Batch normalization, dropout, adam optimization, and transfer learning",
+          "Window functions, ctes, subqueries, and composite index design"
+        ],
+        "correct_answer": "Where-object, select-object, error handling (try/catch), and remote sessions (winrm)",
+        "explanation": "At an intermediate level, PowerShell requires mastering Where-Object, Select-Object, error handling (Try/Catch), and remote sessions (WinRM).",
+        "keywords": [
+          "powershell",
+          "intermediate",
+          "technique"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_POWERSHELL_MED_02",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "When applying PowerShell to a real project, how does Where-Object help?",
+        "options": [
+          "It intentionally increases complexity with no measurable benefit",
+          "It improves reliability and supports automating Windows and cross-platform administration with object-oriented pipelines",
+          "It prevents other team members from reviewing your work",
+          "It removes the need to measure script reliability and automation speed"
+        ],
+        "correct_answer": "It improves reliability and supports automating Windows and cross-platform administration with object-oriented pipelines",
+        "explanation": "Using Where-Object strengthens execution and directly supports automating Windows and cross-platform administration with object-oriented pipelines.",
+        "keywords": [
+          "powershell",
+          "application"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_POWERSHELL_MED_03",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "If quality drops during a PowerShell workflow, what is the most effective diagnostic step?",
+        "options": [
+          "Review how Cmdlets (Verb-Noun), Pipelines, and Scripts are applied and verify script reliability and automation speed",
+          "Proceed to final delivery without investigating the cause",
+          "Disable logging and metrics to speed up execution",
+          "Ignore edge cases since they rarely occur in testing"
+        ],
+        "correct_answer": "Review how Cmdlets (Verb-Noun), Pipelines, and Scripts are applied and verify script reliability and automation speed",
+        "explanation": "Checking Cmdlets (Verb-Noun), Pipelines, and Scripts usage and script reliability and automation speed quickly isolates where PowerShell is failing.",
+        "keywords": [
+          "powershell",
+          "diagnostics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_POWERSHELL_MED_04",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "How do Cmdlets (Verb-Noun), Pipelines, and Scripts relate to Where-Object in PowerShell?",
+        "options": [
+          "Cmdlets (Verb-Noun), Pipelines, and Scripts provide the concrete foundation for executing Where-Object",
+          "Cmdlets (Verb-Noun), Pipelines, and Scripts only apply after Where-Object is removed",
+          "Neither has any impact on project outcomes",
+          "They are mutually exclusive and cannot be used together"
+        ],
+        "correct_answer": "Cmdlets (Verb-Noun), Pipelines, and Scripts provide the concrete foundation for executing Where-Object",
+        "explanation": "Practitioners use Cmdlets (Verb-Noun), Pipelines, and Scripts to implement Where-Object effectively.",
+        "keywords": [
+          "powershell",
+          "integration"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_POWERSHELL_MED_05",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which approach best prevents recurring mistakes in PowerShell?",
+        "options": [
+          "Standardizing using approved Verb-Noun naming and -WhatIf before destructive commands and tracking script reliability and automation speed consistently",
+          "Making undocumented changes directly in final deliverables",
+          "Skipping peer review whenever timelines are tight",
+          "Relying solely on memory during high-pressure deadlines"
+        ],
+        "correct_answer": "Standardizing using approved Verb-Noun naming and -WhatIf before destructive commands and tracking script reliability and automation speed consistently",
+        "explanation": "Consistent using approved Verb-Noun naming and -WhatIf before destructive commands paired with script reliability and automation speed tracking prevents repeat defects.",
+        "keywords": [
+          "powershell",
+          "quality"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_POWERSHELL_MED_06",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which scenario shows proper intermediate mastery of PowerShell?",
+        "options": [
+          "Optimizing vanity outputs while ignoring core stakeholder needs",
+          "Copying unverified templates without adapting them to requirements",
+          "Working in isolation without validating assumptions",
+          "Applying Where-Object, Select-Object, error handling (Try/Catch), and remote sessions (WinRM) while upholding using approved Verb-Noun naming and -WhatIf before destructive commands"
+        ],
+        "correct_answer": "Applying Where-Object, Select-Object, error handling (Try/Catch), and remote sessions (WinRM) while upholding using approved Verb-Noun naming and -WhatIf before destructive commands",
+        "explanation": "Intermediate proficiency combines Where-Object, Select-Object, error handling (Try/Catch), and remote sessions (WinRM) with using approved Verb-Noun naming and -WhatIf before destructive commands.",
+        "keywords": [
+          "powershell",
+          "mastery"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_POWERSHELL_MED_07",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "When scaling PowerShell across a growing team, what becomes most critical?",
+        "options": [
+          "Allowing every team member to invent incompatible conventions",
+          "Clear standards around passing structured .NET objects rather than raw text between cmdlets and using approved Verb-Noun naming and -WhatIf before destructive commands",
+          "Hiding {metric} results from contributors",
+          "Removing all automated or peer verification steps"
+        ],
+        "correct_answer": "Clear standards around passing structured .NET objects rather than raw text between cmdlets and using approved Verb-Noun naming and -WhatIf before destructive commands",
+        "explanation": "Scaling PowerShell depends on shared standards for passing structured .NET objects rather than raw text between cmdlets and using approved Verb-Noun naming and -WhatIf before destructive commands.",
+        "keywords": [
+          "powershell",
+          "scaling"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_POWERSHELL_MED_08",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "During a review of PowerShell deliverables, which question is most important to ask?",
+        "options": [
+          "Does this satisfy using approved Verb-Noun naming and -WhatIf before destructive commands and measurably improve script reliability and automation speed?",
+          "How can we avoid documenting the rationale behind key choices?",
+          "Which verification steps can be skipped permanently?",
+          "Can we ship this without checking edge cases or requirements?"
+        ],
+        "correct_answer": "Does this satisfy using approved Verb-Noun naming and -WhatIf before destructive commands and measurably improve script reliability and automation speed?",
+        "explanation": "Effective reviews verify adherence to using approved Verb-Noun naming and -WhatIf before destructive commands and impact on script reliability and automation speed.",
+        "keywords": [
+          "powershell",
+          "review"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_POWERSHELL_MED_09",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which trade-off must practitioners manage regularly in PowerShell?",
+        "options": [
+          "Balancing delivery speed against using approved Verb-Noun naming and -WhatIf before destructive commands and script reliability and automation speed",
+          "Choosing between accurate results and complete guesswork",
+          "Avoiding all collaboration with adjacent roles",
+          "Deciding whether to track any requirements at all"
+        ],
+        "correct_answer": "Balancing delivery speed against using approved Verb-Noun naming and -WhatIf before destructive commands and script reliability and automation speed",
+        "explanation": "Real-world PowerShell requires balancing speed with using approved Verb-Noun naming and -WhatIf before destructive commands and strong script reliability and automation speed.",
+        "keywords": [
+          "powershell",
+          "tradeoffs"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_POWERSHELL_MED_10",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What distinguishes an intermediate PowerShell practitioner from a beginner?",
+        "options": [
+          "Memorizing buzzwords without applying them to real workflows",
+          "Avoiding feedback so work appears complete faster",
+          "Applying one rigid template regardless of context",
+          "Fluency with Where-Object, Select-Object, error handling (Try/Catch), and remote sessions (WinRM) and proactive handling of edge cases"
+        ],
+        "correct_answer": "Fluency with Where-Object, Select-Object, error handling (Try/Catch), and remote sessions (WinRM) and proactive handling of edge cases",
+        "explanation": "Intermediate practitioners apply Where-Object, Select-Object, error handling (Try/Catch), and remote sessions (WinRM) thoughtfully to handle real-world edge cases.",
+        "keywords": [
+          "powershell",
+          "proficiency"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ],
+    "advanced": [
+      {
+        "id": "TECH_POWERSHELL_ADV_01",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "Which complex challenge is characteristic of senior-level PowerShell?",
+        "options": [
+          "Fixing data skew, out-of-memory executors, and excessive shuffle partitions",
+          "Preventing dominant strategies, progression walls, and retention drop-offs",
+          "Using priority inheritance and lock-free ring buffers to guarantee bounded latency",
+          "Signing scripts with executionpolicy, writing reusable modules, and parallelizing foreach"
+        ],
+        "correct_answer": "Signing scripts with executionpolicy, writing reusable modules, and parallelizing foreach",
+        "explanation": "At an advanced level, PowerShell involves resolving signing scripts with ExecutionPolicy, writing reusable modules, and parallelizing ForEach.",
+        "keywords": [
+          "powershell",
+          "advanced",
+          "challenge"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_POWERSHELL_ADV_02",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "When confronted with signing scripts with ExecutionPolicy, writing reusable modules, and parallelizing ForEach in PowerShell, what is the strongest architectural or strategic response?",
+        "options": [
+          "Add unmonitored complexity without clear ownership",
+          "Apply temporary surface patches without measuring downstream effects",
+          "Ignore the warning signs until a major failure forces an emergency halt",
+          "Address root causes systematically using using approved Verb-Noun naming and -WhatIf before destructive commands and verify via script reliability and automation speed"
+        ],
+        "correct_answer": "Address root causes systematically using using approved Verb-Noun naming and -WhatIf before destructive commands and verify via script reliability and automation speed",
+        "explanation": "Senior execution resolves signing scripts with ExecutionPolicy, writing reusable modules, and parallelizing ForEach at the root while measuring script reliability and automation speed.",
+        "keywords": [
+          "powershell",
+          "strategy"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_POWERSHELL_ADV_03",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "How does signing scripts with ExecutionPolicy, writing reusable modules, and parallelizing ForEach impact overall outcomes if left unaddressed in PowerShell?",
+        "options": [
+          "It degrades script reliability and automation speed and undermines automating Windows and cross-platform administration with object-oriented pipelines",
+          "It automatically improves reliability over time",
+          "It only affects cosmetic details with zero operational risk",
+          "It simplifies maintenance by removing guardrails"
+        ],
+        "correct_answer": "It degrades script reliability and automation speed and undermines automating Windows and cross-platform administration with object-oriented pipelines",
+        "explanation": "Unresolved signing scripts with ExecutionPolicy, writing reusable modules, and parallelizing ForEach directly harms script reliability and automation speed and compromises automating Windows and cross-platform administration with object-oriented pipelines.",
+        "keywords": [
+          "powershell",
+          "risk"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_POWERSHELL_ADV_04",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "In high-stakes environments, how should a lead practitioner govern PowerShell?",
+        "options": [
+          "Mandate manual sign-offs for every minor change without automation",
+          "Optimize exclusively for short-term speed regardless of failure risk",
+          "Establish measurable guardrails around script reliability and automation speed and audit using approved Verb-Noun naming and -WhatIf before destructive commands",
+          "Eliminate retrospectives to save meeting time"
+        ],
+        "correct_answer": "Establish measurable guardrails around script reliability and automation speed and audit using approved Verb-Noun naming and -WhatIf before destructive commands",
+        "explanation": "Strong governance pairs using approved Verb-Noun naming and -WhatIf before destructive commands with continuous tracking of script reliability and automation speed.",
+        "keywords": [
+          "powershell",
+          "governance"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_POWERSHELL_ADV_05",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "Which advanced integration pattern elevates PowerShell across an organization?",
+        "options": [
+          "Replacing structured standards with ad-hoc tribal knowledge",
+          "Deferring all quality checks until after customer impact",
+          "Combining Where-Object, Select-Object, error handling (Try/Catch), and remote sessions (WinRM) with automated feedback loops on script reliability and automation speed",
+          "Siloing {name} knowledge with a single individual"
+        ],
+        "correct_answer": "Combining Where-Object, Select-Object, error handling (Try/Catch), and remote sessions (WinRM) with automated feedback loops on script reliability and automation speed",
+        "explanation": "High-maturity organizations connect Where-Object, Select-Object, error handling (Try/Catch), and remote sessions (WinRM) to continuous script reliability and automation speed feedback.",
+        "keywords": [
+          "powershell",
+          "maturity"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_POWERSHELL_ADV_06",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "When mentoring a team on PowerShell, which principle should you emphasize most?",
+        "options": [
+          "Treating symptoms quickly instead of investigating root causes",
+          "Using approved verb-noun naming and -whatif before destructive commands as the safeguard against signing scripts with ExecutionPolicy, writing reusable modules, and parallelizing ForEach",
+          "Avoiding cross-functional reviews to move faster",
+          "Never questioning legacy conventions even when requirements change"
+        ],
+        "correct_answer": "Using approved verb-noun naming and -whatif before destructive commands as the safeguard against signing scripts with ExecutionPolicy, writing reusable modules, and parallelizing ForEach",
+        "explanation": "Emphasizing using approved Verb-Noun naming and -WhatIf before destructive commands equips teams to prevent signing scripts with ExecutionPolicy, writing reusable modules, and parallelizing ForEach.",
+        "keywords": [
+          "powershell",
+          "mentoring"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_POWERSHELL_ADV_07",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "If two senior proposals for PowerShell conflict, how should you decide between them?",
+        "options": [
+          "Evaluate both objectively against script reliability and automation speed, risks of signing scripts with ExecutionPolicy, writing reusable modules, and parallelizing ForEach, and automating Windows and cross-platform administration with object-oriented pipelines",
+          "Avoid deciding and run both incompatible approaches simultaneously",
+          "Choose the newest trend without checking fit or risk",
+          "Select whichever proposal has the longest slide deck"
+        ],
+        "correct_answer": "Evaluate both objectively against script reliability and automation speed, risks of signing scripts with ExecutionPolicy, writing reusable modules, and parallelizing ForEach, and automating Windows and cross-platform administration with object-oriented pipelines",
+        "explanation": "Objective evaluation weighs script reliability and automation speed, signing scripts with ExecutionPolicy, writing reusable modules, and parallelizing ForEach risk, and alignment with automating Windows and cross-platform administration with object-oriented pipelines.",
+        "keywords": [
+          "powershell",
+          "decision-making"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_POWERSHELL_ADV_08",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "What is the subtle risk of over-engineering PowerShell?",
+        "options": [
+          "Making workflows too simple and easy to maintain",
+          "Introducing unnecessary friction while failing to improve script reliability and automation speed or automating Windows and cross-platform administration with object-oriented pipelines",
+          "Reducing error rates faster than planned",
+          "Achieving excessively clear documentation for new team members"
+        ],
+        "correct_answer": "Introducing unnecessary friction while failing to improve script reliability and automation speed or automating Windows and cross-platform administration with object-oriented pipelines",
+        "explanation": "Over-engineering adds complexity without proportional gains in script reliability and automation speed or automating Windows and cross-platform administration with object-oriented pipelines.",
+        "keywords": [
+          "powershell",
+          "over-engineering"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_POWERSHELL_ADV_09",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "After an incident involving signing scripts with ExecutionPolicy, writing reusable modules, and parallelizing ForEach in PowerShell, what should happen next?",
+        "options": [
+          "Hide the incident metrics so dashboards look unchanged",
+          "Conduct a blameless root-cause review and strengthen using approved Verb-Noun naming and -WhatIf before destructive commands",
+          "Stop using {tools} altogether without a replacement plan",
+          "Blame a single contributor without improving the underlying workflow"
+        ],
+        "correct_answer": "Conduct a blameless root-cause review and strengthen using approved Verb-Noun naming and -WhatIf before destructive commands",
+        "explanation": "Blameless postmortems turn signing scripts with ExecutionPolicy, writing reusable modules, and parallelizing ForEach incidents into durable improvements in using approved Verb-Noun naming and -WhatIf before destructive commands.",
+        "keywords": [
+          "powershell",
+          "postmortem"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_POWERSHELL_ADV_10",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "Which outcome best demonstrates senior mastery of PowerShell?",
+        "options": [
+          "Delivering one-off results that cannot be repeated by the rest of the team",
+          "Ignoring evolving requirements once initial setup is finished",
+          "Requiring constant heroic firefighting to keep basic workflows alive",
+          "Sustaining high script reliability and automation speed at scale while proactively preventing signing scripts with ExecutionPolicy, writing reusable modules, and parallelizing ForEach"
+        ],
+        "correct_answer": "Sustaining high script reliability and automation speed at scale while proactively preventing signing scripts with ExecutionPolicy, writing reusable modules, and parallelizing ForEach",
+        "explanation": "Senior mastery means repeatable excellence in script reliability and automation speed and resilience against signing scripts with ExecutionPolicy, writing reusable modules, and parallelizing ForEach.",
+        "keywords": [
+          "powershell",
+          "senior-mastery"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ]
+  }
+}

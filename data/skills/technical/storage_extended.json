@@ -1,0 +1,619 @@
+{
+  "skill_name": "Cloud Storage",
+  "skill_id": "storage",
+  "track": "technical",
+  "description": "Technical assessment questions for Cloud Storage",
+  "questions": {
+    "easy": [
+      {
+        "id": "TECH_STORAGE_EASY_01",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the primary purpose of Cloud Storage?",
+        "options": [
+          "Understanding user behaviors, needs, and pain points through systematic study",
+          "Persisting block, file, and object data reliably across cloud environments",
+          "Filtering inbound and outbound network traffic based on security policies",
+          "Profiling and optimizing code, queries, and infrastructure for fast response times"
+        ],
+        "correct_answer": "Persisting block, file, and object data reliably across cloud environments",
+        "explanation": "Cloud Storage focuses on persisting block, file, and object data reliably across cloud environments.",
+        "keywords": [
+          "storage",
+          "fundamentals",
+          "purpose"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_STORAGE_EASY_02",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which tools, elements, or concepts are most directly associated with Cloud Storage?",
+        "options": [
+          "Object, Block, and File storage tiers",
+          "Hazard Identification, PPE, Drills, and Incident Reporting",
+          "CAD, Stress/Strain, Tolerances, and Thermodynamics",
+          "OpenGL, Vulkan, DirectX, and PBR shaders"
+        ],
+        "correct_answer": "Object, Block, and File storage tiers",
+        "explanation": "Cloud Storage commonly relies on Object, Block, and File storage tiers.",
+        "keywords": [
+          "storage",
+          "tools",
+          "basics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_STORAGE_EASY_03",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which foundational concept is central to understanding Cloud Storage?",
+        "options": [
+          "Passing structured .net objects rather than raw text between cmdlets",
+          "Distinguishing block storage (ebs/disks) from object storage (s3/blob) and nfs file shares",
+          "Connecting procurement, manufacturing/warehousing, and distribution",
+          "Mean/median/variance, outlier detection, and trend identification"
+        ],
+        "correct_answer": "Distinguishing block storage (ebs/disks) from object storage (s3/blob) and nfs file shares",
+        "explanation": "A core foundation of Cloud Storage is distinguishing block storage (EBS/disks) from object storage (S3/Blob) and NFS file shares.",
+        "keywords": [
+          "storage",
+          "core",
+          "concept"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_STORAGE_EASY_04",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which practice is recommended as a standard best practice in Cloud Storage?",
+        "options": [
+          "Matching storage type to access pattern (block for dbs, object for unstructured media)",
+          "Implementing redundant paths with proper route filtering and health checks",
+          "Building verification checkpoints into workflows rather than relying solely on memory",
+          "Logging every maintenance action and root-causing recurring equipment faults"
+        ],
+        "correct_answer": "Matching storage type to access pattern (block for dbs, object for unstructured media)",
+        "explanation": "In Cloud Storage, matching storage type to access pattern (block for DBs, object for unstructured media) helps ensure consistent, reliable outcomes.",
+        "keywords": [
+          "storage",
+          "best-practice"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_STORAGE_EASY_05",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which metric or standard is commonly tracked to evaluate success in Cloud Storage?",
+        "options": [
+          "Report accuracy and delivery sla",
+          "Time complexity o(f(n)) and memory bounds",
+          "Iops, throughput, and durability",
+          "Statistical power (1-beta) and confidence intervals"
+        ],
+        "correct_answer": "Iops, throughput, and durability",
+        "explanation": "Iops, throughput, and durability is a standard indicator used to assess Cloud Storage.",
+        "keywords": [
+          "storage",
+          "metrics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_STORAGE_EASY_06",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "When starting a task involving Cloud Storage, what should you prioritize first?",
+        "options": [
+          "Applying random changes without checking requirements or inputs",
+          "Understanding distinguishing block storage (EBS/disks) from object storage (S3/Blob) and NFS file shares and applying matching storage type to access pattern (block for DBs, object for unstructured media)",
+          "Skipping validation and ignoring IOPS, throughput, and durability",
+          "Replacing Object, Block, and File storage tiers with unverified manual guesswork"
+        ],
+        "correct_answer": "Understanding distinguishing block storage (EBS/disks) from object storage (S3/Blob) and NFS file shares and applying matching storage type to access pattern (block for DBs, object for unstructured media)",
+        "explanation": "Effective work in Cloud Storage starts with understanding distinguishing block storage (EBS/disks) from object storage (S3/Blob) and NFS file shares and following matching storage type to access pattern (block for DBs, object for unstructured media).",
+        "keywords": [
+          "storage",
+          "getting-started"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_STORAGE_EASY_07",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "In a team setting, why is Cloud Storage valuable?",
+        "options": [
+          "It directly supports persisting block, file, and object data reliably across cloud environments",
+          "It replaces all testing, verification, and peer review",
+          "It guarantees zero planning is ever required on a project",
+          "It eliminates the need for any communication or documentation"
+        ],
+        "correct_answer": "It directly supports persisting block, file, and object data reliably across cloud environments",
+        "explanation": "Teams rely on Cloud Storage specifically because it enables persisting block, file, and object data reliably across cloud environments.",
+        "keywords": [
+          "storage",
+          "team-value"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_STORAGE_EASY_08",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which statement accurately describes a basic building block of Cloud Storage?",
+        "options": [
+          "It is only useful when IOPS, throughput, and durability is completely ignored",
+          "It combines Object, Block, and File storage tiers to achieve persisting block, file, and object data reliably across cloud environments",
+          "It avoids Object, Block, and File storage tiers completely in favor of undocumented shortcuts",
+          "It operates without any structured rules, inputs, or feedback"
+        ],
+        "correct_answer": "It combines Object, Block, and File storage tiers to achieve persisting block, file, and object data reliably across cloud environments",
+        "explanation": "Cloud Storage uses Object, Block, and File storage tiers in a structured way to achieve persisting block, file, and object data reliably across cloud environments.",
+        "keywords": [
+          "storage",
+          "building-blocks"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_STORAGE_EASY_09",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What indicates a healthy baseline implementation of Cloud Storage?",
+        "options": [
+          "Leaving configurations and expectations undocumented",
+          "Consistent use of matching storage type to access pattern (block for DBs, object for unstructured media) with positive IOPS, throughput, and durability",
+          "Frequent ad-hoc fixes without tracking root causes",
+          "Bypassing quality checks to rush initial delivery"
+        ],
+        "correct_answer": "Consistent use of matching storage type to access pattern (block for DBs, object for unstructured media) with positive IOPS, throughput, and durability",
+        "explanation": "A strong baseline in Cloud Storage demonstrates matching storage type to access pattern (block for DBs, object for unstructured media) and healthy IOPS, throughput, and durability.",
+        "keywords": [
+          "storage",
+          "baseline"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_STORAGE_EASY_10",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which of the following would be considered a common beginner mistake in Cloud Storage?",
+        "options": [
+          "Neglecting distinguishing block storage (EBS/disks) from object storage (S3/Blob) and NFS file shares and failing to apply matching storage type to access pattern (block for DBs, object for unstructured media)",
+          "Carefully utilizing Object, Block, and File storage tiers according to established standards",
+          "Monitoring IOPS, throughput, and durability to confirm outcomes",
+          "Aligning deliverables with persisting block, file, and object data reliably across cloud environments"
+        ],
+        "correct_answer": "Neglecting distinguishing block storage (EBS/disks) from object storage (S3/Blob) and NFS file shares and failing to apply matching storage type to access pattern (block for DBs, object for unstructured media)",
+        "explanation": "Beginners often overlook distinguishing block storage (EBS/disks) from object storage (S3/Blob) and NFS file shares or skip matching storage type to access pattern (block for DBs, object for unstructured media), causing preventable errors.",
+        "keywords": [
+          "storage",
+          "mistakes"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ],
+    "medium": [
+      {
+        "id": "TECH_STORAGE_MED_01",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which intermediate technique or mechanism is essential for effective Cloud Storage?",
+        "options": [
+          "Using swimlane diagrams to clarify cross-team handoffs and edge cases",
+          "Encryption at rest, lifecycle tiering, iops provisioning, and snapshot replication",
+          "Timers (ton/tof), counters, latching, and analog i/o scaling",
+          "Responsive layouts using grid/flexbox and css custom properties"
+        ],
+        "correct_answer": "Encryption at rest, lifecycle tiering, iops provisioning, and snapshot replication",
+        "explanation": "At an intermediate level, Cloud Storage requires mastering encryption at rest, lifecycle tiering, IOPS provisioning, and snapshot replication.",
+        "keywords": [
+          "storage",
+          "intermediate",
+          "technique"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_STORAGE_MED_02",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "When applying Cloud Storage to a real project, how does encryption at rest help?",
+        "options": [
+          "It improves reliability and supports persisting block, file, and object data reliably across cloud environments",
+          "It prevents other team members from reviewing your work",
+          "It removes the need to measure IOPS, throughput, and durability",
+          "It intentionally increases complexity with no measurable benefit"
+        ],
+        "correct_answer": "It improves reliability and supports persisting block, file, and object data reliably across cloud environments",
+        "explanation": "Using encryption at rest strengthens execution and directly supports persisting block, file, and object data reliably across cloud environments.",
+        "keywords": [
+          "storage",
+          "application"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_STORAGE_MED_03",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "If quality drops during a Cloud Storage workflow, what is the most effective diagnostic step?",
+        "options": [
+          "Proceed to final delivery without investigating the cause",
+          "Review how Object, Block, and File storage tiers are applied and verify IOPS, throughput, and durability",
+          "Disable logging and metrics to speed up execution",
+          "Ignore edge cases since they rarely occur in testing"
+        ],
+        "correct_answer": "Review how Object, Block, and File storage tiers are applied and verify IOPS, throughput, and durability",
+        "explanation": "Checking Object, Block, and File storage tiers usage and IOPS, throughput, and durability quickly isolates where Cloud Storage is failing.",
+        "keywords": [
+          "storage",
+          "diagnostics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_STORAGE_MED_04",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "How do Object, Block, and File storage tiers relate to encryption at rest in Cloud Storage?",
+        "options": [
+          "Object, Block, and File storage tiers provide the concrete foundation for executing encryption at rest",
+          "They are mutually exclusive and cannot be used together",
+          "Neither has any impact on project outcomes",
+          "Object, Block, and File storage tiers only apply after encryption at rest is removed"
+        ],
+        "correct_answer": "Object, Block, and File storage tiers provide the concrete foundation for executing encryption at rest",
+        "explanation": "Practitioners use Object, Block, and File storage tiers to implement encryption at rest effectively.",
+        "keywords": [
+          "storage",
+          "integration"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_STORAGE_MED_05",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which approach best prevents recurring mistakes in Cloud Storage?",
+        "options": [
+          "Skipping peer review whenever timelines are tight",
+          "Making undocumented changes directly in final deliverables",
+          "Relying solely on memory during high-pressure deadlines",
+          "Standardizing matching storage type to access pattern (block for DBs, object for unstructured media) and tracking IOPS, throughput, and durability consistently"
+        ],
+        "correct_answer": "Standardizing matching storage type to access pattern (block for DBs, object for unstructured media) and tracking IOPS, throughput, and durability consistently",
+        "explanation": "Consistent matching storage type to access pattern (block for DBs, object for unstructured media) paired with IOPS, throughput, and durability tracking prevents repeat defects.",
+        "keywords": [
+          "storage",
+          "quality"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_STORAGE_MED_06",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which scenario shows proper intermediate mastery of Cloud Storage?",
+        "options": [
+          "Copying unverified templates without adapting them to requirements",
+          "Working in isolation without validating assumptions",
+          "Optimizing vanity outputs while ignoring core stakeholder needs",
+          "Applying encryption at rest, lifecycle tiering, IOPS provisioning, and snapshot replication while upholding matching storage type to access pattern (block for DBs, object for unstructured media)"
+        ],
+        "correct_answer": "Applying encryption at rest, lifecycle tiering, IOPS provisioning, and snapshot replication while upholding matching storage type to access pattern (block for DBs, object for unstructured media)",
+        "explanation": "Intermediate proficiency combines encryption at rest, lifecycle tiering, IOPS provisioning, and snapshot replication with matching storage type to access pattern (block for DBs, object for unstructured media).",
+        "keywords": [
+          "storage",
+          "mastery"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_STORAGE_MED_07",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "When scaling Cloud Storage across a growing team, what becomes most critical?",
+        "options": [
+          "Allowing every team member to invent incompatible conventions",
+          "Clear standards around distinguishing block storage (EBS/disks) from object storage (S3/Blob) and NFS file shares and matching storage type to access pattern (block for DBs, object for unstructured media)",
+          "Removing all automated or peer verification steps",
+          "Hiding {metric} results from contributors"
+        ],
+        "correct_answer": "Clear standards around distinguishing block storage (EBS/disks) from object storage (S3/Blob) and NFS file shares and matching storage type to access pattern (block for DBs, object for unstructured media)",
+        "explanation": "Scaling Cloud Storage depends on shared standards for distinguishing block storage (EBS/disks) from object storage (S3/Blob) and NFS file shares and matching storage type to access pattern (block for DBs, object for unstructured media).",
+        "keywords": [
+          "storage",
+          "scaling"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_STORAGE_MED_08",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "During a review of Cloud Storage deliverables, which question is most important to ask?",
+        "options": [
+          "How can we avoid documenting the rationale behind key choices?",
+          "Which verification steps can be skipped permanently?",
+          "Does this satisfy matching storage type to access pattern (block for DBs, object for unstructured media) and measurably improve IOPS, throughput, and durability?",
+          "Can we ship this without checking edge cases or requirements?"
+        ],
+        "correct_answer": "Does this satisfy matching storage type to access pattern (block for DBs, object for unstructured media) and measurably improve IOPS, throughput, and durability?",
+        "explanation": "Effective reviews verify adherence to matching storage type to access pattern (block for DBs, object for unstructured media) and impact on IOPS, throughput, and durability.",
+        "keywords": [
+          "storage",
+          "review"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_STORAGE_MED_09",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which trade-off must practitioners manage regularly in Cloud Storage?",
+        "options": [
+          "Choosing between accurate results and complete guesswork",
+          "Balancing delivery speed against matching storage type to access pattern (block for DBs, object for unstructured media) and IOPS, throughput, and durability",
+          "Avoiding all collaboration with adjacent roles",
+          "Deciding whether to track any requirements at all"
+        ],
+        "correct_answer": "Balancing delivery speed against matching storage type to access pattern (block for DBs, object for unstructured media) and IOPS, throughput, and durability",
+        "explanation": "Real-world Cloud Storage requires balancing speed with matching storage type to access pattern (block for DBs, object for unstructured media) and strong IOPS, throughput, and durability.",
+        "keywords": [
+          "storage",
+          "tradeoffs"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_STORAGE_MED_10",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What distinguishes an intermediate Cloud Storage practitioner from a beginner?",
+        "options": [
+          "Avoiding feedback so work appears complete faster",
+          "Fluency with encryption at rest, lifecycle tiering, IOPS provisioning, and snapshot replication and proactive handling of edge cases",
+          "Memorizing buzzwords without applying them to real workflows",
+          "Applying one rigid template regardless of context"
+        ],
+        "correct_answer": "Fluency with encryption at rest, lifecycle tiering, IOPS provisioning, and snapshot replication and proactive handling of edge cases",
+        "explanation": "Intermediate practitioners apply encryption at rest, lifecycle tiering, IOPS provisioning, and snapshot replication thoughtfully to handle real-world edge cases.",
+        "keywords": [
+          "storage",
+          "proficiency"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ],
+    "advanced": [
+      {
+        "id": "TECH_STORAGE_ADV_01",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "Which complex challenge is characteristic of senior-level Cloud Storage?",
+        "options": [
+          "Writing clean, maintainable, testable logic with clear separation of concerns",
+          "Implementing automated canary analysis with instant rollback on error-rate spikes",
+          "Managing breaking changes, backward compatibility, and distributed gateway policies",
+          "Optimizing throughput vs durability/latency across multi-region replication"
+        ],
+        "correct_answer": "Optimizing throughput vs durability/latency across multi-region replication",
+        "explanation": "At an advanced level, Cloud Storage involves resolving optimizing throughput vs durability/latency across multi-region replication.",
+        "keywords": [
+          "storage",
+          "advanced",
+          "challenge"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_STORAGE_ADV_02",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "When confronted with optimizing throughput vs durability/latency across multi-region replication in Cloud Storage, what is the strongest architectural or strategic response?",
+        "options": [
+          "Apply temporary surface patches without measuring downstream effects",
+          "Ignore the warning signs until a major failure forces an emergency halt",
+          "Address root causes systematically using matching storage type to access pattern (block for DBs, object for unstructured media) and verify via IOPS, throughput, and durability",
+          "Add unmonitored complexity without clear ownership"
+        ],
+        "correct_answer": "Address root causes systematically using matching storage type to access pattern (block for DBs, object for unstructured media) and verify via IOPS, throughput, and durability",
+        "explanation": "Senior execution resolves optimizing throughput vs durability/latency across multi-region replication at the root while measuring IOPS, throughput, and durability.",
+        "keywords": [
+          "storage",
+          "strategy"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_STORAGE_ADV_03",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "How does optimizing throughput vs durability/latency across multi-region replication impact overall outcomes if left unaddressed in Cloud Storage?",
+        "options": [
+          "It degrades IOPS, throughput, and durability and undermines persisting block, file, and object data reliably across cloud environments",
+          "It automatically improves reliability over time",
+          "It simplifies maintenance by removing guardrails",
+          "It only affects cosmetic details with zero operational risk"
+        ],
+        "correct_answer": "It degrades IOPS, throughput, and durability and undermines persisting block, file, and object data reliably across cloud environments",
+        "explanation": "Unresolved optimizing throughput vs durability/latency across multi-region replication directly harms IOPS, throughput, and durability and compromises persisting block, file, and object data reliably across cloud environments.",
+        "keywords": [
+          "storage",
+          "risk"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_STORAGE_ADV_04",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "In high-stakes environments, how should a lead practitioner govern Cloud Storage?",
+        "options": [
+          "Mandate manual sign-offs for every minor change without automation",
+          "Eliminate retrospectives to save meeting time",
+          "Optimize exclusively for short-term speed regardless of failure risk",
+          "Establish measurable guardrails around IOPS, throughput, and durability and audit matching storage type to access pattern (block for DBs, object for unstructured media)"
+        ],
+        "correct_answer": "Establish measurable guardrails around IOPS, throughput, and durability and audit matching storage type to access pattern (block for DBs, object for unstructured media)",
+        "explanation": "Strong governance pairs matching storage type to access pattern (block for DBs, object for unstructured media) with continuous tracking of IOPS, throughput, and durability.",
+        "keywords": [
+          "storage",
+          "governance"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_STORAGE_ADV_05",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "Which advanced integration pattern elevates Cloud Storage across an organization?",
+        "options": [
+          "Deferring all quality checks until after customer impact",
+          "Siloing {name} knowledge with a single individual",
+          "Replacing structured standards with ad-hoc tribal knowledge",
+          "Combining encryption at rest, lifecycle tiering, IOPS provisioning, and snapshot replication with automated feedback loops on IOPS, throughput, and durability"
+        ],
+        "correct_answer": "Combining encryption at rest, lifecycle tiering, IOPS provisioning, and snapshot replication with automated feedback loops on IOPS, throughput, and durability",
+        "explanation": "High-maturity organizations connect encryption at rest, lifecycle tiering, IOPS provisioning, and snapshot replication to continuous IOPS, throughput, and durability feedback.",
+        "keywords": [
+          "storage",
+          "maturity"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_STORAGE_ADV_06",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "When mentoring a team on Cloud Storage, which principle should you emphasize most?",
+        "options": [
+          "Treating symptoms quickly instead of investigating root causes",
+          "Never questioning legacy conventions even when requirements change",
+          "Avoiding cross-functional reviews to move faster",
+          "Matching storage type to access pattern (block for dbs, object for unstructured media) as the safeguard against optimizing throughput vs durability/latency across multi-region replication"
+        ],
+        "correct_answer": "Matching storage type to access pattern (block for dbs, object for unstructured media) as the safeguard against optimizing throughput vs durability/latency across multi-region replication",
+        "explanation": "Emphasizing matching storage type to access pattern (block for DBs, object for unstructured media) equips teams to prevent optimizing throughput vs durability/latency across multi-region replication.",
+        "keywords": [
+          "storage",
+          "mentoring"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_STORAGE_ADV_07",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "If two senior proposals for Cloud Storage conflict, how should you decide between them?",
+        "options": [
+          "Choose the newest trend without checking fit or risk",
+          "Select whichever proposal has the longest slide deck",
+          "Avoid deciding and run both incompatible approaches simultaneously",
+          "Evaluate both objectively against IOPS, throughput, and durability, risks of optimizing throughput vs durability/latency across multi-region replication, and persisting block, file, and object data reliably across cloud environments"
+        ],
+        "correct_answer": "Evaluate both objectively against IOPS, throughput, and durability, risks of optimizing throughput vs durability/latency across multi-region replication, and persisting block, file, and object data reliably across cloud environments",
+        "explanation": "Objective evaluation weighs IOPS, throughput, and durability, optimizing throughput vs durability/latency across multi-region replication risk, and alignment with persisting block, file, and object data reliably across cloud environments.",
+        "keywords": [
+          "storage",
+          "decision-making"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_STORAGE_ADV_08",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "What is the subtle risk of over-engineering Cloud Storage?",
+        "options": [
+          "Introducing unnecessary friction while failing to improve IOPS, throughput, and durability or persisting block, file, and object data reliably across cloud environments",
+          "Reducing error rates faster than planned",
+          "Achieving excessively clear documentation for new team members",
+          "Making workflows too simple and easy to maintain"
+        ],
+        "correct_answer": "Introducing unnecessary friction while failing to improve IOPS, throughput, and durability or persisting block, file, and object data reliably across cloud environments",
+        "explanation": "Over-engineering adds complexity without proportional gains in IOPS, throughput, and durability or persisting block, file, and object data reliably across cloud environments.",
+        "keywords": [
+          "storage",
+          "over-engineering"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_STORAGE_ADV_09",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "After an incident involving optimizing throughput vs durability/latency across multi-region replication in Cloud Storage, what should happen next?",
+        "options": [
+          "Blame a single contributor without improving the underlying workflow",
+          "Stop using {tools} altogether without a replacement plan",
+          "Conduct a blameless root-cause review and strengthen matching storage type to access pattern (block for DBs, object for unstructured media)",
+          "Hide the incident metrics so dashboards look unchanged"
+        ],
+        "correct_answer": "Conduct a blameless root-cause review and strengthen matching storage type to access pattern (block for DBs, object for unstructured media)",
+        "explanation": "Blameless postmortems turn optimizing throughput vs durability/latency across multi-region replication incidents into durable improvements in matching storage type to access pattern (block for DBs, object for unstructured media).",
+        "keywords": [
+          "storage",
+          "postmortem"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_STORAGE_ADV_10",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "Which outcome best demonstrates senior mastery of Cloud Storage?",
+        "options": [
+          "Sustaining high IOPS, throughput, and durability at scale while proactively preventing optimizing throughput vs durability/latency across multi-region replication",
+          "Delivering one-off results that cannot be repeated by the rest of the team",
+          "Requiring constant heroic firefighting to keep basic workflows alive",
+          "Ignoring evolving requirements once initial setup is finished"
+        ],
+        "correct_answer": "Sustaining high IOPS, throughput, and durability at scale while proactively preventing optimizing throughput vs durability/latency across multi-region replication",
+        "explanation": "Senior mastery means repeatable excellence in IOPS, throughput, and durability and resilience against optimizing throughput vs durability/latency across multi-region replication.",
+        "keywords": [
+          "storage",
+          "senior-mastery"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ]
+  }
+}

@@ -2098,982 +2098,202 @@
     ],
     "advanced": [
       {
-        "id": "PY_ADVANCED_001",
-        "type": "open",
+        "id": "TECH_PYTHON_ADV_01",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Explain the Python Global Interpreter Lock (GIL) and its implications for multi-threaded programs. How does it affect performance, and what are some strategies to work around its limitations?",
+        "question": "Which complex challenge is characteristic of senior-level Python?",
+        "options": [
+          "Mitigating token replay, session fixation, and jwt algorithm-confusion attacks",
+          "Gil (global interpreter lock) contention in cpu-bound multi-threading",
+          "Designing modular test harnesses with clean reporting and ci integration",
+          "Securing agent execution, pruning artifacts, and migrating legacy freestyle jobs to code"
+        ],
+        "correct_answer": "Gil (global interpreter lock) contention in cpu-bound multi-threading",
+        "explanation": "At an advanced level, Python involves resolving GIL (Global Interpreter Lock) contention in CPU-bound multi-threading.",
         "keywords": [
           "python",
-          "GIL",
-          "threads",
-          "concurrency",
-          "parallelism",
-          "performance"
+          "advanced",
+          "challenge"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "PY_ADVANCED_002",
-        "type": "open",
+        "id": "TECH_PYTHON_ADV_02",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Describe Python's memory management system, including reference counting and garbage collection. Explain how cyclic references are handled and the role of the gc module.",
+        "question": "When confronted with GIL (Global Interpreter Lock) contention in CPU-bound multi-threading in Python, what is the strongest architectural or strategic response?",
+        "options": [
+          "Address root causes systematically using using virtual environments and type hints with PEP 8 formatting and verify via PEP 8 style compliance and pytest coverage",
+          "Apply temporary surface patches without measuring downstream effects",
+          "Ignore the warning signs until a major failure forces an emergency halt",
+          "Add unmonitored complexity without clear ownership"
+        ],
+        "correct_answer": "Address root causes systematically using using virtual environments and type hints with PEP 8 formatting and verify via PEP 8 style compliance and pytest coverage",
+        "explanation": "Senior execution resolves GIL (Global Interpreter Lock) contention in CPU-bound multi-threading at the root while measuring PEP 8 style compliance and pytest coverage.",
         "keywords": [
           "python",
-          "memory management",
-          "reference counting",
-          "garbage collection",
-          "cyclic references",
-          "gc module"
+          "strategy"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "PY_ADVANCED_003",
-        "type": "open",
+        "id": "TECH_PYTHON_ADV_03",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Explain Python's descriptor protocol and provide examples of how it can be used to create custom property behavior, method binding, and class decorators.",
+        "question": "How does GIL (Global Interpreter Lock) contention in CPU-bound multi-threading impact overall outcomes if left unaddressed in Python?",
+        "options": [
+          "It automatically improves reliability over time",
+          "It only affects cosmetic details with zero operational risk",
+          "It simplifies maintenance by removing guardrails",
+          "It degrades PEP 8 style compliance and pytest coverage and undermines building versatile backend services, data pipelines, automation scripts, and ML applications"
+        ],
+        "correct_answer": "It degrades PEP 8 style compliance and pytest coverage and undermines building versatile backend services, data pipelines, automation scripts, and ML applications",
+        "explanation": "Unresolved GIL (Global Interpreter Lock) contention in CPU-bound multi-threading directly harms PEP 8 style compliance and pytest coverage and compromises building versatile backend services, data pipelines, automation scripts, and ML applications.",
         "keywords": [
           "python",
-          "descriptors",
-          "descriptor protocol",
-          "properties",
-          "__get__",
-          "__set__",
-          "__delete__"
+          "risk"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "PY_ADVANCED_004",
-        "type": "open",
+        "id": "TECH_PYTHON_ADV_04",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the differences between Python's mutable and immutable types. Discuss the implications for performance, memory usage, and potential side effects in function arguments.",
+        "question": "In high-stakes environments, how should a lead practitioner govern Python?",
+        "options": [
+          "Establish measurable guardrails around PEP 8 style compliance and pytest coverage and audit using virtual environments and type hints with PEP 8 formatting",
+          "Optimize exclusively for short-term speed regardless of failure risk",
+          "Eliminate retrospectives to save meeting time",
+          "Mandate manual sign-offs for every minor change without automation"
+        ],
+        "correct_answer": "Establish measurable guardrails around PEP 8 style compliance and pytest coverage and audit using virtual environments and type hints with PEP 8 formatting",
+        "explanation": "Strong governance pairs using virtual environments and type hints with PEP 8 formatting with continuous tracking of PEP 8 style compliance and pytest coverage.",
         "keywords": [
           "python",
-          "mutability",
-          "immutable",
-          "performance",
-          "side effects",
-          "function arguments"
+          "governance"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "PY_ADVANCED_005",
-        "type": "open",
+        "id": "TECH_PYTHON_ADV_05",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Explain Python's metaclass system and provide an example of how metaclasses can be used to create custom class behaviors and enforce coding standards.",
+        "question": "Which advanced integration pattern elevates Python across an organization?",
+        "options": [
+          "Replacing structured standards with ad-hoc tribal knowledge",
+          "Siloing {name} knowledge with a single individual",
+          "Deferring all quality checks until after customer impact",
+          "Combining list comprehensions, generators, and decorators for clean iteration with automated feedback loops on PEP 8 style compliance and pytest coverage"
+        ],
+        "correct_answer": "Combining list comprehensions, generators, and decorators for clean iteration with automated feedback loops on PEP 8 style compliance and pytest coverage",
+        "explanation": "High-maturity organizations connect list comprehensions, generators, and decorators for clean iteration to continuous PEP 8 style compliance and pytest coverage feedback.",
         "keywords": [
           "python",
-          "metaclasses",
-          "metaprogramming",
-          "class creation",
-          "custom behavior"
+          "maturity"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "PY_ADVANCED_006",
-        "type": "open",
+        "id": "TECH_PYTHON_ADV_06",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss Python's import system, including how modules are located, loaded, and cached. Explain the role of sys.modules, import hooks, and namespace packages.",
+        "question": "When mentoring a team on Python, which principle should you emphasize most?",
+        "options": [
+          "Using virtual environments and type hints with pep 8 formatting as the safeguard against GIL (Global Interpreter Lock) contention in CPU-bound multi-threading",
+          "Avoiding cross-functional reviews to move faster",
+          "Never questioning legacy conventions even when requirements change",
+          "Treating symptoms quickly instead of investigating root causes"
+        ],
+        "correct_answer": "Using virtual environments and type hints with pep 8 formatting as the safeguard against GIL (Global Interpreter Lock) contention in CPU-bound multi-threading",
+        "explanation": "Emphasizing using virtual environments and type hints with PEP 8 formatting equips teams to prevent GIL (Global Interpreter Lock) contention in CPU-bound multi-threading.",
         "keywords": [
           "python",
-          "import system",
-          "modules",
-          "sys.modules",
-          "import hooks",
-          "namespace packages"
+          "mentoring"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "PY_ADVANCED_007",
-        "type": "open",
+        "id": "TECH_PYTHON_ADV_07",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze Python's exception handling mechanism, including the try/except/else/finally clauses. Explain exception propagation, custom exception classes, and context management.",
+        "question": "If two senior proposals for Python conflict, how should you decide between them?",
+        "options": [
+          "Choose the newest trend without checking fit or risk",
+          "Select whichever proposal has the longest slide deck",
+          "Evaluate both objectively against PEP 8 style compliance and pytest coverage, risks of GIL (Global Interpreter Lock) contention in CPU-bound multi-threading, and building versatile backend services, data pipelines, automation scripts, and ML applications",
+          "Avoid deciding and run both incompatible approaches simultaneously"
+        ],
+        "correct_answer": "Evaluate both objectively against PEP 8 style compliance and pytest coverage, risks of GIL (Global Interpreter Lock) contention in CPU-bound multi-threading, and building versatile backend services, data pipelines, automation scripts, and ML applications",
+        "explanation": "Objective evaluation weighs PEP 8 style compliance and pytest coverage, GIL (Global Interpreter Lock) contention in CPU-bound multi-threading risk, and alignment with building versatile backend services, data pipelines, automation scripts, and ML applications.",
         "keywords": [
           "python",
-          "exception handling",
-          "try except",
-          "exception propagation",
-          "custom exceptions",
-          "context management"
+          "decision-making"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "PY_ADVANCED_008",
-        "type": "open",
+        "id": "TECH_PYTHON_ADV_08",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Explain Python's iterator protocol and generator implementation. Discuss the yield statement, generator expressions, and the differences between iterators and iterables.",
+        "question": "What is the subtle risk of over-engineering Python?",
+        "options": [
+          "Making workflows too simple and easy to maintain",
+          "Reducing error rates faster than planned",
+          "Introducing unnecessary friction while failing to improve PEP 8 style compliance and pytest coverage or building versatile backend services, data pipelines, automation scripts, and ML applications",
+          "Achieving excessively clear documentation for new team members"
+        ],
+        "correct_answer": "Introducing unnecessary friction while failing to improve PEP 8 style compliance and pytest coverage or building versatile backend services, data pipelines, automation scripts, and ML applications",
+        "explanation": "Over-engineering adds complexity without proportional gains in PEP 8 style compliance and pytest coverage or building versatile backend services, data pipelines, automation scripts, and ML applications.",
         "keywords": [
           "python",
-          "iterators",
-          "generators",
-          "yield",
-          "iterator protocol",
-          "generator expressions"
+          "over-engineering"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "PY_ADVANCED_009",
-        "type": "open",
+        "id": "TECH_PYTHON_ADV_09",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Describe Python's context manager protocol and the 'with' statement. Explain how to implement context managers using __enter__/__exit__ methods and the contextlib module.",
+        "question": "After an incident involving GIL (Global Interpreter Lock) contention in CPU-bound multi-threading in Python, what should happen next?",
+        "options": [
+          "Blame a single contributor without improving the underlying workflow",
+          "Hide the incident metrics so dashboards look unchanged",
+          "Conduct a blameless root-cause review and strengthen using virtual environments and type hints with PEP 8 formatting",
+          "Stop using {tools} altogether without a replacement plan"
+        ],
+        "correct_answer": "Conduct a blameless root-cause review and strengthen using virtual environments and type hints with PEP 8 formatting",
+        "explanation": "Blameless postmortems turn GIL (Global Interpreter Lock) contention in CPU-bound multi-threading incidents into durable improvements in using virtual environments and type hints with PEP 8 formatting.",
         "keywords": [
           "python",
-          "context managers",
-          "with statement",
-          "__enter__",
-          "__exit__",
-          "contextlib"
+          "postmortem"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "PY_ADVANCED_010",
-        "type": "open",
+        "id": "TECH_PYTHON_ADV_10",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze Python's object model, including the relationship between objects, types, and classes. Discuss special methods, attribute access protocols, and the MRO (Method Resolution Order).",
-        "keywords": [
-          "python",
-          "object model",
-          "types",
-          "classes",
-          "special methods",
-          "MRO",
-          "attribute access"
+        "question": "Which outcome best demonstrates senior mastery of Python?",
+        "options": [
+          "Ignoring evolving requirements once initial setup is finished",
+          "Requiring constant heroic firefighting to keep basic workflows alive",
+          "Delivering one-off results that cannot be repeated by the rest of the team",
+          "Sustaining high PEP 8 style compliance and pytest coverage at scale while proactively preventing GIL (Global Interpreter Lock) contention in CPU-bound multi-threading"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PY_ADVANCED_011",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the differences between shallow and deep copying in Python. Discuss the copy module, custom __copy__ and __deepcopy__ methods, and the implications for mutable nested objects.",
+        "correct_answer": "Sustaining high PEP 8 style compliance and pytest coverage at scale while proactively preventing GIL (Global Interpreter Lock) contention in CPU-bound multi-threading",
+        "explanation": "Senior mastery means repeatable excellence in PEP 8 style compliance and pytest coverage and resilience against GIL (Global Interpreter Lock) contention in CPU-bound multi-threading.",
         "keywords": [
           "python",
-          "copy",
-          "shallow copy",
-          "deep copy",
-          "__copy__",
-          "__deepcopy__",
-          "mutable objects"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PY_ADVANCED_012",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss Python's decorator implementation using higher-order functions and closures. Explain how to create decorators that preserve function metadata and handle different argument signatures.",
-        "keywords": [
-          "python",
-          "decorators",
-          "higher-order functions",
-          "closures",
-          "functools.wraps",
-          "metadata"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PY_ADVANCED_013",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze Python's concurrency models, including threading, multiprocessing, and asyncio. Compare their use cases, performance characteristics, and the GIL's impact on each.",
-        "keywords": [
-          "python",
-          "concurrency",
-          "threading",
-          "multiprocessing",
-          "asyncio",
-          "GIL",
-          "performance"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PY_ADVANCED_014",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain Python's string interning mechanism and its implications for performance and memory usage. Discuss when strings are interned automatically and how to manually intern strings.",
-        "keywords": [
-          "python",
-          "string interning",
-          "performance",
-          "memory",
-          "optimization",
-          "sys.intern"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PY_ADVANCED_015",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe the implementation of Python's dictionary data structure, including hash tables, collision resolution, and performance characteristics. Explain recent optimizations in Python 3.6+.",
-        "keywords": [
-          "python",
-          "dictionaries",
-          "hash tables",
-          "collision resolution",
-          "performance",
-          "optimizations"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PY_ADVANCED_016",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze Python's closure mechanism and late binding behavior. Explain common pitfalls with closures in loops and how to properly capture variables in closure scope.",
-        "keywords": [
-          "python",
-          "closures",
-          "late binding",
-          "lexical scoping",
-          "variable capture",
-          "loops"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PY_ADVANCED_017",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain Python's abstract base classes (ABCs) and the concept of virtual subclasses. Discuss how ABCs can be used to define interfaces and enforce contracts in code.",
-        "keywords": [
-          "python",
-          "ABC",
-          "abstract base classes",
-          "interfaces",
-          "contracts",
-          "virtual subclasses"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PY_ADVANCED_018",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss Python's property mechanism and descriptor protocol implementation. Show how to create computed properties, validators, and custom attribute access patterns.",
-        "keywords": [
-          "python",
-          "properties",
-          "descriptors",
-          "computed properties",
-          "validation",
-          "attribute access"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PY_ADVANCED_019",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze Python's packaging and distribution system, including setup.py, pyproject.toml, pip, and virtual environments. Discuss best practices for dependency management.",
-        "keywords": [
-          "python",
-          "packaging",
-          "distribution",
-          "setup.py",
-          "pyproject.toml",
-          "pip",
-          "virtual environments"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PY_ADVANCED_020",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain Python's profiling and performance optimization techniques. Discuss tools like cProfile, line_profiler, memory_profiler, and strategies for optimizing Python code.",
-        "keywords": [
-          "python",
-          "profiling",
-          "performance",
-          "cProfile",
-          "optimization",
-          "memory_profiler"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PY_ADVANCED_021",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe Python's C API and the process of extending Python with C code. Discuss the Python/C API, Cython, and when to use each approach for performance-critical code.",
-        "keywords": [
-          "python",
-          "C API",
-          "extensions",
-          "Cython",
-          "performance",
-          "integration"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PY_ADVANCED_022",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the differences between Python 2 and Python 3, focusing on major syntactic and semantic changes. Discuss migration strategies and compatibility considerations.",
-        "keywords": [
-          "python",
-          "python2 vs python3",
-          "migration",
-          "compatibility",
-          "syntax changes",
-          "semantics"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PY_ADVANCED_023",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain Python's logging module and best practices for implementing application logging. Discuss log levels, formatters, handlers, and structured logging.",
-        "keywords": [
-          "python",
-          "logging",
-          "log levels",
-          "formatters",
-          "handlers",
-          "structured logging",
-          "best practices"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PY_ADVANCED_024",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss Python's testing frameworks, including unittest, pytest, and doctest. Compare their features, use cases, and best practices for test-driven development.",
-        "keywords": [
-          "python",
-          "testing",
-          "unittest",
-          "pytest",
-          "doctest",
-          "TDD",
-          "best practices"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PY_ADVANCED_025",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the concept of duck typing in Python and its relationship to polymorphism. Discuss protocols, type hints, and the evolution of static typing in Python.",
-        "keywords": [
-          "python",
-          "duck typing",
-          "polymorphism",
-          "protocols",
-          "type hints",
-          "static typing",
-          "typing"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PY_ADVANCED_026",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze Python's serialization mechanisms, including pickle, JSON, and marshal. Discuss security considerations, performance characteristics, and use case recommendations.",
-        "keywords": [
-          "python",
-          "serialization",
-          "pickle",
-          "JSON",
-          "marshal",
-          "security",
-          "performance"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PY_ADVANCED_027",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe Python's regular expression engine and the re module. Discuss pattern syntax, performance considerations, and common regex pitfalls.",
-        "keywords": [
-          "python",
-          "regular expressions",
-          "re module",
-          "pattern matching",
-          "performance",
-          "regex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PY_ADVANCED_028",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain Python's subprocess module and process management. Discuss security considerations, communication patterns, and best practices for executing external commands.",
-        "keywords": [
-          "python",
-          "subprocess",
-          "process management",
-          "security",
-          "external commands",
-          "communication"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PY_ADVANCED_029",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze Python's date and time handling with datetime, time, and calendar modules. Discuss timezone handling, daylight saving time issues, and third-party libraries like pytz and dateutil.",
-        "keywords": [
-          "python",
-          "datetime",
-          "time",
-          "timezone",
-          "pytz",
-          "dateutil",
-          "DST"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PY_ADVANCED_030",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss Python's data science ecosystem, including NumPy, Pandas, and Matplotlib. Explain their core concepts, performance characteristics, and interoperability.",
-        "keywords": [
-          "python",
-          "data science",
-          "numpy",
-          "pandas",
-          "matplotlib",
-          "performance",
-          "interoperability"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PY_ADVANCED_031",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain Python's network programming capabilities with socket, urllib, and requests libraries. Discuss asynchronous networking with aiohttp and performance considerations.",
-        "keywords": [
-          "python",
-          "network programming",
-          "socket",
-          "urllib",
-          "requests",
-          "aiohttp",
-          "asynchronous"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PY_ADVANCED_032",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe Python's database connectivity options, including sqlite3, DB-API, and ORM libraries like SQLAlchemy. Discuss connection pooling, transactions, and security best practices.",
-        "keywords": [
-          "python",
-          "database",
-          "sqlite3",
-          "DB-API",
-          "SQLAlchemy",
-          "ORM",
-          "connection pooling"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PY_ADVANCED_033",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze Python's design patterns implementation, including singleton, factory, observer, and decorator patterns. Discuss when to use each pattern and Python-specific idioms.",
-        "keywords": [
-          "python",
-          "design patterns",
-          "singleton",
-          "factory",
-          "observer",
-          "decorator",
-          "idioms"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PY_ADVANCED_034",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain Python's functional programming features, including map, filter, reduce, and lambda functions. Discuss immutability patterns and comparison with dedicated functional languages.",
-        "keywords": [
-          "python",
-          "functional programming",
-          "map",
-          "filter",
-          "reduce",
-          "lambda",
-          "immutability"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PY_ADVANCED_035",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss Python's Unicode handling and string encoding/decoding. Explain the differences between Python 2 and 3 string handling, and best practices for internationalization.",
-        "keywords": [
-          "python",
-          "unicode",
-          "string encoding",
-          "internationalization",
-          "utf-8",
-          "bytes"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PY_ADVANCED_036",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe Python's memory profiling tools and techniques for identifying and resolving memory leaks. Discuss object lifecycle, reference cycles, and weak references.",
-        "keywords": [
-          "python",
-          "memory profiling",
-          "memory leaks",
-          "object lifecycle",
-          "reference cycles",
-          "weak references"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PY_ADVANCED_037",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain Python's signal handling and process lifecycle management. Discuss inter-process communication methods and considerations for robust application design.",
-        "keywords": [
-          "python",
-          "signal handling",
-          "process lifecycle",
-          "IPC",
-          "inter-process communication",
-          "robustness"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PY_ADVANCED_038",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze Python's cryptography capabilities with libraries like hashlib, hmac, and cryptography. Discuss secure coding practices and common cryptographic pitfalls.",
-        "keywords": [
-          "python",
-          "cryptography",
-          "hashlib",
-          "hmac",
-          "cryptography library",
-          "security",
-          "secure coding"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PY_ADVANCED_039",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss Python's approach to configuration management and environment variable handling. Explain best practices for managing settings in different deployment environments.",
-        "keywords": [
-          "python",
-          "configuration management",
-          "environment variables",
-          "settings",
-          "deployment",
-          "best practices"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PY_ADVANCED_040",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the Python package ecosystem, including PyPI, pip, conda, and virtual environments. Discuss dependency resolution, version management, and reproducible builds.",
-        "keywords": [
-          "python",
-          "package ecosystem",
-          "PyPI",
-          "pip",
-          "conda",
-          "virtual environments",
-          "dependencies"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PY_ADVANCED_041",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe Python's approach to API design and the principles of creating intuitive, maintainable interfaces. Discuss versioning strategies and backward compatibility considerations.",
-        "keywords": [
-          "python",
-          "API design",
-          "interface design",
-          "maintainability",
-          "versioning",
-          "backward compatibility"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PY_ADVANCED_042",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze Python's integration capabilities with other languages and systems. Discuss REST APIs, GraphQL, message queues, and microservices architectures.",
-        "keywords": [
-          "python",
-          "integration",
-          "REST APIs",
-          "GraphQL",
-          "message queues",
-          "microservices",
-          "interoperability"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PY_ADVANCED_043",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain Python's approach to error handling and resilience patterns. Discuss retry mechanisms, circuit breakers, and graceful degradation strategies.",
-        "keywords": [
-          "python",
-          "error handling",
-          "resilience",
-          "retry mechanisms",
-          "circuit breakers",
-          "graceful degradation"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PY_ADVANCED_044",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss Python's capabilities for building scalable applications, including load balancing, caching strategies, and horizontal scaling techniques.",
-        "keywords": [
-          "python",
-          "scalability",
-          "load balancing",
-          "caching",
-          "horizontal scaling",
-          "performance"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PY_ADVANCED_045",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe Python's ecosystem for machine learning and artificial intelligence, including TensorFlow, PyTorch, scikit-learn, and related tools.",
-        "keywords": [
-          "python",
-          "machine learning",
-          "AI",
-          "TensorFlow",
-          "PyTorch",
-          "scikit-learn",
-          "ecosystem"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PY_ADVANCED_046",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain Python's web development frameworks, comparing Django, Flask, FastAPI, and their respective use cases and architectural patterns.",
-        "keywords": [
-          "python",
-          "web development",
-          "Django",
-          "Flask",
-          "FastAPI",
-          "frameworks",
-          "architecture"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PY_ADVANCED_047",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze Python's approach to concurrent programming with asyncio, including event loops, coroutines, and async/await syntax. Discuss performance implications and best practices.",
-        "keywords": [
-          "python",
-          "asyncio",
-          "concurrency",
-          "event loops",
-          "coroutines",
-          "async/await",
-          "performance"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PY_ADVANCED_048",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss Python's capabilities for DevOps and infrastructure automation, including configuration management, deployment tools, and cloud integration.",
-        "keywords": [
-          "python",
-          "devops",
-          "infrastructure automation",
-          "configuration management",
-          "deployment",
-          "cloud integration"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PY_ADVANCED_049",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain Python's testing strategies for different types of applications, including unit tests, integration tests, end-to-end tests, and property-based testing.",
-        "keywords": [
-          "python",
-          "testing strategies",
-          "unit tests",
-          "integration tests",
-          "end-to-end",
-          "property-based testing"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PY_ADVANCED_050",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe Python's security model and best practices for writing secure applications. Discuss common vulnerabilities, secure coding practices, and security libraries.",
-        "keywords": [
-          "python",
-          "security",
-          "secure coding",
-          "vulnerabilities",
-          "security libraries",
-          "best practices"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PY_ADVANCED_051",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze Python's approach to code quality and maintainability, including linting tools, code formatting, static analysis, and documentation practices.",
-        "keywords": [
-          "python",
-          "code quality",
-          "linting",
-          "formatting",
-          "static analysis",
-          "documentation"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PY_ADVANCED_052",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain Python's ecosystem for data engineering, including ETL pipelines, data lakes, stream processing, and big data frameworks.",
-        "keywords": [
-          "python",
-          "data engineering",
-          "ETL",
-          "data lakes",
-          "stream processing",
-          "big data"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PY_ADVANCED_053",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss Python's capabilities for building real-time applications, including WebSocket connections, server-sent events, and push notifications.",
-        "keywords": [
-          "python",
-          "real-time",
-          "websocket",
-          "server-sent events",
-          "push notifications",
-          "event-driven"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PY_ADVANCED_054",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe Python's approach to microservices architecture, including service discovery, API gateways, distributed tracing, and containerization.",
-        "keywords": [
-          "python",
-          "microservices",
-          "service discovery",
-          "API gateways",
-          "distributed tracing",
-          "containerization"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PY_ADVANCED_055",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain Python's capabilities for building CLI applications, including argument parsing, command organization, and user experience considerations.",
-        "keywords": [
-          "python",
-          "CLI",
-          "command line",
-          "argparse",
-          "click",
-          "user experience"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PY_ADVANCED_056",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze Python's approach to internationalization and localization, including translation workflows, pluralization, and cultural formatting considerations.",
-        "keywords": [
-          "python",
-          "internationalization",
-          "localization",
-          "translation",
-          "pluralization",
-          "cultural formatting"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PY_ADVANCED_057",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss Python's ecosystem for scientific computing, including NumPy, SciPy, SymPy, and visualization libraries like Matplotlib and Seaborn.",
-        "keywords": [
-          "python",
-          "scientific computing",
-          "NumPy",
-          "SciPy",
-          "SymPy",
-          "visualization",
-          "Matplotlib"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PY_ADVANCED_058",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain Python's approach to building desktop applications using frameworks like Tkinter, PyQt, Kivy, and their respective trade-offs.",
-        "keywords": [
-          "python",
-          "desktop applications",
-          "Tkinter",
-          "PyQt",
-          "Kivy",
-          "GUI frameworks"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PY_ADVANCED_059",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe Python's capabilities for monitoring and observability, including metrics collection, logging aggregation, and distributed tracing.",
-        "keywords": [
-          "python",
-          "monitoring",
-          "observability",
-          "metrics",
-          "logging",
-          "distributed tracing"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PY_ADVANCED_060",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze Python's approach to continuous integration and deployment, including testing pipelines, automated releases, and infrastructure as code.",
-        "keywords": [
-          "python",
-          "CI/CD",
-          "continuous integration",
-          "deployment",
-          "testing pipelines",
-          "infrastructure as code"
+          "senior-mastery"
         ],
         "track": "technical",
         "round_type": "mcq"

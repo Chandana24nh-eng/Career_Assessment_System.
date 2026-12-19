@@ -1,0 +1,619 @@
+{
+  "skill_name": "Monitoring & Observability",
+  "skill_id": "monitoring",
+  "track": "technical",
+  "description": "Technical assessment questions for Monitoring & Observability",
+  "questions": {
+    "easy": [
+      {
+        "id": "TECH_MONITORING_EASY_01",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the primary purpose of Monitoring & Observability?",
+        "options": [
+          "Tracking system health, metrics, logs, and traces to detect and resolve incidents fast",
+          "Interfacing single-chip processors with sensors, timers, and peripherals",
+          "Maintaining tamper-evident decentralized ledgers verified by cryptographic consensus",
+          "Designing engaging gameplay mechanics, progression loops, and player experiences"
+        ],
+        "correct_answer": "Tracking system health, metrics, logs, and traces to detect and resolve incidents fast",
+        "explanation": "Monitoring & Observability focuses on tracking system health, metrics, logs, and traces to detect and resolve incidents fast.",
+        "keywords": [
+          "monitoring",
+          "fundamentals",
+          "purpose"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_MONITORING_EASY_02",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which tools, elements, or concepts are most directly associated with Monitoring & Observability?",
+        "options": [
+          "CVEs, PoC verification, and Patch Validation",
+          "Event triggers, Execution Roles, and Pay-per-invocation",
+          "CREATE PROCEDURE, parameters, and transaction blocks",
+          "Metrics, Logs, Traces, Prometheus, and Grafana"
+        ],
+        "correct_answer": "Metrics, Logs, Traces, Prometheus, and Grafana",
+        "explanation": "Monitoring & Observability commonly relies on Metrics, Logs, Traces, Prometheus, and Grafana.",
+        "keywords": [
+          "monitoring",
+          "tools",
+          "basics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_MONITORING_EASY_03",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which foundational concept is central to understanding Monitoring & Observability?",
+        "options": [
+          "Distinguishing monitoring (known thresholds) from observability (explaining unknown states)",
+          "Triaging user-reported errors using application logs and status dashboards",
+          "44-48dp touch targets, thumb-zone ergonomics, and clear visual hierarchy",
+          "Differentiating load testing (expected traffic) from stress testing (breaking point)"
+        ],
+        "correct_answer": "Distinguishing monitoring (known thresholds) from observability (explaining unknown states)",
+        "explanation": "A core foundation of Monitoring & Observability is distinguishing monitoring (known thresholds) from observability (explaining unknown states).",
+        "keywords": [
+          "monitoring",
+          "core",
+          "concept"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_MONITORING_EASY_04",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which practice is recommended as a standard best practice in Monitoring & Observability?",
+        "options": [
+          "Implementing redundant paths with proper route filtering and health checks",
+          "Building carrier redundancy and real-time shipment visibility for critical lanes",
+          "Alerting on user-impacting slo burn rates rather than noisy cpu spikes",
+          "Designing devices to buffer telemetry locally during intermittent connectivity"
+        ],
+        "correct_answer": "Alerting on user-impacting slo burn rates rather than noisy cpu spikes",
+        "explanation": "In Monitoring & Observability, alerting on user-impacting SLO burn rates rather than noisy CPU spikes helps ensure consistent, reliable outcomes.",
+        "keywords": [
+          "monitoring",
+          "best-practice"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_MONITORING_EASY_05",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which metric or standard is commonly tracked to evaluate success in Monitoring & Observability?",
+        "options": [
+          "Overshoot, settling time, and steady-state error",
+          "Equipment uptime and mtbf",
+          "Mttd (mean time to detect) and slo compliance",
+          "Stage shuffle bytes and job completion time"
+        ],
+        "correct_answer": "Mttd (mean time to detect) and slo compliance",
+        "explanation": "Mttd (mean time to detect) and slo compliance is a standard indicator used to assess Monitoring & Observability.",
+        "keywords": [
+          "monitoring",
+          "metrics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_MONITORING_EASY_06",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "When starting a task involving Monitoring & Observability, what should you prioritize first?",
+        "options": [
+          "Applying random changes without checking requirements or inputs",
+          "Understanding distinguishing monitoring (known thresholds) from observability (explaining unknown states) and applying alerting on user-impacting SLO burn rates rather than noisy CPU spikes",
+          "Replacing Metrics, Logs, Traces, Prometheus, and Grafana with unverified manual guesswork",
+          "Skipping validation and ignoring MTTD (Mean Time to Detect) and SLO compliance"
+        ],
+        "correct_answer": "Understanding distinguishing monitoring (known thresholds) from observability (explaining unknown states) and applying alerting on user-impacting SLO burn rates rather than noisy CPU spikes",
+        "explanation": "Effective work in Monitoring & Observability starts with understanding distinguishing monitoring (known thresholds) from observability (explaining unknown states) and following alerting on user-impacting SLO burn rates rather than noisy CPU spikes.",
+        "keywords": [
+          "monitoring",
+          "getting-started"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_MONITORING_EASY_07",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "In a team setting, why is Monitoring & Observability valuable?",
+        "options": [
+          "It replaces all testing, verification, and peer review",
+          "It guarantees zero planning is ever required on a project",
+          "It directly supports tracking system health, metrics, logs, and traces to detect and resolve incidents fast",
+          "It eliminates the need for any communication or documentation"
+        ],
+        "correct_answer": "It directly supports tracking system health, metrics, logs, and traces to detect and resolve incidents fast",
+        "explanation": "Teams rely on Monitoring & Observability specifically because it enables tracking system health, metrics, logs, and traces to detect and resolve incidents fast.",
+        "keywords": [
+          "monitoring",
+          "team-value"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_MONITORING_EASY_08",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which statement accurately describes a basic building block of Monitoring & Observability?",
+        "options": [
+          "It operates without any structured rules, inputs, or feedback",
+          "It combines Metrics, Logs, Traces, Prometheus, and Grafana to achieve tracking system health, metrics, logs, and traces to detect and resolve incidents fast",
+          "It avoids Metrics, Logs, Traces, Prometheus, and Grafana completely in favor of undocumented shortcuts",
+          "It is only useful when MTTD (Mean Time to Detect) and SLO compliance is completely ignored"
+        ],
+        "correct_answer": "It combines Metrics, Logs, Traces, Prometheus, and Grafana to achieve tracking system health, metrics, logs, and traces to detect and resolve incidents fast",
+        "explanation": "Monitoring & Observability uses Metrics, Logs, Traces, Prometheus, and Grafana in a structured way to achieve tracking system health, metrics, logs, and traces to detect and resolve incidents fast.",
+        "keywords": [
+          "monitoring",
+          "building-blocks"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_MONITORING_EASY_09",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What indicates a healthy baseline implementation of Monitoring & Observability?",
+        "options": [
+          "Frequent ad-hoc fixes without tracking root causes",
+          "Bypassing quality checks to rush initial delivery",
+          "Leaving configurations and expectations undocumented",
+          "Consistent use of alerting on user-impacting SLO burn rates rather than noisy CPU spikes with positive MTTD (Mean Time to Detect) and SLO compliance"
+        ],
+        "correct_answer": "Consistent use of alerting on user-impacting SLO burn rates rather than noisy CPU spikes with positive MTTD (Mean Time to Detect) and SLO compliance",
+        "explanation": "A strong baseline in Monitoring & Observability demonstrates alerting on user-impacting SLO burn rates rather than noisy CPU spikes and healthy MTTD (Mean Time to Detect) and SLO compliance.",
+        "keywords": [
+          "monitoring",
+          "baseline"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_MONITORING_EASY_10",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which of the following would be considered a common beginner mistake in Monitoring & Observability?",
+        "options": [
+          "Neglecting distinguishing monitoring (known thresholds) from observability (explaining unknown states) and failing to apply alerting on user-impacting SLO burn rates rather than noisy CPU spikes",
+          "Carefully utilizing Metrics, Logs, Traces, Prometheus, and Grafana according to established standards",
+          "Monitoring MTTD (Mean Time to Detect) and SLO compliance to confirm outcomes",
+          "Aligning deliverables with tracking system health, metrics, logs, and traces to detect and resolve incidents fast"
+        ],
+        "correct_answer": "Neglecting distinguishing monitoring (known thresholds) from observability (explaining unknown states) and failing to apply alerting on user-impacting SLO burn rates rather than noisy CPU spikes",
+        "explanation": "Beginners often overlook distinguishing monitoring (known thresholds) from observability (explaining unknown states) or skip alerting on user-impacting SLO burn rates rather than noisy CPU spikes, causing preventable errors.",
+        "keywords": [
+          "monitoring",
+          "mistakes"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ],
+    "medium": [
+      {
+        "id": "TECH_MONITORING_MED_01",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which intermediate technique or mechanism is essential for effective Monitoring & Observability?",
+        "options": [
+          "Defense-in-depth, vulnerability scanning, mfa, and owasp top 10 mitigations",
+          "Regularization (l1/l2), bias-variance trade-off, and hyperparameter tuning",
+          "Flame graphs, database query tuning, and caching hot read paths",
+          "Golden signals (latency, traffic, errors, saturation) and alerting on symptoms"
+        ],
+        "correct_answer": "Golden signals (latency, traffic, errors, saturation) and alerting on symptoms",
+        "explanation": "At an intermediate level, Monitoring & Observability requires mastering golden signals (latency, traffic, errors, saturation) and alerting on symptoms.",
+        "keywords": [
+          "monitoring",
+          "intermediate",
+          "technique"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_MONITORING_MED_02",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "When applying Monitoring & Observability to a real project, how does golden signals (latency help?",
+        "options": [
+          "It prevents other team members from reviewing your work",
+          "It removes the need to measure MTTD (Mean Time to Detect) and SLO compliance",
+          "It intentionally increases complexity with no measurable benefit",
+          "It improves reliability and supports tracking system health, metrics, logs, and traces to detect and resolve incidents fast"
+        ],
+        "correct_answer": "It improves reliability and supports tracking system health, metrics, logs, and traces to detect and resolve incidents fast",
+        "explanation": "Using golden signals (latency strengthens execution and directly supports tracking system health, metrics, logs, and traces to detect and resolve incidents fast.",
+        "keywords": [
+          "monitoring",
+          "application"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_MONITORING_MED_03",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "If quality drops during a Monitoring & Observability workflow, what is the most effective diagnostic step?",
+        "options": [
+          "Proceed to final delivery without investigating the cause",
+          "Review how Metrics, Logs, Traces, Prometheus, and Grafana are applied and verify MTTD (Mean Time to Detect) and SLO compliance",
+          "Ignore edge cases since they rarely occur in testing",
+          "Disable logging and metrics to speed up execution"
+        ],
+        "correct_answer": "Review how Metrics, Logs, Traces, Prometheus, and Grafana are applied and verify MTTD (Mean Time to Detect) and SLO compliance",
+        "explanation": "Checking Metrics, Logs, Traces, Prometheus, and Grafana usage and MTTD (Mean Time to Detect) and SLO compliance quickly isolates where Monitoring & Observability is failing.",
+        "keywords": [
+          "monitoring",
+          "diagnostics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_MONITORING_MED_04",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "How do Metrics, Logs, Traces, Prometheus, and Grafana relate to golden signals (latency in Monitoring & Observability?",
+        "options": [
+          "Metrics, Logs, Traces, Prometheus, and Grafana only apply after golden signals (latency is removed",
+          "Neither has any impact on project outcomes",
+          "Metrics, Logs, Traces, Prometheus, and Grafana provide the concrete foundation for executing golden signals (latency",
+          "They are mutually exclusive and cannot be used together"
+        ],
+        "correct_answer": "Metrics, Logs, Traces, Prometheus, and Grafana provide the concrete foundation for executing golden signals (latency",
+        "explanation": "Practitioners use Metrics, Logs, Traces, Prometheus, and Grafana to implement golden signals (latency effectively.",
+        "keywords": [
+          "monitoring",
+          "integration"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_MONITORING_MED_05",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which approach best prevents recurring mistakes in Monitoring & Observability?",
+        "options": [
+          "Relying solely on memory during high-pressure deadlines",
+          "Making undocumented changes directly in final deliverables",
+          "Skipping peer review whenever timelines are tight",
+          "Standardizing alerting on user-impacting SLO burn rates rather than noisy CPU spikes and tracking MTTD (Mean Time to Detect) and SLO compliance consistently"
+        ],
+        "correct_answer": "Standardizing alerting on user-impacting SLO burn rates rather than noisy CPU spikes and tracking MTTD (Mean Time to Detect) and SLO compliance consistently",
+        "explanation": "Consistent alerting on user-impacting SLO burn rates rather than noisy CPU spikes paired with MTTD (Mean Time to Detect) and SLO compliance tracking prevents repeat defects.",
+        "keywords": [
+          "monitoring",
+          "quality"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_MONITORING_MED_06",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which scenario shows proper intermediate mastery of Monitoring & Observability?",
+        "options": [
+          "Copying unverified templates without adapting them to requirements",
+          "Applying golden signals (latency, traffic, errors, saturation) and alerting on symptoms while upholding alerting on user-impacting SLO burn rates rather than noisy CPU spikes",
+          "Optimizing vanity outputs while ignoring core stakeholder needs",
+          "Working in isolation without validating assumptions"
+        ],
+        "correct_answer": "Applying golden signals (latency, traffic, errors, saturation) and alerting on symptoms while upholding alerting on user-impacting SLO burn rates rather than noisy CPU spikes",
+        "explanation": "Intermediate proficiency combines golden signals (latency, traffic, errors, saturation) and alerting on symptoms with alerting on user-impacting SLO burn rates rather than noisy CPU spikes.",
+        "keywords": [
+          "monitoring",
+          "mastery"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_MONITORING_MED_07",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "When scaling Monitoring & Observability across a growing team, what becomes most critical?",
+        "options": [
+          "Removing all automated or peer verification steps",
+          "Hiding {metric} results from contributors",
+          "Allowing every team member to invent incompatible conventions",
+          "Clear standards around distinguishing monitoring (known thresholds) from observability (explaining unknown states) and alerting on user-impacting SLO burn rates rather than noisy CPU spikes"
+        ],
+        "correct_answer": "Clear standards around distinguishing monitoring (known thresholds) from observability (explaining unknown states) and alerting on user-impacting SLO burn rates rather than noisy CPU spikes",
+        "explanation": "Scaling Monitoring & Observability depends on shared standards for distinguishing monitoring (known thresholds) from observability (explaining unknown states) and alerting on user-impacting SLO burn rates rather than noisy CPU spikes.",
+        "keywords": [
+          "monitoring",
+          "scaling"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_MONITORING_MED_08",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "During a review of Monitoring & Observability deliverables, which question is most important to ask?",
+        "options": [
+          "Can we ship this without checking edge cases or requirements?",
+          "How can we avoid documenting the rationale behind key choices?",
+          "Which verification steps can be skipped permanently?",
+          "Does this satisfy alerting on user-impacting SLO burn rates rather than noisy CPU spikes and measurably improve MTTD (Mean Time to Detect) and SLO compliance?"
+        ],
+        "correct_answer": "Does this satisfy alerting on user-impacting SLO burn rates rather than noisy CPU spikes and measurably improve MTTD (Mean Time to Detect) and SLO compliance?",
+        "explanation": "Effective reviews verify adherence to alerting on user-impacting SLO burn rates rather than noisy CPU spikes and impact on MTTD (Mean Time to Detect) and SLO compliance.",
+        "keywords": [
+          "monitoring",
+          "review"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_MONITORING_MED_09",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which trade-off must practitioners manage regularly in Monitoring & Observability?",
+        "options": [
+          "Choosing between accurate results and complete guesswork",
+          "Avoiding all collaboration with adjacent roles",
+          "Balancing delivery speed against alerting on user-impacting SLO burn rates rather than noisy CPU spikes and MTTD (Mean Time to Detect) and SLO compliance",
+          "Deciding whether to track any requirements at all"
+        ],
+        "correct_answer": "Balancing delivery speed against alerting on user-impacting SLO burn rates rather than noisy CPU spikes and MTTD (Mean Time to Detect) and SLO compliance",
+        "explanation": "Real-world Monitoring & Observability requires balancing speed with alerting on user-impacting SLO burn rates rather than noisy CPU spikes and strong MTTD (Mean Time to Detect) and SLO compliance.",
+        "keywords": [
+          "monitoring",
+          "tradeoffs"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_MONITORING_MED_10",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What distinguishes an intermediate Monitoring & Observability practitioner from a beginner?",
+        "options": [
+          "Avoiding feedback so work appears complete faster",
+          "Fluency with golden signals (latency, traffic, errors, saturation) and alerting on symptoms and proactive handling of edge cases",
+          "Memorizing buzzwords without applying them to real workflows",
+          "Applying one rigid template regardless of context"
+        ],
+        "correct_answer": "Fluency with golden signals (latency, traffic, errors, saturation) and alerting on symptoms and proactive handling of edge cases",
+        "explanation": "Intermediate practitioners apply golden signals (latency, traffic, errors, saturation) and alerting on symptoms thoughtfully to handle real-world edge cases.",
+        "keywords": [
+          "monitoring",
+          "proficiency"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ],
+    "advanced": [
+      {
+        "id": "TECH_MONITORING_ADV_01",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "Which complex challenge is characteristic of senior-level Monitoring & Observability?",
+        "options": [
+          "Eliminating flaky e2e tests and designing fast, deterministic ci test suites",
+          "Ensuring exactly-once semantics, managing lag spikes, and avoiding hot partitions",
+          "Preventing state corruption, managing sensitive state values, and safe refactoring with moved blocks",
+          "Avoiding alert fatigue, high-cardinality metric explosions, and tracing distributed bottlenecks"
+        ],
+        "correct_answer": "Avoiding alert fatigue, high-cardinality metric explosions, and tracing distributed bottlenecks",
+        "explanation": "At an advanced level, Monitoring & Observability involves resolving avoiding alert fatigue, high-cardinality metric explosions, and tracing distributed bottlenecks.",
+        "keywords": [
+          "monitoring",
+          "advanced",
+          "challenge"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_MONITORING_ADV_02",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "When confronted with avoiding alert fatigue, high-cardinality metric explosions, and tracing distributed bottlenecks in Monitoring & Observability, what is the strongest architectural or strategic response?",
+        "options": [
+          "Apply temporary surface patches without measuring downstream effects",
+          "Ignore the warning signs until a major failure forces an emergency halt",
+          "Address root causes systematically using alerting on user-impacting SLO burn rates rather than noisy CPU spikes and verify via MTTD (Mean Time to Detect) and SLO compliance",
+          "Add unmonitored complexity without clear ownership"
+        ],
+        "correct_answer": "Address root causes systematically using alerting on user-impacting SLO burn rates rather than noisy CPU spikes and verify via MTTD (Mean Time to Detect) and SLO compliance",
+        "explanation": "Senior execution resolves avoiding alert fatigue, high-cardinality metric explosions, and tracing distributed bottlenecks at the root while measuring MTTD (Mean Time to Detect) and SLO compliance.",
+        "keywords": [
+          "monitoring",
+          "strategy"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_MONITORING_ADV_03",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "How does avoiding alert fatigue, high-cardinality metric explosions, and tracing distributed bottlenecks impact overall outcomes if left unaddressed in Monitoring & Observability?",
+        "options": [
+          "It only affects cosmetic details with zero operational risk",
+          "It degrades MTTD (Mean Time to Detect) and SLO compliance and undermines tracking system health, metrics, logs, and traces to detect and resolve incidents fast",
+          "It automatically improves reliability over time",
+          "It simplifies maintenance by removing guardrails"
+        ],
+        "correct_answer": "It degrades MTTD (Mean Time to Detect) and SLO compliance and undermines tracking system health, metrics, logs, and traces to detect and resolve incidents fast",
+        "explanation": "Unresolved avoiding alert fatigue, high-cardinality metric explosions, and tracing distributed bottlenecks directly harms MTTD (Mean Time to Detect) and SLO compliance and compromises tracking system health, metrics, logs, and traces to detect and resolve incidents fast.",
+        "keywords": [
+          "monitoring",
+          "risk"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_MONITORING_ADV_04",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "In high-stakes environments, how should a lead practitioner govern Monitoring & Observability?",
+        "options": [
+          "Optimize exclusively for short-term speed regardless of failure risk",
+          "Mandate manual sign-offs for every minor change without automation",
+          "Establish measurable guardrails around MTTD (Mean Time to Detect) and SLO compliance and audit alerting on user-impacting SLO burn rates rather than noisy CPU spikes",
+          "Eliminate retrospectives to save meeting time"
+        ],
+        "correct_answer": "Establish measurable guardrails around MTTD (Mean Time to Detect) and SLO compliance and audit alerting on user-impacting SLO burn rates rather than noisy CPU spikes",
+        "explanation": "Strong governance pairs alerting on user-impacting SLO burn rates rather than noisy CPU spikes with continuous tracking of MTTD (Mean Time to Detect) and SLO compliance.",
+        "keywords": [
+          "monitoring",
+          "governance"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_MONITORING_ADV_05",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "Which advanced integration pattern elevates Monitoring & Observability across an organization?",
+        "options": [
+          "Deferring all quality checks until after customer impact",
+          "Combining golden signals (latency, traffic, errors, saturation) and alerting on symptoms with automated feedback loops on MTTD (Mean Time to Detect) and SLO compliance",
+          "Siloing {name} knowledge with a single individual",
+          "Replacing structured standards with ad-hoc tribal knowledge"
+        ],
+        "correct_answer": "Combining golden signals (latency, traffic, errors, saturation) and alerting on symptoms with automated feedback loops on MTTD (Mean Time to Detect) and SLO compliance",
+        "explanation": "High-maturity organizations connect golden signals (latency, traffic, errors, saturation) and alerting on symptoms to continuous MTTD (Mean Time to Detect) and SLO compliance feedback.",
+        "keywords": [
+          "monitoring",
+          "maturity"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_MONITORING_ADV_06",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "When mentoring a team on Monitoring & Observability, which principle should you emphasize most?",
+        "options": [
+          "Treating symptoms quickly instead of investigating root causes",
+          "Never questioning legacy conventions even when requirements change",
+          "Alerting on user-impacting slo burn rates rather than noisy cpu spikes as the safeguard against avoiding alert fatigue, high-cardinality metric explosions, and tracing distributed bottlenecks",
+          "Avoiding cross-functional reviews to move faster"
+        ],
+        "correct_answer": "Alerting on user-impacting slo burn rates rather than noisy cpu spikes as the safeguard against avoiding alert fatigue, high-cardinality metric explosions, and tracing distributed bottlenecks",
+        "explanation": "Emphasizing alerting on user-impacting SLO burn rates rather than noisy CPU spikes equips teams to prevent avoiding alert fatigue, high-cardinality metric explosions, and tracing distributed bottlenecks.",
+        "keywords": [
+          "monitoring",
+          "mentoring"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_MONITORING_ADV_07",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "If two senior proposals for Monitoring & Observability conflict, how should you decide between them?",
+        "options": [
+          "Select whichever proposal has the longest slide deck",
+          "Evaluate both objectively against MTTD (Mean Time to Detect) and SLO compliance, risks of avoiding alert fatigue, high-cardinality metric explosions, and tracing distributed bottlenecks, and tracking system health, metrics, logs, and traces to detect and resolve incidents fast",
+          "Avoid deciding and run both incompatible approaches simultaneously",
+          "Choose the newest trend without checking fit or risk"
+        ],
+        "correct_answer": "Evaluate both objectively against MTTD (Mean Time to Detect) and SLO compliance, risks of avoiding alert fatigue, high-cardinality metric explosions, and tracing distributed bottlenecks, and tracking system health, metrics, logs, and traces to detect and resolve incidents fast",
+        "explanation": "Objective evaluation weighs MTTD (Mean Time to Detect) and SLO compliance, avoiding alert fatigue, high-cardinality metric explosions, and tracing distributed bottlenecks risk, and alignment with tracking system health, metrics, logs, and traces to detect and resolve incidents fast.",
+        "keywords": [
+          "monitoring",
+          "decision-making"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_MONITORING_ADV_08",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "What is the subtle risk of over-engineering Monitoring & Observability?",
+        "options": [
+          "Reducing error rates faster than planned",
+          "Achieving excessively clear documentation for new team members",
+          "Introducing unnecessary friction while failing to improve MTTD (Mean Time to Detect) and SLO compliance or tracking system health, metrics, logs, and traces to detect and resolve incidents fast",
+          "Making workflows too simple and easy to maintain"
+        ],
+        "correct_answer": "Introducing unnecessary friction while failing to improve MTTD (Mean Time to Detect) and SLO compliance or tracking system health, metrics, logs, and traces to detect and resolve incidents fast",
+        "explanation": "Over-engineering adds complexity without proportional gains in MTTD (Mean Time to Detect) and SLO compliance or tracking system health, metrics, logs, and traces to detect and resolve incidents fast.",
+        "keywords": [
+          "monitoring",
+          "over-engineering"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_MONITORING_ADV_09",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "After an incident involving avoiding alert fatigue, high-cardinality metric explosions, and tracing distributed bottlenecks in Monitoring & Observability, what should happen next?",
+        "options": [
+          "Conduct a blameless root-cause review and strengthen alerting on user-impacting SLO burn rates rather than noisy CPU spikes",
+          "Stop using {tools} altogether without a replacement plan",
+          "Blame a single contributor without improving the underlying workflow",
+          "Hide the incident metrics so dashboards look unchanged"
+        ],
+        "correct_answer": "Conduct a blameless root-cause review and strengthen alerting on user-impacting SLO burn rates rather than noisy CPU spikes",
+        "explanation": "Blameless postmortems turn avoiding alert fatigue, high-cardinality metric explosions, and tracing distributed bottlenecks incidents into durable improvements in alerting on user-impacting SLO burn rates rather than noisy CPU spikes.",
+        "keywords": [
+          "monitoring",
+          "postmortem"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_MONITORING_ADV_10",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "Which outcome best demonstrates senior mastery of Monitoring & Observability?",
+        "options": [
+          "Requiring constant heroic firefighting to keep basic workflows alive",
+          "Ignoring evolving requirements once initial setup is finished",
+          "Delivering one-off results that cannot be repeated by the rest of the team",
+          "Sustaining high MTTD (Mean Time to Detect) and SLO compliance at scale while proactively preventing avoiding alert fatigue, high-cardinality metric explosions, and tracing distributed bottlenecks"
+        ],
+        "correct_answer": "Sustaining high MTTD (Mean Time to Detect) and SLO compliance at scale while proactively preventing avoiding alert fatigue, high-cardinality metric explosions, and tracing distributed bottlenecks",
+        "explanation": "Senior mastery means repeatable excellence in MTTD (Mean Time to Detect) and SLO compliance and resilience against avoiding alert fatigue, high-cardinality metric explosions, and tracing distributed bottlenecks.",
+        "keywords": [
+          "monitoring",
+          "senior-mastery"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ]
+  }
+}

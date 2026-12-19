@@ -1,1705 +1,209 @@
 {
-  "skill_name": "Computer Vision Extended",
-  "skill_id": "computer_vision_extended",
-  "description": "Comprehensive Computer Vision concepts and applications with extensive question coverage",
+  "skill_name": "Computer Vision",
+  "skill_id": "computer_vision",
+  "track": "technical",
+  "description": "Technical assessment questions for Computer Vision",
   "questions": {
     "easy": [
       {
-        "id": "COMP_EASY_001",
+        "id": "TECH_COMPUTER_VISION_EASY_01",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which statement best describes Computer Vision? Question #1",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What is the primary purpose of Computer Vision?",
         "options": [
-          "Option A for question 1",
-          "Option B for question 1",
-          "Option C for question 1",
-          "Option D for question 1"
+          "Extracting structured meaning from images and video streams",
+          "Setting up software, network, and os parameters accurately and securely",
+          "Performing real-time image processing, filtering, and geometric vision operations",
+          "Crafting touch-friendly, responsive interfaces tailored to small screens and gestures"
         ],
-        "correct_answer": "Option A for question 1",
-        "explanation": "This is the explanation for question 1."
-      },
-      {
-        "id": "COMP_EASY_002",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Computer Vision? Question #2",
+        "correct_answer": "Extracting structured meaning from images and video streams",
+        "explanation": "Computer Vision focuses on extracting structured meaning from images and video streams.",
         "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
+          "computer_vision",
+          "fundamentals",
+          "purpose"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "COMP_EASY_003",
+        "id": "TECH_COMPUTER_VISION_EASY_02",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the primary purpose of Computer Vision? Question #3",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which tools, elements, or concepts are most directly associated with Computer Vision?",
         "options": [
-          "Option A for question 3",
-          "Option B for question 3",
-          "Option C for question 3",
-          "Option D for question 3"
+          "PID Control, Feedback Loops, and Stability",
+          "C/C++, GPIO, Interrupts (ISR), and UART/SPI/I2C",
+          "CNNs, OpenCV, Object Detection (YOLO), and Segmentation",
+          "CI/CD, Infrastructure as Code, Monitoring, and Automation"
         ],
-        "correct_answer": "Option A for question 3",
-        "explanation": "This is the explanation for question 3."
-      },
-      {
-        "id": "COMP_EASY_004",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Computer Vision? Question #4",
+        "correct_answer": "CNNs, OpenCV, Object Detection (YOLO), and Segmentation",
+        "explanation": "Computer Vision commonly relies on CNNs, OpenCV, Object Detection (YOLO), and Segmentation.",
         "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
+          "computer_vision",
+          "tools",
+          "basics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "COMP_EASY_005",
+        "id": "TECH_COMPUTER_VISION_EASY_03",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the basic concept of Computer Vision? Question #5",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which foundational concept is central to understanding Computer Vision?",
         "options": [
-          "Option A for question 5",
-          "Option B for question 5",
-          "Option C for question 5",
-          "Option D for question 5"
+          "Following test scripts vs exploratory testing to catch ux and logic bugs",
+          "Low-fidelity wireframes progressing to high-fidelity interactive prototypes",
+          "Pre-built design tokens, grid systems, and interactive ui primitives",
+          "Image pixel tensors, convolutions, pooling, and edge/color features"
         ],
-        "correct_answer": "Option A for question 5",
-        "explanation": "This is the explanation for question 5."
-      },
-      {
-        "id": "COMP_EASY_006",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Computer Vision stand for? Question #6",
+        "correct_answer": "Image pixel tensors, convolutions, pooling, and edge/color features",
+        "explanation": "A core foundation of Computer Vision is image pixel tensors, convolutions, pooling, and edge/color features.",
         "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
+          "computer_vision",
+          "core",
+          "concept"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "COMP_EASY_007",
+        "id": "TECH_COMPUTER_VISION_EASY_04",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the primary purpose of Computer Vision? Question #7",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which practice is recommended as a standard best practice in Computer Vision?",
         "options": [
-          "Option A for question 7",
-          "Option B for question 7",
-          "Option C for question 7",
-          "Option D for question 7"
+          "Validating precision-recall across iou thresholds and lighting conditions",
+          "Validating data quality and documenting assumptions before presenting findings",
+          "Enforcing mfa on vpn logins and rotating tunnel keys regularly",
+          "Acquiring locks in a consistent global order to prevent deadlocks"
         ],
-        "correct_answer": "Option A for question 7",
-        "explanation": "This is the explanation for question 7."
-      },
-      {
-        "id": "COMP_EASY_008",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Computer Vision benefit software development? Question #8",
+        "correct_answer": "Validating precision-recall across iou thresholds and lighting conditions",
+        "explanation": "In Computer Vision, validating precision-recall across IoU thresholds and lighting conditions helps ensure consistent, reliable outcomes.",
         "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
+          "computer_vision",
+          "best-practice"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "COMP_EASY_009",
+        "id": "TECH_COMPUTER_VISION_EASY_05",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What are the basic components of Computer Vision? Question #9",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which metric or standard is commonly tracked to evaluate success in Computer Vision?",
         "options": [
-          "Option A for question 9",
-          "Option B for question 9",
-          "Option C for question 9",
-          "Option D for question 9"
+          "Event loop utilization and requests per second",
+          "Clr allocation rate and api response latency",
+          "Crash-free sessions (%) and cold start time",
+          "Map (mean average precision) and fps"
         ],
-        "correct_answer": "Option A for question 9",
-        "explanation": "This is the explanation for question 9."
-      },
-      {
-        "id": "COMP_EASY_010",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Computer Vision? Question #10",
+        "correct_answer": "Map (mean average precision) and fps",
+        "explanation": "Map (mean average precision) and fps is a standard indicator used to assess Computer Vision.",
         "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
+          "computer_vision",
+          "metrics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "COMP_EASY_011",
+        "id": "TECH_COMPUTER_VISION_EASY_06",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What are the basic components of Computer Vision? Question #11",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When starting a task involving Computer Vision, what should you prioritize first?",
         "options": [
-          "Option A for question 11",
-          "Option B for question 11",
-          "Option C for question 11",
-          "Option D for question 11"
+          "Skipping validation and ignoring mAP (mean Average Precision) and FPS",
+          "Understanding image pixel tensors, convolutions, pooling, and edge/color features and applying validating precision-recall across IoU thresholds and lighting conditions",
+          "Applying random changes without checking requirements or inputs",
+          "Replacing CNNs, OpenCV, Object Detection (YOLO), and Segmentation with unverified manual guesswork"
         ],
-        "correct_answer": "Option A for question 11",
-        "explanation": "This is the explanation for question 11."
-      },
-      {
-        "id": "COMP_EASY_012",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Computer Vision? Question #12",
+        "correct_answer": "Understanding image pixel tensors, convolutions, pooling, and edge/color features and applying validating precision-recall across IoU thresholds and lighting conditions",
+        "explanation": "Effective work in Computer Vision starts with understanding image pixel tensors, convolutions, pooling, and edge/color features and following validating precision-recall across IoU thresholds and lighting conditions.",
         "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
+          "computer_vision",
+          "getting-started"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "COMP_EASY_013",
+        "id": "TECH_COMPUTER_VISION_EASY_07",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "In which scenario would you typically use Computer Vision? Question #13",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "In a team setting, why is Computer Vision valuable?",
         "options": [
-          "Option A for question 13",
-          "Option B for question 13",
-          "Option C for question 13",
-          "Option D for question 13"
+          "It eliminates the need for any communication or documentation",
+          "It guarantees zero planning is ever required on a project",
+          "It directly supports extracting structured meaning from images and video streams",
+          "It replaces all testing, verification, and peer review"
         ],
-        "correct_answer": "Option A for question 13",
-        "explanation": "This is the explanation for question 13."
-      },
-      {
-        "id": "COMP_EASY_014",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Computer Vision? Question #14",
+        "correct_answer": "It directly supports extracting structured meaning from images and video streams",
+        "explanation": "Teams rely on Computer Vision specifically because it enables extracting structured meaning from images and video streams.",
         "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
+          "computer_vision",
+          "team-value"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "COMP_EASY_015",
+        "id": "TECH_COMPUTER_VISION_EASY_08",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the basic concept of Computer Vision? Question #15",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which statement accurately describes a basic building block of Computer Vision?",
         "options": [
-          "Option A for question 15",
-          "Option B for question 15",
-          "Option C for question 15",
-          "Option D for question 15"
+          "It is only useful when mAP (mean Average Precision) and FPS is completely ignored",
+          "It avoids CNNs, OpenCV, Object Detection (YOLO), and Segmentation completely in favor of undocumented shortcuts",
+          "It operates without any structured rules, inputs, or feedback",
+          "It combines CNNs, OpenCV, Object Detection (YOLO), and Segmentation to achieve extracting structured meaning from images and video streams"
         ],
-        "correct_answer": "Option A for question 15",
-        "explanation": "This is the explanation for question 15."
-      },
-      {
-        "id": "COMP_EASY_016",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Computer Vision? Question #16",
+        "correct_answer": "It combines CNNs, OpenCV, Object Detection (YOLO), and Segmentation to achieve extracting structured meaning from images and video streams",
+        "explanation": "Computer Vision uses CNNs, OpenCV, Object Detection (YOLO), and Segmentation in a structured way to achieve extracting structured meaning from images and video streams.",
         "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
+          "computer_vision",
+          "building-blocks"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "COMP_EASY_017",
+        "id": "TECH_COMPUTER_VISION_EASY_09",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the primary purpose of Computer Vision? Question #17",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What indicates a healthy baseline implementation of Computer Vision?",
         "options": [
-          "Option A for question 17",
-          "Option B for question 17",
-          "Option C for question 17",
-          "Option D for question 17"
+          "Consistent use of validating precision-recall across IoU thresholds and lighting conditions with positive mAP (mean Average Precision) and FPS",
+          "Leaving configurations and expectations undocumented",
+          "Frequent ad-hoc fixes without tracking root causes",
+          "Bypassing quality checks to rush initial delivery"
         ],
-        "correct_answer": "Option A for question 17",
-        "explanation": "This is the explanation for question 17."
-      },
-      {
-        "id": "COMP_EASY_018",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Computer Vision benefit software development? Question #18",
+        "correct_answer": "Consistent use of validating precision-recall across IoU thresholds and lighting conditions with positive mAP (mean Average Precision) and FPS",
+        "explanation": "A strong baseline in Computer Vision demonstrates validating precision-recall across IoU thresholds and lighting conditions and healthy mAP (mean Average Precision) and FPS.",
         "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
+          "computer_vision",
+          "baseline"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "COMP_EASY_019",
+        "id": "TECH_COMPUTER_VISION_EASY_10",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "In which scenario would you typically use Computer Vision? Question #19",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which of the following would be considered a common beginner mistake in Computer Vision?",
         "options": [
-          "Option A for question 19",
-          "Option B for question 19",
-          "Option C for question 19",
-          "Option D for question 19"
-        ],
-        "correct_answer": "Option A for question 19",
-        "explanation": "This is the explanation for question 19."
-      },
-      {
-        "id": "COMP_EASY_020",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Computer Vision? Question #20",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_EASY_021",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Computer Vision benefit software development? Question #21",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 21",
-          "Option B for question 21",
-          "Option C for question 21",
-          "Option D for question 21"
-        ],
-        "correct_answer": "Option A for question 21",
-        "explanation": "This is the explanation for question 21."
-      },
-      {
-        "id": "COMP_EASY_022",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Computer Vision benefit software development? Question #22",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_EASY_023",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Computer Vision? Question #23",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 23",
-          "Option B for question 23",
-          "Option C for question 23",
-          "Option D for question 23"
-        ],
-        "correct_answer": "Option A for question 23",
-        "explanation": "This is the explanation for question 23."
-      },
-      {
-        "id": "COMP_EASY_024",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Computer Vision? Question #24",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_EASY_025",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Computer Vision? Question #25",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 25",
-          "Option B for question 25",
-          "Option C for question 25",
-          "Option D for question 25"
-        ],
-        "correct_answer": "Option A for question 25",
-        "explanation": "This is the explanation for question 25."
-      },
-      {
-        "id": "COMP_EASY_026",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Computer Vision? Question #26",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_EASY_027",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Computer Vision benefit software development? Question #27",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 27",
-          "Option B for question 27",
-          "Option C for question 27",
-          "Option D for question 27"
-        ],
-        "correct_answer": "Option A for question 27",
-        "explanation": "This is the explanation for question 27."
-      },
-      {
-        "id": "COMP_EASY_028",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Computer Vision benefit software development? Question #28",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_EASY_029",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Computer Vision? Question #29",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 29",
-          "Option B for question 29",
-          "Option C for question 29",
-          "Option D for question 29"
-        ],
-        "correct_answer": "Option A for question 29",
-        "explanation": "This is the explanation for question 29."
-      },
-      {
-        "id": "COMP_EASY_030",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Computer Vision? Question #30",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_EASY_031",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Computer Vision? Question #31",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 31",
-          "Option B for question 31",
-          "Option C for question 31",
-          "Option D for question 31"
-        ],
-        "correct_answer": "Option A for question 31",
-        "explanation": "This is the explanation for question 31."
-      },
-      {
-        "id": "COMP_EASY_032",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Computer Vision? Question #32",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_EASY_033",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Computer Vision? Question #33",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 33",
-          "Option B for question 33",
-          "Option C for question 33",
-          "Option D for question 33"
-        ],
-        "correct_answer": "Option A for question 33",
-        "explanation": "This is the explanation for question 33."
-      },
-      {
-        "id": "COMP_EASY_034",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Computer Vision? Question #34",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_EASY_035",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Computer Vision? Question #35",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 35",
-          "Option B for question 35",
-          "Option C for question 35",
-          "Option D for question 35"
-        ],
-        "correct_answer": "Option A for question 35",
-        "explanation": "This is the explanation for question 35."
-      },
-      {
-        "id": "COMP_EASY_036",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Computer Vision stand for? Question #36",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_EASY_037",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Computer Vision? Question #37",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 37",
-          "Option B for question 37",
-          "Option C for question 37",
-          "Option D for question 37"
-        ],
-        "correct_answer": "Option A for question 37",
-        "explanation": "This is the explanation for question 37."
-      },
-      {
-        "id": "COMP_EASY_038",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Computer Vision? Question #38",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_EASY_039",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Computer Vision benefit software development? Question #39",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 39",
-          "Option B for question 39",
-          "Option C for question 39",
-          "Option D for question 39"
-        ],
-        "correct_answer": "Option A for question 39",
-        "explanation": "This is the explanation for question 39."
-      },
-      {
-        "id": "COMP_EASY_040",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Computer Vision? Question #40",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_EASY_041",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Computer Vision stand for? Question #41",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 41",
-          "Option B for question 41",
-          "Option C for question 41",
-          "Option D for question 41"
-        ],
-        "correct_answer": "Option A for question 41",
-        "explanation": "This is the explanation for question 41."
-      },
-      {
-        "id": "COMP_EASY_042",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Computer Vision? Question #42",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_EASY_043",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Computer Vision? Question #43",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 43",
-          "Option B for question 43",
-          "Option C for question 43",
-          "Option D for question 43"
-        ],
-        "correct_answer": "Option A for question 43",
-        "explanation": "This is the explanation for question 43."
-      },
-      {
-        "id": "COMP_EASY_044",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Computer Vision? Question #44",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_EASY_045",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Computer Vision? Question #45",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 45",
-          "Option B for question 45",
-          "Option C for question 45",
-          "Option D for question 45"
-        ],
-        "correct_answer": "Option A for question 45",
-        "explanation": "This is the explanation for question 45."
-      },
-      {
-        "id": "COMP_EASY_046",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Computer Vision? Question #46",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_EASY_047",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Computer Vision? Question #47",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 47",
-          "Option B for question 47",
-          "Option C for question 47",
-          "Option D for question 47"
-        ],
-        "correct_answer": "Option A for question 47",
-        "explanation": "This is the explanation for question 47."
-      },
-      {
-        "id": "COMP_EASY_048",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Computer Vision? Question #48",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_EASY_049",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Computer Vision benefit software development? Question #49",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 49",
-          "Option B for question 49",
-          "Option C for question 49",
-          "Option D for question 49"
-        ],
-        "correct_answer": "Option A for question 49",
-        "explanation": "This is the explanation for question 49."
-      },
-      {
-        "id": "COMP_EASY_050",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Computer Vision stand for? Question #50",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_EASY_051",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Computer Vision? Question #51",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 51",
-          "Option B for question 51",
-          "Option C for question 51",
-          "Option D for question 51"
-        ],
-        "correct_answer": "Option A for question 51",
-        "explanation": "This is the explanation for question 51."
-      },
-      {
-        "id": "COMP_EASY_052",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Computer Vision stand for? Question #52",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_EASY_053",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Computer Vision stand for? Question #53",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 53",
-          "Option B for question 53",
-          "Option C for question 53",
-          "Option D for question 53"
-        ],
-        "correct_answer": "Option A for question 53",
-        "explanation": "This is the explanation for question 53."
-      },
-      {
-        "id": "COMP_EASY_054",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Computer Vision? Question #54",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_EASY_055",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Computer Vision? Question #55",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 55",
-          "Option B for question 55",
-          "Option C for question 55",
-          "Option D for question 55"
-        ],
-        "correct_answer": "Option A for question 55",
-        "explanation": "This is the explanation for question 55."
-      },
-      {
-        "id": "COMP_EASY_056",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Computer Vision stand for? Question #56",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_EASY_057",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Computer Vision? Question #57",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 57",
-          "Option B for question 57",
-          "Option C for question 57",
-          "Option D for question 57"
-        ],
-        "correct_answer": "Option A for question 57",
-        "explanation": "This is the explanation for question 57."
-      },
-      {
-        "id": "COMP_EASY_058",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Computer Vision? Question #58",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_EASY_059",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Computer Vision stand for? Question #59",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 59",
-          "Option B for question 59",
-          "Option C for question 59",
-          "Option D for question 59"
-        ],
-        "correct_answer": "Option A for question 59",
-        "explanation": "This is the explanation for question 59."
-      },
-      {
-        "id": "COMP_EASY_060",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Computer Vision? Question #60",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_EASY_061",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Computer Vision benefit software development? Question #61",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 61",
-          "Option B for question 61",
-          "Option C for question 61",
-          "Option D for question 61"
-        ],
-        "correct_answer": "Option A for question 61",
-        "explanation": "This is the explanation for question 61."
-      },
-      {
-        "id": "COMP_EASY_062",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Computer Vision? Question #62",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_EASY_063",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Computer Vision? Question #63",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 63",
-          "Option B for question 63",
-          "Option C for question 63",
-          "Option D for question 63"
-        ],
-        "correct_answer": "Option A for question 63",
-        "explanation": "This is the explanation for question 63."
-      },
-      {
-        "id": "COMP_EASY_064",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Computer Vision stand for? Question #64",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_EASY_065",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Computer Vision? Question #65",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 65",
-          "Option B for question 65",
-          "Option C for question 65",
-          "Option D for question 65"
-        ],
-        "correct_answer": "Option A for question 65",
-        "explanation": "This is the explanation for question 65."
-      },
-      {
-        "id": "COMP_EASY_066",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Computer Vision? Question #66",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_EASY_067",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Computer Vision? Question #67",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 67",
-          "Option B for question 67",
-          "Option C for question 67",
-          "Option D for question 67"
-        ],
-        "correct_answer": "Option A for question 67",
-        "explanation": "This is the explanation for question 67."
-      },
-      {
-        "id": "COMP_EASY_068",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Computer Vision? Question #68",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_EASY_069",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Computer Vision? Question #69",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 69",
-          "Option B for question 69",
-          "Option C for question 69",
-          "Option D for question 69"
-        ],
-        "correct_answer": "Option A for question 69",
-        "explanation": "This is the explanation for question 69."
-      },
-      {
-        "id": "COMP_EASY_070",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Computer Vision? Question #70",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_EASY_071",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Computer Vision? Question #71",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 71",
-          "Option B for question 71",
-          "Option C for question 71",
-          "Option D for question 71"
-        ],
-        "correct_answer": "Option A for question 71",
-        "explanation": "This is the explanation for question 71."
-      },
-      {
-        "id": "COMP_EASY_072",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Computer Vision? Question #72",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_EASY_073",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Computer Vision? Question #73",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 73",
-          "Option B for question 73",
-          "Option C for question 73",
-          "Option D for question 73"
-        ],
-        "correct_answer": "Option A for question 73",
-        "explanation": "This is the explanation for question 73."
-      },
-      {
-        "id": "COMP_EASY_074",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Computer Vision? Question #74",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_EASY_075",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Computer Vision? Question #75",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 75",
-          "Option B for question 75",
-          "Option C for question 75",
-          "Option D for question 75"
-        ],
-        "correct_answer": "Option A for question 75",
-        "explanation": "This is the explanation for question 75."
-      },
-      {
-        "id": "COMP_EASY_076",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Computer Vision? Question #76",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_EASY_077",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Computer Vision? Question #77",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 77",
-          "Option B for question 77",
-          "Option C for question 77",
-          "Option D for question 77"
-        ],
-        "correct_answer": "Option A for question 77",
-        "explanation": "This is the explanation for question 77."
-      },
-      {
-        "id": "COMP_EASY_078",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Computer Vision? Question #78",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_EASY_079",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Computer Vision? Question #79",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 79",
-          "Option B for question 79",
-          "Option C for question 79",
-          "Option D for question 79"
-        ],
-        "correct_answer": "Option A for question 79",
-        "explanation": "This is the explanation for question 79."
-      },
-      {
-        "id": "COMP_EASY_080",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Computer Vision stand for? Question #80",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_EASY_081",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Computer Vision? Question #81",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 81",
-          "Option B for question 81",
-          "Option C for question 81",
-          "Option D for question 81"
-        ],
-        "correct_answer": "Option A for question 81",
-        "explanation": "This is the explanation for question 81."
-      },
-      {
-        "id": "COMP_EASY_082",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Computer Vision benefit software development? Question #82",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_EASY_083",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Computer Vision? Question #83",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 83",
-          "Option B for question 83",
-          "Option C for question 83",
-          "Option D for question 83"
-        ],
-        "correct_answer": "Option A for question 83",
-        "explanation": "This is the explanation for question 83."
-      },
-      {
-        "id": "COMP_EASY_084",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Computer Vision stand for? Question #84",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_EASY_085",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Computer Vision? Question #85",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 85",
-          "Option B for question 85",
-          "Option C for question 85",
-          "Option D for question 85"
-        ],
-        "correct_answer": "Option A for question 85",
-        "explanation": "This is the explanation for question 85."
-      },
-      {
-        "id": "COMP_EASY_086",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Computer Vision? Question #86",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_EASY_087",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Computer Vision? Question #87",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 87",
-          "Option B for question 87",
-          "Option C for question 87",
-          "Option D for question 87"
-        ],
-        "correct_answer": "Option A for question 87",
-        "explanation": "This is the explanation for question 87."
-      },
-      {
-        "id": "COMP_EASY_088",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Computer Vision? Question #88",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_EASY_089",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Computer Vision? Question #89",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 89",
-          "Option B for question 89",
-          "Option C for question 89",
-          "Option D for question 89"
-        ],
-        "correct_answer": "Option A for question 89",
-        "explanation": "This is the explanation for question 89."
-      },
-      {
-        "id": "COMP_EASY_090",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Computer Vision? Question #90",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_EASY_091",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Computer Vision? Question #91",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 91",
-          "Option B for question 91",
-          "Option C for question 91",
-          "Option D for question 91"
-        ],
-        "correct_answer": "Option A for question 91",
-        "explanation": "This is the explanation for question 91."
-      },
-      {
-        "id": "COMP_EASY_092",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Computer Vision? Question #92",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_EASY_093",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Computer Vision? Question #93",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 93",
-          "Option B for question 93",
-          "Option C for question 93",
-          "Option D for question 93"
-        ],
-        "correct_answer": "Option A for question 93",
-        "explanation": "This is the explanation for question 93."
-      },
-      {
-        "id": "COMP_EASY_094",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Computer Vision? Question #94",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_EASY_095",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Computer Vision stand for? Question #95",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 95",
-          "Option B for question 95",
-          "Option C for question 95",
-          "Option D for question 95"
-        ],
-        "correct_answer": "Option A for question 95",
-        "explanation": "This is the explanation for question 95."
-      },
-      {
-        "id": "COMP_EASY_096",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Computer Vision? Question #96",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_EASY_097",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Computer Vision? Question #97",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 97",
-          "Option B for question 97",
-          "Option C for question 97",
-          "Option D for question 97"
-        ],
-        "correct_answer": "Option A for question 97",
-        "explanation": "This is the explanation for question 97."
-      },
-      {
-        "id": "COMP_EASY_098",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Computer Vision? Question #98",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_EASY_099",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Computer Vision stand for? Question #99",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 99",
-          "Option B for question 99",
-          "Option C for question 99",
-          "Option D for question 99"
-        ],
-        "correct_answer": "Option A for question 99",
-        "explanation": "This is the explanation for question 99."
-      },
-      {
-        "id": "COMP_EASY_100",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Computer Vision? Question #100",
-        "keywords": [
-          "computer vision",
-          "basic",
-          "fundamental"
+          "Aligning deliverables with extracting structured meaning from images and video streams",
+          "Monitoring mAP (mean Average Precision) and FPS to confirm outcomes",
+          "Carefully utilizing CNNs, OpenCV, Object Detection (YOLO), and Segmentation according to established standards",
+          "Neglecting image pixel tensors, convolutions, pooling, and edge/color features and failing to apply validating precision-recall across IoU thresholds and lighting conditions"
+        ],
+        "correct_answer": "Neglecting image pixel tensors, convolutions, pooling, and edge/color features and failing to apply validating precision-recall across IoU thresholds and lighting conditions",
+        "explanation": "Beginners often overlook image pixel tensors, convolutions, pooling, and edge/color features or skip validating precision-recall across IoU thresholds and lighting conditions, causing preventable errors.",
+        "keywords": [
+          "computer_vision",
+          "mistakes"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -1707,1701 +211,202 @@
     ],
     "medium": [
       {
-        "id": "COMP_MEDIUM_001",
+        "id": "TECH_COMPUTER_VISION_MED_01",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Computer Vision compare to alternative approaches? Question #1",
+        "question": "Which intermediate technique or mechanism is essential for effective Computer Vision?",
+        "options": [
+          "Correlating system metrics, stack traces, and network captures during intermittent faults",
+          "Interfaces, abstract classes, method overriding, and solid principles",
+          "Data augmentation, transfer learning, bounding-box iou, and non-max suppression",
+          "Owasp testing, privilege escalation checks, and nmap/burp suite workflows"
+        ],
+        "correct_answer": "Data augmentation, transfer learning, bounding-box iou, and non-max suppression",
+        "explanation": "At an intermediate level, Computer Vision requires mastering data augmentation, transfer learning, bounding-box IoU, and non-max suppression.",
         "keywords": [
-          "computer vision",
+          "computer_vision",
           "intermediate",
-          "application"
+          "technique"
         ],
         "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 1",
-          "Option B for medium question 1",
-          "Option C for medium question 1",
-          "Option D for medium question 1"
-        ],
-        "correct_answer": "Option B for medium question 1",
-        "explanation": "This is the explanation for medium question 1."
+        "round_type": "mcq"
       },
       {
-        "id": "COMP_MEDIUM_002",
-        "type": "open",
+        "id": "TECH_COMPUTER_VISION_MED_02",
+        "type": "mcq",
         "difficulty": "medium",
-        "question": "What are common pitfalls when using Computer Vision? Question #2",
+        "question": "When applying Computer Vision to a real project, how does data augmentation help?",
+        "options": [
+          "It improves reliability and supports extracting structured meaning from images and video streams",
+          "It prevents other team members from reviewing your work",
+          "It intentionally increases complexity with no measurable benefit",
+          "It removes the need to measure mAP (mean Average Precision) and FPS"
+        ],
+        "correct_answer": "It improves reliability and supports extracting structured meaning from images and video streams",
+        "explanation": "Using data augmentation strengthens execution and directly supports extracting structured meaning from images and video streams.",
         "keywords": [
-          "computer vision",
-          "intermediate",
+          "computer_vision",
           "application"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "COMP_MEDIUM_003",
+        "id": "TECH_COMPUTER_VISION_MED_03",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "When should you use Computer Vision in a project? Question #3",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "If quality drops during a Computer Vision workflow, what is the most effective diagnostic step?",
         "options": [
-          "Option A for medium question 3",
-          "Option B for medium question 3",
-          "Option C for medium question 3",
-          "Option D for medium question 3"
+          "Disable logging and metrics to speed up execution",
+          "Review how CNNs, OpenCV, Object Detection (YOLO), and Segmentation are applied and verify mAP (mean Average Precision) and FPS",
+          "Ignore edge cases since they rarely occur in testing",
+          "Proceed to final delivery without investigating the cause"
         ],
-        "correct_answer": "Option B for medium question 3",
-        "explanation": "This is the explanation for medium question 3."
-      },
-      {
-        "id": "COMP_MEDIUM_004",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Computer Vision in a project? Question #4",
+        "correct_answer": "Review how CNNs, OpenCV, Object Detection (YOLO), and Segmentation are applied and verify mAP (mean Average Precision) and FPS",
+        "explanation": "Checking CNNs, OpenCV, Object Detection (YOLO), and Segmentation usage and mAP (mean Average Precision) and FPS quickly isolates where Computer Vision is failing.",
         "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
+          "computer_vision",
+          "diagnostics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "COMP_MEDIUM_005",
+        "id": "TECH_COMPUTER_VISION_MED_04",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How would you implement Computer Vision in a real-world scenario? Question #5",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "How do CNNs, OpenCV, Object Detection (YOLO), and Segmentation relate to data augmentation in Computer Vision?",
         "options": [
-          "Option A for medium question 5",
-          "Option B for medium question 5",
-          "Option C for medium question 5",
-          "Option D for medium question 5"
+          "CNNs, OpenCV, Object Detection (YOLO), and Segmentation provide the concrete foundation for executing data augmentation",
+          "They are mutually exclusive and cannot be used together",
+          "CNNs, OpenCV, Object Detection (YOLO), and Segmentation only apply after data augmentation is removed",
+          "Neither has any impact on project outcomes"
         ],
-        "correct_answer": "Option B for medium question 5",
-        "explanation": "This is the explanation for medium question 5."
-      },
-      {
-        "id": "COMP_MEDIUM_006",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Computer Vision compare to alternative approaches? Question #6",
+        "correct_answer": "CNNs, OpenCV, Object Detection (YOLO), and Segmentation provide the concrete foundation for executing data augmentation",
+        "explanation": "Practitioners use CNNs, OpenCV, Object Detection (YOLO), and Segmentation to implement data augmentation effectively.",
         "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
+          "computer_vision",
+          "integration"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "COMP_MEDIUM_007",
+        "id": "TECH_COMPUTER_VISION_MED_05",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the performance considerations for Computer Vision? Question #7",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which approach best prevents recurring mistakes in Computer Vision?",
         "options": [
-          "Option A for medium question 7",
-          "Option B for medium question 7",
-          "Option C for medium question 7",
-          "Option D for medium question 7"
+          "Relying solely on memory during high-pressure deadlines",
+          "Making undocumented changes directly in final deliverables",
+          "Standardizing validating precision-recall across IoU thresholds and lighting conditions and tracking mAP (mean Average Precision) and FPS consistently",
+          "Skipping peer review whenever timelines are tight"
         ],
-        "correct_answer": "Option B for medium question 7",
-        "explanation": "This is the explanation for medium question 7."
-      },
-      {
-        "id": "COMP_MEDIUM_008",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Computer Vision? Question #8",
+        "correct_answer": "Standardizing validating precision-recall across IoU thresholds and lighting conditions and tracking mAP (mean Average Precision) and FPS consistently",
+        "explanation": "Consistent validating precision-recall across IoU thresholds and lighting conditions paired with mAP (mean Average Precision) and FPS tracking prevents repeat defects.",
         "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
+          "computer_vision",
+          "quality"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "COMP_MEDIUM_009",
+        "id": "TECH_COMPUTER_VISION_MED_06",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Computer Vision integrate with other technologies? Question #9",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which scenario shows proper intermediate mastery of Computer Vision?",
         "options": [
-          "Option A for medium question 9",
-          "Option B for medium question 9",
-          "Option C for medium question 9",
-          "Option D for medium question 9"
+          "Working in isolation without validating assumptions",
+          "Optimizing vanity outputs while ignoring core stakeholder needs",
+          "Copying unverified templates without adapting them to requirements",
+          "Applying data augmentation, transfer learning, bounding-box IoU, and non-max suppression while upholding validating precision-recall across IoU thresholds and lighting conditions"
         ],
-        "correct_answer": "Option B for medium question 9",
-        "explanation": "This is the explanation for medium question 9."
-      },
-      {
-        "id": "COMP_MEDIUM_010",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Computer Vision? Question #10",
+        "correct_answer": "Applying data augmentation, transfer learning, bounding-box IoU, and non-max suppression while upholding validating precision-recall across IoU thresholds and lighting conditions",
+        "explanation": "Intermediate proficiency combines data augmentation, transfer learning, bounding-box IoU, and non-max suppression with validating precision-recall across IoU thresholds and lighting conditions.",
         "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
+          "computer_vision",
+          "mastery"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "COMP_MEDIUM_011",
+        "id": "TECH_COMPUTER_VISION_MED_07",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the key challenges when working with Computer Vision? Question #11",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When scaling Computer Vision across a growing team, what becomes most critical?",
         "options": [
-          "Option A for medium question 11",
-          "Option B for medium question 11",
-          "Option C for medium question 11",
-          "Option D for medium question 11"
+          "Removing all automated or peer verification steps",
+          "Hiding {metric} results from contributors",
+          "Allowing every team member to invent incompatible conventions",
+          "Clear standards around image pixel tensors, convolutions, pooling, and edge/color features and validating precision-recall across IoU thresholds and lighting conditions"
         ],
-        "correct_answer": "Option B for medium question 11",
-        "explanation": "This is the explanation for medium question 11."
-      },
-      {
-        "id": "COMP_MEDIUM_012",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Computer Vision compare to alternative approaches? Question #12",
+        "correct_answer": "Clear standards around image pixel tensors, convolutions, pooling, and edge/color features and validating precision-recall across IoU thresholds and lighting conditions",
+        "explanation": "Scaling Computer Vision depends on shared standards for image pixel tensors, convolutions, pooling, and edge/color features and validating precision-recall across IoU thresholds and lighting conditions.",
         "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
+          "computer_vision",
+          "scaling"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "COMP_MEDIUM_013",
+        "id": "TECH_COMPUTER_VISION_MED_08",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are common pitfalls when using Computer Vision? Question #13",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "During a review of Computer Vision deliverables, which question is most important to ask?",
         "options": [
-          "Option A for medium question 13",
-          "Option B for medium question 13",
-          "Option C for medium question 13",
-          "Option D for medium question 13"
+          "Does this satisfy validating precision-recall across IoU thresholds and lighting conditions and measurably improve mAP (mean Average Precision) and FPS?",
+          "Can we ship this without checking edge cases or requirements?",
+          "How can we avoid documenting the rationale behind key choices?",
+          "Which verification steps can be skipped permanently?"
         ],
-        "correct_answer": "Option B for medium question 13",
-        "explanation": "This is the explanation for medium question 13."
-      },
-      {
-        "id": "COMP_MEDIUM_014",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Computer Vision be avoided? Question #14",
+        "correct_answer": "Does this satisfy validating precision-recall across IoU thresholds and lighting conditions and measurably improve mAP (mean Average Precision) and FPS?",
+        "explanation": "Effective reviews verify adherence to validating precision-recall across IoU thresholds and lighting conditions and impact on mAP (mean Average Precision) and FPS.",
         "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
+          "computer_vision",
+          "review"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "COMP_MEDIUM_015",
+        "id": "TECH_COMPUTER_VISION_MED_09",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Computer Vision compare to alternative approaches? Question #15",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which trade-off must practitioners manage regularly in Computer Vision?",
         "options": [
-          "Option A for medium question 15",
-          "Option B for medium question 15",
-          "Option C for medium question 15",
-          "Option D for medium question 15"
+          "Deciding whether to track any requirements at all",
+          "Balancing delivery speed against validating precision-recall across IoU thresholds and lighting conditions and mAP (mean Average Precision) and FPS",
+          "Avoiding all collaboration with adjacent roles",
+          "Choosing between accurate results and complete guesswork"
         ],
-        "correct_answer": "Option B for medium question 15",
-        "explanation": "This is the explanation for medium question 15."
-      },
-      {
-        "id": "COMP_MEDIUM_016",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Computer Vision for better results? Question #16",
+        "correct_answer": "Balancing delivery speed against validating precision-recall across IoU thresholds and lighting conditions and mAP (mean Average Precision) and FPS",
+        "explanation": "Real-world Computer Vision requires balancing speed with validating precision-recall across IoU thresholds and lighting conditions and strong mAP (mean Average Precision) and FPS.",
         "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
+          "computer_vision",
+          "tradeoffs"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "COMP_MEDIUM_017",
+        "id": "TECH_COMPUTER_VISION_MED_10",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Computer Vision compare to alternative approaches? Question #17",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What distinguishes an intermediate Computer Vision practitioner from a beginner?",
         "options": [
-          "Option A for medium question 17",
-          "Option B for medium question 17",
-          "Option C for medium question 17",
-          "Option D for medium question 17"
-        ],
-        "correct_answer": "Option B for medium question 17",
-        "explanation": "This is the explanation for medium question 17."
-      },
-      {
-        "id": "COMP_MEDIUM_018",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Computer Vision integrate with other technologies? Question #18",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_MEDIUM_019",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Computer Vision compare to alternative approaches? Question #19",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 19",
-          "Option B for medium question 19",
-          "Option C for medium question 19",
-          "Option D for medium question 19"
-        ],
-        "correct_answer": "Option B for medium question 19",
-        "explanation": "This is the explanation for medium question 19."
-      },
-      {
-        "id": "COMP_MEDIUM_020",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Computer Vision? Question #20",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_MEDIUM_021",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Computer Vision? Question #21",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 21",
-          "Option B for medium question 21",
-          "Option C for medium question 21",
-          "Option D for medium question 21"
-        ],
-        "correct_answer": "Option B for medium question 21",
-        "explanation": "This is the explanation for medium question 21."
-      },
-      {
-        "id": "COMP_MEDIUM_022",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Computer Vision? Question #22",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_MEDIUM_023",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Computer Vision be avoided? Question #23",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 23",
-          "Option B for medium question 23",
-          "Option C for medium question 23",
-          "Option D for medium question 23"
-        ],
-        "correct_answer": "Option B for medium question 23",
-        "explanation": "This is the explanation for medium question 23."
-      },
-      {
-        "id": "COMP_MEDIUM_024",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Computer Vision? Question #24",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_MEDIUM_025",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Computer Vision in a real-world scenario? Question #25",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 25",
-          "Option B for medium question 25",
-          "Option C for medium question 25",
-          "Option D for medium question 25"
-        ],
-        "correct_answer": "Option B for medium question 25",
-        "explanation": "This is the explanation for medium question 25."
-      },
-      {
-        "id": "COMP_MEDIUM_026",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Computer Vision in a real-world scenario? Question #26",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_MEDIUM_027",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Computer Vision integrate with other technologies? Question #27",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 27",
-          "Option B for medium question 27",
-          "Option C for medium question 27",
-          "Option D for medium question 27"
-        ],
-        "correct_answer": "Option B for medium question 27",
-        "explanation": "This is the explanation for medium question 27."
-      },
-      {
-        "id": "COMP_MEDIUM_028",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Computer Vision? Question #28",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_MEDIUM_029",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Computer Vision in a real-world scenario? Question #29",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 29",
-          "Option B for medium question 29",
-          "Option C for medium question 29",
-          "Option D for medium question 29"
-        ],
-        "correct_answer": "Option B for medium question 29",
-        "explanation": "This is the explanation for medium question 29."
-      },
-      {
-        "id": "COMP_MEDIUM_030",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Computer Vision compare to alternative approaches? Question #30",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_MEDIUM_031",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Computer Vision be avoided? Question #31",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 31",
-          "Option B for medium question 31",
-          "Option C for medium question 31",
-          "Option D for medium question 31"
-        ],
-        "correct_answer": "Option B for medium question 31",
-        "explanation": "This is the explanation for medium question 31."
-      },
-      {
-        "id": "COMP_MEDIUM_032",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Computer Vision in a real-world scenario? Question #32",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_MEDIUM_033",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Computer Vision for better results? Question #33",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 33",
-          "Option B for medium question 33",
-          "Option C for medium question 33",
-          "Option D for medium question 33"
-        ],
-        "correct_answer": "Option B for medium question 33",
-        "explanation": "This is the explanation for medium question 33."
-      },
-      {
-        "id": "COMP_MEDIUM_034",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Computer Vision? Question #34",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_MEDIUM_035",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Computer Vision be avoided? Question #35",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 35",
-          "Option B for medium question 35",
-          "Option C for medium question 35",
-          "Option D for medium question 35"
-        ],
-        "correct_answer": "Option B for medium question 35",
-        "explanation": "This is the explanation for medium question 35."
-      },
-      {
-        "id": "COMP_MEDIUM_036",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Computer Vision? Question #36",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_MEDIUM_037",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Computer Vision in a project? Question #37",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 37",
-          "Option B for medium question 37",
-          "Option C for medium question 37",
-          "Option D for medium question 37"
-        ],
-        "correct_answer": "Option B for medium question 37",
-        "explanation": "This is the explanation for medium question 37."
-      },
-      {
-        "id": "COMP_MEDIUM_038",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Computer Vision? Question #38",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_MEDIUM_039",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Computer Vision in a real-world scenario? Question #39",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 39",
-          "Option B for medium question 39",
-          "Option C for medium question 39",
-          "Option D for medium question 39"
-        ],
-        "correct_answer": "Option B for medium question 39",
-        "explanation": "This is the explanation for medium question 39."
-      },
-      {
-        "id": "COMP_MEDIUM_040",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Computer Vision? Question #40",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_MEDIUM_041",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Computer Vision for better results? Question #41",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 41",
-          "Option B for medium question 41",
-          "Option C for medium question 41",
-          "Option D for medium question 41"
-        ],
-        "correct_answer": "Option B for medium question 41",
-        "explanation": "This is the explanation for medium question 41."
-      },
-      {
-        "id": "COMP_MEDIUM_042",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Computer Vision in a real-world scenario? Question #42",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_MEDIUM_043",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Computer Vision? Question #43",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 43",
-          "Option B for medium question 43",
-          "Option C for medium question 43",
-          "Option D for medium question 43"
-        ],
-        "correct_answer": "Option B for medium question 43",
-        "explanation": "This is the explanation for medium question 43."
-      },
-      {
-        "id": "COMP_MEDIUM_044",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Computer Vision in a real-world scenario? Question #44",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_MEDIUM_045",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Computer Vision in a project? Question #45",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 45",
-          "Option B for medium question 45",
-          "Option C for medium question 45",
-          "Option D for medium question 45"
-        ],
-        "correct_answer": "Option B for medium question 45",
-        "explanation": "This is the explanation for medium question 45."
-      },
-      {
-        "id": "COMP_MEDIUM_046",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Computer Vision integrate with other technologies? Question #46",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_MEDIUM_047",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Computer Vision? Question #47",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 47",
-          "Option B for medium question 47",
-          "Option C for medium question 47",
-          "Option D for medium question 47"
-        ],
-        "correct_answer": "Option B for medium question 47",
-        "explanation": "This is the explanation for medium question 47."
-      },
-      {
-        "id": "COMP_MEDIUM_048",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Computer Vision in a real-world scenario? Question #48",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_MEDIUM_049",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Computer Vision integrate with other technologies? Question #49",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 49",
-          "Option B for medium question 49",
-          "Option C for medium question 49",
-          "Option D for medium question 49"
-        ],
-        "correct_answer": "Option B for medium question 49",
-        "explanation": "This is the explanation for medium question 49."
-      },
-      {
-        "id": "COMP_MEDIUM_050",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Computer Vision be avoided? Question #50",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_MEDIUM_051",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Computer Vision? Question #51",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 51",
-          "Option B for medium question 51",
-          "Option C for medium question 51",
-          "Option D for medium question 51"
-        ],
-        "correct_answer": "Option B for medium question 51",
-        "explanation": "This is the explanation for medium question 51."
-      },
-      {
-        "id": "COMP_MEDIUM_052",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Computer Vision integrate with other technologies? Question #52",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_MEDIUM_053",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Computer Vision in a project? Question #53",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 53",
-          "Option B for medium question 53",
-          "Option C for medium question 53",
-          "Option D for medium question 53"
-        ],
-        "correct_answer": "Option B for medium question 53",
-        "explanation": "This is the explanation for medium question 53."
-      },
-      {
-        "id": "COMP_MEDIUM_054",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Computer Vision? Question #54",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_MEDIUM_055",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Computer Vision integrate with other technologies? Question #55",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 55",
-          "Option B for medium question 55",
-          "Option C for medium question 55",
-          "Option D for medium question 55"
-        ],
-        "correct_answer": "Option B for medium question 55",
-        "explanation": "This is the explanation for medium question 55."
-      },
-      {
-        "id": "COMP_MEDIUM_056",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Computer Vision be avoided? Question #56",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_MEDIUM_057",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Computer Vision integrate with other technologies? Question #57",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 57",
-          "Option B for medium question 57",
-          "Option C for medium question 57",
-          "Option D for medium question 57"
-        ],
-        "correct_answer": "Option B for medium question 57",
-        "explanation": "This is the explanation for medium question 57."
-      },
-      {
-        "id": "COMP_MEDIUM_058",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Computer Vision in a real-world scenario? Question #58",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_MEDIUM_059",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Computer Vision? Question #59",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 59",
-          "Option B for medium question 59",
-          "Option C for medium question 59",
-          "Option D for medium question 59"
-        ],
-        "correct_answer": "Option B for medium question 59",
-        "explanation": "This is the explanation for medium question 59."
-      },
-      {
-        "id": "COMP_MEDIUM_060",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Computer Vision in a real-world scenario? Question #60",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_MEDIUM_061",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Computer Vision in a real-world scenario? Question #61",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 61",
-          "Option B for medium question 61",
-          "Option C for medium question 61",
-          "Option D for medium question 61"
-        ],
-        "correct_answer": "Option B for medium question 61",
-        "explanation": "This is the explanation for medium question 61."
-      },
-      {
-        "id": "COMP_MEDIUM_062",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Computer Vision? Question #62",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_MEDIUM_063",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Computer Vision? Question #63",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 63",
-          "Option B for medium question 63",
-          "Option C for medium question 63",
-          "Option D for medium question 63"
-        ],
-        "correct_answer": "Option B for medium question 63",
-        "explanation": "This is the explanation for medium question 63."
-      },
-      {
-        "id": "COMP_MEDIUM_064",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Computer Vision in a project? Question #64",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_MEDIUM_065",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Computer Vision integrate with other technologies? Question #65",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 65",
-          "Option B for medium question 65",
-          "Option C for medium question 65",
-          "Option D for medium question 65"
-        ],
-        "correct_answer": "Option B for medium question 65",
-        "explanation": "This is the explanation for medium question 65."
-      },
-      {
-        "id": "COMP_MEDIUM_066",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Computer Vision be avoided? Question #66",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_MEDIUM_067",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Computer Vision? Question #67",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 67",
-          "Option B for medium question 67",
-          "Option C for medium question 67",
-          "Option D for medium question 67"
-        ],
-        "correct_answer": "Option B for medium question 67",
-        "explanation": "This is the explanation for medium question 67."
-      },
-      {
-        "id": "COMP_MEDIUM_068",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Computer Vision in a real-world scenario? Question #68",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_MEDIUM_069",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Computer Vision in a real-world scenario? Question #69",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 69",
-          "Option B for medium question 69",
-          "Option C for medium question 69",
-          "Option D for medium question 69"
-        ],
-        "correct_answer": "Option B for medium question 69",
-        "explanation": "This is the explanation for medium question 69."
-      },
-      {
-        "id": "COMP_MEDIUM_070",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Computer Vision compare to alternative approaches? Question #70",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_MEDIUM_071",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Computer Vision be avoided? Question #71",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 71",
-          "Option B for medium question 71",
-          "Option C for medium question 71",
-          "Option D for medium question 71"
-        ],
-        "correct_answer": "Option B for medium question 71",
-        "explanation": "This is the explanation for medium question 71."
-      },
-      {
-        "id": "COMP_MEDIUM_072",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Computer Vision integrate with other technologies? Question #72",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_MEDIUM_073",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Computer Vision in a project? Question #73",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 73",
-          "Option B for medium question 73",
-          "Option C for medium question 73",
-          "Option D for medium question 73"
-        ],
-        "correct_answer": "Option B for medium question 73",
-        "explanation": "This is the explanation for medium question 73."
-      },
-      {
-        "id": "COMP_MEDIUM_074",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Computer Vision? Question #74",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_MEDIUM_075",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Computer Vision in a real-world scenario? Question #75",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 75",
-          "Option B for medium question 75",
-          "Option C for medium question 75",
-          "Option D for medium question 75"
-        ],
-        "correct_answer": "Option B for medium question 75",
-        "explanation": "This is the explanation for medium question 75."
-      },
-      {
-        "id": "COMP_MEDIUM_076",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Computer Vision for better results? Question #76",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_MEDIUM_077",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Computer Vision be avoided? Question #77",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 77",
-          "Option B for medium question 77",
-          "Option C for medium question 77",
-          "Option D for medium question 77"
-        ],
-        "correct_answer": "Option B for medium question 77",
-        "explanation": "This is the explanation for medium question 77."
-      },
-      {
-        "id": "COMP_MEDIUM_078",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Computer Vision? Question #78",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_MEDIUM_079",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Computer Vision? Question #79",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 79",
-          "Option B for medium question 79",
-          "Option C for medium question 79",
-          "Option D for medium question 79"
-        ],
-        "correct_answer": "Option B for medium question 79",
-        "explanation": "This is the explanation for medium question 79."
-      },
-      {
-        "id": "COMP_MEDIUM_080",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Computer Vision? Question #80",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_MEDIUM_081",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Computer Vision compare to alternative approaches? Question #81",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 81",
-          "Option B for medium question 81",
-          "Option C for medium question 81",
-          "Option D for medium question 81"
-        ],
-        "correct_answer": "Option B for medium question 81",
-        "explanation": "This is the explanation for medium question 81."
-      },
-      {
-        "id": "COMP_MEDIUM_082",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Computer Vision? Question #82",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_MEDIUM_083",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Computer Vision for better results? Question #83",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 83",
-          "Option B for medium question 83",
-          "Option C for medium question 83",
-          "Option D for medium question 83"
-        ],
-        "correct_answer": "Option B for medium question 83",
-        "explanation": "This is the explanation for medium question 83."
-      },
-      {
-        "id": "COMP_MEDIUM_084",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Computer Vision in a project? Question #84",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_MEDIUM_085",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Computer Vision integrate with other technologies? Question #85",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 85",
-          "Option B for medium question 85",
-          "Option C for medium question 85",
-          "Option D for medium question 85"
-        ],
-        "correct_answer": "Option B for medium question 85",
-        "explanation": "This is the explanation for medium question 85."
-      },
-      {
-        "id": "COMP_MEDIUM_086",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Computer Vision? Question #86",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_MEDIUM_087",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Computer Vision in a project? Question #87",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 87",
-          "Option B for medium question 87",
-          "Option C for medium question 87",
-          "Option D for medium question 87"
-        ],
-        "correct_answer": "Option B for medium question 87",
-        "explanation": "This is the explanation for medium question 87."
-      },
-      {
-        "id": "COMP_MEDIUM_088",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Computer Vision? Question #88",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_MEDIUM_089",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Computer Vision in a real-world scenario? Question #89",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 89",
-          "Option B for medium question 89",
-          "Option C for medium question 89",
-          "Option D for medium question 89"
-        ],
-        "correct_answer": "Option B for medium question 89",
-        "explanation": "This is the explanation for medium question 89."
-      },
-      {
-        "id": "COMP_MEDIUM_090",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Computer Vision in a project? Question #90",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_MEDIUM_091",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Computer Vision? Question #91",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 91",
-          "Option B for medium question 91",
-          "Option C for medium question 91",
-          "Option D for medium question 91"
-        ],
-        "correct_answer": "Option B for medium question 91",
-        "explanation": "This is the explanation for medium question 91."
-      },
-      {
-        "id": "COMP_MEDIUM_092",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Computer Vision? Question #92",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_MEDIUM_093",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Computer Vision for better results? Question #93",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 93",
-          "Option B for medium question 93",
-          "Option C for medium question 93",
-          "Option D for medium question 93"
-        ],
-        "correct_answer": "Option B for medium question 93",
-        "explanation": "This is the explanation for medium question 93."
-      },
-      {
-        "id": "COMP_MEDIUM_094",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Computer Vision for better results? Question #94",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_MEDIUM_095",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Computer Vision? Question #95",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 95",
-          "Option B for medium question 95",
-          "Option C for medium question 95",
-          "Option D for medium question 95"
-        ],
-        "correct_answer": "Option B for medium question 95",
-        "explanation": "This is the explanation for medium question 95."
-      },
-      {
-        "id": "COMP_MEDIUM_096",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Computer Vision compare to alternative approaches? Question #96",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_MEDIUM_097",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Computer Vision in a real-world scenario? Question #97",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 97",
-          "Option B for medium question 97",
-          "Option C for medium question 97",
-          "Option D for medium question 97"
-        ],
-        "correct_answer": "Option B for medium question 97",
-        "explanation": "This is the explanation for medium question 97."
-      },
-      {
-        "id": "COMP_MEDIUM_098",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Computer Vision integrate with other technologies? Question #98",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_MEDIUM_099",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Computer Vision? Question #99",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 99",
-          "Option B for medium question 99",
-          "Option C for medium question 99",
-          "Option D for medium question 99"
-        ],
-        "correct_answer": "Option B for medium question 99",
-        "explanation": "This is the explanation for medium question 99."
-      },
-      {
-        "id": "COMP_MEDIUM_100",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Computer Vision be avoided? Question #100",
-        "keywords": [
-          "computer vision",
-          "intermediate",
-          "application"
+          "Avoiding feedback so work appears complete faster",
+          "Fluency with data augmentation, transfer learning, bounding-box IoU, and non-max suppression and proactive handling of edge cases",
+          "Applying one rigid template regardless of context",
+          "Memorizing buzzwords without applying them to real workflows"
+        ],
+        "correct_answer": "Fluency with data augmentation, transfer learning, bounding-box IoU, and non-max suppression and proactive handling of edge cases",
+        "explanation": "Intermediate practitioners apply data augmentation, transfer learning, bounding-box IoU, and non-max suppression thoughtfully to handle real-world edge cases.",
+        "keywords": [
+          "computer_vision",
+          "proficiency"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -3409,1401 +414,202 @@
     ],
     "advanced": [
       {
-        "id": "COMP_ADVANCED_001",
-        "type": "open",
+        "id": "TECH_COMPUTER_VISION_ADV_01",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Computer Vision in an organization. Question #1",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_002",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Computer Vision and their trade-offs. Question #2",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_003",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Computer Vision technology. Question #3",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_004",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Computer Vision in an organization. Question #4",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_005",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Computer Vision in production systems. Question #5",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_006",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Computer Vision in an organization. Question #6",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_007",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Computer Vision in high-volume applications. Question #7",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_008",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Computer Vision in enterprise environments. Question #8",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_009",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Computer Vision. Question #9",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_010",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Computer Vision in an organization. Question #10",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_011",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Computer Vision contributes to organizational success in complex scenarios. Question #11",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_012",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Computer Vision implementations. Question #12",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_013",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Computer Vision technology. Question #13",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_014",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Computer Vision and their trade-offs. Question #14",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_015",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Computer Vision technology. Question #15",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_016",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Computer Vision contributes to organizational success in complex scenarios. Question #16",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_017",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Computer Vision. Question #17",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_018",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Computer Vision. Question #18",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_019",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Computer Vision in enterprise environments. Question #19",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_020",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Computer Vision and their trade-offs. Question #20",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_021",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Computer Vision implementations. Question #21",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_022",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Computer Vision and their trade-offs. Question #22",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_023",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Computer Vision in high-volume applications. Question #23",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_024",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Computer Vision in enterprise environments. Question #24",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_025",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Computer Vision. Question #25",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_026",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Computer Vision and related technologies. Question #26",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_027",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Computer Vision. Question #27",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_028",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Computer Vision in high-volume applications. Question #28",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_029",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Computer Vision and related technologies. Question #29",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_030",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Computer Vision implementations. Question #30",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_031",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Computer Vision in production systems. Question #31",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_032",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Computer Vision. Question #32",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_033",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Computer Vision implementations. Question #33",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_034",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Computer Vision and related technologies. Question #34",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_035",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Computer Vision and related technologies. Question #35",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_036",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Computer Vision in enterprise environments. Question #36",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_037",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Computer Vision in an organization. Question #37",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_038",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Computer Vision and related technologies. Question #38",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_039",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Computer Vision in production systems. Question #39",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_040",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Computer Vision and related technologies. Question #40",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_041",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Computer Vision in production systems. Question #41",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_042",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Computer Vision in an organization. Question #42",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_043",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Computer Vision in an organization. Question #43",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_044",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Computer Vision. Question #44",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_045",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Computer Vision contributes to organizational success in complex scenarios. Question #45",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_046",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Computer Vision in an organization. Question #46",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_047",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Computer Vision in production systems. Question #47",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_048",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Computer Vision in an organization. Question #48",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_049",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Computer Vision and related technologies. Question #49",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_050",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Computer Vision implementations. Question #50",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_051",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Computer Vision in high-volume applications. Question #51",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_052",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Computer Vision and their trade-offs. Question #52",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_053",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Computer Vision in enterprise environments. Question #53",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_054",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Computer Vision. Question #54",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_055",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Computer Vision. Question #55",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_056",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Computer Vision. Question #56",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_057",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Computer Vision in enterprise environments. Question #57",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_058",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Computer Vision in an organization. Question #58",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_059",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Computer Vision. Question #59",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_060",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Computer Vision. Question #60",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_061",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Computer Vision technology. Question #61",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_062",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Computer Vision technology. Question #62",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_063",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Computer Vision and their trade-offs. Question #63",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_064",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Computer Vision and their trade-offs. Question #64",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_065",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Computer Vision and related technologies. Question #65",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_066",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Computer Vision in an organization. Question #66",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_067",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Computer Vision technology. Question #67",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_068",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Computer Vision technology. Question #68",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_069",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Computer Vision. Question #69",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_070",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Computer Vision in high-volume applications. Question #70",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_071",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Computer Vision in high-volume applications. Question #71",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_072",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Computer Vision and their trade-offs. Question #72",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_073",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Computer Vision contributes to organizational success in complex scenarios. Question #73",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_074",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Computer Vision and their trade-offs. Question #74",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_075",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Computer Vision and their trade-offs. Question #75",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_076",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Computer Vision technology. Question #76",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_077",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Computer Vision and related technologies. Question #77",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_078",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Computer Vision in an organization. Question #78",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_079",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Computer Vision in high-volume applications. Question #79",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_080",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Computer Vision implementations. Question #80",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_081",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Computer Vision. Question #81",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which complex challenge is characteristic of senior-level Computer Vision?",
+        "options": [
+          "Preventing buffer overflows, dangling pointers, and undefined behavior",
+          "Handling lighting/occlusion shifts and optimizing edge inference with onnx/tensorrt",
+          "Diagnosing anrs (application not responding), memory leaks, and strict mode violations",
+          "Bridging ux gaps around key recovery, cross-chain bridges, and regulatory compliance"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_082",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Computer Vision implementations. Question #82",
+        "correct_answer": "Handling lighting/occlusion shifts and optimizing edge inference with onnx/tensorrt",
+        "explanation": "At an advanced level, Computer Vision involves resolving handling lighting/occlusion shifts and optimizing edge inference with ONNX/TensorRT.",
         "keywords": [
-          "computer vision",
+          "computer_vision",
           "advanced",
-          "strategic",
-          "complex"
+          "challenge"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "COMP_ADVANCED_083",
-        "type": "open",
+        "id": "TECH_COMPUTER_VISION_ADV_02",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Computer Vision technology. Question #83",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When confronted with handling lighting/occlusion shifts and optimizing edge inference with ONNX/TensorRT in Computer Vision, what is the strongest architectural or strategic response?",
+        "options": [
+          "Apply temporary surface patches without measuring downstream effects",
+          "Address root causes systematically using validating precision-recall across IoU thresholds and lighting conditions and verify via mAP (mean Average Precision) and FPS",
+          "Ignore the warning signs until a major failure forces an emergency halt",
+          "Add unmonitored complexity without clear ownership"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_084",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Computer Vision implementations. Question #84",
+        "correct_answer": "Address root causes systematically using validating precision-recall across IoU thresholds and lighting conditions and verify via mAP (mean Average Precision) and FPS",
+        "explanation": "Senior execution resolves handling lighting/occlusion shifts and optimizing edge inference with ONNX/TensorRT at the root while measuring mAP (mean Average Precision) and FPS.",
         "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
+          "computer_vision",
+          "strategy"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "COMP_ADVANCED_085",
-        "type": "open",
+        "id": "TECH_COMPUTER_VISION_ADV_03",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Computer Vision implementations. Question #85",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "How does handling lighting/occlusion shifts and optimizing edge inference with ONNX/TensorRT impact overall outcomes if left unaddressed in Computer Vision?",
+        "options": [
+          "It automatically improves reliability over time",
+          "It simplifies maintenance by removing guardrails",
+          "It degrades mAP (mean Average Precision) and FPS and undermines extracting structured meaning from images and video streams",
+          "It only affects cosmetic details with zero operational risk"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_086",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Computer Vision in production systems. Question #86",
+        "correct_answer": "It degrades mAP (mean Average Precision) and FPS and undermines extracting structured meaning from images and video streams",
+        "explanation": "Unresolved handling lighting/occlusion shifts and optimizing edge inference with ONNX/TensorRT directly harms mAP (mean Average Precision) and FPS and compromises extracting structured meaning from images and video streams.",
         "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
+          "computer_vision",
+          "risk"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "COMP_ADVANCED_087",
-        "type": "open",
+        "id": "TECH_COMPUTER_VISION_ADV_04",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Describe how Computer Vision contributes to organizational success in complex scenarios. Question #87",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "In high-stakes environments, how should a lead practitioner govern Computer Vision?",
+        "options": [
+          "Establish measurable guardrails around mAP (mean Average Precision) and FPS and audit validating precision-recall across IoU thresholds and lighting conditions",
+          "Mandate manual sign-offs for every minor change without automation",
+          "Eliminate retrospectives to save meeting time",
+          "Optimize exclusively for short-term speed regardless of failure risk"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_088",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Computer Vision. Question #88",
+        "correct_answer": "Establish measurable guardrails around mAP (mean Average Precision) and FPS and audit validating precision-recall across IoU thresholds and lighting conditions",
+        "explanation": "Strong governance pairs validating precision-recall across IoU thresholds and lighting conditions with continuous tracking of mAP (mean Average Precision) and FPS.",
         "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
+          "computer_vision",
+          "governance"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "COMP_ADVANCED_089",
-        "type": "open",
+        "id": "TECH_COMPUTER_VISION_ADV_05",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Computer Vision technology. Question #89",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which advanced integration pattern elevates Computer Vision across an organization?",
+        "options": [
+          "Combining data augmentation, transfer learning, bounding-box IoU, and non-max suppression with automated feedback loops on mAP (mean Average Precision) and FPS",
+          "Siloing {name} knowledge with a single individual",
+          "Replacing structured standards with ad-hoc tribal knowledge",
+          "Deferring all quality checks until after customer impact"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_090",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Computer Vision in enterprise environments. Question #90",
+        "correct_answer": "Combining data augmentation, transfer learning, bounding-box IoU, and non-max suppression with automated feedback loops on mAP (mean Average Precision) and FPS",
+        "explanation": "High-maturity organizations connect data augmentation, transfer learning, bounding-box IoU, and non-max suppression to continuous mAP (mean Average Precision) and FPS feedback.",
         "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
+          "computer_vision",
+          "maturity"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "COMP_ADVANCED_091",
-        "type": "open",
+        "id": "TECH_COMPUTER_VISION_ADV_06",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Computer Vision. Question #91",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When mentoring a team on Computer Vision, which principle should you emphasize most?",
+        "options": [
+          "Avoiding cross-functional reviews to move faster",
+          "Treating symptoms quickly instead of investigating root causes",
+          "Never questioning legacy conventions even when requirements change",
+          "Validating precision-recall across iou thresholds and lighting conditions as the safeguard against handling lighting/occlusion shifts and optimizing edge inference with ONNX/TensorRT"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_092",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Computer Vision implementations. Question #92",
+        "correct_answer": "Validating precision-recall across iou thresholds and lighting conditions as the safeguard against handling lighting/occlusion shifts and optimizing edge inference with ONNX/TensorRT",
+        "explanation": "Emphasizing validating precision-recall across IoU thresholds and lighting conditions equips teams to prevent handling lighting/occlusion shifts and optimizing edge inference with ONNX/TensorRT.",
         "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
+          "computer_vision",
+          "mentoring"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "COMP_ADVANCED_093",
-        "type": "open",
+        "id": "TECH_COMPUTER_VISION_ADV_07",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Describe how Computer Vision contributes to organizational success in complex scenarios. Question #93",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "If two senior proposals for Computer Vision conflict, how should you decide between them?",
+        "options": [
+          "Avoid deciding and run both incompatible approaches simultaneously",
+          "Select whichever proposal has the longest slide deck",
+          "Choose the newest trend without checking fit or risk",
+          "Evaluate both objectively against mAP (mean Average Precision) and FPS, risks of handling lighting/occlusion shifts and optimizing edge inference with ONNX/TensorRT, and extracting structured meaning from images and video streams"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_094",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Computer Vision technology. Question #94",
+        "correct_answer": "Evaluate both objectively against mAP (mean Average Precision) and FPS, risks of handling lighting/occlusion shifts and optimizing edge inference with ONNX/TensorRT, and extracting structured meaning from images and video streams",
+        "explanation": "Objective evaluation weighs mAP (mean Average Precision) and FPS, handling lighting/occlusion shifts and optimizing edge inference with ONNX/TensorRT risk, and alignment with extracting structured meaning from images and video streams.",
         "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
+          "computer_vision",
+          "decision-making"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "COMP_ADVANCED_095",
-        "type": "open",
+        "id": "TECH_COMPUTER_VISION_ADV_08",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Computer Vision implementations. Question #95",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "What is the subtle risk of over-engineering Computer Vision?",
+        "options": [
+          "Introducing unnecessary friction while failing to improve mAP (mean Average Precision) and FPS or extracting structured meaning from images and video streams",
+          "Achieving excessively clear documentation for new team members",
+          "Reducing error rates faster than planned",
+          "Making workflows too simple and easy to maintain"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_096",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Computer Vision in an organization. Question #96",
+        "correct_answer": "Introducing unnecessary friction while failing to improve mAP (mean Average Precision) and FPS or extracting structured meaning from images and video streams",
+        "explanation": "Over-engineering adds complexity without proportional gains in mAP (mean Average Precision) and FPS or extracting structured meaning from images and video streams.",
         "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
+          "computer_vision",
+          "over-engineering"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "COMP_ADVANCED_097",
-        "type": "open",
+        "id": "TECH_COMPUTER_VISION_ADV_09",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Assess the security implications of using Computer Vision in production systems. Question #97",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "After an incident involving handling lighting/occlusion shifts and optimizing edge inference with ONNX/TensorRT in Computer Vision, what should happen next?",
+        "options": [
+          "Hide the incident metrics so dashboards look unchanged",
+          "Blame a single contributor without improving the underlying workflow",
+          "Stop using {tools} altogether without a replacement plan",
+          "Conduct a blameless root-cause review and strengthen validating precision-recall across IoU thresholds and lighting conditions"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_098",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Computer Vision technology. Question #98",
+        "correct_answer": "Conduct a blameless root-cause review and strengthen validating precision-recall across IoU thresholds and lighting conditions",
+        "explanation": "Blameless postmortems turn handling lighting/occlusion shifts and optimizing edge inference with ONNX/TensorRT incidents into durable improvements in validating precision-recall across IoU thresholds and lighting conditions.",
         "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
+          "computer_vision",
+          "postmortem"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "COMP_ADVANCED_099",
-        "type": "open",
+        "id": "TECH_COMPUTER_VISION_ADV_10",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Computer Vision. Question #99",
-        "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which outcome best demonstrates senior mastery of Computer Vision?",
+        "options": [
+          "Sustaining high mAP (mean Average Precision) and FPS at scale while proactively preventing handling lighting/occlusion shifts and optimizing edge inference with ONNX/TensorRT",
+          "Requiring constant heroic firefighting to keep basic workflows alive",
+          "Ignoring evolving requirements once initial setup is finished",
+          "Delivering one-off results that cannot be repeated by the rest of the team"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "COMP_ADVANCED_100",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Computer Vision in enterprise environments. Question #100",
+        "correct_answer": "Sustaining high mAP (mean Average Precision) and FPS at scale while proactively preventing handling lighting/occlusion shifts and optimizing edge inference with ONNX/TensorRT",
+        "explanation": "Senior mastery means repeatable excellence in mAP (mean Average Precision) and FPS and resilience against handling lighting/occlusion shifts and optimizing edge inference with ONNX/TensorRT.",
         "keywords": [
-          "computer vision",
-          "advanced",
-          "strategic",
-          "complex"
+          "computer_vision",
+          "senior-mastery"
         ],
         "track": "technical",
         "round_type": "mcq"

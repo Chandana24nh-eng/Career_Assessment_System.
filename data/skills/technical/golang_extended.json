@@ -1,1705 +1,209 @@
 {
-  "skill_name": "Golang Extended",
-  "skill_id": "golang_extended",
-  "description": "Comprehensive Golang concepts and applications with extensive question coverage",
+  "skill_name": "Go",
+  "skill_id": "golang",
+  "track": "technical",
+  "description": "Technical assessment questions for Go",
   "questions": {
     "easy": [
       {
-        "id": "GOLA_EASY_001",
+        "id": "TECH_GOLANG_EASY_01",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Golang? Question #1",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What is the primary purpose of Go?",
         "options": [
-          "Option A for question 1",
-          "Option B for question 1",
-          "Option C for question 1",
-          "Option D for question 1"
+          "Building concurrent cloud services, clis, and distributed infrastructure",
+          "Structuring semantic web page content for browsers and assistive technologies",
+          "Building native iphone and ipad apps with swiftui/uikit and apple frameworks",
+          "Writing concise functional and object-oriented jvm applications"
         ],
-        "correct_answer": "Option A for question 1",
-        "explanation": "This is the explanation for question 1."
-      },
-      {
-        "id": "GOLA_EASY_002",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Golang? Question #2",
+        "correct_answer": "Building concurrent cloud services, clis, and distributed infrastructure",
+        "explanation": "Go focuses on building concurrent cloud services, CLIs, and distributed infrastructure.",
         "keywords": [
           "golang",
-          "basic",
-          "fundamental"
+          "fundamentals",
+          "purpose"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "GOLA_EASY_003",
+        "id": "TECH_GOLANG_EASY_02",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What does Golang stand for? Question #3",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which tools, elements, or concepts are most directly associated with Go?",
         "options": [
-          "Option A for question 3",
-          "Option B for question 3",
-          "Option C for question 3",
-          "Option D for question 3"
+          "Cmdlets (Verb-Noun), Pipelines, and Scripts",
+          "Ansible, Chef, Puppet, and versioned config",
+          "go mod and the Go compiler",
+          "Unity Editor, C# MonoBehaviour, and URP/HDRP"
         ],
-        "correct_answer": "Option A for question 3",
-        "explanation": "This is the explanation for question 3."
-      },
-      {
-        "id": "GOLA_EASY_004",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Golang? Question #4",
+        "correct_answer": "go mod and the Go compiler",
+        "explanation": "Go commonly relies on go mod and the Go compiler.",
         "keywords": [
           "golang",
-          "basic",
-          "fundamental"
+          "tools",
+          "basics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "GOLA_EASY_005",
+        "id": "TECH_GOLANG_EASY_03",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which statement best describes Golang? Question #5",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which foundational concept is central to understanding Go?",
         "options": [
-          "Option A for question 5",
-          "Option B for question 5",
-          "Option C for question 5",
-          "Option D for question 5"
+          "Combining functional programming immutability with jvm object orientation",
+          "Mean/median/variance, outlier detection, and trend identification",
+          "Qualitative interviews vs quantitative analytics and behavioral observation",
+          "Simplicity with static typing, interfaces, and built-in goroutines"
         ],
-        "correct_answer": "Option A for question 5",
-        "explanation": "This is the explanation for question 5."
-      },
-      {
-        "id": "GOLA_EASY_006",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Golang? Question #6",
+        "correct_answer": "Simplicity with static typing, interfaces, and built-in goroutines",
+        "explanation": "A core foundation of Go is simplicity with static typing, interfaces, and built-in goroutines.",
         "keywords": [
           "golang",
-          "basic",
-          "fundamental"
+          "core",
+          "concept"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "GOLA_EASY_007",
+        "id": "TECH_GOLANG_EASY_04",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the main advantage of using Golang? Question #7",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which practice is recommended as a standard best practice in Go?",
         "options": [
-          "Option A for question 7",
-          "Option B for question 7",
-          "Option C for question 7",
-          "Option D for question 7"
+          "Enabling uniform bucket-level access instead of legacy per-object acls",
+          "Wiring emergency stops in hardware safety relays rather than relying solely on plc logic",
+          "Keeping heavy media off-chain (ipfs/arweave) and storing only cryptographic hashes on-chain",
+          "Handling returned errors explicitly and passing context.context"
         ],
-        "correct_answer": "Option A for question 7",
-        "explanation": "This is the explanation for question 7."
-      },
-      {
-        "id": "GOLA_EASY_008",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Golang benefit software development? Question #8",
+        "correct_answer": "Handling returned errors explicitly and passing context.context",
+        "explanation": "In Go, handling returned errors explicitly and passing context.Context helps ensure consistent, reliable outcomes.",
         "keywords": [
           "golang",
-          "basic",
-          "fundamental"
+          "best-practice"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "GOLA_EASY_009",
+        "id": "TECH_GOLANG_EASY_05",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "In which scenario would you typically use Golang? Question #9",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which metric or standard is commonly tracked to evaluate success in Go?",
         "options": [
-          "Option A for question 9",
-          "Option B for question 9",
-          "Option C for question 9",
-          "Option D for question 9"
+          "Goroutine count and p99 request latency",
+          "Process cycle time and automation rate",
+          "Bug reopen rate",
+          "Patch verification rate"
         ],
-        "correct_answer": "Option A for question 9",
-        "explanation": "This is the explanation for question 9."
-      },
-      {
-        "id": "GOLA_EASY_010",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Golang? Question #10",
+        "correct_answer": "Goroutine count and p99 request latency",
+        "explanation": "Goroutine count and p99 request latency is a standard indicator used to assess Go.",
         "keywords": [
           "golang",
-          "basic",
-          "fundamental"
+          "metrics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "GOLA_EASY_011",
+        "id": "TECH_GOLANG_EASY_06",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the basic concept of Golang? Question #11",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When starting a task involving Go, what should you prioritize first?",
         "options": [
-          "Option A for question 11",
-          "Option B for question 11",
-          "Option C for question 11",
-          "Option D for question 11"
+          "Understanding simplicity with static typing, interfaces, and built-in goroutines and applying handling returned errors explicitly and passing context.Context",
+          "Replacing go mod and the Go compiler with unverified manual guesswork",
+          "Skipping validation and ignoring goroutine count and p99 request latency",
+          "Applying random changes without checking requirements or inputs"
         ],
-        "correct_answer": "Option A for question 11",
-        "explanation": "This is the explanation for question 11."
-      },
-      {
-        "id": "GOLA_EASY_012",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Golang? Question #12",
+        "correct_answer": "Understanding simplicity with static typing, interfaces, and built-in goroutines and applying handling returned errors explicitly and passing context.Context",
+        "explanation": "Effective work in Go starts with understanding simplicity with static typing, interfaces, and built-in goroutines and following handling returned errors explicitly and passing context.Context.",
         "keywords": [
           "golang",
-          "basic",
-          "fundamental"
+          "getting-started"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "GOLA_EASY_013",
+        "id": "TECH_GOLANG_EASY_07",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What are the basic components of Golang? Question #13",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "In a team setting, why is Go valuable?",
         "options": [
-          "Option A for question 13",
-          "Option B for question 13",
-          "Option C for question 13",
-          "Option D for question 13"
+          "It directly supports building concurrent cloud services, CLIs, and distributed infrastructure",
+          "It replaces all testing, verification, and peer review",
+          "It eliminates the need for any communication or documentation",
+          "It guarantees zero planning is ever required on a project"
         ],
-        "correct_answer": "Option A for question 13",
-        "explanation": "This is the explanation for question 13."
-      },
-      {
-        "id": "GOLA_EASY_014",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Golang? Question #14",
+        "correct_answer": "It directly supports building concurrent cloud services, CLIs, and distributed infrastructure",
+        "explanation": "Teams rely on Go specifically because it enables building concurrent cloud services, CLIs, and distributed infrastructure.",
         "keywords": [
           "golang",
-          "basic",
-          "fundamental"
+          "team-value"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "GOLA_EASY_015",
+        "id": "TECH_GOLANG_EASY_08",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What are the basic components of Golang? Question #15",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which statement accurately describes a basic building block of Go?",
         "options": [
-          "Option A for question 15",
-          "Option B for question 15",
-          "Option C for question 15",
-          "Option D for question 15"
+          "It combines go mod and the Go compiler to achieve building concurrent cloud services, CLIs, and distributed infrastructure",
+          "It is only useful when goroutine count and p99 request latency is completely ignored",
+          "It avoids go mod and the Go compiler completely in favor of undocumented shortcuts",
+          "It operates without any structured rules, inputs, or feedback"
         ],
-        "correct_answer": "Option A for question 15",
-        "explanation": "This is the explanation for question 15."
-      },
-      {
-        "id": "GOLA_EASY_016",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Golang stand for? Question #16",
+        "correct_answer": "It combines go mod and the Go compiler to achieve building concurrent cloud services, CLIs, and distributed infrastructure",
+        "explanation": "Go uses go mod and the Go compiler in a structured way to achieve building concurrent cloud services, CLIs, and distributed infrastructure.",
         "keywords": [
           "golang",
-          "basic",
-          "fundamental"
+          "building-blocks"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "GOLA_EASY_017",
+        "id": "TECH_GOLANG_EASY_09",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the main advantage of using Golang? Question #17",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What indicates a healthy baseline implementation of Go?",
         "options": [
-          "Option A for question 17",
-          "Option B for question 17",
-          "Option C for question 17",
-          "Option D for question 17"
+          "Frequent ad-hoc fixes without tracking root causes",
+          "Bypassing quality checks to rush initial delivery",
+          "Leaving configurations and expectations undocumented",
+          "Consistent use of handling returned errors explicitly and passing context.Context with positive goroutine count and p99 request latency"
         ],
-        "correct_answer": "Option A for question 17",
-        "explanation": "This is the explanation for question 17."
-      },
-      {
-        "id": "GOLA_EASY_018",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Golang? Question #18",
+        "correct_answer": "Consistent use of handling returned errors explicitly and passing context.Context with positive goroutine count and p99 request latency",
+        "explanation": "A strong baseline in Go demonstrates handling returned errors explicitly and passing context.Context and healthy goroutine count and p99 request latency.",
         "keywords": [
           "golang",
-          "basic",
-          "fundamental"
+          "baseline"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "GOLA_EASY_019",
+        "id": "TECH_GOLANG_EASY_10",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the primary purpose of Golang? Question #19",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which of the following would be considered a common beginner mistake in Go?",
         "options": [
-          "Option A for question 19",
-          "Option B for question 19",
-          "Option C for question 19",
-          "Option D for question 19"
+          "Neglecting simplicity with static typing, interfaces, and built-in goroutines and failing to apply handling returned errors explicitly and passing context.Context",
+          "Monitoring goroutine count and p99 request latency to confirm outcomes",
+          "Aligning deliverables with building concurrent cloud services, CLIs, and distributed infrastructure",
+          "Carefully utilizing go mod and the Go compiler according to established standards"
         ],
-        "correct_answer": "Option A for question 19",
-        "explanation": "This is the explanation for question 19."
-      },
-      {
-        "id": "GOLA_EASY_020",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Golang benefit software development? Question #20",
+        "correct_answer": "Neglecting simplicity with static typing, interfaces, and built-in goroutines and failing to apply handling returned errors explicitly and passing context.Context",
+        "explanation": "Beginners often overlook simplicity with static typing, interfaces, and built-in goroutines or skip handling returned errors explicitly and passing context.Context, causing preventable errors.",
         "keywords": [
           "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_EASY_021",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Golang? Question #21",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 21",
-          "Option B for question 21",
-          "Option C for question 21",
-          "Option D for question 21"
-        ],
-        "correct_answer": "Option A for question 21",
-        "explanation": "This is the explanation for question 21."
-      },
-      {
-        "id": "GOLA_EASY_022",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Golang stand for? Question #22",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_EASY_023",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Golang? Question #23",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 23",
-          "Option B for question 23",
-          "Option C for question 23",
-          "Option D for question 23"
-        ],
-        "correct_answer": "Option A for question 23",
-        "explanation": "This is the explanation for question 23."
-      },
-      {
-        "id": "GOLA_EASY_024",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Golang? Question #24",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_EASY_025",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Golang? Question #25",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 25",
-          "Option B for question 25",
-          "Option C for question 25",
-          "Option D for question 25"
-        ],
-        "correct_answer": "Option A for question 25",
-        "explanation": "This is the explanation for question 25."
-      },
-      {
-        "id": "GOLA_EASY_026",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Golang? Question #26",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_EASY_027",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Golang? Question #27",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 27",
-          "Option B for question 27",
-          "Option C for question 27",
-          "Option D for question 27"
-        ],
-        "correct_answer": "Option A for question 27",
-        "explanation": "This is the explanation for question 27."
-      },
-      {
-        "id": "GOLA_EASY_028",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Golang? Question #28",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_EASY_029",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Golang? Question #29",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 29",
-          "Option B for question 29",
-          "Option C for question 29",
-          "Option D for question 29"
-        ],
-        "correct_answer": "Option A for question 29",
-        "explanation": "This is the explanation for question 29."
-      },
-      {
-        "id": "GOLA_EASY_030",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Golang? Question #30",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_EASY_031",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Golang? Question #31",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 31",
-          "Option B for question 31",
-          "Option C for question 31",
-          "Option D for question 31"
-        ],
-        "correct_answer": "Option A for question 31",
-        "explanation": "This is the explanation for question 31."
-      },
-      {
-        "id": "GOLA_EASY_032",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Golang? Question #32",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_EASY_033",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Golang? Question #33",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 33",
-          "Option B for question 33",
-          "Option C for question 33",
-          "Option D for question 33"
-        ],
-        "correct_answer": "Option A for question 33",
-        "explanation": "This is the explanation for question 33."
-      },
-      {
-        "id": "GOLA_EASY_034",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Golang? Question #34",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_EASY_035",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Golang? Question #35",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 35",
-          "Option B for question 35",
-          "Option C for question 35",
-          "Option D for question 35"
-        ],
-        "correct_answer": "Option A for question 35",
-        "explanation": "This is the explanation for question 35."
-      },
-      {
-        "id": "GOLA_EASY_036",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Golang? Question #36",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_EASY_037",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Golang? Question #37",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 37",
-          "Option B for question 37",
-          "Option C for question 37",
-          "Option D for question 37"
-        ],
-        "correct_answer": "Option A for question 37",
-        "explanation": "This is the explanation for question 37."
-      },
-      {
-        "id": "GOLA_EASY_038",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Golang? Question #38",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_EASY_039",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Golang? Question #39",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 39",
-          "Option B for question 39",
-          "Option C for question 39",
-          "Option D for question 39"
-        ],
-        "correct_answer": "Option A for question 39",
-        "explanation": "This is the explanation for question 39."
-      },
-      {
-        "id": "GOLA_EASY_040",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Golang? Question #40",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_EASY_041",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Golang? Question #41",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 41",
-          "Option B for question 41",
-          "Option C for question 41",
-          "Option D for question 41"
-        ],
-        "correct_answer": "Option A for question 41",
-        "explanation": "This is the explanation for question 41."
-      },
-      {
-        "id": "GOLA_EASY_042",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Golang stand for? Question #42",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_EASY_043",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Golang? Question #43",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 43",
-          "Option B for question 43",
-          "Option C for question 43",
-          "Option D for question 43"
-        ],
-        "correct_answer": "Option A for question 43",
-        "explanation": "This is the explanation for question 43."
-      },
-      {
-        "id": "GOLA_EASY_044",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Golang benefit software development? Question #44",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_EASY_045",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Golang? Question #45",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 45",
-          "Option B for question 45",
-          "Option C for question 45",
-          "Option D for question 45"
-        ],
-        "correct_answer": "Option A for question 45",
-        "explanation": "This is the explanation for question 45."
-      },
-      {
-        "id": "GOLA_EASY_046",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Golang? Question #46",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_EASY_047",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Golang? Question #47",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 47",
-          "Option B for question 47",
-          "Option C for question 47",
-          "Option D for question 47"
-        ],
-        "correct_answer": "Option A for question 47",
-        "explanation": "This is the explanation for question 47."
-      },
-      {
-        "id": "GOLA_EASY_048",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Golang? Question #48",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_EASY_049",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Golang? Question #49",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 49",
-          "Option B for question 49",
-          "Option C for question 49",
-          "Option D for question 49"
-        ],
-        "correct_answer": "Option A for question 49",
-        "explanation": "This is the explanation for question 49."
-      },
-      {
-        "id": "GOLA_EASY_050",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Golang? Question #50",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_EASY_051",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Golang benefit software development? Question #51",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 51",
-          "Option B for question 51",
-          "Option C for question 51",
-          "Option D for question 51"
-        ],
-        "correct_answer": "Option A for question 51",
-        "explanation": "This is the explanation for question 51."
-      },
-      {
-        "id": "GOLA_EASY_052",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Golang? Question #52",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_EASY_053",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Golang? Question #53",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 53",
-          "Option B for question 53",
-          "Option C for question 53",
-          "Option D for question 53"
-        ],
-        "correct_answer": "Option A for question 53",
-        "explanation": "This is the explanation for question 53."
-      },
-      {
-        "id": "GOLA_EASY_054",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Golang? Question #54",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_EASY_055",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Golang stand for? Question #55",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 55",
-          "Option B for question 55",
-          "Option C for question 55",
-          "Option D for question 55"
-        ],
-        "correct_answer": "Option A for question 55",
-        "explanation": "This is the explanation for question 55."
-      },
-      {
-        "id": "GOLA_EASY_056",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Golang? Question #56",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_EASY_057",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Golang? Question #57",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 57",
-          "Option B for question 57",
-          "Option C for question 57",
-          "Option D for question 57"
-        ],
-        "correct_answer": "Option A for question 57",
-        "explanation": "This is the explanation for question 57."
-      },
-      {
-        "id": "GOLA_EASY_058",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Golang benefit software development? Question #58",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_EASY_059",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Golang? Question #59",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 59",
-          "Option B for question 59",
-          "Option C for question 59",
-          "Option D for question 59"
-        ],
-        "correct_answer": "Option A for question 59",
-        "explanation": "This is the explanation for question 59."
-      },
-      {
-        "id": "GOLA_EASY_060",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Golang? Question #60",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_EASY_061",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Golang? Question #61",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 61",
-          "Option B for question 61",
-          "Option C for question 61",
-          "Option D for question 61"
-        ],
-        "correct_answer": "Option A for question 61",
-        "explanation": "This is the explanation for question 61."
-      },
-      {
-        "id": "GOLA_EASY_062",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Golang? Question #62",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_EASY_063",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Golang? Question #63",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 63",
-          "Option B for question 63",
-          "Option C for question 63",
-          "Option D for question 63"
-        ],
-        "correct_answer": "Option A for question 63",
-        "explanation": "This is the explanation for question 63."
-      },
-      {
-        "id": "GOLA_EASY_064",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Golang? Question #64",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_EASY_065",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Golang? Question #65",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 65",
-          "Option B for question 65",
-          "Option C for question 65",
-          "Option D for question 65"
-        ],
-        "correct_answer": "Option A for question 65",
-        "explanation": "This is the explanation for question 65."
-      },
-      {
-        "id": "GOLA_EASY_066",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Golang? Question #66",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_EASY_067",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Golang? Question #67",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 67",
-          "Option B for question 67",
-          "Option C for question 67",
-          "Option D for question 67"
-        ],
-        "correct_answer": "Option A for question 67",
-        "explanation": "This is the explanation for question 67."
-      },
-      {
-        "id": "GOLA_EASY_068",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Golang stand for? Question #68",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_EASY_069",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Golang? Question #69",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 69",
-          "Option B for question 69",
-          "Option C for question 69",
-          "Option D for question 69"
-        ],
-        "correct_answer": "Option A for question 69",
-        "explanation": "This is the explanation for question 69."
-      },
-      {
-        "id": "GOLA_EASY_070",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Golang? Question #70",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_EASY_071",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Golang stand for? Question #71",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 71",
-          "Option B for question 71",
-          "Option C for question 71",
-          "Option D for question 71"
-        ],
-        "correct_answer": "Option A for question 71",
-        "explanation": "This is the explanation for question 71."
-      },
-      {
-        "id": "GOLA_EASY_072",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Golang? Question #72",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_EASY_073",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Golang? Question #73",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 73",
-          "Option B for question 73",
-          "Option C for question 73",
-          "Option D for question 73"
-        ],
-        "correct_answer": "Option A for question 73",
-        "explanation": "This is the explanation for question 73."
-      },
-      {
-        "id": "GOLA_EASY_074",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Golang? Question #74",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_EASY_075",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Golang? Question #75",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 75",
-          "Option B for question 75",
-          "Option C for question 75",
-          "Option D for question 75"
-        ],
-        "correct_answer": "Option A for question 75",
-        "explanation": "This is the explanation for question 75."
-      },
-      {
-        "id": "GOLA_EASY_076",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Golang? Question #76",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_EASY_077",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Golang benefit software development? Question #77",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 77",
-          "Option B for question 77",
-          "Option C for question 77",
-          "Option D for question 77"
-        ],
-        "correct_answer": "Option A for question 77",
-        "explanation": "This is the explanation for question 77."
-      },
-      {
-        "id": "GOLA_EASY_078",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Golang? Question #78",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_EASY_079",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Golang? Question #79",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 79",
-          "Option B for question 79",
-          "Option C for question 79",
-          "Option D for question 79"
-        ],
-        "correct_answer": "Option A for question 79",
-        "explanation": "This is the explanation for question 79."
-      },
-      {
-        "id": "GOLA_EASY_080",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Golang? Question #80",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_EASY_081",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Golang? Question #81",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 81",
-          "Option B for question 81",
-          "Option C for question 81",
-          "Option D for question 81"
-        ],
-        "correct_answer": "Option A for question 81",
-        "explanation": "This is the explanation for question 81."
-      },
-      {
-        "id": "GOLA_EASY_082",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Golang stand for? Question #82",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_EASY_083",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Golang benefit software development? Question #83",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 83",
-          "Option B for question 83",
-          "Option C for question 83",
-          "Option D for question 83"
-        ],
-        "correct_answer": "Option A for question 83",
-        "explanation": "This is the explanation for question 83."
-      },
-      {
-        "id": "GOLA_EASY_084",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Golang? Question #84",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_EASY_085",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Golang? Question #85",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 85",
-          "Option B for question 85",
-          "Option C for question 85",
-          "Option D for question 85"
-        ],
-        "correct_answer": "Option A for question 85",
-        "explanation": "This is the explanation for question 85."
-      },
-      {
-        "id": "GOLA_EASY_086",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Golang? Question #86",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_EASY_087",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Golang? Question #87",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 87",
-          "Option B for question 87",
-          "Option C for question 87",
-          "Option D for question 87"
-        ],
-        "correct_answer": "Option A for question 87",
-        "explanation": "This is the explanation for question 87."
-      },
-      {
-        "id": "GOLA_EASY_088",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Golang? Question #88",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_EASY_089",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Golang? Question #89",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 89",
-          "Option B for question 89",
-          "Option C for question 89",
-          "Option D for question 89"
-        ],
-        "correct_answer": "Option A for question 89",
-        "explanation": "This is the explanation for question 89."
-      },
-      {
-        "id": "GOLA_EASY_090",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Golang benefit software development? Question #90",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_EASY_091",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Golang? Question #91",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 91",
-          "Option B for question 91",
-          "Option C for question 91",
-          "Option D for question 91"
-        ],
-        "correct_answer": "Option A for question 91",
-        "explanation": "This is the explanation for question 91."
-      },
-      {
-        "id": "GOLA_EASY_092",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Golang benefit software development? Question #92",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_EASY_093",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Golang? Question #93",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 93",
-          "Option B for question 93",
-          "Option C for question 93",
-          "Option D for question 93"
-        ],
-        "correct_answer": "Option A for question 93",
-        "explanation": "This is the explanation for question 93."
-      },
-      {
-        "id": "GOLA_EASY_094",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Golang? Question #94",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_EASY_095",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Golang? Question #95",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 95",
-          "Option B for question 95",
-          "Option C for question 95",
-          "Option D for question 95"
-        ],
-        "correct_answer": "Option A for question 95",
-        "explanation": "This is the explanation for question 95."
-      },
-      {
-        "id": "GOLA_EASY_096",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Golang? Question #96",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_EASY_097",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Golang benefit software development? Question #97",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 97",
-          "Option B for question 97",
-          "Option C for question 97",
-          "Option D for question 97"
-        ],
-        "correct_answer": "Option A for question 97",
-        "explanation": "This is the explanation for question 97."
-      },
-      {
-        "id": "GOLA_EASY_098",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Golang benefit software development? Question #98",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_EASY_099",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Golang? Question #99",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 99",
-          "Option B for question 99",
-          "Option C for question 99",
-          "Option D for question 99"
-        ],
-        "correct_answer": "Option A for question 99",
-        "explanation": "This is the explanation for question 99."
-      },
-      {
-        "id": "GOLA_EASY_100",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Golang? Question #100",
-        "keywords": [
-          "golang",
-          "basic",
-          "fundamental"
+          "mistakes"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -1707,1701 +211,202 @@
     ],
     "medium": [
       {
-        "id": "GOLA_MEDIUM_001",
+        "id": "TECH_GOLANG_MED_01",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the key challenges when working with Golang? Question #1",
+        "question": "Which intermediate technique or mechanism is essential for effective Go?",
+        "options": [
+          "Vectorizing loops, ode solvers, fft signal analysis, and simulink blocks",
+          "Conducting safety walkthroughs, near-miss reporting, and ergonomics checks",
+          "Channels, select statements, and context cancellation for concurrency",
+          "Imputation strategies, outlier treatment, and automated data quality assertions"
+        ],
+        "correct_answer": "Channels, select statements, and context cancellation for concurrency",
+        "explanation": "At an intermediate level, Go requires mastering channels, select statements, and context cancellation for concurrency.",
         "keywords": [
           "golang",
           "intermediate",
-          "application"
+          "technique"
         ],
         "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 1",
-          "Option B for medium question 1",
-          "Option C for medium question 1",
-          "Option D for medium question 1"
-        ],
-        "correct_answer": "Option B for medium question 1",
-        "explanation": "This is the explanation for medium question 1."
+        "round_type": "mcq"
       },
       {
-        "id": "GOLA_MEDIUM_002",
-        "type": "open",
+        "id": "TECH_GOLANG_MED_02",
+        "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the key challenges when working with Golang? Question #2",
+        "question": "When applying Go to a real project, how does channels help?",
+        "options": [
+          "It prevents other team members from reviewing your work",
+          "It removes the need to measure goroutine count and p99 request latency",
+          "It improves reliability and supports building concurrent cloud services, CLIs, and distributed infrastructure",
+          "It intentionally increases complexity with no measurable benefit"
+        ],
+        "correct_answer": "It improves reliability and supports building concurrent cloud services, CLIs, and distributed infrastructure",
+        "explanation": "Using channels strengthens execution and directly supports building concurrent cloud services, CLIs, and distributed infrastructure.",
         "keywords": [
           "golang",
-          "intermediate",
           "application"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "GOLA_MEDIUM_003",
+        "id": "TECH_GOLANG_MED_03",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Golang compare to alternative approaches? Question #3",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "If quality drops during a Go workflow, what is the most effective diagnostic step?",
         "options": [
-          "Option A for medium question 3",
-          "Option B for medium question 3",
-          "Option C for medium question 3",
-          "Option D for medium question 3"
+          "Proceed to final delivery without investigating the cause",
+          "Review how go mod and the Go compiler are applied and verify goroutine count and p99 request latency",
+          "Disable logging and metrics to speed up execution",
+          "Ignore edge cases since they rarely occur in testing"
         ],
-        "correct_answer": "Option B for medium question 3",
-        "explanation": "This is the explanation for medium question 3."
-      },
-      {
-        "id": "GOLA_MEDIUM_004",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Golang in a project? Question #4",
+        "correct_answer": "Review how go mod and the Go compiler are applied and verify goroutine count and p99 request latency",
+        "explanation": "Checking go mod and the Go compiler usage and goroutine count and p99 request latency quickly isolates where Go is failing.",
         "keywords": [
           "golang",
-          "intermediate",
-          "application"
+          "diagnostics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "GOLA_MEDIUM_005",
+        "id": "TECH_GOLANG_MED_04",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What best practices should be followed for Golang? Question #5",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "How do go mod and the Go compiler relate to channels in Go?",
         "options": [
-          "Option A for medium question 5",
-          "Option B for medium question 5",
-          "Option C for medium question 5",
-          "Option D for medium question 5"
+          "Neither has any impact on project outcomes",
+          "go mod and the Go compiler only apply after channels is removed",
+          "go mod and the Go compiler provide the concrete foundation for executing channels",
+          "They are mutually exclusive and cannot be used together"
         ],
-        "correct_answer": "Option B for medium question 5",
-        "explanation": "This is the explanation for medium question 5."
-      },
-      {
-        "id": "GOLA_MEDIUM_006",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Golang integrate with other technologies? Question #6",
+        "correct_answer": "go mod and the Go compiler provide the concrete foundation for executing channels",
+        "explanation": "Practitioners use go mod and the Go compiler to implement channels effectively.",
         "keywords": [
           "golang",
-          "intermediate",
-          "application"
+          "integration"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "GOLA_MEDIUM_007",
+        "id": "TECH_GOLANG_MED_05",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the performance considerations for Golang? Question #7",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which approach best prevents recurring mistakes in Go?",
         "options": [
-          "Option A for medium question 7",
-          "Option B for medium question 7",
-          "Option C for medium question 7",
-          "Option D for medium question 7"
+          "Making undocumented changes directly in final deliverables",
+          "Relying solely on memory during high-pressure deadlines",
+          "Skipping peer review whenever timelines are tight",
+          "Standardizing handling returned errors explicitly and passing context.Context and tracking goroutine count and p99 request latency consistently"
         ],
-        "correct_answer": "Option B for medium question 7",
-        "explanation": "This is the explanation for medium question 7."
-      },
-      {
-        "id": "GOLA_MEDIUM_008",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Golang compare to alternative approaches? Question #8",
+        "correct_answer": "Standardizing handling returned errors explicitly and passing context.Context and tracking goroutine count and p99 request latency consistently",
+        "explanation": "Consistent handling returned errors explicitly and passing context.Context paired with goroutine count and p99 request latency tracking prevents repeat defects.",
         "keywords": [
           "golang",
-          "intermediate",
-          "application"
+          "quality"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "GOLA_MEDIUM_009",
+        "id": "TECH_GOLANG_MED_06",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "When should you use Golang in a project? Question #9",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which scenario shows proper intermediate mastery of Go?",
         "options": [
-          "Option A for medium question 9",
-          "Option B for medium question 9",
-          "Option C for medium question 9",
-          "Option D for medium question 9"
+          "Working in isolation without validating assumptions",
+          "Copying unverified templates without adapting them to requirements",
+          "Applying channels, select statements, and context cancellation for concurrency while upholding handling returned errors explicitly and passing context.Context",
+          "Optimizing vanity outputs while ignoring core stakeholder needs"
         ],
-        "correct_answer": "Option B for medium question 9",
-        "explanation": "This is the explanation for medium question 9."
-      },
-      {
-        "id": "GOLA_MEDIUM_010",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Golang compare to alternative approaches? Question #10",
+        "correct_answer": "Applying channels, select statements, and context cancellation for concurrency while upholding handling returned errors explicitly and passing context.Context",
+        "explanation": "Intermediate proficiency combines channels, select statements, and context cancellation for concurrency with handling returned errors explicitly and passing context.Context.",
         "keywords": [
           "golang",
-          "intermediate",
-          "application"
+          "mastery"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "GOLA_MEDIUM_011",
+        "id": "TECH_GOLANG_MED_07",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Golang integrate with other technologies? Question #11",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When scaling Go across a growing team, what becomes most critical?",
         "options": [
-          "Option A for medium question 11",
-          "Option B for medium question 11",
-          "Option C for medium question 11",
-          "Option D for medium question 11"
+          "Allowing every team member to invent incompatible conventions",
+          "Clear standards around simplicity with static typing, interfaces, and built-in goroutines and handling returned errors explicitly and passing context.Context",
+          "Removing all automated or peer verification steps",
+          "Hiding {metric} results from contributors"
         ],
-        "correct_answer": "Option B for medium question 11",
-        "explanation": "This is the explanation for medium question 11."
-      },
-      {
-        "id": "GOLA_MEDIUM_012",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Golang in a real-world scenario? Question #12",
+        "correct_answer": "Clear standards around simplicity with static typing, interfaces, and built-in goroutines and handling returned errors explicitly and passing context.Context",
+        "explanation": "Scaling Go depends on shared standards for simplicity with static typing, interfaces, and built-in goroutines and handling returned errors explicitly and passing context.Context.",
         "keywords": [
           "golang",
-          "intermediate",
-          "application"
+          "scaling"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "GOLA_MEDIUM_013",
+        "id": "TECH_GOLANG_MED_08",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the performance considerations for Golang? Question #13",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "During a review of Go deliverables, which question is most important to ask?",
         "options": [
-          "Option A for medium question 13",
-          "Option B for medium question 13",
-          "Option C for medium question 13",
-          "Option D for medium question 13"
+          "Can we ship this without checking edge cases or requirements?",
+          "How can we avoid documenting the rationale behind key choices?",
+          "Which verification steps can be skipped permanently?",
+          "Does this satisfy handling returned errors explicitly and passing context.Context and measurably improve goroutine count and p99 request latency?"
         ],
-        "correct_answer": "Option B for medium question 13",
-        "explanation": "This is the explanation for medium question 13."
-      },
-      {
-        "id": "GOLA_MEDIUM_014",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Golang in a project? Question #14",
+        "correct_answer": "Does this satisfy handling returned errors explicitly and passing context.Context and measurably improve goroutine count and p99 request latency?",
+        "explanation": "Effective reviews verify adherence to handling returned errors explicitly and passing context.Context and impact on goroutine count and p99 request latency.",
         "keywords": [
           "golang",
-          "intermediate",
-          "application"
+          "review"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "GOLA_MEDIUM_015",
+        "id": "TECH_GOLANG_MED_09",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How can you optimize Golang for better results? Question #15",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which trade-off must practitioners manage regularly in Go?",
         "options": [
-          "Option A for medium question 15",
-          "Option B for medium question 15",
-          "Option C for medium question 15",
-          "Option D for medium question 15"
+          "Avoiding all collaboration with adjacent roles",
+          "Deciding whether to track any requirements at all",
+          "Balancing delivery speed against handling returned errors explicitly and passing context.Context and goroutine count and p99 request latency",
+          "Choosing between accurate results and complete guesswork"
         ],
-        "correct_answer": "Option B for medium question 15",
-        "explanation": "This is the explanation for medium question 15."
-      },
-      {
-        "id": "GOLA_MEDIUM_016",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Golang for better results? Question #16",
+        "correct_answer": "Balancing delivery speed against handling returned errors explicitly and passing context.Context and goroutine count and p99 request latency",
+        "explanation": "Real-world Go requires balancing speed with handling returned errors explicitly and passing context.Context and strong goroutine count and p99 request latency.",
         "keywords": [
           "golang",
-          "intermediate",
-          "application"
+          "tradeoffs"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "GOLA_MEDIUM_017",
+        "id": "TECH_GOLANG_MED_10",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the key challenges when working with Golang? Question #17",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What distinguishes an intermediate Go practitioner from a beginner?",
         "options": [
-          "Option A for medium question 17",
-          "Option B for medium question 17",
-          "Option C for medium question 17",
-          "Option D for medium question 17"
+          "Avoiding feedback so work appears complete faster",
+          "Memorizing buzzwords without applying them to real workflows",
+          "Fluency with channels, select statements, and context cancellation for concurrency and proactive handling of edge cases",
+          "Applying one rigid template regardless of context"
         ],
-        "correct_answer": "Option B for medium question 17",
-        "explanation": "This is the explanation for medium question 17."
-      },
-      {
-        "id": "GOLA_MEDIUM_018",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Golang? Question #18",
+        "correct_answer": "Fluency with channels, select statements, and context cancellation for concurrency and proactive handling of edge cases",
+        "explanation": "Intermediate practitioners apply channels, select statements, and context cancellation for concurrency thoughtfully to handle real-world edge cases.",
         "keywords": [
           "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_MEDIUM_019",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Golang be avoided? Question #19",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 19",
-          "Option B for medium question 19",
-          "Option C for medium question 19",
-          "Option D for medium question 19"
-        ],
-        "correct_answer": "Option B for medium question 19",
-        "explanation": "This is the explanation for medium question 19."
-      },
-      {
-        "id": "GOLA_MEDIUM_020",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Golang? Question #20",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_MEDIUM_021",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Golang for better results? Question #21",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 21",
-          "Option B for medium question 21",
-          "Option C for medium question 21",
-          "Option D for medium question 21"
-        ],
-        "correct_answer": "Option B for medium question 21",
-        "explanation": "This is the explanation for medium question 21."
-      },
-      {
-        "id": "GOLA_MEDIUM_022",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Golang be avoided? Question #22",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_MEDIUM_023",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Golang? Question #23",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 23",
-          "Option B for medium question 23",
-          "Option C for medium question 23",
-          "Option D for medium question 23"
-        ],
-        "correct_answer": "Option B for medium question 23",
-        "explanation": "This is the explanation for medium question 23."
-      },
-      {
-        "id": "GOLA_MEDIUM_024",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Golang? Question #24",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_MEDIUM_025",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Golang integrate with other technologies? Question #25",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 25",
-          "Option B for medium question 25",
-          "Option C for medium question 25",
-          "Option D for medium question 25"
-        ],
-        "correct_answer": "Option B for medium question 25",
-        "explanation": "This is the explanation for medium question 25."
-      },
-      {
-        "id": "GOLA_MEDIUM_026",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Golang in a real-world scenario? Question #26",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_MEDIUM_027",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Golang for better results? Question #27",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 27",
-          "Option B for medium question 27",
-          "Option C for medium question 27",
-          "Option D for medium question 27"
-        ],
-        "correct_answer": "Option B for medium question 27",
-        "explanation": "This is the explanation for medium question 27."
-      },
-      {
-        "id": "GOLA_MEDIUM_028",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Golang for better results? Question #28",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_MEDIUM_029",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Golang? Question #29",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 29",
-          "Option B for medium question 29",
-          "Option C for medium question 29",
-          "Option D for medium question 29"
-        ],
-        "correct_answer": "Option B for medium question 29",
-        "explanation": "This is the explanation for medium question 29."
-      },
-      {
-        "id": "GOLA_MEDIUM_030",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Golang integrate with other technologies? Question #30",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_MEDIUM_031",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Golang? Question #31",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 31",
-          "Option B for medium question 31",
-          "Option C for medium question 31",
-          "Option D for medium question 31"
-        ],
-        "correct_answer": "Option B for medium question 31",
-        "explanation": "This is the explanation for medium question 31."
-      },
-      {
-        "id": "GOLA_MEDIUM_032",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Golang? Question #32",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_MEDIUM_033",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Golang in a real-world scenario? Question #33",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 33",
-          "Option B for medium question 33",
-          "Option C for medium question 33",
-          "Option D for medium question 33"
-        ],
-        "correct_answer": "Option B for medium question 33",
-        "explanation": "This is the explanation for medium question 33."
-      },
-      {
-        "id": "GOLA_MEDIUM_034",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Golang? Question #34",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_MEDIUM_035",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Golang? Question #35",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 35",
-          "Option B for medium question 35",
-          "Option C for medium question 35",
-          "Option D for medium question 35"
-        ],
-        "correct_answer": "Option B for medium question 35",
-        "explanation": "This is the explanation for medium question 35."
-      },
-      {
-        "id": "GOLA_MEDIUM_036",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Golang integrate with other technologies? Question #36",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_MEDIUM_037",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Golang for better results? Question #37",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 37",
-          "Option B for medium question 37",
-          "Option C for medium question 37",
-          "Option D for medium question 37"
-        ],
-        "correct_answer": "Option B for medium question 37",
-        "explanation": "This is the explanation for medium question 37."
-      },
-      {
-        "id": "GOLA_MEDIUM_038",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Golang? Question #38",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_MEDIUM_039",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Golang compare to alternative approaches? Question #39",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 39",
-          "Option B for medium question 39",
-          "Option C for medium question 39",
-          "Option D for medium question 39"
-        ],
-        "correct_answer": "Option B for medium question 39",
-        "explanation": "This is the explanation for medium question 39."
-      },
-      {
-        "id": "GOLA_MEDIUM_040",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Golang? Question #40",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_MEDIUM_041",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Golang integrate with other technologies? Question #41",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 41",
-          "Option B for medium question 41",
-          "Option C for medium question 41",
-          "Option D for medium question 41"
-        ],
-        "correct_answer": "Option B for medium question 41",
-        "explanation": "This is the explanation for medium question 41."
-      },
-      {
-        "id": "GOLA_MEDIUM_042",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Golang? Question #42",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_MEDIUM_043",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Golang? Question #43",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 43",
-          "Option B for medium question 43",
-          "Option C for medium question 43",
-          "Option D for medium question 43"
-        ],
-        "correct_answer": "Option B for medium question 43",
-        "explanation": "This is the explanation for medium question 43."
-      },
-      {
-        "id": "GOLA_MEDIUM_044",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Golang? Question #44",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_MEDIUM_045",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Golang compare to alternative approaches? Question #45",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 45",
-          "Option B for medium question 45",
-          "Option C for medium question 45",
-          "Option D for medium question 45"
-        ],
-        "correct_answer": "Option B for medium question 45",
-        "explanation": "This is the explanation for medium question 45."
-      },
-      {
-        "id": "GOLA_MEDIUM_046",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Golang for better results? Question #46",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_MEDIUM_047",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Golang in a project? Question #47",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 47",
-          "Option B for medium question 47",
-          "Option C for medium question 47",
-          "Option D for medium question 47"
-        ],
-        "correct_answer": "Option B for medium question 47",
-        "explanation": "This is the explanation for medium question 47."
-      },
-      {
-        "id": "GOLA_MEDIUM_048",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Golang? Question #48",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_MEDIUM_049",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Golang? Question #49",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 49",
-          "Option B for medium question 49",
-          "Option C for medium question 49",
-          "Option D for medium question 49"
-        ],
-        "correct_answer": "Option B for medium question 49",
-        "explanation": "This is the explanation for medium question 49."
-      },
-      {
-        "id": "GOLA_MEDIUM_050",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Golang? Question #50",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_MEDIUM_051",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Golang in a project? Question #51",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 51",
-          "Option B for medium question 51",
-          "Option C for medium question 51",
-          "Option D for medium question 51"
-        ],
-        "correct_answer": "Option B for medium question 51",
-        "explanation": "This is the explanation for medium question 51."
-      },
-      {
-        "id": "GOLA_MEDIUM_052",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Golang integrate with other technologies? Question #52",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_MEDIUM_053",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Golang? Question #53",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 53",
-          "Option B for medium question 53",
-          "Option C for medium question 53",
-          "Option D for medium question 53"
-        ],
-        "correct_answer": "Option B for medium question 53",
-        "explanation": "This is the explanation for medium question 53."
-      },
-      {
-        "id": "GOLA_MEDIUM_054",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Golang for better results? Question #54",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_MEDIUM_055",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Golang for better results? Question #55",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 55",
-          "Option B for medium question 55",
-          "Option C for medium question 55",
-          "Option D for medium question 55"
-        ],
-        "correct_answer": "Option B for medium question 55",
-        "explanation": "This is the explanation for medium question 55."
-      },
-      {
-        "id": "GOLA_MEDIUM_056",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Golang? Question #56",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_MEDIUM_057",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Golang? Question #57",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 57",
-          "Option B for medium question 57",
-          "Option C for medium question 57",
-          "Option D for medium question 57"
-        ],
-        "correct_answer": "Option B for medium question 57",
-        "explanation": "This is the explanation for medium question 57."
-      },
-      {
-        "id": "GOLA_MEDIUM_058",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Golang? Question #58",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_MEDIUM_059",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Golang? Question #59",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 59",
-          "Option B for medium question 59",
-          "Option C for medium question 59",
-          "Option D for medium question 59"
-        ],
-        "correct_answer": "Option B for medium question 59",
-        "explanation": "This is the explanation for medium question 59."
-      },
-      {
-        "id": "GOLA_MEDIUM_060",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Golang in a real-world scenario? Question #60",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_MEDIUM_061",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Golang for better results? Question #61",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 61",
-          "Option B for medium question 61",
-          "Option C for medium question 61",
-          "Option D for medium question 61"
-        ],
-        "correct_answer": "Option B for medium question 61",
-        "explanation": "This is the explanation for medium question 61."
-      },
-      {
-        "id": "GOLA_MEDIUM_062",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Golang? Question #62",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_MEDIUM_063",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Golang? Question #63",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 63",
-          "Option B for medium question 63",
-          "Option C for medium question 63",
-          "Option D for medium question 63"
-        ],
-        "correct_answer": "Option B for medium question 63",
-        "explanation": "This is the explanation for medium question 63."
-      },
-      {
-        "id": "GOLA_MEDIUM_064",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Golang? Question #64",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_MEDIUM_065",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Golang compare to alternative approaches? Question #65",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 65",
-          "Option B for medium question 65",
-          "Option C for medium question 65",
-          "Option D for medium question 65"
-        ],
-        "correct_answer": "Option B for medium question 65",
-        "explanation": "This is the explanation for medium question 65."
-      },
-      {
-        "id": "GOLA_MEDIUM_066",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Golang? Question #66",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_MEDIUM_067",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Golang? Question #67",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 67",
-          "Option B for medium question 67",
-          "Option C for medium question 67",
-          "Option D for medium question 67"
-        ],
-        "correct_answer": "Option B for medium question 67",
-        "explanation": "This is the explanation for medium question 67."
-      },
-      {
-        "id": "GOLA_MEDIUM_068",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Golang? Question #68",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_MEDIUM_069",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Golang integrate with other technologies? Question #69",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 69",
-          "Option B for medium question 69",
-          "Option C for medium question 69",
-          "Option D for medium question 69"
-        ],
-        "correct_answer": "Option B for medium question 69",
-        "explanation": "This is the explanation for medium question 69."
-      },
-      {
-        "id": "GOLA_MEDIUM_070",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Golang? Question #70",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_MEDIUM_071",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Golang for better results? Question #71",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 71",
-          "Option B for medium question 71",
-          "Option C for medium question 71",
-          "Option D for medium question 71"
-        ],
-        "correct_answer": "Option B for medium question 71",
-        "explanation": "This is the explanation for medium question 71."
-      },
-      {
-        "id": "GOLA_MEDIUM_072",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Golang be avoided? Question #72",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_MEDIUM_073",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Golang in a real-world scenario? Question #73",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 73",
-          "Option B for medium question 73",
-          "Option C for medium question 73",
-          "Option D for medium question 73"
-        ],
-        "correct_answer": "Option B for medium question 73",
-        "explanation": "This is the explanation for medium question 73."
-      },
-      {
-        "id": "GOLA_MEDIUM_074",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Golang integrate with other technologies? Question #74",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_MEDIUM_075",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Golang in a real-world scenario? Question #75",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 75",
-          "Option B for medium question 75",
-          "Option C for medium question 75",
-          "Option D for medium question 75"
-        ],
-        "correct_answer": "Option B for medium question 75",
-        "explanation": "This is the explanation for medium question 75."
-      },
-      {
-        "id": "GOLA_MEDIUM_076",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Golang integrate with other technologies? Question #76",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_MEDIUM_077",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Golang? Question #77",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 77",
-          "Option B for medium question 77",
-          "Option C for medium question 77",
-          "Option D for medium question 77"
-        ],
-        "correct_answer": "Option B for medium question 77",
-        "explanation": "This is the explanation for medium question 77."
-      },
-      {
-        "id": "GOLA_MEDIUM_078",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Golang? Question #78",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_MEDIUM_079",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Golang? Question #79",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 79",
-          "Option B for medium question 79",
-          "Option C for medium question 79",
-          "Option D for medium question 79"
-        ],
-        "correct_answer": "Option B for medium question 79",
-        "explanation": "This is the explanation for medium question 79."
-      },
-      {
-        "id": "GOLA_MEDIUM_080",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Golang for better results? Question #80",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_MEDIUM_081",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Golang? Question #81",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 81",
-          "Option B for medium question 81",
-          "Option C for medium question 81",
-          "Option D for medium question 81"
-        ],
-        "correct_answer": "Option B for medium question 81",
-        "explanation": "This is the explanation for medium question 81."
-      },
-      {
-        "id": "GOLA_MEDIUM_082",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Golang in a project? Question #82",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_MEDIUM_083",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Golang in a real-world scenario? Question #83",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 83",
-          "Option B for medium question 83",
-          "Option C for medium question 83",
-          "Option D for medium question 83"
-        ],
-        "correct_answer": "Option B for medium question 83",
-        "explanation": "This is the explanation for medium question 83."
-      },
-      {
-        "id": "GOLA_MEDIUM_084",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Golang integrate with other technologies? Question #84",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_MEDIUM_085",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Golang? Question #85",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 85",
-          "Option B for medium question 85",
-          "Option C for medium question 85",
-          "Option D for medium question 85"
-        ],
-        "correct_answer": "Option B for medium question 85",
-        "explanation": "This is the explanation for medium question 85."
-      },
-      {
-        "id": "GOLA_MEDIUM_086",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Golang in a project? Question #86",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_MEDIUM_087",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Golang integrate with other technologies? Question #87",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 87",
-          "Option B for medium question 87",
-          "Option C for medium question 87",
-          "Option D for medium question 87"
-        ],
-        "correct_answer": "Option B for medium question 87",
-        "explanation": "This is the explanation for medium question 87."
-      },
-      {
-        "id": "GOLA_MEDIUM_088",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Golang in a real-world scenario? Question #88",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_MEDIUM_089",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Golang in a project? Question #89",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 89",
-          "Option B for medium question 89",
-          "Option C for medium question 89",
-          "Option D for medium question 89"
-        ],
-        "correct_answer": "Option B for medium question 89",
-        "explanation": "This is the explanation for medium question 89."
-      },
-      {
-        "id": "GOLA_MEDIUM_090",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Golang in a real-world scenario? Question #90",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_MEDIUM_091",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Golang? Question #91",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 91",
-          "Option B for medium question 91",
-          "Option C for medium question 91",
-          "Option D for medium question 91"
-        ],
-        "correct_answer": "Option B for medium question 91",
-        "explanation": "This is the explanation for medium question 91."
-      },
-      {
-        "id": "GOLA_MEDIUM_092",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Golang compare to alternative approaches? Question #92",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_MEDIUM_093",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Golang? Question #93",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 93",
-          "Option B for medium question 93",
-          "Option C for medium question 93",
-          "Option D for medium question 93"
-        ],
-        "correct_answer": "Option B for medium question 93",
-        "explanation": "This is the explanation for medium question 93."
-      },
-      {
-        "id": "GOLA_MEDIUM_094",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Golang? Question #94",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_MEDIUM_095",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Golang? Question #95",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 95",
-          "Option B for medium question 95",
-          "Option C for medium question 95",
-          "Option D for medium question 95"
-        ],
-        "correct_answer": "Option B for medium question 95",
-        "explanation": "This is the explanation for medium question 95."
-      },
-      {
-        "id": "GOLA_MEDIUM_096",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Golang? Question #96",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_MEDIUM_097",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Golang in a project? Question #97",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 97",
-          "Option B for medium question 97",
-          "Option C for medium question 97",
-          "Option D for medium question 97"
-        ],
-        "correct_answer": "Option B for medium question 97",
-        "explanation": "This is the explanation for medium question 97."
-      },
-      {
-        "id": "GOLA_MEDIUM_098",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Golang for better results? Question #98",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_MEDIUM_099",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Golang? Question #99",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 99",
-          "Option B for medium question 99",
-          "Option C for medium question 99",
-          "Option D for medium question 99"
-        ],
-        "correct_answer": "Option B for medium question 99",
-        "explanation": "This is the explanation for medium question 99."
-      },
-      {
-        "id": "GOLA_MEDIUM_100",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Golang? Question #100",
-        "keywords": [
-          "golang",
-          "intermediate",
-          "application"
+          "proficiency"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -3409,1401 +414,202 @@
     ],
     "advanced": [
       {
-        "id": "GOLA_ADVANCED_001",
-        "type": "open",
+        "id": "TECH_GOLANG_ADV_01",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Golang in enterprise environments. Question #1",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_002",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Golang and related technologies. Question #2",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_003",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Golang in high-volume applications. Question #3",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_004",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Golang in production systems. Question #4",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_005",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Golang and their trade-offs. Question #5",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_006",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Golang in enterprise environments. Question #6",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_007",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Golang and related technologies. Question #7",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_008",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Golang in enterprise environments. Question #8",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_009",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Golang in an organization. Question #9",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_010",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Golang technology. Question #10",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_011",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Golang technology. Question #11",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_012",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Golang. Question #12",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_013",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Golang in an organization. Question #13",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_014",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Golang and related technologies. Question #14",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_015",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Golang. Question #15",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_016",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Golang. Question #16",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_017",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Golang and their trade-offs. Question #17",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_018",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Golang technology. Question #18",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_019",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Golang in high-volume applications. Question #19",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_020",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Golang in high-volume applications. Question #20",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_021",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Golang in enterprise environments. Question #21",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_022",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Golang and related technologies. Question #22",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_023",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Golang implementations. Question #23",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_024",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Golang in high-volume applications. Question #24",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_025",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Golang implementations. Question #25",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_026",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Golang and their trade-offs. Question #26",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_027",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Golang implementations. Question #27",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_028",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Golang. Question #28",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_029",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Golang in production systems. Question #29",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_030",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Golang in enterprise environments. Question #30",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_031",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Golang and their trade-offs. Question #31",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_032",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Golang in enterprise environments. Question #32",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_033",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Golang in enterprise environments. Question #33",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_034",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Golang in an organization. Question #34",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_035",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Golang technology. Question #35",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_036",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Golang and their trade-offs. Question #36",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_037",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Golang in high-volume applications. Question #37",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_038",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Golang in an organization. Question #38",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_039",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Golang technology. Question #39",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_040",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Golang in an organization. Question #40",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_041",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Golang. Question #41",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_042",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Golang implementations. Question #42",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_043",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Golang in enterprise environments. Question #43",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_044",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Golang in an organization. Question #44",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_045",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Golang contributes to organizational success in complex scenarios. Question #45",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_046",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Golang implementations. Question #46",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_047",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Golang technology. Question #47",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_048",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Golang. Question #48",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_049",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Golang technology. Question #49",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_050",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Golang in production systems. Question #50",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_051",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Golang implementations. Question #51",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_052",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Golang in production systems. Question #52",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_053",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Golang technology. Question #53",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_054",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Golang in high-volume applications. Question #54",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_055",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Golang in production systems. Question #55",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_056",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Golang in an organization. Question #56",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_057",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Golang in enterprise environments. Question #57",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_058",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Golang and their trade-offs. Question #58",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_059",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Golang implementations. Question #59",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_060",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Golang. Question #60",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_061",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Golang in high-volume applications. Question #61",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_062",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Golang technology. Question #62",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which complex challenge is characteristic of senior-level Go?",
+        "options": [
+          "Re-assessing supply-chain and third-party vendor risks after architecture changes",
+          "Detecting goroutine leaks and tuning gomaxprocs under heavy i/o",
+          "Writing clean, maintainable, testable logic with clear separation of concerns",
+          "Preventing repeat breakdowns by updating sops and training after resolution"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_063",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Golang implementations. Question #63",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_064",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Golang contributes to organizational success in complex scenarios. Question #64",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_065",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Golang in high-volume applications. Question #65",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_066",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Golang in an organization. Question #66",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_067",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Golang implementations. Question #67",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_068",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Golang technology. Question #68",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_069",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Golang and related technologies. Question #69",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_070",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Golang in an organization. Question #70",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_071",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Golang in an organization. Question #71",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_072",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Golang in production systems. Question #72",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_073",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Golang in production systems. Question #73",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_074",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Golang contributes to organizational success in complex scenarios. Question #74",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_075",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Golang contributes to organizational success in complex scenarios. Question #75",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_076",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Golang implementations. Question #76",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_077",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Golang in high-volume applications. Question #77",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_078",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Golang in high-volume applications. Question #78",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_079",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Golang and their trade-offs. Question #79",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_080",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Golang contributes to organizational success in complex scenarios. Question #80",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_081",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Golang and related technologies. Question #81",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_082",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Golang technology. Question #82",
+        "correct_answer": "Detecting goroutine leaks and tuning gomaxprocs under heavy i/o",
+        "explanation": "At an advanced level, Go involves resolving detecting goroutine leaks and tuning GOMAXPROCS under heavy I/O.",
         "keywords": [
           "golang",
           "advanced",
-          "strategic",
-          "complex"
+          "challenge"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "GOLA_ADVANCED_083",
-        "type": "open",
+        "id": "TECH_GOLANG_ADV_02",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Golang in high-volume applications. Question #83",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When confronted with detecting goroutine leaks and tuning GOMAXPROCS under heavy I/O in Go, what is the strongest architectural or strategic response?",
+        "options": [
+          "Add unmonitored complexity without clear ownership",
+          "Apply temporary surface patches without measuring downstream effects",
+          "Ignore the warning signs until a major failure forces an emergency halt",
+          "Address root causes systematically using handling returned errors explicitly and passing context.Context and verify via goroutine count and p99 request latency"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_084",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Golang in an organization. Question #84",
+        "correct_answer": "Address root causes systematically using handling returned errors explicitly and passing context.Context and verify via goroutine count and p99 request latency",
+        "explanation": "Senior execution resolves detecting goroutine leaks and tuning GOMAXPROCS under heavy I/O at the root while measuring goroutine count and p99 request latency.",
         "keywords": [
           "golang",
-          "advanced",
-          "strategic",
-          "complex"
+          "strategy"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "GOLA_ADVANCED_085",
-        "type": "open",
+        "id": "TECH_GOLANG_ADV_03",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Golang in an organization. Question #85",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "How does detecting goroutine leaks and tuning GOMAXPROCS under heavy I/O impact overall outcomes if left unaddressed in Go?",
+        "options": [
+          "It degrades goroutine count and p99 request latency and undermines building concurrent cloud services, CLIs, and distributed infrastructure",
+          "It automatically improves reliability over time",
+          "It simplifies maintenance by removing guardrails",
+          "It only affects cosmetic details with zero operational risk"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_086",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Golang in an organization. Question #86",
+        "correct_answer": "It degrades goroutine count and p99 request latency and undermines building concurrent cloud services, CLIs, and distributed infrastructure",
+        "explanation": "Unresolved detecting goroutine leaks and tuning GOMAXPROCS under heavy I/O directly harms goroutine count and p99 request latency and compromises building concurrent cloud services, CLIs, and distributed infrastructure.",
         "keywords": [
           "golang",
-          "advanced",
-          "strategic",
-          "complex"
+          "risk"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "GOLA_ADVANCED_087",
-        "type": "open",
+        "id": "TECH_GOLANG_ADV_04",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Describe how Golang contributes to organizational success in complex scenarios. Question #87",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "In high-stakes environments, how should a lead practitioner govern Go?",
+        "options": [
+          "Eliminate retrospectives to save meeting time",
+          "Establish measurable guardrails around goroutine count and p99 request latency and audit handling returned errors explicitly and passing context.Context",
+          "Optimize exclusively for short-term speed regardless of failure risk",
+          "Mandate manual sign-offs for every minor change without automation"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_088",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Golang contributes to organizational success in complex scenarios. Question #88",
+        "correct_answer": "Establish measurable guardrails around goroutine count and p99 request latency and audit handling returned errors explicitly and passing context.Context",
+        "explanation": "Strong governance pairs handling returned errors explicitly and passing context.Context with continuous tracking of goroutine count and p99 request latency.",
         "keywords": [
           "golang",
-          "advanced",
-          "strategic",
-          "complex"
+          "governance"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "GOLA_ADVANCED_089",
-        "type": "open",
+        "id": "TECH_GOLANG_ADV_05",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Golang in enterprise environments. Question #89",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which advanced integration pattern elevates Go across an organization?",
+        "options": [
+          "Replacing structured standards with ad-hoc tribal knowledge",
+          "Siloing {name} knowledge with a single individual",
+          "Combining channels, select statements, and context cancellation for concurrency with automated feedback loops on goroutine count and p99 request latency",
+          "Deferring all quality checks until after customer impact"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_090",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Golang in high-volume applications. Question #90",
+        "correct_answer": "Combining channels, select statements, and context cancellation for concurrency with automated feedback loops on goroutine count and p99 request latency",
+        "explanation": "High-maturity organizations connect channels, select statements, and context cancellation for concurrency to continuous goroutine count and p99 request latency feedback.",
         "keywords": [
           "golang",
-          "advanced",
-          "strategic",
-          "complex"
+          "maturity"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "GOLA_ADVANCED_091",
-        "type": "open",
+        "id": "TECH_GOLANG_ADV_06",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Golang implementations. Question #91",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When mentoring a team on Go, which principle should you emphasize most?",
+        "options": [
+          "Avoiding cross-functional reviews to move faster",
+          "Handling returned errors explicitly and passing context.context as the safeguard against detecting goroutine leaks and tuning GOMAXPROCS under heavy I/O",
+          "Treating symptoms quickly instead of investigating root causes",
+          "Never questioning legacy conventions even when requirements change"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_092",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Golang in an organization. Question #92",
+        "correct_answer": "Handling returned errors explicitly and passing context.context as the safeguard against detecting goroutine leaks and tuning GOMAXPROCS under heavy I/O",
+        "explanation": "Emphasizing handling returned errors explicitly and passing context.Context equips teams to prevent detecting goroutine leaks and tuning GOMAXPROCS under heavy I/O.",
         "keywords": [
           "golang",
-          "advanced",
-          "strategic",
-          "complex"
+          "mentoring"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "GOLA_ADVANCED_093",
-        "type": "open",
+        "id": "TECH_GOLANG_ADV_07",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Golang and their trade-offs. Question #93",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "If two senior proposals for Go conflict, how should you decide between them?",
+        "options": [
+          "Select whichever proposal has the longest slide deck",
+          "Choose the newest trend without checking fit or risk",
+          "Evaluate both objectively against goroutine count and p99 request latency, risks of detecting goroutine leaks and tuning GOMAXPROCS under heavy I/O, and building concurrent cloud services, CLIs, and distributed infrastructure",
+          "Avoid deciding and run both incompatible approaches simultaneously"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_094",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Golang technology. Question #94",
+        "correct_answer": "Evaluate both objectively against goroutine count and p99 request latency, risks of detecting goroutine leaks and tuning GOMAXPROCS under heavy I/O, and building concurrent cloud services, CLIs, and distributed infrastructure",
+        "explanation": "Objective evaluation weighs goroutine count and p99 request latency, detecting goroutine leaks and tuning GOMAXPROCS under heavy I/O risk, and alignment with building concurrent cloud services, CLIs, and distributed infrastructure.",
         "keywords": [
           "golang",
-          "advanced",
-          "strategic",
-          "complex"
+          "decision-making"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "GOLA_ADVANCED_095",
-        "type": "open",
+        "id": "TECH_GOLANG_ADV_08",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Golang in an organization. Question #95",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "What is the subtle risk of over-engineering Go?",
+        "options": [
+          "Making workflows too simple and easy to maintain",
+          "Introducing unnecessary friction while failing to improve goroutine count and p99 request latency or building concurrent cloud services, CLIs, and distributed infrastructure",
+          "Achieving excessively clear documentation for new team members",
+          "Reducing error rates faster than planned"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_096",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Golang in high-volume applications. Question #96",
+        "correct_answer": "Introducing unnecessary friction while failing to improve goroutine count and p99 request latency or building concurrent cloud services, CLIs, and distributed infrastructure",
+        "explanation": "Over-engineering adds complexity without proportional gains in goroutine count and p99 request latency or building concurrent cloud services, CLIs, and distributed infrastructure.",
         "keywords": [
           "golang",
-          "advanced",
-          "strategic",
-          "complex"
+          "over-engineering"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "GOLA_ADVANCED_097",
-        "type": "open",
+        "id": "TECH_GOLANG_ADV_09",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Golang implementations. Question #97",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "After an incident involving detecting goroutine leaks and tuning GOMAXPROCS under heavy I/O in Go, what should happen next?",
+        "options": [
+          "Blame a single contributor without improving the underlying workflow",
+          "Hide the incident metrics so dashboards look unchanged",
+          "Conduct a blameless root-cause review and strengthen handling returned errors explicitly and passing context.Context",
+          "Stop using {tools} altogether without a replacement plan"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_098",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Golang and their trade-offs. Question #98",
+        "correct_answer": "Conduct a blameless root-cause review and strengthen handling returned errors explicitly and passing context.Context",
+        "explanation": "Blameless postmortems turn detecting goroutine leaks and tuning GOMAXPROCS under heavy I/O incidents into durable improvements in handling returned errors explicitly and passing context.Context.",
         "keywords": [
           "golang",
-          "advanced",
-          "strategic",
-          "complex"
+          "postmortem"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "GOLA_ADVANCED_099",
-        "type": "open",
+        "id": "TECH_GOLANG_ADV_10",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Golang technology. Question #99",
-        "keywords": [
-          "golang",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which outcome best demonstrates senior mastery of Go?",
+        "options": [
+          "Requiring constant heroic firefighting to keep basic workflows alive",
+          "Ignoring evolving requirements once initial setup is finished",
+          "Sustaining high goroutine count and p99 request latency at scale while proactively preventing detecting goroutine leaks and tuning GOMAXPROCS under heavy I/O",
+          "Delivering one-off results that cannot be repeated by the rest of the team"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "GOLA_ADVANCED_100",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Golang in an organization. Question #100",
+        "correct_answer": "Sustaining high goroutine count and p99 request latency at scale while proactively preventing detecting goroutine leaks and tuning GOMAXPROCS under heavy I/O",
+        "explanation": "Senior mastery means repeatable excellence in goroutine count and p99 request latency and resilience against detecting goroutine leaks and tuning GOMAXPROCS under heavy I/O.",
         "keywords": [
           "golang",
-          "advanced",
-          "strategic",
-          "complex"
+          "senior-mastery"
         ],
         "track": "technical",
         "round_type": "mcq"

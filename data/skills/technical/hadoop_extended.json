@@ -1,1705 +1,209 @@
 {
-  "skill_name": "Hadoop Extended",
-  "skill_id": "hadoop_extended",
-  "description": "Comprehensive Hadoop concepts and applications with extensive question coverage",
+  "skill_name": "Apache Hadoop",
+  "skill_id": "hadoop",
+  "track": "technical",
+  "description": "Technical assessment questions for Apache Hadoop",
   "questions": {
     "easy": [
       {
-        "id": "HADO_EASY_001",
+        "id": "TECH_HADOOP_EASY_01",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What are the basic components of Hadoop? Question #1",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What is the primary purpose of Apache Hadoop?",
         "options": [
-          "Option A for question 1",
-          "Option B for question 1",
-          "Option C for question 1",
-          "Option D for question 1"
+          "Quantifying uncertainty, testing hypotheses, and drawing valid conclusions from data",
+          "Provisioning cloud infrastructure safely using declarative infrastructure as code",
+          "Storing and batch-processing massive datasets across commodity server clusters",
+          "Automating web browser interactions for cross-browser end-to-end testing"
         ],
-        "correct_answer": "Option A for question 1",
-        "explanation": "This is the explanation for question 1."
-      },
-      {
-        "id": "HADO_EASY_002",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Hadoop? Question #2",
+        "correct_answer": "Storing and batch-processing massive datasets across commodity server clusters",
+        "explanation": "Apache Hadoop focuses on storing and batch-processing massive datasets across commodity server clusters.",
         "keywords": [
           "hadoop",
-          "basic",
-          "fundamental"
+          "fundamentals",
+          "purpose"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "HADO_EASY_003",
+        "id": "TECH_HADOOP_EASY_02",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What does Hadoop stand for? Question #3",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which tools, elements, or concepts are most directly associated with Apache Hadoop?",
         "options": [
-          "Option A for question 3",
-          "Option B for question 3",
-          "Option C for question 3",
-          "Option D for question 3"
+          "Routing Tables, Static Routes, OSPF, and BGP",
+          "Log Ingestion, Correlation Rules, and Dashboards",
+          "GraphQL schemas, resolvers, and Apollo/Relay",
+          "HDFS, YARN, and MapReduce"
         ],
-        "correct_answer": "Option A for question 3",
-        "explanation": "This is the explanation for question 3."
-      },
-      {
-        "id": "HADO_EASY_004",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Hadoop? Question #4",
+        "correct_answer": "HDFS, YARN, and MapReduce",
+        "explanation": "Apache Hadoop commonly relies on HDFS, YARN, and MapReduce.",
         "keywords": [
           "hadoop",
-          "basic",
-          "fundamental"
+          "tools",
+          "basics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "HADO_EASY_005",
+        "id": "TECH_HADOOP_EASY_03",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the main advantage of using Hadoop? Question #5",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which foundational concept is central to understanding Apache Hadoop?",
         "options": [
-          "Option A for question 5",
-          "Option B for question 5",
-          "Option C for question 5",
-          "Option D for question 5"
+          "Identifying repetitive bottlenecks, handoff delays, and unnecessary steps",
+          "Distributed storage in hdfs blocks with replication and mapreduce compute",
+          "Gameobjects, components, prefabs, and update/fixedupdate lifecycles",
+          "Verifying least-privilege permissions, change logs, and backup records"
         ],
-        "correct_answer": "Option A for question 5",
-        "explanation": "This is the explanation for question 5."
-      },
-      {
-        "id": "HADO_EASY_006",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Hadoop benefit software development? Question #6",
+        "correct_answer": "Distributed storage in hdfs blocks with replication and mapreduce compute",
+        "explanation": "A core foundation of Apache Hadoop is distributed storage in HDFS blocks with replication and MapReduce compute.",
         "keywords": [
           "hadoop",
-          "basic",
-          "fundamental"
+          "core",
+          "concept"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "HADO_EASY_007",
+        "id": "TECH_HADOOP_EASY_04",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of these is a common use case for Hadoop? Question #7",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which practice is recommended as a standard best practice in Apache Hadoop?",
         "options": [
-          "Option A for question 7",
-          "Option B for question 7",
-          "Option C for question 7",
-          "Option D for question 7"
+          "Using multi-stage builds with slim base images and non-root user directives",
+          "Combining small files into parquet/orc blocks to maximize hdfs throughput",
+          "Handling returned errors explicitly and passing context.context",
+          "Storing sensitive tokens in keychain rather than userdefaults"
         ],
-        "correct_answer": "Option A for question 7",
-        "explanation": "This is the explanation for question 7."
-      },
-      {
-        "id": "HADO_EASY_008",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Hadoop? Question #8",
+        "correct_answer": "Combining small files into parquet/orc blocks to maximize hdfs throughput",
+        "explanation": "In Apache Hadoop, combining small files into Parquet/ORC blocks to maximize HDFS throughput helps ensure consistent, reliable outcomes.",
         "keywords": [
           "hadoop",
-          "basic",
-          "fundamental"
+          "best-practice"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "HADO_EASY_009",
+        "id": "TECH_HADOOP_EASY_05",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What are the basic components of Hadoop? Question #9",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which metric or standard is commonly tracked to evaluate success in Apache Hadoop?",
         "options": [
-          "Option A for question 9",
-          "Option B for question 9",
-          "Option C for question 9",
-          "Option D for question 9"
+          "Wcag aa compliance and axe-core zero violations",
+          "Cluster throughput and hdfs replication health",
+          "Order accuracy and on-time dispatch",
+          "Rpo/rto recovery metrics and uptime"
         ],
-        "correct_answer": "Option A for question 9",
-        "explanation": "This is the explanation for question 9."
-      },
-      {
-        "id": "HADO_EASY_010",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Hadoop stand for? Question #10",
+        "correct_answer": "Cluster throughput and hdfs replication health",
+        "explanation": "Cluster throughput and hdfs replication health is a standard indicator used to assess Apache Hadoop.",
         "keywords": [
           "hadoop",
-          "basic",
-          "fundamental"
+          "metrics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "HADO_EASY_011",
+        "id": "TECH_HADOOP_EASY_06",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What are the basic components of Hadoop? Question #11",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When starting a task involving Apache Hadoop, what should you prioritize first?",
         "options": [
-          "Option A for question 11",
-          "Option B for question 11",
-          "Option C for question 11",
-          "Option D for question 11"
+          "Replacing HDFS, YARN, and MapReduce with unverified manual guesswork",
+          "Applying random changes without checking requirements or inputs",
+          "Skipping validation and ignoring cluster throughput and HDFS replication health",
+          "Understanding distributed storage in HDFS blocks with replication and MapReduce compute and applying combining small files into Parquet/ORC blocks to maximize HDFS throughput"
         ],
-        "correct_answer": "Option A for question 11",
-        "explanation": "This is the explanation for question 11."
-      },
-      {
-        "id": "HADO_EASY_012",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Hadoop? Question #12",
+        "correct_answer": "Understanding distributed storage in HDFS blocks with replication and MapReduce compute and applying combining small files into Parquet/ORC blocks to maximize HDFS throughput",
+        "explanation": "Effective work in Apache Hadoop starts with understanding distributed storage in HDFS blocks with replication and MapReduce compute and following combining small files into Parquet/ORC blocks to maximize HDFS throughput.",
         "keywords": [
           "hadoop",
-          "basic",
-          "fundamental"
+          "getting-started"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "HADO_EASY_013",
+        "id": "TECH_HADOOP_EASY_07",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the main advantage of using Hadoop? Question #13",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "In a team setting, why is Apache Hadoop valuable?",
         "options": [
-          "Option A for question 13",
-          "Option B for question 13",
-          "Option C for question 13",
-          "Option D for question 13"
+          "It replaces all testing, verification, and peer review",
+          "It directly supports storing and batch-processing massive datasets across commodity server clusters",
+          "It guarantees zero planning is ever required on a project",
+          "It eliminates the need for any communication or documentation"
         ],
-        "correct_answer": "Option A for question 13",
-        "explanation": "This is the explanation for question 13."
-      },
-      {
-        "id": "HADO_EASY_014",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Hadoop? Question #14",
+        "correct_answer": "It directly supports storing and batch-processing massive datasets across commodity server clusters",
+        "explanation": "Teams rely on Apache Hadoop specifically because it enables storing and batch-processing massive datasets across commodity server clusters.",
         "keywords": [
           "hadoop",
-          "basic",
-          "fundamental"
+          "team-value"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "HADO_EASY_015",
+        "id": "TECH_HADOOP_EASY_08",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which statement best describes Hadoop? Question #15",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which statement accurately describes a basic building block of Apache Hadoop?",
         "options": [
-          "Option A for question 15",
-          "Option B for question 15",
-          "Option C for question 15",
-          "Option D for question 15"
+          "It avoids HDFS, YARN, and MapReduce completely in favor of undocumented shortcuts",
+          "It combines HDFS, YARN, and MapReduce to achieve storing and batch-processing massive datasets across commodity server clusters",
+          "It is only useful when cluster throughput and HDFS replication health is completely ignored",
+          "It operates without any structured rules, inputs, or feedback"
         ],
-        "correct_answer": "Option A for question 15",
-        "explanation": "This is the explanation for question 15."
-      },
-      {
-        "id": "HADO_EASY_016",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Hadoop? Question #16",
+        "correct_answer": "It combines HDFS, YARN, and MapReduce to achieve storing and batch-processing massive datasets across commodity server clusters",
+        "explanation": "Apache Hadoop uses HDFS, YARN, and MapReduce in a structured way to achieve storing and batch-processing massive datasets across commodity server clusters.",
         "keywords": [
           "hadoop",
-          "basic",
-          "fundamental"
+          "building-blocks"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "HADO_EASY_017",
+        "id": "TECH_HADOOP_EASY_09",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What does Hadoop stand for? Question #17",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What indicates a healthy baseline implementation of Apache Hadoop?",
         "options": [
-          "Option A for question 17",
-          "Option B for question 17",
-          "Option C for question 17",
-          "Option D for question 17"
+          "Bypassing quality checks to rush initial delivery",
+          "Leaving configurations and expectations undocumented",
+          "Frequent ad-hoc fixes without tracking root causes",
+          "Consistent use of combining small files into Parquet/ORC blocks to maximize HDFS throughput with positive cluster throughput and HDFS replication health"
         ],
-        "correct_answer": "Option A for question 17",
-        "explanation": "This is the explanation for question 17."
-      },
-      {
-        "id": "HADO_EASY_018",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Hadoop? Question #18",
+        "correct_answer": "Consistent use of combining small files into Parquet/ORC blocks to maximize HDFS throughput with positive cluster throughput and HDFS replication health",
+        "explanation": "A strong baseline in Apache Hadoop demonstrates combining small files into Parquet/ORC blocks to maximize HDFS throughput and healthy cluster throughput and HDFS replication health.",
         "keywords": [
           "hadoop",
-          "basic",
-          "fundamental"
+          "baseline"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "HADO_EASY_019",
+        "id": "TECH_HADOOP_EASY_10",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of these is a common use case for Hadoop? Question #19",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which of the following would be considered a common beginner mistake in Apache Hadoop?",
         "options": [
-          "Option A for question 19",
-          "Option B for question 19",
-          "Option C for question 19",
-          "Option D for question 19"
+          "Monitoring cluster throughput and HDFS replication health to confirm outcomes",
+          "Aligning deliverables with storing and batch-processing massive datasets across commodity server clusters",
+          "Carefully utilizing HDFS, YARN, and MapReduce according to established standards",
+          "Neglecting distributed storage in HDFS blocks with replication and MapReduce compute and failing to apply combining small files into Parquet/ORC blocks to maximize HDFS throughput"
         ],
-        "correct_answer": "Option A for question 19",
-        "explanation": "This is the explanation for question 19."
-      },
-      {
-        "id": "HADO_EASY_020",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Hadoop? Question #20",
+        "correct_answer": "Neglecting distributed storage in HDFS blocks with replication and MapReduce compute and failing to apply combining small files into Parquet/ORC blocks to maximize HDFS throughput",
+        "explanation": "Beginners often overlook distributed storage in HDFS blocks with replication and MapReduce compute or skip combining small files into Parquet/ORC blocks to maximize HDFS throughput, causing preventable errors.",
         "keywords": [
           "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_EASY_021",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Hadoop? Question #21",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 21",
-          "Option B for question 21",
-          "Option C for question 21",
-          "Option D for question 21"
-        ],
-        "correct_answer": "Option A for question 21",
-        "explanation": "This is the explanation for question 21."
-      },
-      {
-        "id": "HADO_EASY_022",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Hadoop benefit software development? Question #22",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_EASY_023",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Hadoop? Question #23",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 23",
-          "Option B for question 23",
-          "Option C for question 23",
-          "Option D for question 23"
-        ],
-        "correct_answer": "Option A for question 23",
-        "explanation": "This is the explanation for question 23."
-      },
-      {
-        "id": "HADO_EASY_024",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Hadoop? Question #24",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_EASY_025",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Hadoop? Question #25",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 25",
-          "Option B for question 25",
-          "Option C for question 25",
-          "Option D for question 25"
-        ],
-        "correct_answer": "Option A for question 25",
-        "explanation": "This is the explanation for question 25."
-      },
-      {
-        "id": "HADO_EASY_026",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Hadoop? Question #26",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_EASY_027",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Hadoop? Question #27",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 27",
-          "Option B for question 27",
-          "Option C for question 27",
-          "Option D for question 27"
-        ],
-        "correct_answer": "Option A for question 27",
-        "explanation": "This is the explanation for question 27."
-      },
-      {
-        "id": "HADO_EASY_028",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Hadoop benefit software development? Question #28",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_EASY_029",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Hadoop? Question #29",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 29",
-          "Option B for question 29",
-          "Option C for question 29",
-          "Option D for question 29"
-        ],
-        "correct_answer": "Option A for question 29",
-        "explanation": "This is the explanation for question 29."
-      },
-      {
-        "id": "HADO_EASY_030",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Hadoop? Question #30",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_EASY_031",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Hadoop? Question #31",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 31",
-          "Option B for question 31",
-          "Option C for question 31",
-          "Option D for question 31"
-        ],
-        "correct_answer": "Option A for question 31",
-        "explanation": "This is the explanation for question 31."
-      },
-      {
-        "id": "HADO_EASY_032",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Hadoop? Question #32",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_EASY_033",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Hadoop benefit software development? Question #33",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 33",
-          "Option B for question 33",
-          "Option C for question 33",
-          "Option D for question 33"
-        ],
-        "correct_answer": "Option A for question 33",
-        "explanation": "This is the explanation for question 33."
-      },
-      {
-        "id": "HADO_EASY_034",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Hadoop stand for? Question #34",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_EASY_035",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Hadoop? Question #35",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 35",
-          "Option B for question 35",
-          "Option C for question 35",
-          "Option D for question 35"
-        ],
-        "correct_answer": "Option A for question 35",
-        "explanation": "This is the explanation for question 35."
-      },
-      {
-        "id": "HADO_EASY_036",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Hadoop? Question #36",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_EASY_037",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Hadoop? Question #37",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 37",
-          "Option B for question 37",
-          "Option C for question 37",
-          "Option D for question 37"
-        ],
-        "correct_answer": "Option A for question 37",
-        "explanation": "This is the explanation for question 37."
-      },
-      {
-        "id": "HADO_EASY_038",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Hadoop? Question #38",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_EASY_039",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Hadoop? Question #39",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 39",
-          "Option B for question 39",
-          "Option C for question 39",
-          "Option D for question 39"
-        ],
-        "correct_answer": "Option A for question 39",
-        "explanation": "This is the explanation for question 39."
-      },
-      {
-        "id": "HADO_EASY_040",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Hadoop? Question #40",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_EASY_041",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Hadoop? Question #41",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 41",
-          "Option B for question 41",
-          "Option C for question 41",
-          "Option D for question 41"
-        ],
-        "correct_answer": "Option A for question 41",
-        "explanation": "This is the explanation for question 41."
-      },
-      {
-        "id": "HADO_EASY_042",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Hadoop? Question #42",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_EASY_043",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Hadoop benefit software development? Question #43",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 43",
-          "Option B for question 43",
-          "Option C for question 43",
-          "Option D for question 43"
-        ],
-        "correct_answer": "Option A for question 43",
-        "explanation": "This is the explanation for question 43."
-      },
-      {
-        "id": "HADO_EASY_044",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Hadoop? Question #44",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_EASY_045",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Hadoop? Question #45",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 45",
-          "Option B for question 45",
-          "Option C for question 45",
-          "Option D for question 45"
-        ],
-        "correct_answer": "Option A for question 45",
-        "explanation": "This is the explanation for question 45."
-      },
-      {
-        "id": "HADO_EASY_046",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Hadoop? Question #46",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_EASY_047",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Hadoop? Question #47",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 47",
-          "Option B for question 47",
-          "Option C for question 47",
-          "Option D for question 47"
-        ],
-        "correct_answer": "Option A for question 47",
-        "explanation": "This is the explanation for question 47."
-      },
-      {
-        "id": "HADO_EASY_048",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Hadoop? Question #48",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_EASY_049",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Hadoop benefit software development? Question #49",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 49",
-          "Option B for question 49",
-          "Option C for question 49",
-          "Option D for question 49"
-        ],
-        "correct_answer": "Option A for question 49",
-        "explanation": "This is the explanation for question 49."
-      },
-      {
-        "id": "HADO_EASY_050",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Hadoop? Question #50",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_EASY_051",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Hadoop? Question #51",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 51",
-          "Option B for question 51",
-          "Option C for question 51",
-          "Option D for question 51"
-        ],
-        "correct_answer": "Option A for question 51",
-        "explanation": "This is the explanation for question 51."
-      },
-      {
-        "id": "HADO_EASY_052",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Hadoop stand for? Question #52",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_EASY_053",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Hadoop? Question #53",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 53",
-          "Option B for question 53",
-          "Option C for question 53",
-          "Option D for question 53"
-        ],
-        "correct_answer": "Option A for question 53",
-        "explanation": "This is the explanation for question 53."
-      },
-      {
-        "id": "HADO_EASY_054",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Hadoop? Question #54",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_EASY_055",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Hadoop benefit software development? Question #55",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 55",
-          "Option B for question 55",
-          "Option C for question 55",
-          "Option D for question 55"
-        ],
-        "correct_answer": "Option A for question 55",
-        "explanation": "This is the explanation for question 55."
-      },
-      {
-        "id": "HADO_EASY_056",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Hadoop? Question #56",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_EASY_057",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Hadoop? Question #57",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 57",
-          "Option B for question 57",
-          "Option C for question 57",
-          "Option D for question 57"
-        ],
-        "correct_answer": "Option A for question 57",
-        "explanation": "This is the explanation for question 57."
-      },
-      {
-        "id": "HADO_EASY_058",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Hadoop? Question #58",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_EASY_059",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Hadoop stand for? Question #59",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 59",
-          "Option B for question 59",
-          "Option C for question 59",
-          "Option D for question 59"
-        ],
-        "correct_answer": "Option A for question 59",
-        "explanation": "This is the explanation for question 59."
-      },
-      {
-        "id": "HADO_EASY_060",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Hadoop? Question #60",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_EASY_061",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Hadoop? Question #61",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 61",
-          "Option B for question 61",
-          "Option C for question 61",
-          "Option D for question 61"
-        ],
-        "correct_answer": "Option A for question 61",
-        "explanation": "This is the explanation for question 61."
-      },
-      {
-        "id": "HADO_EASY_062",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Hadoop? Question #62",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_EASY_063",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Hadoop? Question #63",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 63",
-          "Option B for question 63",
-          "Option C for question 63",
-          "Option D for question 63"
-        ],
-        "correct_answer": "Option A for question 63",
-        "explanation": "This is the explanation for question 63."
-      },
-      {
-        "id": "HADO_EASY_064",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Hadoop? Question #64",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_EASY_065",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Hadoop? Question #65",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 65",
-          "Option B for question 65",
-          "Option C for question 65",
-          "Option D for question 65"
-        ],
-        "correct_answer": "Option A for question 65",
-        "explanation": "This is the explanation for question 65."
-      },
-      {
-        "id": "HADO_EASY_066",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Hadoop? Question #66",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_EASY_067",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Hadoop? Question #67",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 67",
-          "Option B for question 67",
-          "Option C for question 67",
-          "Option D for question 67"
-        ],
-        "correct_answer": "Option A for question 67",
-        "explanation": "This is the explanation for question 67."
-      },
-      {
-        "id": "HADO_EASY_068",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Hadoop? Question #68",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_EASY_069",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Hadoop? Question #69",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 69",
-          "Option B for question 69",
-          "Option C for question 69",
-          "Option D for question 69"
-        ],
-        "correct_answer": "Option A for question 69",
-        "explanation": "This is the explanation for question 69."
-      },
-      {
-        "id": "HADO_EASY_070",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Hadoop? Question #70",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_EASY_071",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Hadoop stand for? Question #71",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 71",
-          "Option B for question 71",
-          "Option C for question 71",
-          "Option D for question 71"
-        ],
-        "correct_answer": "Option A for question 71",
-        "explanation": "This is the explanation for question 71."
-      },
-      {
-        "id": "HADO_EASY_072",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Hadoop stand for? Question #72",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_EASY_073",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Hadoop? Question #73",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 73",
-          "Option B for question 73",
-          "Option C for question 73",
-          "Option D for question 73"
-        ],
-        "correct_answer": "Option A for question 73",
-        "explanation": "This is the explanation for question 73."
-      },
-      {
-        "id": "HADO_EASY_074",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Hadoop? Question #74",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_EASY_075",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Hadoop? Question #75",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 75",
-          "Option B for question 75",
-          "Option C for question 75",
-          "Option D for question 75"
-        ],
-        "correct_answer": "Option A for question 75",
-        "explanation": "This is the explanation for question 75."
-      },
-      {
-        "id": "HADO_EASY_076",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Hadoop? Question #76",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_EASY_077",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Hadoop? Question #77",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 77",
-          "Option B for question 77",
-          "Option C for question 77",
-          "Option D for question 77"
-        ],
-        "correct_answer": "Option A for question 77",
-        "explanation": "This is the explanation for question 77."
-      },
-      {
-        "id": "HADO_EASY_078",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Hadoop? Question #78",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_EASY_079",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Hadoop benefit software development? Question #79",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 79",
-          "Option B for question 79",
-          "Option C for question 79",
-          "Option D for question 79"
-        ],
-        "correct_answer": "Option A for question 79",
-        "explanation": "This is the explanation for question 79."
-      },
-      {
-        "id": "HADO_EASY_080",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Hadoop? Question #80",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_EASY_081",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Hadoop? Question #81",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 81",
-          "Option B for question 81",
-          "Option C for question 81",
-          "Option D for question 81"
-        ],
-        "correct_answer": "Option A for question 81",
-        "explanation": "This is the explanation for question 81."
-      },
-      {
-        "id": "HADO_EASY_082",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Hadoop? Question #82",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_EASY_083",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Hadoop? Question #83",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 83",
-          "Option B for question 83",
-          "Option C for question 83",
-          "Option D for question 83"
-        ],
-        "correct_answer": "Option A for question 83",
-        "explanation": "This is the explanation for question 83."
-      },
-      {
-        "id": "HADO_EASY_084",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Hadoop? Question #84",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_EASY_085",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Hadoop? Question #85",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 85",
-          "Option B for question 85",
-          "Option C for question 85",
-          "Option D for question 85"
-        ],
-        "correct_answer": "Option A for question 85",
-        "explanation": "This is the explanation for question 85."
-      },
-      {
-        "id": "HADO_EASY_086",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Hadoop benefit software development? Question #86",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_EASY_087",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Hadoop? Question #87",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 87",
-          "Option B for question 87",
-          "Option C for question 87",
-          "Option D for question 87"
-        ],
-        "correct_answer": "Option A for question 87",
-        "explanation": "This is the explanation for question 87."
-      },
-      {
-        "id": "HADO_EASY_088",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Hadoop? Question #88",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_EASY_089",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Hadoop stand for? Question #89",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 89",
-          "Option B for question 89",
-          "Option C for question 89",
-          "Option D for question 89"
-        ],
-        "correct_answer": "Option A for question 89",
-        "explanation": "This is the explanation for question 89."
-      },
-      {
-        "id": "HADO_EASY_090",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Hadoop? Question #90",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_EASY_091",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Hadoop? Question #91",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 91",
-          "Option B for question 91",
-          "Option C for question 91",
-          "Option D for question 91"
-        ],
-        "correct_answer": "Option A for question 91",
-        "explanation": "This is the explanation for question 91."
-      },
-      {
-        "id": "HADO_EASY_092",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Hadoop? Question #92",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_EASY_093",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Hadoop? Question #93",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 93",
-          "Option B for question 93",
-          "Option C for question 93",
-          "Option D for question 93"
-        ],
-        "correct_answer": "Option A for question 93",
-        "explanation": "This is the explanation for question 93."
-      },
-      {
-        "id": "HADO_EASY_094",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Hadoop? Question #94",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_EASY_095",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Hadoop? Question #95",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 95",
-          "Option B for question 95",
-          "Option C for question 95",
-          "Option D for question 95"
-        ],
-        "correct_answer": "Option A for question 95",
-        "explanation": "This is the explanation for question 95."
-      },
-      {
-        "id": "HADO_EASY_096",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Hadoop benefit software development? Question #96",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_EASY_097",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Hadoop benefit software development? Question #97",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 97",
-          "Option B for question 97",
-          "Option C for question 97",
-          "Option D for question 97"
-        ],
-        "correct_answer": "Option A for question 97",
-        "explanation": "This is the explanation for question 97."
-      },
-      {
-        "id": "HADO_EASY_098",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Hadoop? Question #98",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_EASY_099",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Hadoop? Question #99",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 99",
-          "Option B for question 99",
-          "Option C for question 99",
-          "Option D for question 99"
-        ],
-        "correct_answer": "Option A for question 99",
-        "explanation": "This is the explanation for question 99."
-      },
-      {
-        "id": "HADO_EASY_100",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Hadoop? Question #100",
-        "keywords": [
-          "hadoop",
-          "basic",
-          "fundamental"
+          "mistakes"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -1707,1701 +211,202 @@
     ],
     "medium": [
       {
-        "id": "HADO_MEDIUM_001",
+        "id": "TECH_HADOOP_MED_01",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Hadoop integrate with other technologies? Question #1",
+        "question": "Which intermediate technique or mechanism is essential for effective Apache Hadoop?",
+        "options": [
+          "Using keyboard shortcuts, drop-down validations, and spot-checking batches",
+          "Owasp testing, privilege escalation checks, and nmap/burp suite workflows",
+          "Yarn resource scheduling, namenode/datanode roles, and data locality",
+          "Role-based approvals, audit trails, and automated accounting postings"
+        ],
+        "correct_answer": "Yarn resource scheduling, namenode/datanode roles, and data locality",
+        "explanation": "At an intermediate level, Apache Hadoop requires mastering YARN resource scheduling, NameNode/DataNode roles, and data locality.",
         "keywords": [
           "hadoop",
           "intermediate",
-          "application"
+          "technique"
         ],
         "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 1",
-          "Option B for medium question 1",
-          "Option C for medium question 1",
-          "Option D for medium question 1"
-        ],
-        "correct_answer": "Option B for medium question 1",
-        "explanation": "This is the explanation for medium question 1."
+        "round_type": "mcq"
       },
       {
-        "id": "HADO_MEDIUM_002",
-        "type": "open",
+        "id": "TECH_HADOOP_MED_02",
+        "type": "mcq",
         "difficulty": "medium",
-        "question": "How can you optimize Hadoop for better results? Question #2",
+        "question": "When applying Apache Hadoop to a real project, how does YARN resource scheduling help?",
+        "options": [
+          "It intentionally increases complexity with no measurable benefit",
+          "It improves reliability and supports storing and batch-processing massive datasets across commodity server clusters",
+          "It removes the need to measure cluster throughput and HDFS replication health",
+          "It prevents other team members from reviewing your work"
+        ],
+        "correct_answer": "It improves reliability and supports storing and batch-processing massive datasets across commodity server clusters",
+        "explanation": "Using YARN resource scheduling strengthens execution and directly supports storing and batch-processing massive datasets across commodity server clusters.",
         "keywords": [
           "hadoop",
-          "intermediate",
           "application"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "HADO_MEDIUM_003",
+        "id": "TECH_HADOOP_MED_03",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How would you implement Hadoop in a real-world scenario? Question #3",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "If quality drops during a Apache Hadoop workflow, what is the most effective diagnostic step?",
         "options": [
-          "Option A for medium question 3",
-          "Option B for medium question 3",
-          "Option C for medium question 3",
-          "Option D for medium question 3"
+          "Disable logging and metrics to speed up execution",
+          "Ignore edge cases since they rarely occur in testing",
+          "Review how HDFS, YARN, and MapReduce are applied and verify cluster throughput and HDFS replication health",
+          "Proceed to final delivery without investigating the cause"
         ],
-        "correct_answer": "Option B for medium question 3",
-        "explanation": "This is the explanation for medium question 3."
-      },
-      {
-        "id": "HADO_MEDIUM_004",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Hadoop? Question #4",
+        "correct_answer": "Review how HDFS, YARN, and MapReduce are applied and verify cluster throughput and HDFS replication health",
+        "explanation": "Checking HDFS, YARN, and MapReduce usage and cluster throughput and HDFS replication health quickly isolates where Apache Hadoop is failing.",
         "keywords": [
           "hadoop",
-          "intermediate",
-          "application"
+          "diagnostics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "HADO_MEDIUM_005",
+        "id": "TECH_HADOOP_MED_04",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What best practices should be followed for Hadoop? Question #5",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "How do HDFS, YARN, and MapReduce relate to YARN resource scheduling in Apache Hadoop?",
         "options": [
-          "Option A for medium question 5",
-          "Option B for medium question 5",
-          "Option C for medium question 5",
-          "Option D for medium question 5"
+          "Neither has any impact on project outcomes",
+          "HDFS, YARN, and MapReduce provide the concrete foundation for executing YARN resource scheduling",
+          "They are mutually exclusive and cannot be used together",
+          "HDFS, YARN, and MapReduce only apply after YARN resource scheduling is removed"
         ],
-        "correct_answer": "Option B for medium question 5",
-        "explanation": "This is the explanation for medium question 5."
-      },
-      {
-        "id": "HADO_MEDIUM_006",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Hadoop? Question #6",
+        "correct_answer": "HDFS, YARN, and MapReduce provide the concrete foundation for executing YARN resource scheduling",
+        "explanation": "Practitioners use HDFS, YARN, and MapReduce to implement YARN resource scheduling effectively.",
         "keywords": [
           "hadoop",
-          "intermediate",
-          "application"
+          "integration"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "HADO_MEDIUM_007",
+        "id": "TECH_HADOOP_MED_05",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are common pitfalls when using Hadoop? Question #7",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which approach best prevents recurring mistakes in Apache Hadoop?",
         "options": [
-          "Option A for medium question 7",
-          "Option B for medium question 7",
-          "Option C for medium question 7",
-          "Option D for medium question 7"
+          "Skipping peer review whenever timelines are tight",
+          "Relying solely on memory during high-pressure deadlines",
+          "Standardizing combining small files into Parquet/ORC blocks to maximize HDFS throughput and tracking cluster throughput and HDFS replication health consistently",
+          "Making undocumented changes directly in final deliverables"
         ],
-        "correct_answer": "Option B for medium question 7",
-        "explanation": "This is the explanation for medium question 7."
-      },
-      {
-        "id": "HADO_MEDIUM_008",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Hadoop in a real-world scenario? Question #8",
+        "correct_answer": "Standardizing combining small files into Parquet/ORC blocks to maximize HDFS throughput and tracking cluster throughput and HDFS replication health consistently",
+        "explanation": "Consistent combining small files into Parquet/ORC blocks to maximize HDFS throughput paired with cluster throughput and HDFS replication health tracking prevents repeat defects.",
         "keywords": [
           "hadoop",
-          "intermediate",
-          "application"
+          "quality"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "HADO_MEDIUM_009",
+        "id": "TECH_HADOOP_MED_06",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "When should you use Hadoop in a project? Question #9",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which scenario shows proper intermediate mastery of Apache Hadoop?",
         "options": [
-          "Option A for medium question 9",
-          "Option B for medium question 9",
-          "Option C for medium question 9",
-          "Option D for medium question 9"
+          "Copying unverified templates without adapting them to requirements",
+          "Applying YARN resource scheduling, NameNode/DataNode roles, and data locality while upholding combining small files into Parquet/ORC blocks to maximize HDFS throughput",
+          "Working in isolation without validating assumptions",
+          "Optimizing vanity outputs while ignoring core stakeholder needs"
         ],
-        "correct_answer": "Option B for medium question 9",
-        "explanation": "This is the explanation for medium question 9."
-      },
-      {
-        "id": "HADO_MEDIUM_010",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Hadoop be avoided? Question #10",
+        "correct_answer": "Applying YARN resource scheduling, NameNode/DataNode roles, and data locality while upholding combining small files into Parquet/ORC blocks to maximize HDFS throughput",
+        "explanation": "Intermediate proficiency combines YARN resource scheduling, NameNode/DataNode roles, and data locality with combining small files into Parquet/ORC blocks to maximize HDFS throughput.",
         "keywords": [
           "hadoop",
-          "intermediate",
-          "application"
+          "mastery"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "HADO_MEDIUM_011",
+        "id": "TECH_HADOOP_MED_07",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How would you implement Hadoop in a real-world scenario? Question #11",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When scaling Apache Hadoop across a growing team, what becomes most critical?",
         "options": [
-          "Option A for medium question 11",
-          "Option B for medium question 11",
-          "Option C for medium question 11",
-          "Option D for medium question 11"
+          "Clear standards around distributed storage in HDFS blocks with replication and MapReduce compute and combining small files into Parquet/ORC blocks to maximize HDFS throughput",
+          "Removing all automated or peer verification steps",
+          "Allowing every team member to invent incompatible conventions",
+          "Hiding {metric} results from contributors"
         ],
-        "correct_answer": "Option B for medium question 11",
-        "explanation": "This is the explanation for medium question 11."
-      },
-      {
-        "id": "HADO_MEDIUM_012",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Hadoop? Question #12",
+        "correct_answer": "Clear standards around distributed storage in HDFS blocks with replication and MapReduce compute and combining small files into Parquet/ORC blocks to maximize HDFS throughput",
+        "explanation": "Scaling Apache Hadoop depends on shared standards for distributed storage in HDFS blocks with replication and MapReduce compute and combining small files into Parquet/ORC blocks to maximize HDFS throughput.",
         "keywords": [
           "hadoop",
-          "intermediate",
-          "application"
+          "scaling"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "HADO_MEDIUM_013",
+        "id": "TECH_HADOOP_MED_08",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Hadoop integrate with other technologies? Question #13",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "During a review of Apache Hadoop deliverables, which question is most important to ask?",
         "options": [
-          "Option A for medium question 13",
-          "Option B for medium question 13",
-          "Option C for medium question 13",
-          "Option D for medium question 13"
+          "How can we avoid documenting the rationale behind key choices?",
+          "Which verification steps can be skipped permanently?",
+          "Can we ship this without checking edge cases or requirements?",
+          "Does this satisfy combining small files into Parquet/ORC blocks to maximize HDFS throughput and measurably improve cluster throughput and HDFS replication health?"
         ],
-        "correct_answer": "Option B for medium question 13",
-        "explanation": "This is the explanation for medium question 13."
-      },
-      {
-        "id": "HADO_MEDIUM_014",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Hadoop compare to alternative approaches? Question #14",
+        "correct_answer": "Does this satisfy combining small files into Parquet/ORC blocks to maximize HDFS throughput and measurably improve cluster throughput and HDFS replication health?",
+        "explanation": "Effective reviews verify adherence to combining small files into Parquet/ORC blocks to maximize HDFS throughput and impact on cluster throughput and HDFS replication health.",
         "keywords": [
           "hadoop",
-          "intermediate",
-          "application"
+          "review"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "HADO_MEDIUM_015",
+        "id": "TECH_HADOOP_MED_09",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the performance considerations for Hadoop? Question #15",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which trade-off must practitioners manage regularly in Apache Hadoop?",
         "options": [
-          "Option A for medium question 15",
-          "Option B for medium question 15",
-          "Option C for medium question 15",
-          "Option D for medium question 15"
+          "Avoiding all collaboration with adjacent roles",
+          "Choosing between accurate results and complete guesswork",
+          "Deciding whether to track any requirements at all",
+          "Balancing delivery speed against combining small files into Parquet/ORC blocks to maximize HDFS throughput and cluster throughput and HDFS replication health"
         ],
-        "correct_answer": "Option B for medium question 15",
-        "explanation": "This is the explanation for medium question 15."
-      },
-      {
-        "id": "HADO_MEDIUM_016",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Hadoop compare to alternative approaches? Question #16",
+        "correct_answer": "Balancing delivery speed against combining small files into Parquet/ORC blocks to maximize HDFS throughput and cluster throughput and HDFS replication health",
+        "explanation": "Real-world Apache Hadoop requires balancing speed with combining small files into Parquet/ORC blocks to maximize HDFS throughput and strong cluster throughput and HDFS replication health.",
         "keywords": [
           "hadoop",
-          "intermediate",
-          "application"
+          "tradeoffs"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "HADO_MEDIUM_017",
+        "id": "TECH_HADOOP_MED_10",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "When should you use Hadoop in a project? Question #17",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What distinguishes an intermediate Apache Hadoop practitioner from a beginner?",
         "options": [
-          "Option A for medium question 17",
-          "Option B for medium question 17",
-          "Option C for medium question 17",
-          "Option D for medium question 17"
+          "Memorizing buzzwords without applying them to real workflows",
+          "Applying one rigid template regardless of context",
+          "Fluency with YARN resource scheduling, NameNode/DataNode roles, and data locality and proactive handling of edge cases",
+          "Avoiding feedback so work appears complete faster"
         ],
-        "correct_answer": "Option B for medium question 17",
-        "explanation": "This is the explanation for medium question 17."
-      },
-      {
-        "id": "HADO_MEDIUM_018",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Hadoop integrate with other technologies? Question #18",
+        "correct_answer": "Fluency with YARN resource scheduling, NameNode/DataNode roles, and data locality and proactive handling of edge cases",
+        "explanation": "Intermediate practitioners apply YARN resource scheduling, NameNode/DataNode roles, and data locality thoughtfully to handle real-world edge cases.",
         "keywords": [
           "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_MEDIUM_019",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Hadoop? Question #19",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 19",
-          "Option B for medium question 19",
-          "Option C for medium question 19",
-          "Option D for medium question 19"
-        ],
-        "correct_answer": "Option B for medium question 19",
-        "explanation": "This is the explanation for medium question 19."
-      },
-      {
-        "id": "HADO_MEDIUM_020",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Hadoop in a project? Question #20",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_MEDIUM_021",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Hadoop integrate with other technologies? Question #21",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 21",
-          "Option B for medium question 21",
-          "Option C for medium question 21",
-          "Option D for medium question 21"
-        ],
-        "correct_answer": "Option B for medium question 21",
-        "explanation": "This is the explanation for medium question 21."
-      },
-      {
-        "id": "HADO_MEDIUM_022",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Hadoop? Question #22",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_MEDIUM_023",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Hadoop? Question #23",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 23",
-          "Option B for medium question 23",
-          "Option C for medium question 23",
-          "Option D for medium question 23"
-        ],
-        "correct_answer": "Option B for medium question 23",
-        "explanation": "This is the explanation for medium question 23."
-      },
-      {
-        "id": "HADO_MEDIUM_024",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Hadoop be avoided? Question #24",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_MEDIUM_025",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Hadoop in a project? Question #25",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 25",
-          "Option B for medium question 25",
-          "Option C for medium question 25",
-          "Option D for medium question 25"
-        ],
-        "correct_answer": "Option B for medium question 25",
-        "explanation": "This is the explanation for medium question 25."
-      },
-      {
-        "id": "HADO_MEDIUM_026",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Hadoop integrate with other technologies? Question #26",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_MEDIUM_027",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Hadoop? Question #27",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 27",
-          "Option B for medium question 27",
-          "Option C for medium question 27",
-          "Option D for medium question 27"
-        ],
-        "correct_answer": "Option B for medium question 27",
-        "explanation": "This is the explanation for medium question 27."
-      },
-      {
-        "id": "HADO_MEDIUM_028",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Hadoop be avoided? Question #28",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_MEDIUM_029",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Hadoop integrate with other technologies? Question #29",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 29",
-          "Option B for medium question 29",
-          "Option C for medium question 29",
-          "Option D for medium question 29"
-        ],
-        "correct_answer": "Option B for medium question 29",
-        "explanation": "This is the explanation for medium question 29."
-      },
-      {
-        "id": "HADO_MEDIUM_030",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Hadoop? Question #30",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_MEDIUM_031",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Hadoop in a real-world scenario? Question #31",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 31",
-          "Option B for medium question 31",
-          "Option C for medium question 31",
-          "Option D for medium question 31"
-        ],
-        "correct_answer": "Option B for medium question 31",
-        "explanation": "This is the explanation for medium question 31."
-      },
-      {
-        "id": "HADO_MEDIUM_032",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Hadoop be avoided? Question #32",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_MEDIUM_033",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Hadoop? Question #33",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 33",
-          "Option B for medium question 33",
-          "Option C for medium question 33",
-          "Option D for medium question 33"
-        ],
-        "correct_answer": "Option B for medium question 33",
-        "explanation": "This is the explanation for medium question 33."
-      },
-      {
-        "id": "HADO_MEDIUM_034",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Hadoop for better results? Question #34",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_MEDIUM_035",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Hadoop? Question #35",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 35",
-          "Option B for medium question 35",
-          "Option C for medium question 35",
-          "Option D for medium question 35"
-        ],
-        "correct_answer": "Option B for medium question 35",
-        "explanation": "This is the explanation for medium question 35."
-      },
-      {
-        "id": "HADO_MEDIUM_036",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Hadoop integrate with other technologies? Question #36",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_MEDIUM_037",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Hadoop for better results? Question #37",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 37",
-          "Option B for medium question 37",
-          "Option C for medium question 37",
-          "Option D for medium question 37"
-        ],
-        "correct_answer": "Option B for medium question 37",
-        "explanation": "This is the explanation for medium question 37."
-      },
-      {
-        "id": "HADO_MEDIUM_038",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Hadoop in a project? Question #38",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_MEDIUM_039",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Hadoop for better results? Question #39",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 39",
-          "Option B for medium question 39",
-          "Option C for medium question 39",
-          "Option D for medium question 39"
-        ],
-        "correct_answer": "Option B for medium question 39",
-        "explanation": "This is the explanation for medium question 39."
-      },
-      {
-        "id": "HADO_MEDIUM_040",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Hadoop? Question #40",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_MEDIUM_041",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Hadoop? Question #41",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 41",
-          "Option B for medium question 41",
-          "Option C for medium question 41",
-          "Option D for medium question 41"
-        ],
-        "correct_answer": "Option B for medium question 41",
-        "explanation": "This is the explanation for medium question 41."
-      },
-      {
-        "id": "HADO_MEDIUM_042",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Hadoop in a project? Question #42",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_MEDIUM_043",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Hadoop? Question #43",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 43",
-          "Option B for medium question 43",
-          "Option C for medium question 43",
-          "Option D for medium question 43"
-        ],
-        "correct_answer": "Option B for medium question 43",
-        "explanation": "This is the explanation for medium question 43."
-      },
-      {
-        "id": "HADO_MEDIUM_044",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Hadoop? Question #44",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_MEDIUM_045",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Hadoop for better results? Question #45",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 45",
-          "Option B for medium question 45",
-          "Option C for medium question 45",
-          "Option D for medium question 45"
-        ],
-        "correct_answer": "Option B for medium question 45",
-        "explanation": "This is the explanation for medium question 45."
-      },
-      {
-        "id": "HADO_MEDIUM_046",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Hadoop? Question #46",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_MEDIUM_047",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Hadoop be avoided? Question #47",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 47",
-          "Option B for medium question 47",
-          "Option C for medium question 47",
-          "Option D for medium question 47"
-        ],
-        "correct_answer": "Option B for medium question 47",
-        "explanation": "This is the explanation for medium question 47."
-      },
-      {
-        "id": "HADO_MEDIUM_048",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Hadoop? Question #48",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_MEDIUM_049",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Hadoop? Question #49",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 49",
-          "Option B for medium question 49",
-          "Option C for medium question 49",
-          "Option D for medium question 49"
-        ],
-        "correct_answer": "Option B for medium question 49",
-        "explanation": "This is the explanation for medium question 49."
-      },
-      {
-        "id": "HADO_MEDIUM_050",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Hadoop compare to alternative approaches? Question #50",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_MEDIUM_051",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Hadoop? Question #51",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 51",
-          "Option B for medium question 51",
-          "Option C for medium question 51",
-          "Option D for medium question 51"
-        ],
-        "correct_answer": "Option B for medium question 51",
-        "explanation": "This is the explanation for medium question 51."
-      },
-      {
-        "id": "HADO_MEDIUM_052",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Hadoop in a real-world scenario? Question #52",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_MEDIUM_053",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Hadoop be avoided? Question #53",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 53",
-          "Option B for medium question 53",
-          "Option C for medium question 53",
-          "Option D for medium question 53"
-        ],
-        "correct_answer": "Option B for medium question 53",
-        "explanation": "This is the explanation for medium question 53."
-      },
-      {
-        "id": "HADO_MEDIUM_054",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Hadoop? Question #54",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_MEDIUM_055",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Hadoop in a real-world scenario? Question #55",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 55",
-          "Option B for medium question 55",
-          "Option C for medium question 55",
-          "Option D for medium question 55"
-        ],
-        "correct_answer": "Option B for medium question 55",
-        "explanation": "This is the explanation for medium question 55."
-      },
-      {
-        "id": "HADO_MEDIUM_056",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Hadoop compare to alternative approaches? Question #56",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_MEDIUM_057",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Hadoop? Question #57",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 57",
-          "Option B for medium question 57",
-          "Option C for medium question 57",
-          "Option D for medium question 57"
-        ],
-        "correct_answer": "Option B for medium question 57",
-        "explanation": "This is the explanation for medium question 57."
-      },
-      {
-        "id": "HADO_MEDIUM_058",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Hadoop? Question #58",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_MEDIUM_059",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Hadoop? Question #59",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 59",
-          "Option B for medium question 59",
-          "Option C for medium question 59",
-          "Option D for medium question 59"
-        ],
-        "correct_answer": "Option B for medium question 59",
-        "explanation": "This is the explanation for medium question 59."
-      },
-      {
-        "id": "HADO_MEDIUM_060",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Hadoop? Question #60",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_MEDIUM_061",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Hadoop for better results? Question #61",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 61",
-          "Option B for medium question 61",
-          "Option C for medium question 61",
-          "Option D for medium question 61"
-        ],
-        "correct_answer": "Option B for medium question 61",
-        "explanation": "This is the explanation for medium question 61."
-      },
-      {
-        "id": "HADO_MEDIUM_062",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Hadoop in a real-world scenario? Question #62",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_MEDIUM_063",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Hadoop be avoided? Question #63",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 63",
-          "Option B for medium question 63",
-          "Option C for medium question 63",
-          "Option D for medium question 63"
-        ],
-        "correct_answer": "Option B for medium question 63",
-        "explanation": "This is the explanation for medium question 63."
-      },
-      {
-        "id": "HADO_MEDIUM_064",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Hadoop? Question #64",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_MEDIUM_065",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Hadoop integrate with other technologies? Question #65",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 65",
-          "Option B for medium question 65",
-          "Option C for medium question 65",
-          "Option D for medium question 65"
-        ],
-        "correct_answer": "Option B for medium question 65",
-        "explanation": "This is the explanation for medium question 65."
-      },
-      {
-        "id": "HADO_MEDIUM_066",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Hadoop for better results? Question #66",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_MEDIUM_067",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Hadoop? Question #67",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 67",
-          "Option B for medium question 67",
-          "Option C for medium question 67",
-          "Option D for medium question 67"
-        ],
-        "correct_answer": "Option B for medium question 67",
-        "explanation": "This is the explanation for medium question 67."
-      },
-      {
-        "id": "HADO_MEDIUM_068",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Hadoop be avoided? Question #68",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_MEDIUM_069",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Hadoop? Question #69",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 69",
-          "Option B for medium question 69",
-          "Option C for medium question 69",
-          "Option D for medium question 69"
-        ],
-        "correct_answer": "Option B for medium question 69",
-        "explanation": "This is the explanation for medium question 69."
-      },
-      {
-        "id": "HADO_MEDIUM_070",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Hadoop be avoided? Question #70",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_MEDIUM_071",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Hadoop in a project? Question #71",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 71",
-          "Option B for medium question 71",
-          "Option C for medium question 71",
-          "Option D for medium question 71"
-        ],
-        "correct_answer": "Option B for medium question 71",
-        "explanation": "This is the explanation for medium question 71."
-      },
-      {
-        "id": "HADO_MEDIUM_072",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Hadoop? Question #72",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_MEDIUM_073",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Hadoop in a real-world scenario? Question #73",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 73",
-          "Option B for medium question 73",
-          "Option C for medium question 73",
-          "Option D for medium question 73"
-        ],
-        "correct_answer": "Option B for medium question 73",
-        "explanation": "This is the explanation for medium question 73."
-      },
-      {
-        "id": "HADO_MEDIUM_074",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Hadoop? Question #74",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_MEDIUM_075",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Hadoop in a project? Question #75",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 75",
-          "Option B for medium question 75",
-          "Option C for medium question 75",
-          "Option D for medium question 75"
-        ],
-        "correct_answer": "Option B for medium question 75",
-        "explanation": "This is the explanation for medium question 75."
-      },
-      {
-        "id": "HADO_MEDIUM_076",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Hadoop in a real-world scenario? Question #76",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_MEDIUM_077",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Hadoop in a real-world scenario? Question #77",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 77",
-          "Option B for medium question 77",
-          "Option C for medium question 77",
-          "Option D for medium question 77"
-        ],
-        "correct_answer": "Option B for medium question 77",
-        "explanation": "This is the explanation for medium question 77."
-      },
-      {
-        "id": "HADO_MEDIUM_078",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Hadoop for better results? Question #78",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_MEDIUM_079",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Hadoop? Question #79",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 79",
-          "Option B for medium question 79",
-          "Option C for medium question 79",
-          "Option D for medium question 79"
-        ],
-        "correct_answer": "Option B for medium question 79",
-        "explanation": "This is the explanation for medium question 79."
-      },
-      {
-        "id": "HADO_MEDIUM_080",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Hadoop in a project? Question #80",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_MEDIUM_081",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Hadoop in a project? Question #81",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 81",
-          "Option B for medium question 81",
-          "Option C for medium question 81",
-          "Option D for medium question 81"
-        ],
-        "correct_answer": "Option B for medium question 81",
-        "explanation": "This is the explanation for medium question 81."
-      },
-      {
-        "id": "HADO_MEDIUM_082",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Hadoop? Question #82",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_MEDIUM_083",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Hadoop integrate with other technologies? Question #83",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 83",
-          "Option B for medium question 83",
-          "Option C for medium question 83",
-          "Option D for medium question 83"
-        ],
-        "correct_answer": "Option B for medium question 83",
-        "explanation": "This is the explanation for medium question 83."
-      },
-      {
-        "id": "HADO_MEDIUM_084",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Hadoop? Question #84",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_MEDIUM_085",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Hadoop? Question #85",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 85",
-          "Option B for medium question 85",
-          "Option C for medium question 85",
-          "Option D for medium question 85"
-        ],
-        "correct_answer": "Option B for medium question 85",
-        "explanation": "This is the explanation for medium question 85."
-      },
-      {
-        "id": "HADO_MEDIUM_086",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Hadoop? Question #86",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_MEDIUM_087",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Hadoop be avoided? Question #87",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 87",
-          "Option B for medium question 87",
-          "Option C for medium question 87",
-          "Option D for medium question 87"
-        ],
-        "correct_answer": "Option B for medium question 87",
-        "explanation": "This is the explanation for medium question 87."
-      },
-      {
-        "id": "HADO_MEDIUM_088",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Hadoop? Question #88",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_MEDIUM_089",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Hadoop in a real-world scenario? Question #89",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 89",
-          "Option B for medium question 89",
-          "Option C for medium question 89",
-          "Option D for medium question 89"
-        ],
-        "correct_answer": "Option B for medium question 89",
-        "explanation": "This is the explanation for medium question 89."
-      },
-      {
-        "id": "HADO_MEDIUM_090",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Hadoop in a real-world scenario? Question #90",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_MEDIUM_091",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Hadoop? Question #91",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 91",
-          "Option B for medium question 91",
-          "Option C for medium question 91",
-          "Option D for medium question 91"
-        ],
-        "correct_answer": "Option B for medium question 91",
-        "explanation": "This is the explanation for medium question 91."
-      },
-      {
-        "id": "HADO_MEDIUM_092",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Hadoop for better results? Question #92",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_MEDIUM_093",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Hadoop? Question #93",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 93",
-          "Option B for medium question 93",
-          "Option C for medium question 93",
-          "Option D for medium question 93"
-        ],
-        "correct_answer": "Option B for medium question 93",
-        "explanation": "This is the explanation for medium question 93."
-      },
-      {
-        "id": "HADO_MEDIUM_094",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Hadoop integrate with other technologies? Question #94",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_MEDIUM_095",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Hadoop be avoided? Question #95",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 95",
-          "Option B for medium question 95",
-          "Option C for medium question 95",
-          "Option D for medium question 95"
-        ],
-        "correct_answer": "Option B for medium question 95",
-        "explanation": "This is the explanation for medium question 95."
-      },
-      {
-        "id": "HADO_MEDIUM_096",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Hadoop for better results? Question #96",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_MEDIUM_097",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Hadoop be avoided? Question #97",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 97",
-          "Option B for medium question 97",
-          "Option C for medium question 97",
-          "Option D for medium question 97"
-        ],
-        "correct_answer": "Option B for medium question 97",
-        "explanation": "This is the explanation for medium question 97."
-      },
-      {
-        "id": "HADO_MEDIUM_098",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Hadoop? Question #98",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_MEDIUM_099",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Hadoop? Question #99",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 99",
-          "Option B for medium question 99",
-          "Option C for medium question 99",
-          "Option D for medium question 99"
-        ],
-        "correct_answer": "Option B for medium question 99",
-        "explanation": "This is the explanation for medium question 99."
-      },
-      {
-        "id": "HADO_MEDIUM_100",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Hadoop be avoided? Question #100",
-        "keywords": [
-          "hadoop",
-          "intermediate",
-          "application"
+          "proficiency"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -3409,1401 +414,202 @@
     ],
     "advanced": [
       {
-        "id": "HADO_ADVANCED_001",
-        "type": "open",
+        "id": "TECH_HADOOP_ADV_01",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Hadoop technology. Question #1",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_002",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Hadoop in an organization. Question #2",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_003",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Hadoop and related technologies. Question #3",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_004",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Hadoop implementations. Question #4",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_005",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Hadoop implementations. Question #5",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_006",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Hadoop and related technologies. Question #6",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_007",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Hadoop and related technologies. Question #7",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_008",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Hadoop contributes to organizational success in complex scenarios. Question #8",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_009",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Hadoop contributes to organizational success in complex scenarios. Question #9",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_010",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Hadoop contributes to organizational success in complex scenarios. Question #10",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_011",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Hadoop and their trade-offs. Question #11",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_012",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Hadoop in an organization. Question #12",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_013",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Hadoop in enterprise environments. Question #13",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_014",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Hadoop contributes to organizational success in complex scenarios. Question #14",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_015",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Hadoop in high-volume applications. Question #15",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_016",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Hadoop in production systems. Question #16",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_017",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Hadoop in enterprise environments. Question #17",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_018",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Hadoop and related technologies. Question #18",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_019",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Hadoop in production systems. Question #19",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_020",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Hadoop implementations. Question #20",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_021",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Hadoop in production systems. Question #21",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_022",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Hadoop in enterprise environments. Question #22",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_023",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Hadoop in production systems. Question #23",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_024",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Hadoop. Question #24",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_025",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Hadoop in an organization. Question #25",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_026",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Hadoop technology. Question #26",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_027",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Hadoop in enterprise environments. Question #27",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_028",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Hadoop in high-volume applications. Question #28",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_029",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Hadoop implementations. Question #29",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_030",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Hadoop and related technologies. Question #30",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_031",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Hadoop implementations. Question #31",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_032",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Hadoop in an organization. Question #32",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_033",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Hadoop implementations. Question #33",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_034",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Hadoop contributes to organizational success in complex scenarios. Question #34",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_035",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Hadoop and related technologies. Question #35",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_036",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Hadoop and their trade-offs. Question #36",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_037",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Hadoop in high-volume applications. Question #37",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_038",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Hadoop in enterprise environments. Question #38",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_039",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Hadoop contributes to organizational success in complex scenarios. Question #39",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_040",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Hadoop in production systems. Question #40",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_041",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Hadoop. Question #41",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_042",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Hadoop implementations. Question #42",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_043",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Hadoop in enterprise environments. Question #43",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_044",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Hadoop. Question #44",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_045",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Hadoop and related technologies. Question #45",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_046",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Hadoop technology. Question #46",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_047",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Hadoop and their trade-offs. Question #47",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_048",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Hadoop in an organization. Question #48",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_049",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Hadoop. Question #49",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_050",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Hadoop technology. Question #50",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_051",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Hadoop implementations. Question #51",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_052",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Hadoop technology. Question #52",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_053",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Hadoop in production systems. Question #53",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_054",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Hadoop and related technologies. Question #54",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_055",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Hadoop in an organization. Question #55",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_056",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Hadoop and their trade-offs. Question #56",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_057",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Hadoop in high-volume applications. Question #57",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_058",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Hadoop in high-volume applications. Question #58",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_059",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Hadoop in high-volume applications. Question #59",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_060",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Hadoop. Question #60",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_061",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Hadoop in high-volume applications. Question #61",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_062",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Hadoop and related technologies. Question #62",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which complex challenge is characteristic of senior-level Apache Hadoop?",
+        "options": [
+          "Designing multi-az fault tolerance, iam cross-account roles, and cost optimization",
+          "Resolving ambiguous relationships, context transition bugs, and slow dax visuals",
+          "Diagnosing i/o wait, oom killer events, file descriptor limits, and kernel tuning",
+          "Handling small-file namenode memory pressure and skew in mapreduce reducers"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_063",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Hadoop in enterprise environments. Question #63",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_064",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Hadoop technology. Question #64",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_065",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Hadoop and their trade-offs. Question #65",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_066",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Hadoop in an organization. Question #66",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_067",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Hadoop and related technologies. Question #67",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_068",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Hadoop in production systems. Question #68",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_069",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Hadoop in high-volume applications. Question #69",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_070",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Hadoop and related technologies. Question #70",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_071",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Hadoop contributes to organizational success in complex scenarios. Question #71",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_072",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Hadoop contributes to organizational success in complex scenarios. Question #72",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_073",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Hadoop contributes to organizational success in complex scenarios. Question #73",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_074",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Hadoop in high-volume applications. Question #74",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_075",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Hadoop and related technologies. Question #75",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_076",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Hadoop technology. Question #76",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_077",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Hadoop implementations. Question #77",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_078",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Hadoop technology. Question #78",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_079",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Hadoop in production systems. Question #79",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_080",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Hadoop implementations. Question #80",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_081",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Hadoop in high-volume applications. Question #81",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_082",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Hadoop. Question #82",
+        "correct_answer": "Handling small-file namenode memory pressure and skew in mapreduce reducers",
+        "explanation": "At an advanced level, Apache Hadoop involves resolving handling small-file NameNode memory pressure and skew in MapReduce reducers.",
         "keywords": [
           "hadoop",
           "advanced",
-          "strategic",
-          "complex"
+          "challenge"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "HADO_ADVANCED_083",
-        "type": "open",
+        "id": "TECH_HADOOP_ADV_02",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Hadoop and their trade-offs. Question #83",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When confronted with handling small-file NameNode memory pressure and skew in MapReduce reducers in Apache Hadoop, what is the strongest architectural or strategic response?",
+        "options": [
+          "Add unmonitored complexity without clear ownership",
+          "Ignore the warning signs until a major failure forces an emergency halt",
+          "Address root causes systematically using combining small files into Parquet/ORC blocks to maximize HDFS throughput and verify via cluster throughput and HDFS replication health",
+          "Apply temporary surface patches without measuring downstream effects"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_084",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Hadoop in production systems. Question #84",
+        "correct_answer": "Address root causes systematically using combining small files into Parquet/ORC blocks to maximize HDFS throughput and verify via cluster throughput and HDFS replication health",
+        "explanation": "Senior execution resolves handling small-file NameNode memory pressure and skew in MapReduce reducers at the root while measuring cluster throughput and HDFS replication health.",
         "keywords": [
           "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
+          "strategy"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "HADO_ADVANCED_085",
-        "type": "open",
+        "id": "TECH_HADOOP_ADV_03",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Hadoop implementations. Question #85",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "How does handling small-file NameNode memory pressure and skew in MapReduce reducers impact overall outcomes if left unaddressed in Apache Hadoop?",
+        "options": [
+          "It degrades cluster throughput and HDFS replication health and undermines storing and batch-processing massive datasets across commodity server clusters",
+          "It automatically improves reliability over time",
+          "It simplifies maintenance by removing guardrails",
+          "It only affects cosmetic details with zero operational risk"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_086",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Hadoop. Question #86",
+        "correct_answer": "It degrades cluster throughput and HDFS replication health and undermines storing and batch-processing massive datasets across commodity server clusters",
+        "explanation": "Unresolved handling small-file NameNode memory pressure and skew in MapReduce reducers directly harms cluster throughput and HDFS replication health and compromises storing and batch-processing massive datasets across commodity server clusters.",
         "keywords": [
           "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
+          "risk"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "HADO_ADVANCED_087",
-        "type": "open",
+        "id": "TECH_HADOOP_ADV_04",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Hadoop implementations. Question #87",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "In high-stakes environments, how should a lead practitioner govern Apache Hadoop?",
+        "options": [
+          "Eliminate retrospectives to save meeting time",
+          "Optimize exclusively for short-term speed regardless of failure risk",
+          "Establish measurable guardrails around cluster throughput and HDFS replication health and audit combining small files into Parquet/ORC blocks to maximize HDFS throughput",
+          "Mandate manual sign-offs for every minor change without automation"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_088",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Hadoop implementations. Question #88",
+        "correct_answer": "Establish measurable guardrails around cluster throughput and HDFS replication health and audit combining small files into Parquet/ORC blocks to maximize HDFS throughput",
+        "explanation": "Strong governance pairs combining small files into Parquet/ORC blocks to maximize HDFS throughput with continuous tracking of cluster throughput and HDFS replication health.",
         "keywords": [
           "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
+          "governance"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "HADO_ADVANCED_089",
-        "type": "open",
+        "id": "TECH_HADOOP_ADV_05",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Hadoop implementations. Question #89",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which advanced integration pattern elevates Apache Hadoop across an organization?",
+        "options": [
+          "Combining YARN resource scheduling, NameNode/DataNode roles, and data locality with automated feedback loops on cluster throughput and HDFS replication health",
+          "Deferring all quality checks until after customer impact",
+          "Replacing structured standards with ad-hoc tribal knowledge",
+          "Siloing {name} knowledge with a single individual"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_090",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Hadoop in an organization. Question #90",
+        "correct_answer": "Combining YARN resource scheduling, NameNode/DataNode roles, and data locality with automated feedback loops on cluster throughput and HDFS replication health",
+        "explanation": "High-maturity organizations connect YARN resource scheduling, NameNode/DataNode roles, and data locality to continuous cluster throughput and HDFS replication health feedback.",
         "keywords": [
           "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
+          "maturity"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "HADO_ADVANCED_091",
-        "type": "open",
+        "id": "TECH_HADOOP_ADV_06",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Hadoop in an organization. Question #91",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When mentoring a team on Apache Hadoop, which principle should you emphasize most?",
+        "options": [
+          "Combining small files into parquet/orc blocks to maximize hdfs throughput as the safeguard against handling small-file NameNode memory pressure and skew in MapReduce reducers",
+          "Avoiding cross-functional reviews to move faster",
+          "Treating symptoms quickly instead of investigating root causes",
+          "Never questioning legacy conventions even when requirements change"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_092",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Hadoop in production systems. Question #92",
+        "correct_answer": "Combining small files into parquet/orc blocks to maximize hdfs throughput as the safeguard against handling small-file NameNode memory pressure and skew in MapReduce reducers",
+        "explanation": "Emphasizing combining small files into Parquet/ORC blocks to maximize HDFS throughput equips teams to prevent handling small-file NameNode memory pressure and skew in MapReduce reducers.",
         "keywords": [
           "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
+          "mentoring"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "HADO_ADVANCED_093",
-        "type": "open",
+        "id": "TECH_HADOOP_ADV_07",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Hadoop in an organization. Question #93",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "If two senior proposals for Apache Hadoop conflict, how should you decide between them?",
+        "options": [
+          "Avoid deciding and run both incompatible approaches simultaneously",
+          "Evaluate both objectively against cluster throughput and HDFS replication health, risks of handling small-file NameNode memory pressure and skew in MapReduce reducers, and storing and batch-processing massive datasets across commodity server clusters",
+          "Choose the newest trend without checking fit or risk",
+          "Select whichever proposal has the longest slide deck"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_094",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Hadoop and related technologies. Question #94",
+        "correct_answer": "Evaluate both objectively against cluster throughput and HDFS replication health, risks of handling small-file NameNode memory pressure and skew in MapReduce reducers, and storing and batch-processing massive datasets across commodity server clusters",
+        "explanation": "Objective evaluation weighs cluster throughput and HDFS replication health, handling small-file NameNode memory pressure and skew in MapReduce reducers risk, and alignment with storing and batch-processing massive datasets across commodity server clusters.",
         "keywords": [
           "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
+          "decision-making"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "HADO_ADVANCED_095",
-        "type": "open",
+        "id": "TECH_HADOOP_ADV_08",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Explain the complex interactions between Hadoop and related technologies. Question #95",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "What is the subtle risk of over-engineering Apache Hadoop?",
+        "options": [
+          "Achieving excessively clear documentation for new team members",
+          "Introducing unnecessary friction while failing to improve cluster throughput and HDFS replication health or storing and batch-processing massive datasets across commodity server clusters",
+          "Reducing error rates faster than planned",
+          "Making workflows too simple and easy to maintain"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_096",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Hadoop and their trade-offs. Question #96",
+        "correct_answer": "Introducing unnecessary friction while failing to improve cluster throughput and HDFS replication health or storing and batch-processing massive datasets across commodity server clusters",
+        "explanation": "Over-engineering adds complexity without proportional gains in cluster throughput and HDFS replication health or storing and batch-processing massive datasets across commodity server clusters.",
         "keywords": [
           "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
+          "over-engineering"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "HADO_ADVANCED_097",
-        "type": "open",
+        "id": "TECH_HADOOP_ADV_09",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Hadoop implementations. Question #97",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "After an incident involving handling small-file NameNode memory pressure and skew in MapReduce reducers in Apache Hadoop, what should happen next?",
+        "options": [
+          "Blame a single contributor without improving the underlying workflow",
+          "Conduct a blameless root-cause review and strengthen combining small files into Parquet/ORC blocks to maximize HDFS throughput",
+          "Stop using {tools} altogether without a replacement plan",
+          "Hide the incident metrics so dashboards look unchanged"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_098",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Hadoop in an organization. Question #98",
+        "correct_answer": "Conduct a blameless root-cause review and strengthen combining small files into Parquet/ORC blocks to maximize HDFS throughput",
+        "explanation": "Blameless postmortems turn handling small-file NameNode memory pressure and skew in MapReduce reducers incidents into durable improvements in combining small files into Parquet/ORC blocks to maximize HDFS throughput.",
         "keywords": [
           "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
+          "postmortem"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "HADO_ADVANCED_099",
-        "type": "open",
+        "id": "TECH_HADOOP_ADV_10",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Explain the complex interactions between Hadoop and related technologies. Question #99",
-        "keywords": [
-          "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which outcome best demonstrates senior mastery of Apache Hadoop?",
+        "options": [
+          "Ignoring evolving requirements once initial setup is finished",
+          "Requiring constant heroic firefighting to keep basic workflows alive",
+          "Sustaining high cluster throughput and HDFS replication health at scale while proactively preventing handling small-file NameNode memory pressure and skew in MapReduce reducers",
+          "Delivering one-off results that cannot be repeated by the rest of the team"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "HADO_ADVANCED_100",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Hadoop contributes to organizational success in complex scenarios. Question #100",
+        "correct_answer": "Sustaining high cluster throughput and HDFS replication health at scale while proactively preventing handling small-file NameNode memory pressure and skew in MapReduce reducers",
+        "explanation": "Senior mastery means repeatable excellence in cluster throughput and HDFS replication health and resilience against handling small-file NameNode memory pressure and skew in MapReduce reducers.",
         "keywords": [
           "hadoop",
-          "advanced",
-          "strategic",
-          "complex"
+          "senior-mastery"
         ],
         "track": "technical",
         "round_type": "mcq"

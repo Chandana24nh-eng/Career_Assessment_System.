@@ -7,6 +7,8 @@ const FinalResultsPage = () => {
   const [results, setResults] = useState(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
+  const [showAnswers, setShowAnswers] = useState(false);
+  const [answerFilter, setAnswerFilter] = useState('all'); // 'all', 'correct', 'incorrect', 'unanswered'
   const navigate = useNavigate();
 
   const assessmentId = localStorage.getItem('assessmentId');
@@ -337,26 +339,174 @@ const FinalResultsPage = () => {
       </div>
 
       {/* Action Buttons */}
-      <div className="text-center">
+      <div className="text-center flex flex-wrap justify-center gap-4 mb-8">
+        <button
+          onClick={() => setShowAnswers(prev => !prev)}
+          className="px-7 py-3.5 rounded-lg font-semibold text-base transition shadow-lg transform hover:scale-105 bg-gradient-to-r from-[#3498DB] to-[#2980B9] text-white"
+        >
+          {showAnswers ? 'Hide Answers' : 'View Answers & Explanations'}
+        </button>
+        <button
+          onClick={() => navigate('/dashboard')}
+          className="px-7 py-3.5 rounded-lg font-semibold text-base transition shadow-lg transform hover:scale-105 bg-gradient-to-r from-[#2ECC71] to-[#27ae60] text-white"
+        >
+          Open Full Dashboard
+        </button>
+        <button
+          onClick={() => navigate('/chatbot')}
+          className="px-7 py-3.5 rounded-lg font-semibold text-base transition shadow-lg transform hover:scale-105 bg-gradient-to-r from-[#8E44AD] to-[#9B59B6] text-white"
+        >
+          Ask Career Chatbot
+        </button>
         <button
           onClick={() => navigate('/category')}
-          className="px-8 py-4 rounded-lg font-semibold text-lg transition shadow-lg transform hover:scale-105 bg-gradient-to-r from-[#6C63FF] to-[#A8A2FF] text-white mr-4"
+          className="px-7 py-3.5 rounded-lg font-semibold text-base transition shadow-lg transform hover:scale-105 bg-gradient-to-r from-[#6C63FF] to-[#A8A2FF] text-white"
         >
           Start New Assessment
         </button>
         <button
-          onClick={() => navigate('/dashboard')}
-          className="px-8 py-4 rounded-lg font-semibold text-lg transition shadow-lg transform hover:scale-105 bg-gradient-to-r from-[#2ECC71] to-[#27ae60] text-white mr-4"
-        >
-          View My Answers
-        </button>
-        <button
           onClick={() => window.print()}
-          className="px-8 py-4 rounded-lg font-semibold text-lg transition shadow-lg transform hover:scale-105 bg-gradient-to-r from-[#F39C12] to-[#F1C40F] text-white"
+          className="px-7 py-3.5 rounded-lg font-semibold text-base transition shadow-lg transform hover:scale-105 bg-gradient-to-r from-[#F39C12] to-[#F1C40F] text-white"
         >
           Print Results
         </button>
       </div>
+
+      {/* Inline View Answers Section */}
+      {showAnswers && results && Array.isArray(results.questions) && (
+        <div className="rounded-lg p-6 mb-8 bg-white border border-[#E2E2E6] shadow-md">
+          <div className="flex flex-wrap justify-between items-center gap-4 mb-6">
+            <div>
+              <h2 className="text-2xl font-bold text-[#1A1A1E]">Question & Answer Review</h2>
+              <p className="text-sm text-[#5E5E61]">
+                {results.answeredQuestions || 0} of {results.totalQuestions || 0} answered • {results.correctAnswers || 0} correct
+              </p>
+            </div>
+            <div className="flex flex-wrap gap-2">
+              {[
+                { key: 'all', label: 'All' },
+                { key: 'correct', label: 'Correct' },
+                { key: 'incorrect', label: 'Incorrect' },
+                { key: 'unanswered', label: 'Unanswered' },
+              ].map(f => (
+                <button
+                  key={f.key}
+                  onClick={() => setAnswerFilter(f.key)}
+                  className={`px-3 py-1.5 rounded-lg text-sm font-medium ${
+                    answerFilter === f.key
+                      ? 'bg-[#6C63FF] text-white'
+                      : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
+                  }`}
+                >
+                  {f.label}
+                </button>
+              ))}
+            </div>
+          </div>
+
+          <div className="space-y-4">
+            {results.questions
+              .filter(q => {
+                if (answerFilter === 'correct') return q.isAnswered && q.isCorrect;
+                if (answerFilter === 'incorrect') return q.isAnswered && !q.isCorrect;
+                if (answerFilter === 'unanswered') return !q.isAnswered;
+                return true;
+              })
+              .map((q, idx) => (
+                <div
+                  key={q.id || idx}
+                  className={`p-4 rounded-lg border ${
+                    !q.isAnswered
+                      ? 'border-orange-200 bg-orange-50/40'
+                      : q.isCorrect
+                      ? 'border-green-200 bg-green-50/30'
+                      : 'border-red-200 bg-red-50/30'
+                  }`}
+                >
+                  <div className="flex flex-wrap justify-between items-start gap-2 mb-2">
+                    <h3 className="font-semibold text-[#1A1A1E]">
+                      Q{idx + 1}. {q.question}
+                    </h3>
+                    <div className="flex gap-2 text-xs">
+                      <span className="px-2 py-1 rounded bg-purple-100 text-purple-800 capitalize">{q.level}</span>
+                      <span className="px-2 py-1 rounded bg-blue-100 text-blue-800 capitalize">
+                        {(q.codingSkill || q.skill || 'general').replace(/_/g, ' ')}
+                      </span>
+                      <span
+                        className={`px-2 py-1 rounded font-semibold ${
+                          !q.isAnswered
+                            ? 'bg-orange-100 text-orange-800'
+                            : q.isCorrect
+                            ? 'bg-green-100 text-green-800'
+                            : 'bg-red-100 text-red-800'
+                        }`}
+                      >
+                        {!q.isAnswered ? 'Not Answered' : q.isCorrect ? 'Correct' : 'Incorrect'}
+                      </span>
+                    </div>
+                  </div>
+
+                  {q.description && q.type === 'coding' && (
+                    <p className="text-sm text-[#5E5E61] mb-3">{q.description}</p>
+                  )}
+
+                  {Array.isArray(q.options) && q.options.length > 0 && (
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-2 mb-3">
+                      {q.options.map((opt, oIdx) => {
+                        const isUserChoice = q.userAnswer === opt;
+                        const isRightChoice = q.correct_answer === opt;
+                        return (
+                          <div
+                            key={oIdx}
+                            className={`px-3 py-2 rounded border text-sm ${
+                              isRightChoice
+                                ? 'border-green-500 bg-green-100 text-green-900 font-medium'
+                                : isUserChoice
+                                ? 'border-red-400 bg-red-100 text-red-900'
+                                : 'border-gray-200 bg-white text-gray-700'
+                            }`}
+                          >
+                            {opt}
+                            {isRightChoice && <span className="ml-2 text-xs font-bold">(Correct Answer)</span>}
+                            {isUserChoice && !isRightChoice && <span className="ml-2 text-xs font-bold">(Your Answer)</span>}
+                          </div>
+                        );
+                      })}
+                    </div>
+                  )}
+
+                  <div className="text-sm space-y-1">
+                    <p>
+                      <span className="font-semibold text-[#5E5E61]">Your Answer: </span>
+                      <span className="text-[#1A1A1E] font-mono whitespace-pre-wrap">
+                        {q.isAnswered ? q.userAnswer : 'No answer provided'}
+                      </span>
+                    </p>
+                    {q.correct_answer && (
+                      <p>
+                        <span className="font-semibold text-green-700">Correct Answer: </span>
+                        <span className="text-green-800">{q.correct_answer}</span>
+                      </p>
+                    )}
+                    {q.explanation && (
+                      <p className="text-[#5E5E61] bg-blue-50 p-2 rounded mt-2">
+                        <span className="font-semibold text-blue-900">Explanation: </span>
+                        {q.explanation}
+                      </p>
+                    )}
+                    {q.analysis && q.analysis.feedback && (
+                      <p className="text-[#5E5E61] bg-gray-50 p-2 rounded mt-2">
+                        <span className="font-semibold">Feedback: </span>
+                        {q.analysis.feedback}
+                        {q.analysis.score !== undefined ? ` (Score: ${q.analysis.score}%)` : ''}
+                      </p>
+                    )}
+                  </div>
+                </div>
+              ))}
+          </div>
+        </div>
+      )}
     </div>
   );
 };

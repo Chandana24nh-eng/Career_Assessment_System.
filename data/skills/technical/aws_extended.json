@@ -1,1705 +1,209 @@
 {
-  "skill_name": "Aws Extended",
-  "skill_id": "aws_extended",
-  "description": "Comprehensive Aws concepts and applications with extensive question coverage",
+  "skill_name": "AWS",
+  "skill_id": "aws",
+  "track": "technical",
+  "description": "Technical assessment questions for AWS",
   "questions": {
     "easy": [
       {
-        "id": "AWS_EASY_001",
+        "id": "TECH_AWS_EASY_01",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Aws? Question #1",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What is the primary purpose of AWS?",
         "options": [
-          "Option A for question 1",
-          "Option B for question 1",
-          "Option C for question 1",
-          "Option D for question 1"
+          "Deploying scalable cloud compute, storage, networking, and managed services on amazon web services",
+          "Streaming high-throughput, fault-tolerant real-time event data across services",
+          "Capturing step-by-step workflows clearly so anyone can execute them consistently",
+          "Connecting physical sensor devices securely to cloud analytics and control"
         ],
-        "correct_answer": "Option A for question 1",
-        "explanation": "This is the explanation for question 1."
-      },
-      {
-        "id": "AWS_EASY_002",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Aws benefit software development? Question #2",
+        "correct_answer": "Deploying scalable cloud compute, storage, networking, and managed services on amazon web services",
+        "explanation": "AWS focuses on deploying scalable cloud compute, storage, networking, and managed services on Amazon Web Services.",
         "keywords": [
           "aws",
-          "basic",
-          "fundamental"
+          "fundamentals",
+          "purpose"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "AWS_EASY_003",
+        "id": "TECH_AWS_EASY_02",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the main advantage of using Aws? Question #3",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which tools, elements, or concepts are most directly associated with AWS?",
         "options": [
-          "Option A for question 3",
-          "Option B for question 3",
-          "Option C for question 3",
-          "Option D for question 3"
+          "RFPs, Vendor Evaluation, Purchase Orders, and Total Cost of Ownership",
+          "EC2, S3, IAM, VPC, and RDS",
+          "loops, conditionals, functions, and basic data types",
+          "OpenAPI/Swagger specifications"
         ],
-        "correct_answer": "Option A for question 3",
-        "explanation": "This is the explanation for question 3."
-      },
-      {
-        "id": "AWS_EASY_004",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Aws? Question #4",
+        "correct_answer": "EC2, S3, IAM, VPC, and RDS",
+        "explanation": "AWS commonly relies on EC2, S3, IAM, VPC, and RDS.",
         "keywords": [
           "aws",
-          "basic",
-          "fundamental"
+          "tools",
+          "basics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "AWS_EASY_005",
+        "id": "TECH_AWS_EASY_03",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of these is a common use case for Aws? Question #5",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which foundational concept is central to understanding AWS?",
         "options": [
-          "Option A for question 5",
-          "Option B for question 5",
-          "Option C for question 5",
-          "Option D for question 5"
+          "Bundling state and behavior in classes with controlled visibility",
+          "Centralizing firewall, os, and auth logs for search and alerting",
+          "Shared responsibility model, regions/azs, and iam least-privilege policies",
+          "Authentication vs authorization, password hashing (bcrypt/argon2), and https"
         ],
-        "correct_answer": "Option A for question 5",
-        "explanation": "This is the explanation for question 5."
-      },
-      {
-        "id": "AWS_EASY_006",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Aws? Question #6",
+        "correct_answer": "Shared responsibility model, regions/azs, and iam least-privilege policies",
+        "explanation": "A core foundation of AWS is shared responsibility model, regions/AZs, and IAM least-privilege policies.",
         "keywords": [
           "aws",
-          "basic",
-          "fundamental"
+          "core",
+          "concept"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "AWS_EASY_007",
+        "id": "TECH_AWS_EASY_04",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "In which scenario would you typically use Aws? Question #7",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which practice is recommended as a standard best practice in AWS?",
         "options": [
-          "Option A for question 7",
-          "Option B for question 7",
-          "Option C for question 7",
-          "Option D for question 7"
+          "Applying least-privilege ntfs/ad permissions and keeping windows updates staged",
+          "Restoring service quickly with a safe workaround, then permanently fixing the root cause",
+          "Using aes-gcm for symmetric data and argon2/bcrypt for password storage",
+          "Using iam roles instead of long-lived root/access keys on compute instances"
         ],
-        "correct_answer": "Option A for question 7",
-        "explanation": "This is the explanation for question 7."
-      },
-      {
-        "id": "AWS_EASY_008",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Aws? Question #8",
+        "correct_answer": "Using iam roles instead of long-lived root/access keys on compute instances",
+        "explanation": "In AWS, using IAM roles instead of long-lived root/access keys on compute instances helps ensure consistent, reliable outcomes.",
         "keywords": [
           "aws",
-          "basic",
-          "fundamental"
+          "best-practice"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "AWS_EASY_009",
+        "id": "TECH_AWS_EASY_05",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Aws? Question #9",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which metric or standard is commonly tracked to evaluate success in AWS?",
         "options": [
-          "Option A for question 9",
-          "Option B for question 9",
-          "Option C for question 9",
-          "Option D for question 9"
+          "Pipeline sla compliance and data freshness",
+          "Risk mitigation coverage",
+          "Js thread frame rate and memory usage",
+          "Availability sla and cloud cost efficiency"
         ],
-        "correct_answer": "Option A for question 9",
-        "explanation": "This is the explanation for question 9."
-      },
-      {
-        "id": "AWS_EASY_010",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Aws? Question #10",
+        "correct_answer": "Availability sla and cloud cost efficiency",
+        "explanation": "Availability sla and cloud cost efficiency is a standard indicator used to assess AWS.",
         "keywords": [
           "aws",
-          "basic",
-          "fundamental"
+          "metrics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "AWS_EASY_011",
+        "id": "TECH_AWS_EASY_06",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "In which scenario would you typically use Aws? Question #11",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When starting a task involving AWS, what should you prioritize first?",
         "options": [
-          "Option A for question 11",
-          "Option B for question 11",
-          "Option C for question 11",
-          "Option D for question 11"
+          "Understanding shared responsibility model, regions/AZs, and IAM least-privilege policies and applying using IAM roles instead of long-lived root/access keys on compute instances",
+          "Skipping validation and ignoring availability SLA and cloud cost efficiency",
+          "Applying random changes without checking requirements or inputs",
+          "Replacing EC2, S3, IAM, VPC, and RDS with unverified manual guesswork"
         ],
-        "correct_answer": "Option A for question 11",
-        "explanation": "This is the explanation for question 11."
-      },
-      {
-        "id": "AWS_EASY_012",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Aws? Question #12",
+        "correct_answer": "Understanding shared responsibility model, regions/AZs, and IAM least-privilege policies and applying using IAM roles instead of long-lived root/access keys on compute instances",
+        "explanation": "Effective work in AWS starts with understanding shared responsibility model, regions/AZs, and IAM least-privilege policies and following using IAM roles instead of long-lived root/access keys on compute instances.",
         "keywords": [
           "aws",
-          "basic",
-          "fundamental"
+          "getting-started"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "AWS_EASY_013",
+        "id": "TECH_AWS_EASY_07",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of these is a common use case for Aws? Question #13",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "In a team setting, why is AWS valuable?",
         "options": [
-          "Option A for question 13",
-          "Option B for question 13",
-          "Option C for question 13",
-          "Option D for question 13"
+          "It eliminates the need for any communication or documentation",
+          "It guarantees zero planning is ever required on a project",
+          "It directly supports deploying scalable cloud compute, storage, networking, and managed services on Amazon Web Services",
+          "It replaces all testing, verification, and peer review"
         ],
-        "correct_answer": "Option A for question 13",
-        "explanation": "This is the explanation for question 13."
-      },
-      {
-        "id": "AWS_EASY_014",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Aws stand for? Question #14",
+        "correct_answer": "It directly supports deploying scalable cloud compute, storage, networking, and managed services on Amazon Web Services",
+        "explanation": "Teams rely on AWS specifically because it enables deploying scalable cloud compute, storage, networking, and managed services on Amazon Web Services.",
         "keywords": [
           "aws",
-          "basic",
-          "fundamental"
+          "team-value"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "AWS_EASY_015",
+        "id": "TECH_AWS_EASY_08",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "How does Aws benefit software development? Question #15",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which statement accurately describes a basic building block of AWS?",
         "options": [
-          "Option A for question 15",
-          "Option B for question 15",
-          "Option C for question 15",
-          "Option D for question 15"
+          "It combines EC2, S3, IAM, VPC, and RDS to achieve deploying scalable cloud compute, storage, networking, and managed services on Amazon Web Services",
+          "It avoids EC2, S3, IAM, VPC, and RDS completely in favor of undocumented shortcuts",
+          "It is only useful when availability SLA and cloud cost efficiency is completely ignored",
+          "It operates without any structured rules, inputs, or feedback"
         ],
-        "correct_answer": "Option A for question 15",
-        "explanation": "This is the explanation for question 15."
-      },
-      {
-        "id": "AWS_EASY_016",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Aws? Question #16",
+        "correct_answer": "It combines EC2, S3, IAM, VPC, and RDS to achieve deploying scalable cloud compute, storage, networking, and managed services on Amazon Web Services",
+        "explanation": "AWS uses EC2, S3, IAM, VPC, and RDS in a structured way to achieve deploying scalable cloud compute, storage, networking, and managed services on Amazon Web Services.",
         "keywords": [
           "aws",
-          "basic",
-          "fundamental"
+          "building-blocks"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "AWS_EASY_017",
+        "id": "TECH_AWS_EASY_09",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which statement best describes Aws? Question #17",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What indicates a healthy baseline implementation of AWS?",
         "options": [
-          "Option A for question 17",
-          "Option B for question 17",
-          "Option C for question 17",
-          "Option D for question 17"
+          "Frequent ad-hoc fixes without tracking root causes",
+          "Leaving configurations and expectations undocumented",
+          "Bypassing quality checks to rush initial delivery",
+          "Consistent use of using IAM roles instead of long-lived root/access keys on compute instances with positive availability SLA and cloud cost efficiency"
         ],
-        "correct_answer": "Option A for question 17",
-        "explanation": "This is the explanation for question 17."
-      },
-      {
-        "id": "AWS_EASY_018",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Aws? Question #18",
+        "correct_answer": "Consistent use of using IAM roles instead of long-lived root/access keys on compute instances with positive availability SLA and cloud cost efficiency",
+        "explanation": "A strong baseline in AWS demonstrates using IAM roles instead of long-lived root/access keys on compute instances and healthy availability SLA and cloud cost efficiency.",
         "keywords": [
           "aws",
-          "basic",
-          "fundamental"
+          "baseline"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "AWS_EASY_019",
+        "id": "TECH_AWS_EASY_10",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "How does Aws benefit software development? Question #19",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which of the following would be considered a common beginner mistake in AWS?",
         "options": [
-          "Option A for question 19",
-          "Option B for question 19",
-          "Option C for question 19",
-          "Option D for question 19"
+          "Monitoring availability SLA and cloud cost efficiency to confirm outcomes",
+          "Carefully utilizing EC2, S3, IAM, VPC, and RDS according to established standards",
+          "Neglecting shared responsibility model, regions/AZs, and IAM least-privilege policies and failing to apply using IAM roles instead of long-lived root/access keys on compute instances",
+          "Aligning deliverables with deploying scalable cloud compute, storage, networking, and managed services on Amazon Web Services"
         ],
-        "correct_answer": "Option A for question 19",
-        "explanation": "This is the explanation for question 19."
-      },
-      {
-        "id": "AWS_EASY_020",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Aws? Question #20",
+        "correct_answer": "Neglecting shared responsibility model, regions/AZs, and IAM least-privilege policies and failing to apply using IAM roles instead of long-lived root/access keys on compute instances",
+        "explanation": "Beginners often overlook shared responsibility model, regions/AZs, and IAM least-privilege policies or skip using IAM roles instead of long-lived root/access keys on compute instances, causing preventable errors.",
         "keywords": [
           "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_EASY_021",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Aws? Question #21",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 21",
-          "Option B for question 21",
-          "Option C for question 21",
-          "Option D for question 21"
-        ],
-        "correct_answer": "Option A for question 21",
-        "explanation": "This is the explanation for question 21."
-      },
-      {
-        "id": "AWS_EASY_022",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Aws stand for? Question #22",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_EASY_023",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Aws? Question #23",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 23",
-          "Option B for question 23",
-          "Option C for question 23",
-          "Option D for question 23"
-        ],
-        "correct_answer": "Option A for question 23",
-        "explanation": "This is the explanation for question 23."
-      },
-      {
-        "id": "AWS_EASY_024",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Aws? Question #24",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_EASY_025",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Aws stand for? Question #25",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 25",
-          "Option B for question 25",
-          "Option C for question 25",
-          "Option D for question 25"
-        ],
-        "correct_answer": "Option A for question 25",
-        "explanation": "This is the explanation for question 25."
-      },
-      {
-        "id": "AWS_EASY_026",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Aws? Question #26",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_EASY_027",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Aws? Question #27",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 27",
-          "Option B for question 27",
-          "Option C for question 27",
-          "Option D for question 27"
-        ],
-        "correct_answer": "Option A for question 27",
-        "explanation": "This is the explanation for question 27."
-      },
-      {
-        "id": "AWS_EASY_028",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Aws? Question #28",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_EASY_029",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Aws stand for? Question #29",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 29",
-          "Option B for question 29",
-          "Option C for question 29",
-          "Option D for question 29"
-        ],
-        "correct_answer": "Option A for question 29",
-        "explanation": "This is the explanation for question 29."
-      },
-      {
-        "id": "AWS_EASY_030",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Aws? Question #30",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_EASY_031",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Aws? Question #31",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 31",
-          "Option B for question 31",
-          "Option C for question 31",
-          "Option D for question 31"
-        ],
-        "correct_answer": "Option A for question 31",
-        "explanation": "This is the explanation for question 31."
-      },
-      {
-        "id": "AWS_EASY_032",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Aws? Question #32",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_EASY_033",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Aws? Question #33",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 33",
-          "Option B for question 33",
-          "Option C for question 33",
-          "Option D for question 33"
-        ],
-        "correct_answer": "Option A for question 33",
-        "explanation": "This is the explanation for question 33."
-      },
-      {
-        "id": "AWS_EASY_034",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Aws? Question #34",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_EASY_035",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Aws benefit software development? Question #35",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 35",
-          "Option B for question 35",
-          "Option C for question 35",
-          "Option D for question 35"
-        ],
-        "correct_answer": "Option A for question 35",
-        "explanation": "This is the explanation for question 35."
-      },
-      {
-        "id": "AWS_EASY_036",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Aws stand for? Question #36",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_EASY_037",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Aws? Question #37",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 37",
-          "Option B for question 37",
-          "Option C for question 37",
-          "Option D for question 37"
-        ],
-        "correct_answer": "Option A for question 37",
-        "explanation": "This is the explanation for question 37."
-      },
-      {
-        "id": "AWS_EASY_038",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Aws stand for? Question #38",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_EASY_039",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Aws? Question #39",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 39",
-          "Option B for question 39",
-          "Option C for question 39",
-          "Option D for question 39"
-        ],
-        "correct_answer": "Option A for question 39",
-        "explanation": "This is the explanation for question 39."
-      },
-      {
-        "id": "AWS_EASY_040",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Aws? Question #40",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_EASY_041",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Aws? Question #41",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 41",
-          "Option B for question 41",
-          "Option C for question 41",
-          "Option D for question 41"
-        ],
-        "correct_answer": "Option A for question 41",
-        "explanation": "This is the explanation for question 41."
-      },
-      {
-        "id": "AWS_EASY_042",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Aws benefit software development? Question #42",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_EASY_043",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Aws? Question #43",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 43",
-          "Option B for question 43",
-          "Option C for question 43",
-          "Option D for question 43"
-        ],
-        "correct_answer": "Option A for question 43",
-        "explanation": "This is the explanation for question 43."
-      },
-      {
-        "id": "AWS_EASY_044",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Aws? Question #44",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_EASY_045",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Aws? Question #45",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 45",
-          "Option B for question 45",
-          "Option C for question 45",
-          "Option D for question 45"
-        ],
-        "correct_answer": "Option A for question 45",
-        "explanation": "This is the explanation for question 45."
-      },
-      {
-        "id": "AWS_EASY_046",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Aws stand for? Question #46",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_EASY_047",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Aws? Question #47",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 47",
-          "Option B for question 47",
-          "Option C for question 47",
-          "Option D for question 47"
-        ],
-        "correct_answer": "Option A for question 47",
-        "explanation": "This is the explanation for question 47."
-      },
-      {
-        "id": "AWS_EASY_048",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Aws? Question #48",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_EASY_049",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Aws benefit software development? Question #49",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 49",
-          "Option B for question 49",
-          "Option C for question 49",
-          "Option D for question 49"
-        ],
-        "correct_answer": "Option A for question 49",
-        "explanation": "This is the explanation for question 49."
-      },
-      {
-        "id": "AWS_EASY_050",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Aws stand for? Question #50",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_EASY_051",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Aws? Question #51",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 51",
-          "Option B for question 51",
-          "Option C for question 51",
-          "Option D for question 51"
-        ],
-        "correct_answer": "Option A for question 51",
-        "explanation": "This is the explanation for question 51."
-      },
-      {
-        "id": "AWS_EASY_052",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Aws stand for? Question #52",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_EASY_053",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Aws? Question #53",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 53",
-          "Option B for question 53",
-          "Option C for question 53",
-          "Option D for question 53"
-        ],
-        "correct_answer": "Option A for question 53",
-        "explanation": "This is the explanation for question 53."
-      },
-      {
-        "id": "AWS_EASY_054",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Aws? Question #54",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_EASY_055",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Aws stand for? Question #55",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 55",
-          "Option B for question 55",
-          "Option C for question 55",
-          "Option D for question 55"
-        ],
-        "correct_answer": "Option A for question 55",
-        "explanation": "This is the explanation for question 55."
-      },
-      {
-        "id": "AWS_EASY_056",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Aws? Question #56",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_EASY_057",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Aws stand for? Question #57",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 57",
-          "Option B for question 57",
-          "Option C for question 57",
-          "Option D for question 57"
-        ],
-        "correct_answer": "Option A for question 57",
-        "explanation": "This is the explanation for question 57."
-      },
-      {
-        "id": "AWS_EASY_058",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Aws? Question #58",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_EASY_059",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Aws? Question #59",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 59",
-          "Option B for question 59",
-          "Option C for question 59",
-          "Option D for question 59"
-        ],
-        "correct_answer": "Option A for question 59",
-        "explanation": "This is the explanation for question 59."
-      },
-      {
-        "id": "AWS_EASY_060",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Aws? Question #60",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_EASY_061",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Aws? Question #61",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 61",
-          "Option B for question 61",
-          "Option C for question 61",
-          "Option D for question 61"
-        ],
-        "correct_answer": "Option A for question 61",
-        "explanation": "This is the explanation for question 61."
-      },
-      {
-        "id": "AWS_EASY_062",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Aws? Question #62",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_EASY_063",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Aws? Question #63",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 63",
-          "Option B for question 63",
-          "Option C for question 63",
-          "Option D for question 63"
-        ],
-        "correct_answer": "Option A for question 63",
-        "explanation": "This is the explanation for question 63."
-      },
-      {
-        "id": "AWS_EASY_064",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Aws stand for? Question #64",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_EASY_065",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Aws? Question #65",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 65",
-          "Option B for question 65",
-          "Option C for question 65",
-          "Option D for question 65"
-        ],
-        "correct_answer": "Option A for question 65",
-        "explanation": "This is the explanation for question 65."
-      },
-      {
-        "id": "AWS_EASY_066",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Aws? Question #66",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_EASY_067",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Aws? Question #67",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 67",
-          "Option B for question 67",
-          "Option C for question 67",
-          "Option D for question 67"
-        ],
-        "correct_answer": "Option A for question 67",
-        "explanation": "This is the explanation for question 67."
-      },
-      {
-        "id": "AWS_EASY_068",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Aws? Question #68",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_EASY_069",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Aws? Question #69",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 69",
-          "Option B for question 69",
-          "Option C for question 69",
-          "Option D for question 69"
-        ],
-        "correct_answer": "Option A for question 69",
-        "explanation": "This is the explanation for question 69."
-      },
-      {
-        "id": "AWS_EASY_070",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Aws? Question #70",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_EASY_071",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Aws? Question #71",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 71",
-          "Option B for question 71",
-          "Option C for question 71",
-          "Option D for question 71"
-        ],
-        "correct_answer": "Option A for question 71",
-        "explanation": "This is the explanation for question 71."
-      },
-      {
-        "id": "AWS_EASY_072",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Aws? Question #72",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_EASY_073",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Aws? Question #73",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 73",
-          "Option B for question 73",
-          "Option C for question 73",
-          "Option D for question 73"
-        ],
-        "correct_answer": "Option A for question 73",
-        "explanation": "This is the explanation for question 73."
-      },
-      {
-        "id": "AWS_EASY_074",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Aws? Question #74",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_EASY_075",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Aws? Question #75",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 75",
-          "Option B for question 75",
-          "Option C for question 75",
-          "Option D for question 75"
-        ],
-        "correct_answer": "Option A for question 75",
-        "explanation": "This is the explanation for question 75."
-      },
-      {
-        "id": "AWS_EASY_076",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Aws? Question #76",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_EASY_077",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Aws? Question #77",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 77",
-          "Option B for question 77",
-          "Option C for question 77",
-          "Option D for question 77"
-        ],
-        "correct_answer": "Option A for question 77",
-        "explanation": "This is the explanation for question 77."
-      },
-      {
-        "id": "AWS_EASY_078",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Aws? Question #78",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_EASY_079",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Aws? Question #79",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 79",
-          "Option B for question 79",
-          "Option C for question 79",
-          "Option D for question 79"
-        ],
-        "correct_answer": "Option A for question 79",
-        "explanation": "This is the explanation for question 79."
-      },
-      {
-        "id": "AWS_EASY_080",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Aws? Question #80",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_EASY_081",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Aws? Question #81",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 81",
-          "Option B for question 81",
-          "Option C for question 81",
-          "Option D for question 81"
-        ],
-        "correct_answer": "Option A for question 81",
-        "explanation": "This is the explanation for question 81."
-      },
-      {
-        "id": "AWS_EASY_082",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Aws? Question #82",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_EASY_083",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Aws? Question #83",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 83",
-          "Option B for question 83",
-          "Option C for question 83",
-          "Option D for question 83"
-        ],
-        "correct_answer": "Option A for question 83",
-        "explanation": "This is the explanation for question 83."
-      },
-      {
-        "id": "AWS_EASY_084",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Aws? Question #84",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_EASY_085",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Aws? Question #85",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 85",
-          "Option B for question 85",
-          "Option C for question 85",
-          "Option D for question 85"
-        ],
-        "correct_answer": "Option A for question 85",
-        "explanation": "This is the explanation for question 85."
-      },
-      {
-        "id": "AWS_EASY_086",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Aws? Question #86",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_EASY_087",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Aws? Question #87",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 87",
-          "Option B for question 87",
-          "Option C for question 87",
-          "Option D for question 87"
-        ],
-        "correct_answer": "Option A for question 87",
-        "explanation": "This is the explanation for question 87."
-      },
-      {
-        "id": "AWS_EASY_088",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Aws? Question #88",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_EASY_089",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Aws? Question #89",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 89",
-          "Option B for question 89",
-          "Option C for question 89",
-          "Option D for question 89"
-        ],
-        "correct_answer": "Option A for question 89",
-        "explanation": "This is the explanation for question 89."
-      },
-      {
-        "id": "AWS_EASY_090",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Aws? Question #90",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_EASY_091",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Aws? Question #91",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 91",
-          "Option B for question 91",
-          "Option C for question 91",
-          "Option D for question 91"
-        ],
-        "correct_answer": "Option A for question 91",
-        "explanation": "This is the explanation for question 91."
-      },
-      {
-        "id": "AWS_EASY_092",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Aws? Question #92",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_EASY_093",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Aws? Question #93",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 93",
-          "Option B for question 93",
-          "Option C for question 93",
-          "Option D for question 93"
-        ],
-        "correct_answer": "Option A for question 93",
-        "explanation": "This is the explanation for question 93."
-      },
-      {
-        "id": "AWS_EASY_094",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Aws? Question #94",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_EASY_095",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Aws stand for? Question #95",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 95",
-          "Option B for question 95",
-          "Option C for question 95",
-          "Option D for question 95"
-        ],
-        "correct_answer": "Option A for question 95",
-        "explanation": "This is the explanation for question 95."
-      },
-      {
-        "id": "AWS_EASY_096",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Aws? Question #96",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_EASY_097",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Aws? Question #97",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 97",
-          "Option B for question 97",
-          "Option C for question 97",
-          "Option D for question 97"
-        ],
-        "correct_answer": "Option A for question 97",
-        "explanation": "This is the explanation for question 97."
-      },
-      {
-        "id": "AWS_EASY_098",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Aws stand for? Question #98",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_EASY_099",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Aws? Question #99",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 99",
-          "Option B for question 99",
-          "Option C for question 99",
-          "Option D for question 99"
-        ],
-        "correct_answer": "Option A for question 99",
-        "explanation": "This is the explanation for question 99."
-      },
-      {
-        "id": "AWS_EASY_100",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Aws? Question #100",
-        "keywords": [
-          "aws",
-          "basic",
-          "fundamental"
+          "mistakes"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -1707,1701 +211,202 @@
     ],
     "medium": [
       {
-        "id": "AWS_MEDIUM_001",
+        "id": "TECH_AWS_MED_01",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Aws compare to alternative approaches? Question #1",
+        "question": "Which intermediate technique or mechanism is essential for effective AWS?",
+        "options": [
+          "Gathering environment logs/screenshots and writing clear engineering bug escalations",
+          "Vpc subnets/security groups, auto-scaling, s3 lifecycle policies, and cloudwatch",
+          "Regularization (l1/l2), bias-variance trade-off, and hyperparameter tuning",
+          "Keeping docs single-source-of-truth and embedding doc updates into workflows"
+        ],
+        "correct_answer": "Vpc subnets/security groups, auto-scaling, s3 lifecycle policies, and cloudwatch",
+        "explanation": "At an intermediate level, AWS requires mastering VPC subnets/security groups, auto-scaling, S3 lifecycle policies, and CloudWatch.",
         "keywords": [
           "aws",
           "intermediate",
-          "application"
+          "technique"
         ],
         "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 1",
-          "Option B for medium question 1",
-          "Option C for medium question 1",
-          "Option D for medium question 1"
-        ],
-        "correct_answer": "Option B for medium question 1",
-        "explanation": "This is the explanation for medium question 1."
+        "round_type": "mcq"
       },
       {
-        "id": "AWS_MEDIUM_002",
-        "type": "open",
+        "id": "TECH_AWS_MED_02",
+        "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the performance considerations for Aws? Question #2",
+        "question": "When applying AWS to a real project, how does VPC subnets/security groups help?",
+        "options": [
+          "It intentionally increases complexity with no measurable benefit",
+          "It prevents other team members from reviewing your work",
+          "It improves reliability and supports deploying scalable cloud compute, storage, networking, and managed services on Amazon Web Services",
+          "It removes the need to measure availability SLA and cloud cost efficiency"
+        ],
+        "correct_answer": "It improves reliability and supports deploying scalable cloud compute, storage, networking, and managed services on Amazon Web Services",
+        "explanation": "Using VPC subnets/security groups strengthens execution and directly supports deploying scalable cloud compute, storage, networking, and managed services on Amazon Web Services.",
         "keywords": [
           "aws",
-          "intermediate",
           "application"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "AWS_MEDIUM_003",
+        "id": "TECH_AWS_MED_03",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Aws integrate with other technologies? Question #3",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "If quality drops during a AWS workflow, what is the most effective diagnostic step?",
         "options": [
-          "Option A for medium question 3",
-          "Option B for medium question 3",
-          "Option C for medium question 3",
-          "Option D for medium question 3"
+          "Ignore edge cases since they rarely occur in testing",
+          "Review how EC2, S3, IAM, VPC, and RDS are applied and verify availability SLA and cloud cost efficiency",
+          "Proceed to final delivery without investigating the cause",
+          "Disable logging and metrics to speed up execution"
         ],
-        "correct_answer": "Option B for medium question 3",
-        "explanation": "This is the explanation for medium question 3."
-      },
-      {
-        "id": "AWS_MEDIUM_004",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Aws for better results? Question #4",
+        "correct_answer": "Review how EC2, S3, IAM, VPC, and RDS are applied and verify availability SLA and cloud cost efficiency",
+        "explanation": "Checking EC2, S3, IAM, VPC, and RDS usage and availability SLA and cloud cost efficiency quickly isolates where AWS is failing.",
         "keywords": [
           "aws",
-          "intermediate",
-          "application"
+          "diagnostics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "AWS_MEDIUM_005",
+        "id": "TECH_AWS_MED_04",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "When should you use Aws in a project? Question #5",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "How do EC2, S3, IAM, VPC, and RDS relate to VPC subnets/security groups in AWS?",
         "options": [
-          "Option A for medium question 5",
-          "Option B for medium question 5",
-          "Option C for medium question 5",
-          "Option D for medium question 5"
+          "They are mutually exclusive and cannot be used together",
+          "EC2, S3, IAM, VPC, and RDS provide the concrete foundation for executing VPC subnets/security groups",
+          "EC2, S3, IAM, VPC, and RDS only apply after VPC subnets/security groups is removed",
+          "Neither has any impact on project outcomes"
         ],
-        "correct_answer": "Option B for medium question 5",
-        "explanation": "This is the explanation for medium question 5."
-      },
-      {
-        "id": "AWS_MEDIUM_006",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Aws be avoided? Question #6",
+        "correct_answer": "EC2, S3, IAM, VPC, and RDS provide the concrete foundation for executing VPC subnets/security groups",
+        "explanation": "Practitioners use EC2, S3, IAM, VPC, and RDS to implement VPC subnets/security groups effectively.",
         "keywords": [
           "aws",
-          "intermediate",
-          "application"
+          "integration"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "AWS_MEDIUM_007",
+        "id": "TECH_AWS_MED_05",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Aws integrate with other technologies? Question #7",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which approach best prevents recurring mistakes in AWS?",
         "options": [
-          "Option A for medium question 7",
-          "Option B for medium question 7",
-          "Option C for medium question 7",
-          "Option D for medium question 7"
+          "Standardizing using IAM roles instead of long-lived root/access keys on compute instances and tracking availability SLA and cloud cost efficiency consistently",
+          "Relying solely on memory during high-pressure deadlines",
+          "Skipping peer review whenever timelines are tight",
+          "Making undocumented changes directly in final deliverables"
         ],
-        "correct_answer": "Option B for medium question 7",
-        "explanation": "This is the explanation for medium question 7."
-      },
-      {
-        "id": "AWS_MEDIUM_008",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Aws for better results? Question #8",
+        "correct_answer": "Standardizing using IAM roles instead of long-lived root/access keys on compute instances and tracking availability SLA and cloud cost efficiency consistently",
+        "explanation": "Consistent using IAM roles instead of long-lived root/access keys on compute instances paired with availability SLA and cloud cost efficiency tracking prevents repeat defects.",
         "keywords": [
           "aws",
-          "intermediate",
-          "application"
+          "quality"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "AWS_MEDIUM_009",
+        "id": "TECH_AWS_MED_06",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Aws integrate with other technologies? Question #9",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which scenario shows proper intermediate mastery of AWS?",
         "options": [
-          "Option A for medium question 9",
-          "Option B for medium question 9",
-          "Option C for medium question 9",
-          "Option D for medium question 9"
+          "Optimizing vanity outputs while ignoring core stakeholder needs",
+          "Working in isolation without validating assumptions",
+          "Applying VPC subnets/security groups, auto-scaling, S3 lifecycle policies, and CloudWatch while upholding using IAM roles instead of long-lived root/access keys on compute instances",
+          "Copying unverified templates without adapting them to requirements"
         ],
-        "correct_answer": "Option B for medium question 9",
-        "explanation": "This is the explanation for medium question 9."
-      },
-      {
-        "id": "AWS_MEDIUM_010",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Aws be avoided? Question #10",
+        "correct_answer": "Applying VPC subnets/security groups, auto-scaling, S3 lifecycle policies, and CloudWatch while upholding using IAM roles instead of long-lived root/access keys on compute instances",
+        "explanation": "Intermediate proficiency combines VPC subnets/security groups, auto-scaling, S3 lifecycle policies, and CloudWatch with using IAM roles instead of long-lived root/access keys on compute instances.",
         "keywords": [
           "aws",
-          "intermediate",
-          "application"
+          "mastery"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "AWS_MEDIUM_011",
+        "id": "TECH_AWS_MED_07",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are common pitfalls when using Aws? Question #11",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When scaling AWS across a growing team, what becomes most critical?",
         "options": [
-          "Option A for medium question 11",
-          "Option B for medium question 11",
-          "Option C for medium question 11",
-          "Option D for medium question 11"
+          "Clear standards around shared responsibility model, regions/AZs, and IAM least-privilege policies and using IAM roles instead of long-lived root/access keys on compute instances",
+          "Hiding {metric} results from contributors",
+          "Removing all automated or peer verification steps",
+          "Allowing every team member to invent incompatible conventions"
         ],
-        "correct_answer": "Option B for medium question 11",
-        "explanation": "This is the explanation for medium question 11."
-      },
-      {
-        "id": "AWS_MEDIUM_012",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Aws be avoided? Question #12",
+        "correct_answer": "Clear standards around shared responsibility model, regions/AZs, and IAM least-privilege policies and using IAM roles instead of long-lived root/access keys on compute instances",
+        "explanation": "Scaling AWS depends on shared standards for shared responsibility model, regions/AZs, and IAM least-privilege policies and using IAM roles instead of long-lived root/access keys on compute instances.",
         "keywords": [
           "aws",
-          "intermediate",
-          "application"
+          "scaling"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "AWS_MEDIUM_013",
+        "id": "TECH_AWS_MED_08",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the performance considerations for Aws? Question #13",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "During a review of AWS deliverables, which question is most important to ask?",
         "options": [
-          "Option A for medium question 13",
-          "Option B for medium question 13",
-          "Option C for medium question 13",
-          "Option D for medium question 13"
+          "Does this satisfy using IAM roles instead of long-lived root/access keys on compute instances and measurably improve availability SLA and cloud cost efficiency?",
+          "How can we avoid documenting the rationale behind key choices?",
+          "Which verification steps can be skipped permanently?",
+          "Can we ship this without checking edge cases or requirements?"
         ],
-        "correct_answer": "Option B for medium question 13",
-        "explanation": "This is the explanation for medium question 13."
-      },
-      {
-        "id": "AWS_MEDIUM_014",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Aws compare to alternative approaches? Question #14",
+        "correct_answer": "Does this satisfy using IAM roles instead of long-lived root/access keys on compute instances and measurably improve availability SLA and cloud cost efficiency?",
+        "explanation": "Effective reviews verify adherence to using IAM roles instead of long-lived root/access keys on compute instances and impact on availability SLA and cloud cost efficiency.",
         "keywords": [
           "aws",
-          "intermediate",
-          "application"
+          "review"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "AWS_MEDIUM_015",
+        "id": "TECH_AWS_MED_09",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are common pitfalls when using Aws? Question #15",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which trade-off must practitioners manage regularly in AWS?",
         "options": [
-          "Option A for medium question 15",
-          "Option B for medium question 15",
-          "Option C for medium question 15",
-          "Option D for medium question 15"
+          "Choosing between accurate results and complete guesswork",
+          "Avoiding all collaboration with adjacent roles",
+          "Balancing delivery speed against using IAM roles instead of long-lived root/access keys on compute instances and availability SLA and cloud cost efficiency",
+          "Deciding whether to track any requirements at all"
         ],
-        "correct_answer": "Option B for medium question 15",
-        "explanation": "This is the explanation for medium question 15."
-      },
-      {
-        "id": "AWS_MEDIUM_016",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Aws integrate with other technologies? Question #16",
+        "correct_answer": "Balancing delivery speed against using IAM roles instead of long-lived root/access keys on compute instances and availability SLA and cloud cost efficiency",
+        "explanation": "Real-world AWS requires balancing speed with using IAM roles instead of long-lived root/access keys on compute instances and strong availability SLA and cloud cost efficiency.",
         "keywords": [
           "aws",
-          "intermediate",
-          "application"
+          "tradeoffs"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "AWS_MEDIUM_017",
+        "id": "TECH_AWS_MED_10",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Aws integrate with other technologies? Question #17",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What distinguishes an intermediate AWS practitioner from a beginner?",
         "options": [
-          "Option A for medium question 17",
-          "Option B for medium question 17",
-          "Option C for medium question 17",
-          "Option D for medium question 17"
+          "Memorizing buzzwords without applying them to real workflows",
+          "Applying one rigid template regardless of context",
+          "Fluency with VPC subnets/security groups, auto-scaling, S3 lifecycle policies, and CloudWatch and proactive handling of edge cases",
+          "Avoiding feedback so work appears complete faster"
         ],
-        "correct_answer": "Option B for medium question 17",
-        "explanation": "This is the explanation for medium question 17."
-      },
-      {
-        "id": "AWS_MEDIUM_018",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Aws in a real-world scenario? Question #18",
+        "correct_answer": "Fluency with VPC subnets/security groups, auto-scaling, S3 lifecycle policies, and CloudWatch and proactive handling of edge cases",
+        "explanation": "Intermediate practitioners apply VPC subnets/security groups, auto-scaling, S3 lifecycle policies, and CloudWatch thoughtfully to handle real-world edge cases.",
         "keywords": [
           "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_MEDIUM_019",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Aws? Question #19",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 19",
-          "Option B for medium question 19",
-          "Option C for medium question 19",
-          "Option D for medium question 19"
-        ],
-        "correct_answer": "Option B for medium question 19",
-        "explanation": "This is the explanation for medium question 19."
-      },
-      {
-        "id": "AWS_MEDIUM_020",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Aws? Question #20",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_MEDIUM_021",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Aws be avoided? Question #21",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 21",
-          "Option B for medium question 21",
-          "Option C for medium question 21",
-          "Option D for medium question 21"
-        ],
-        "correct_answer": "Option B for medium question 21",
-        "explanation": "This is the explanation for medium question 21."
-      },
-      {
-        "id": "AWS_MEDIUM_022",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Aws for better results? Question #22",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_MEDIUM_023",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Aws compare to alternative approaches? Question #23",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 23",
-          "Option B for medium question 23",
-          "Option C for medium question 23",
-          "Option D for medium question 23"
-        ],
-        "correct_answer": "Option B for medium question 23",
-        "explanation": "This is the explanation for medium question 23."
-      },
-      {
-        "id": "AWS_MEDIUM_024",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Aws for better results? Question #24",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_MEDIUM_025",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Aws? Question #25",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 25",
-          "Option B for medium question 25",
-          "Option C for medium question 25",
-          "Option D for medium question 25"
-        ],
-        "correct_answer": "Option B for medium question 25",
-        "explanation": "This is the explanation for medium question 25."
-      },
-      {
-        "id": "AWS_MEDIUM_026",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Aws for better results? Question #26",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_MEDIUM_027",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Aws? Question #27",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 27",
-          "Option B for medium question 27",
-          "Option C for medium question 27",
-          "Option D for medium question 27"
-        ],
-        "correct_answer": "Option B for medium question 27",
-        "explanation": "This is the explanation for medium question 27."
-      },
-      {
-        "id": "AWS_MEDIUM_028",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Aws? Question #28",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_MEDIUM_029",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Aws? Question #29",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 29",
-          "Option B for medium question 29",
-          "Option C for medium question 29",
-          "Option D for medium question 29"
-        ],
-        "correct_answer": "Option B for medium question 29",
-        "explanation": "This is the explanation for medium question 29."
-      },
-      {
-        "id": "AWS_MEDIUM_030",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Aws? Question #30",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_MEDIUM_031",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Aws compare to alternative approaches? Question #31",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 31",
-          "Option B for medium question 31",
-          "Option C for medium question 31",
-          "Option D for medium question 31"
-        ],
-        "correct_answer": "Option B for medium question 31",
-        "explanation": "This is the explanation for medium question 31."
-      },
-      {
-        "id": "AWS_MEDIUM_032",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Aws for better results? Question #32",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_MEDIUM_033",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Aws? Question #33",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 33",
-          "Option B for medium question 33",
-          "Option C for medium question 33",
-          "Option D for medium question 33"
-        ],
-        "correct_answer": "Option B for medium question 33",
-        "explanation": "This is the explanation for medium question 33."
-      },
-      {
-        "id": "AWS_MEDIUM_034",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Aws integrate with other technologies? Question #34",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_MEDIUM_035",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Aws for better results? Question #35",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 35",
-          "Option B for medium question 35",
-          "Option C for medium question 35",
-          "Option D for medium question 35"
-        ],
-        "correct_answer": "Option B for medium question 35",
-        "explanation": "This is the explanation for medium question 35."
-      },
-      {
-        "id": "AWS_MEDIUM_036",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Aws? Question #36",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_MEDIUM_037",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Aws? Question #37",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 37",
-          "Option B for medium question 37",
-          "Option C for medium question 37",
-          "Option D for medium question 37"
-        ],
-        "correct_answer": "Option B for medium question 37",
-        "explanation": "This is the explanation for medium question 37."
-      },
-      {
-        "id": "AWS_MEDIUM_038",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Aws integrate with other technologies? Question #38",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_MEDIUM_039",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Aws be avoided? Question #39",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 39",
-          "Option B for medium question 39",
-          "Option C for medium question 39",
-          "Option D for medium question 39"
-        ],
-        "correct_answer": "Option B for medium question 39",
-        "explanation": "This is the explanation for medium question 39."
-      },
-      {
-        "id": "AWS_MEDIUM_040",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Aws be avoided? Question #40",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_MEDIUM_041",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Aws? Question #41",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 41",
-          "Option B for medium question 41",
-          "Option C for medium question 41",
-          "Option D for medium question 41"
-        ],
-        "correct_answer": "Option B for medium question 41",
-        "explanation": "This is the explanation for medium question 41."
-      },
-      {
-        "id": "AWS_MEDIUM_042",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Aws? Question #42",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_MEDIUM_043",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Aws in a project? Question #43",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 43",
-          "Option B for medium question 43",
-          "Option C for medium question 43",
-          "Option D for medium question 43"
-        ],
-        "correct_answer": "Option B for medium question 43",
-        "explanation": "This is the explanation for medium question 43."
-      },
-      {
-        "id": "AWS_MEDIUM_044",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Aws? Question #44",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_MEDIUM_045",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Aws for better results? Question #45",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 45",
-          "Option B for medium question 45",
-          "Option C for medium question 45",
-          "Option D for medium question 45"
-        ],
-        "correct_answer": "Option B for medium question 45",
-        "explanation": "This is the explanation for medium question 45."
-      },
-      {
-        "id": "AWS_MEDIUM_046",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Aws? Question #46",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_MEDIUM_047",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Aws? Question #47",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 47",
-          "Option B for medium question 47",
-          "Option C for medium question 47",
-          "Option D for medium question 47"
-        ],
-        "correct_answer": "Option B for medium question 47",
-        "explanation": "This is the explanation for medium question 47."
-      },
-      {
-        "id": "AWS_MEDIUM_048",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Aws? Question #48",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_MEDIUM_049",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Aws integrate with other technologies? Question #49",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 49",
-          "Option B for medium question 49",
-          "Option C for medium question 49",
-          "Option D for medium question 49"
-        ],
-        "correct_answer": "Option B for medium question 49",
-        "explanation": "This is the explanation for medium question 49."
-      },
-      {
-        "id": "AWS_MEDIUM_050",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Aws? Question #50",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_MEDIUM_051",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Aws for better results? Question #51",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 51",
-          "Option B for medium question 51",
-          "Option C for medium question 51",
-          "Option D for medium question 51"
-        ],
-        "correct_answer": "Option B for medium question 51",
-        "explanation": "This is the explanation for medium question 51."
-      },
-      {
-        "id": "AWS_MEDIUM_052",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Aws in a project? Question #52",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_MEDIUM_053",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Aws? Question #53",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 53",
-          "Option B for medium question 53",
-          "Option C for medium question 53",
-          "Option D for medium question 53"
-        ],
-        "correct_answer": "Option B for medium question 53",
-        "explanation": "This is the explanation for medium question 53."
-      },
-      {
-        "id": "AWS_MEDIUM_054",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Aws integrate with other technologies? Question #54",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_MEDIUM_055",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Aws in a project? Question #55",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 55",
-          "Option B for medium question 55",
-          "Option C for medium question 55",
-          "Option D for medium question 55"
-        ],
-        "correct_answer": "Option B for medium question 55",
-        "explanation": "This is the explanation for medium question 55."
-      },
-      {
-        "id": "AWS_MEDIUM_056",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Aws in a project? Question #56",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_MEDIUM_057",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Aws? Question #57",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 57",
-          "Option B for medium question 57",
-          "Option C for medium question 57",
-          "Option D for medium question 57"
-        ],
-        "correct_answer": "Option B for medium question 57",
-        "explanation": "This is the explanation for medium question 57."
-      },
-      {
-        "id": "AWS_MEDIUM_058",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Aws in a project? Question #58",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_MEDIUM_059",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Aws? Question #59",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 59",
-          "Option B for medium question 59",
-          "Option C for medium question 59",
-          "Option D for medium question 59"
-        ],
-        "correct_answer": "Option B for medium question 59",
-        "explanation": "This is the explanation for medium question 59."
-      },
-      {
-        "id": "AWS_MEDIUM_060",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Aws? Question #60",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_MEDIUM_061",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Aws in a project? Question #61",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 61",
-          "Option B for medium question 61",
-          "Option C for medium question 61",
-          "Option D for medium question 61"
-        ],
-        "correct_answer": "Option B for medium question 61",
-        "explanation": "This is the explanation for medium question 61."
-      },
-      {
-        "id": "AWS_MEDIUM_062",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Aws? Question #62",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_MEDIUM_063",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Aws? Question #63",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 63",
-          "Option B for medium question 63",
-          "Option C for medium question 63",
-          "Option D for medium question 63"
-        ],
-        "correct_answer": "Option B for medium question 63",
-        "explanation": "This is the explanation for medium question 63."
-      },
-      {
-        "id": "AWS_MEDIUM_064",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Aws in a project? Question #64",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_MEDIUM_065",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Aws? Question #65",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 65",
-          "Option B for medium question 65",
-          "Option C for medium question 65",
-          "Option D for medium question 65"
-        ],
-        "correct_answer": "Option B for medium question 65",
-        "explanation": "This is the explanation for medium question 65."
-      },
-      {
-        "id": "AWS_MEDIUM_066",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Aws in a project? Question #66",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_MEDIUM_067",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Aws integrate with other technologies? Question #67",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 67",
-          "Option B for medium question 67",
-          "Option C for medium question 67",
-          "Option D for medium question 67"
-        ],
-        "correct_answer": "Option B for medium question 67",
-        "explanation": "This is the explanation for medium question 67."
-      },
-      {
-        "id": "AWS_MEDIUM_068",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Aws integrate with other technologies? Question #68",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_MEDIUM_069",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Aws? Question #69",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 69",
-          "Option B for medium question 69",
-          "Option C for medium question 69",
-          "Option D for medium question 69"
-        ],
-        "correct_answer": "Option B for medium question 69",
-        "explanation": "This is the explanation for medium question 69."
-      },
-      {
-        "id": "AWS_MEDIUM_070",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Aws? Question #70",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_MEDIUM_071",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Aws in a real-world scenario? Question #71",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 71",
-          "Option B for medium question 71",
-          "Option C for medium question 71",
-          "Option D for medium question 71"
-        ],
-        "correct_answer": "Option B for medium question 71",
-        "explanation": "This is the explanation for medium question 71."
-      },
-      {
-        "id": "AWS_MEDIUM_072",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Aws compare to alternative approaches? Question #72",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_MEDIUM_073",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Aws? Question #73",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 73",
-          "Option B for medium question 73",
-          "Option C for medium question 73",
-          "Option D for medium question 73"
-        ],
-        "correct_answer": "Option B for medium question 73",
-        "explanation": "This is the explanation for medium question 73."
-      },
-      {
-        "id": "AWS_MEDIUM_074",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Aws integrate with other technologies? Question #74",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_MEDIUM_075",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Aws in a real-world scenario? Question #75",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 75",
-          "Option B for medium question 75",
-          "Option C for medium question 75",
-          "Option D for medium question 75"
-        ],
-        "correct_answer": "Option B for medium question 75",
-        "explanation": "This is the explanation for medium question 75."
-      },
-      {
-        "id": "AWS_MEDIUM_076",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Aws? Question #76",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_MEDIUM_077",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Aws integrate with other technologies? Question #77",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 77",
-          "Option B for medium question 77",
-          "Option C for medium question 77",
-          "Option D for medium question 77"
-        ],
-        "correct_answer": "Option B for medium question 77",
-        "explanation": "This is the explanation for medium question 77."
-      },
-      {
-        "id": "AWS_MEDIUM_078",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Aws for better results? Question #78",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_MEDIUM_079",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Aws? Question #79",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 79",
-          "Option B for medium question 79",
-          "Option C for medium question 79",
-          "Option D for medium question 79"
-        ],
-        "correct_answer": "Option B for medium question 79",
-        "explanation": "This is the explanation for medium question 79."
-      },
-      {
-        "id": "AWS_MEDIUM_080",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Aws for better results? Question #80",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_MEDIUM_081",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Aws integrate with other technologies? Question #81",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 81",
-          "Option B for medium question 81",
-          "Option C for medium question 81",
-          "Option D for medium question 81"
-        ],
-        "correct_answer": "Option B for medium question 81",
-        "explanation": "This is the explanation for medium question 81."
-      },
-      {
-        "id": "AWS_MEDIUM_082",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Aws for better results? Question #82",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_MEDIUM_083",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Aws integrate with other technologies? Question #83",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 83",
-          "Option B for medium question 83",
-          "Option C for medium question 83",
-          "Option D for medium question 83"
-        ],
-        "correct_answer": "Option B for medium question 83",
-        "explanation": "This is the explanation for medium question 83."
-      },
-      {
-        "id": "AWS_MEDIUM_084",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Aws be avoided? Question #84",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_MEDIUM_085",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Aws compare to alternative approaches? Question #85",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 85",
-          "Option B for medium question 85",
-          "Option C for medium question 85",
-          "Option D for medium question 85"
-        ],
-        "correct_answer": "Option B for medium question 85",
-        "explanation": "This is the explanation for medium question 85."
-      },
-      {
-        "id": "AWS_MEDIUM_086",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Aws? Question #86",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_MEDIUM_087",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Aws? Question #87",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 87",
-          "Option B for medium question 87",
-          "Option C for medium question 87",
-          "Option D for medium question 87"
-        ],
-        "correct_answer": "Option B for medium question 87",
-        "explanation": "This is the explanation for medium question 87."
-      },
-      {
-        "id": "AWS_MEDIUM_088",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Aws? Question #88",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_MEDIUM_089",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Aws? Question #89",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 89",
-          "Option B for medium question 89",
-          "Option C for medium question 89",
-          "Option D for medium question 89"
-        ],
-        "correct_answer": "Option B for medium question 89",
-        "explanation": "This is the explanation for medium question 89."
-      },
-      {
-        "id": "AWS_MEDIUM_090",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Aws for better results? Question #90",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_MEDIUM_091",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Aws in a real-world scenario? Question #91",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 91",
-          "Option B for medium question 91",
-          "Option C for medium question 91",
-          "Option D for medium question 91"
-        ],
-        "correct_answer": "Option B for medium question 91",
-        "explanation": "This is the explanation for medium question 91."
-      },
-      {
-        "id": "AWS_MEDIUM_092",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Aws be avoided? Question #92",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_MEDIUM_093",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Aws? Question #93",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 93",
-          "Option B for medium question 93",
-          "Option C for medium question 93",
-          "Option D for medium question 93"
-        ],
-        "correct_answer": "Option B for medium question 93",
-        "explanation": "This is the explanation for medium question 93."
-      },
-      {
-        "id": "AWS_MEDIUM_094",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Aws for better results? Question #94",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_MEDIUM_095",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Aws compare to alternative approaches? Question #95",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 95",
-          "Option B for medium question 95",
-          "Option C for medium question 95",
-          "Option D for medium question 95"
-        ],
-        "correct_answer": "Option B for medium question 95",
-        "explanation": "This is the explanation for medium question 95."
-      },
-      {
-        "id": "AWS_MEDIUM_096",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Aws? Question #96",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_MEDIUM_097",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Aws compare to alternative approaches? Question #97",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 97",
-          "Option B for medium question 97",
-          "Option C for medium question 97",
-          "Option D for medium question 97"
-        ],
-        "correct_answer": "Option B for medium question 97",
-        "explanation": "This is the explanation for medium question 97."
-      },
-      {
-        "id": "AWS_MEDIUM_098",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Aws in a real-world scenario? Question #98",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_MEDIUM_099",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Aws be avoided? Question #99",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 99",
-          "Option B for medium question 99",
-          "Option C for medium question 99",
-          "Option D for medium question 99"
-        ],
-        "correct_answer": "Option B for medium question 99",
-        "explanation": "This is the explanation for medium question 99."
-      },
-      {
-        "id": "AWS_MEDIUM_100",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Aws? Question #100",
-        "keywords": [
-          "aws",
-          "intermediate",
-          "application"
+          "proficiency"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -3409,1401 +414,202 @@
     ],
     "advanced": [
       {
-        "id": "AWS_ADVANCED_001",
-        "type": "open",
+        "id": "TECH_AWS_ADV_01",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Aws technology. Question #1",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_002",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Aws implementations. Question #2",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_003",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Aws technology. Question #3",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_004",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Aws and their trade-offs. Question #4",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_005",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Aws in enterprise environments. Question #5",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_006",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Aws implementations. Question #6",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_007",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Aws technology. Question #7",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_008",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Aws. Question #8",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_009",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Aws technology. Question #9",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_010",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Aws technology. Question #10",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_011",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Aws in an organization. Question #11",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_012",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Aws in an organization. Question #12",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_013",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Aws and their trade-offs. Question #13",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_014",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Aws contributes to organizational success in complex scenarios. Question #14",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_015",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Aws in production systems. Question #15",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_016",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Aws technology. Question #16",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_017",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Aws in production systems. Question #17",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_018",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Aws and their trade-offs. Question #18",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_019",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Aws in production systems. Question #19",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_020",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Aws. Question #20",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_021",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Aws and related technologies. Question #21",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_022",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Aws. Question #22",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_023",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Aws in production systems. Question #23",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_024",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Aws and their trade-offs. Question #24",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_025",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Aws contributes to organizational success in complex scenarios. Question #25",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_026",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Aws. Question #26",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_027",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Aws in enterprise environments. Question #27",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_028",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Aws and their trade-offs. Question #28",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_029",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Aws. Question #29",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_030",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Aws. Question #30",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_031",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Aws contributes to organizational success in complex scenarios. Question #31",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_032",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Aws implementations. Question #32",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_033",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Aws implementations. Question #33",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_034",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Aws implementations. Question #34",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_035",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Aws and their trade-offs. Question #35",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_036",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Aws implementations. Question #36",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_037",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Aws in enterprise environments. Question #37",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_038",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Aws in enterprise environments. Question #38",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_039",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Aws. Question #39",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_040",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Aws. Question #40",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_041",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Aws contributes to organizational success in complex scenarios. Question #41",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_042",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Aws in production systems. Question #42",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_043",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Aws in production systems. Question #43",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_044",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Aws and related technologies. Question #44",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_045",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Aws. Question #45",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_046",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Aws and related technologies. Question #46",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_047",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Aws in enterprise environments. Question #47",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_048",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Aws. Question #48",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_049",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Aws contributes to organizational success in complex scenarios. Question #49",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_050",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Aws in an organization. Question #50",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_051",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Aws contributes to organizational success in complex scenarios. Question #51",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_052",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Aws. Question #52",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_053",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Aws technology. Question #53",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_054",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Aws in production systems. Question #54",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_055",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Aws and related technologies. Question #55",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_056",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Aws and related technologies. Question #56",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_057",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Aws contributes to organizational success in complex scenarios. Question #57",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_058",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Aws and related technologies. Question #58",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_059",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Aws in an organization. Question #59",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_060",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Aws in an organization. Question #60",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_061",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Aws implementations. Question #61",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_062",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Aws in production systems. Question #62",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which complex challenge is characteristic of senior-level AWS?",
+        "options": [
+          "Distinguishing cascading secondary symptoms from the primary failing component",
+          "Optimizing custom machine shapes, live migration behavior, and vpc peering",
+          "Designing multi-az fault tolerance, iam cross-account roles, and cost optimization",
+          "Eliminating flakiness from race conditions and parallelizing suites in ci"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_063",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Aws implementations. Question #63",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_064",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Aws. Question #64",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_065",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Aws and related technologies. Question #65",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_066",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Aws in production systems. Question #66",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_067",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Aws contributes to organizational success in complex scenarios. Question #67",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_068",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Aws and their trade-offs. Question #68",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_069",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Aws technology. Question #69",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_070",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Aws contributes to organizational success in complex scenarios. Question #70",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_071",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Aws technology. Question #71",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_072",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Aws contributes to organizational success in complex scenarios. Question #72",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_073",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Aws. Question #73",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_074",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Aws in high-volume applications. Question #74",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_075",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Aws in enterprise environments. Question #75",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_076",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Aws in high-volume applications. Question #76",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_077",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Aws contributes to organizational success in complex scenarios. Question #77",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_078",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Aws technology. Question #78",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_079",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Aws and their trade-offs. Question #79",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_080",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Aws and their trade-offs. Question #80",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_081",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Aws and their trade-offs. Question #81",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_082",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Aws implementations. Question #82",
+        "correct_answer": "Designing multi-az fault tolerance, iam cross-account roles, and cost optimization",
+        "explanation": "At an advanced level, AWS involves resolving designing multi-AZ fault tolerance, IAM cross-account roles, and cost optimization.",
         "keywords": [
           "aws",
           "advanced",
-          "strategic",
-          "complex"
+          "challenge"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "AWS_ADVANCED_083",
-        "type": "open",
+        "id": "TECH_AWS_ADV_02",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Aws. Question #83",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When confronted with designing multi-AZ fault tolerance, IAM cross-account roles, and cost optimization in AWS, what is the strongest architectural or strategic response?",
+        "options": [
+          "Apply temporary surface patches without measuring downstream effects",
+          "Add unmonitored complexity without clear ownership",
+          "Address root causes systematically using using IAM roles instead of long-lived root/access keys on compute instances and verify via availability SLA and cloud cost efficiency",
+          "Ignore the warning signs until a major failure forces an emergency halt"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_084",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Aws and related technologies. Question #84",
+        "correct_answer": "Address root causes systematically using using IAM roles instead of long-lived root/access keys on compute instances and verify via availability SLA and cloud cost efficiency",
+        "explanation": "Senior execution resolves designing multi-AZ fault tolerance, IAM cross-account roles, and cost optimization at the root while measuring availability SLA and cloud cost efficiency.",
         "keywords": [
           "aws",
-          "advanced",
-          "strategic",
-          "complex"
+          "strategy"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "AWS_ADVANCED_085",
-        "type": "open",
+        "id": "TECH_AWS_ADV_03",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Aws. Question #85",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "How does designing multi-AZ fault tolerance, IAM cross-account roles, and cost optimization impact overall outcomes if left unaddressed in AWS?",
+        "options": [
+          "It simplifies maintenance by removing guardrails",
+          "It only affects cosmetic details with zero operational risk",
+          "It automatically improves reliability over time",
+          "It degrades availability SLA and cloud cost efficiency and undermines deploying scalable cloud compute, storage, networking, and managed services on Amazon Web Services"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_086",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Aws in an organization. Question #86",
+        "correct_answer": "It degrades availability SLA and cloud cost efficiency and undermines deploying scalable cloud compute, storage, networking, and managed services on Amazon Web Services",
+        "explanation": "Unresolved designing multi-AZ fault tolerance, IAM cross-account roles, and cost optimization directly harms availability SLA and cloud cost efficiency and compromises deploying scalable cloud compute, storage, networking, and managed services on Amazon Web Services.",
         "keywords": [
           "aws",
-          "advanced",
-          "strategic",
-          "complex"
+          "risk"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "AWS_ADVANCED_087",
-        "type": "open",
+        "id": "TECH_AWS_ADV_04",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Aws technology. Question #87",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "In high-stakes environments, how should a lead practitioner govern AWS?",
+        "options": [
+          "Eliminate retrospectives to save meeting time",
+          "Mandate manual sign-offs for every minor change without automation",
+          "Optimize exclusively for short-term speed regardless of failure risk",
+          "Establish measurable guardrails around availability SLA and cloud cost efficiency and audit using IAM roles instead of long-lived root/access keys on compute instances"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_088",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Aws implementations. Question #88",
+        "correct_answer": "Establish measurable guardrails around availability SLA and cloud cost efficiency and audit using IAM roles instead of long-lived root/access keys on compute instances",
+        "explanation": "Strong governance pairs using IAM roles instead of long-lived root/access keys on compute instances with continuous tracking of availability SLA and cloud cost efficiency.",
         "keywords": [
           "aws",
-          "advanced",
-          "strategic",
-          "complex"
+          "governance"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "AWS_ADVANCED_089",
-        "type": "open",
+        "id": "TECH_AWS_ADV_05",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Aws in an organization. Question #89",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which advanced integration pattern elevates AWS across an organization?",
+        "options": [
+          "Combining VPC subnets/security groups, auto-scaling, S3 lifecycle policies, and CloudWatch with automated feedback loops on availability SLA and cloud cost efficiency",
+          "Siloing {name} knowledge with a single individual",
+          "Deferring all quality checks until after customer impact",
+          "Replacing structured standards with ad-hoc tribal knowledge"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_090",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Aws and their trade-offs. Question #90",
+        "correct_answer": "Combining VPC subnets/security groups, auto-scaling, S3 lifecycle policies, and CloudWatch with automated feedback loops on availability SLA and cloud cost efficiency",
+        "explanation": "High-maturity organizations connect VPC subnets/security groups, auto-scaling, S3 lifecycle policies, and CloudWatch to continuous availability SLA and cloud cost efficiency feedback.",
         "keywords": [
           "aws",
-          "advanced",
-          "strategic",
-          "complex"
+          "maturity"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "AWS_ADVANCED_091",
-        "type": "open",
+        "id": "TECH_AWS_ADV_06",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Aws implementations. Question #91",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When mentoring a team on AWS, which principle should you emphasize most?",
+        "options": [
+          "Treating symptoms quickly instead of investigating root causes",
+          "Using iam roles instead of long-lived root/access keys on compute instances as the safeguard against designing multi-AZ fault tolerance, IAM cross-account roles, and cost optimization",
+          "Avoiding cross-functional reviews to move faster",
+          "Never questioning legacy conventions even when requirements change"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_092",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Aws and their trade-offs. Question #92",
+        "correct_answer": "Using iam roles instead of long-lived root/access keys on compute instances as the safeguard against designing multi-AZ fault tolerance, IAM cross-account roles, and cost optimization",
+        "explanation": "Emphasizing using IAM roles instead of long-lived root/access keys on compute instances equips teams to prevent designing multi-AZ fault tolerance, IAM cross-account roles, and cost optimization.",
         "keywords": [
           "aws",
-          "advanced",
-          "strategic",
-          "complex"
+          "mentoring"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "AWS_ADVANCED_093",
-        "type": "open",
+        "id": "TECH_AWS_ADV_07",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Aws technology. Question #93",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "If two senior proposals for AWS conflict, how should you decide between them?",
+        "options": [
+          "Choose the newest trend without checking fit or risk",
+          "Avoid deciding and run both incompatible approaches simultaneously",
+          "Select whichever proposal has the longest slide deck",
+          "Evaluate both objectively against availability SLA and cloud cost efficiency, risks of designing multi-AZ fault tolerance, IAM cross-account roles, and cost optimization, and deploying scalable cloud compute, storage, networking, and managed services on Amazon Web Services"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_094",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Aws implementations. Question #94",
+        "correct_answer": "Evaluate both objectively against availability SLA and cloud cost efficiency, risks of designing multi-AZ fault tolerance, IAM cross-account roles, and cost optimization, and deploying scalable cloud compute, storage, networking, and managed services on Amazon Web Services",
+        "explanation": "Objective evaluation weighs availability SLA and cloud cost efficiency, designing multi-AZ fault tolerance, IAM cross-account roles, and cost optimization risk, and alignment with deploying scalable cloud compute, storage, networking, and managed services on Amazon Web Services.",
         "keywords": [
           "aws",
-          "advanced",
-          "strategic",
-          "complex"
+          "decision-making"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "AWS_ADVANCED_095",
-        "type": "open",
+        "id": "TECH_AWS_ADV_08",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Aws in an organization. Question #95",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "What is the subtle risk of over-engineering AWS?",
+        "options": [
+          "Achieving excessively clear documentation for new team members",
+          "Introducing unnecessary friction while failing to improve availability SLA and cloud cost efficiency or deploying scalable cloud compute, storage, networking, and managed services on Amazon Web Services",
+          "Reducing error rates faster than planned",
+          "Making workflows too simple and easy to maintain"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_096",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Aws in an organization. Question #96",
+        "correct_answer": "Introducing unnecessary friction while failing to improve availability SLA and cloud cost efficiency or deploying scalable cloud compute, storage, networking, and managed services on Amazon Web Services",
+        "explanation": "Over-engineering adds complexity without proportional gains in availability SLA and cloud cost efficiency or deploying scalable cloud compute, storage, networking, and managed services on Amazon Web Services.",
         "keywords": [
           "aws",
-          "advanced",
-          "strategic",
-          "complex"
+          "over-engineering"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "AWS_ADVANCED_097",
-        "type": "open",
+        "id": "TECH_AWS_ADV_09",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Aws and their trade-offs. Question #97",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "After an incident involving designing multi-AZ fault tolerance, IAM cross-account roles, and cost optimization in AWS, what should happen next?",
+        "options": [
+          "Hide the incident metrics so dashboards look unchanged",
+          "Conduct a blameless root-cause review and strengthen using IAM roles instead of long-lived root/access keys on compute instances",
+          "Blame a single contributor without improving the underlying workflow",
+          "Stop using {tools} altogether without a replacement plan"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_098",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Aws in enterprise environments. Question #98",
+        "correct_answer": "Conduct a blameless root-cause review and strengthen using IAM roles instead of long-lived root/access keys on compute instances",
+        "explanation": "Blameless postmortems turn designing multi-AZ fault tolerance, IAM cross-account roles, and cost optimization incidents into durable improvements in using IAM roles instead of long-lived root/access keys on compute instances.",
         "keywords": [
           "aws",
-          "advanced",
-          "strategic",
-          "complex"
+          "postmortem"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "AWS_ADVANCED_099",
-        "type": "open",
+        "id": "TECH_AWS_ADV_10",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Aws in high-volume applications. Question #99",
-        "keywords": [
-          "aws",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which outcome best demonstrates senior mastery of AWS?",
+        "options": [
+          "Ignoring evolving requirements once initial setup is finished",
+          "Requiring constant heroic firefighting to keep basic workflows alive",
+          "Delivering one-off results that cannot be repeated by the rest of the team",
+          "Sustaining high availability SLA and cloud cost efficiency at scale while proactively preventing designing multi-AZ fault tolerance, IAM cross-account roles, and cost optimization"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "AWS_ADVANCED_100",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Aws implementations. Question #100",
+        "correct_answer": "Sustaining high availability SLA and cloud cost efficiency at scale while proactively preventing designing multi-AZ fault tolerance, IAM cross-account roles, and cost optimization",
+        "explanation": "Senior mastery means repeatable excellence in availability SLA and cloud cost efficiency and resilience against designing multi-AZ fault tolerance, IAM cross-account roles, and cost optimization.",
         "keywords": [
           "aws",
-          "advanced",
-          "strategic",
-          "complex"
+          "senior-mastery"
         ],
         "track": "technical",
         "round_type": "mcq"

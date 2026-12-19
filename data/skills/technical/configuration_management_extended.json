@@ -1,1705 +1,209 @@
 {
-  "skill_name": "Configuration Management Extended",
-  "skill_id": "configuration_management_extended",
-  "description": "Comprehensive Configuration Management concepts and applications with extensive question coverage",
+  "skill_name": "Configuration Management",
+  "skill_id": "configuration_management",
+  "track": "technical",
+  "description": "Technical assessment questions for Configuration Management",
   "questions": {
     "easy": [
       {
-        "id": "CONF_EASY_001",
+        "id": "TECH_CONFIGURATION_MANAGEMENT_EASY_01",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which statement best describes Configuration Management? Question #1",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What is the primary purpose of Configuration Management?",
         "options": [
-          "Option A for question 1",
-          "Option B for question 1",
-          "Option C for question 1",
-          "Option D for question 1"
+          "Identifying technical threats, estimating likelihood/impact, and prioritizing controls",
+          "Preventing software defects through robust engineering processes and quality gates",
+          "Keeping server and software environments consistent and version-controlled",
+          "Supporting, securing, and automating apple macos devices in enterprise fleets"
         ],
-        "correct_answer": "Option A for question 1",
-        "explanation": "This is the explanation for question 1."
-      },
-      {
-        "id": "CONF_EASY_002",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Configuration Management? Question #2",
+        "correct_answer": "Keeping server and software environments consistent and version-controlled",
+        "explanation": "Configuration Management focuses on keeping server and software environments consistent and version-controlled.",
         "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
+          "configuration_management",
+          "fundamentals",
+          "purpose"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_EASY_003",
+        "id": "TECH_CONFIGURATION_MANAGEMENT_EASY_02",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the main advantage of using Configuration Management? Question #3",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which tools, elements, or concepts are most directly associated with Configuration Management?",
         "options": [
-          "Option A for question 3",
-          "Option B for question 3",
-          "Option C for question 3",
-          "Option D for question 3"
+          "bash, chmod/chown, ps/top, grep, and systemd",
+          "Spark SQL, DataFrames, RDDs, and Executors",
+          "Ansible, Chef, Puppet, and versioned config",
+          "C/C++, GPIO, Interrupts (ISR), and UART/SPI/I2C"
         ],
-        "correct_answer": "Option A for question 3",
-        "explanation": "This is the explanation for question 3."
-      },
-      {
-        "id": "CONF_EASY_004",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Configuration Management benefit software development? Question #4",
+        "correct_answer": "Ansible, Chef, Puppet, and versioned config",
+        "explanation": "Configuration Management commonly relies on Ansible, Chef, Puppet, and versioned config.",
         "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
+          "configuration_management",
+          "tools",
+          "basics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_EASY_005",
+        "id": "TECH_CONFIGURATION_MANAGEMENT_EASY_03",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What are the basic components of Configuration Management? Question #5",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which foundational concept is central to understanding Configuration Management?",
         "options": [
-          "Option A for question 5",
-          "Option B for question 5",
-          "Option C for question 5",
-          "Option D for question 5"
+          "Eliminating configuration drift between dev, staging, and production",
+          "Actors, components, pawns, gamemode, and blueprint visual scripting",
+          "Gameobjects, components, prefabs, and update/fixedupdate lifecycles",
+          "1-based matrix indexing and element-wise (.* vs *) operators"
         ],
-        "correct_answer": "Option A for question 5",
-        "explanation": "This is the explanation for question 5."
-      },
-      {
-        "id": "CONF_EASY_006",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Configuration Management? Question #6",
+        "correct_answer": "Eliminating configuration drift between dev, staging, and production",
+        "explanation": "A core foundation of Configuration Management is eliminating configuration drift between dev, staging, and production.",
         "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
+          "configuration_management",
+          "core",
+          "concept"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_EASY_007",
+        "id": "TECH_CONFIGURATION_MANAGEMENT_EASY_04",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "In which scenario would you typically use Configuration Management? Question #7",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which practice is recommended as a standard best practice in Configuration Management?",
         "options": [
-          "Option A for question 7",
-          "Option B for question 7",
-          "Option C for question 7",
-          "Option D for question 7"
+          "Validating required environment variables on app startup and never committing secrets",
+          "Using structured excel tables and xlookup/index-match instead of fragile hardcoded ranges",
+          "Logging every maintenance action and root-causing recurring equipment faults",
+          "Treating all environment configuration as code in git with peer review"
         ],
-        "correct_answer": "Option A for question 7",
-        "explanation": "This is the explanation for question 7."
-      },
-      {
-        "id": "CONF_EASY_008",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Configuration Management? Question #8",
+        "correct_answer": "Treating all environment configuration as code in git with peer review",
+        "explanation": "In Configuration Management, treating all environment configuration as code in Git with peer review helps ensure consistent, reliable outcomes.",
         "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
+          "configuration_management",
+          "best-practice"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_EASY_009",
+        "id": "TECH_CONFIGURATION_MANAGEMENT_EASY_05",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "In which scenario would you typically use Configuration Management? Question #9",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which metric or standard is commonly tracked to evaluate success in Configuration Management?",
         "options": [
-          "Option A for question 9",
-          "Option B for question 9",
-          "Option C for question 9",
-          "Option D for question 9"
+          "Configuration drift incidents",
+          "Worst-case task response time",
+          "Ltifr (lost time injury frequency rate)",
+          "Cache locality and frame/execution latency"
         ],
-        "correct_answer": "Option A for question 9",
-        "explanation": "This is the explanation for question 9."
-      },
-      {
-        "id": "CONF_EASY_010",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Configuration Management? Question #10",
+        "correct_answer": "Configuration drift incidents",
+        "explanation": "Configuration drift incidents is a standard indicator used to assess Configuration Management.",
         "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
+          "configuration_management",
+          "metrics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_EASY_011",
+        "id": "TECH_CONFIGURATION_MANAGEMENT_EASY_06",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the main advantage of using Configuration Management? Question #11",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When starting a task involving Configuration Management, what should you prioritize first?",
         "options": [
-          "Option A for question 11",
-          "Option B for question 11",
-          "Option C for question 11",
-          "Option D for question 11"
+          "Skipping validation and ignoring configuration drift incidents",
+          "Applying random changes without checking requirements or inputs",
+          "Replacing Ansible, Chef, Puppet, and versioned config with unverified manual guesswork",
+          "Understanding eliminating configuration drift between dev, staging, and production and applying treating all environment configuration as code in Git with peer review"
         ],
-        "correct_answer": "Option A for question 11",
-        "explanation": "This is the explanation for question 11."
-      },
-      {
-        "id": "CONF_EASY_012",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Configuration Management? Question #12",
+        "correct_answer": "Understanding eliminating configuration drift between dev, staging, and production and applying treating all environment configuration as code in Git with peer review",
+        "explanation": "Effective work in Configuration Management starts with understanding eliminating configuration drift between dev, staging, and production and following treating all environment configuration as code in Git with peer review.",
         "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
+          "configuration_management",
+          "getting-started"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_EASY_013",
+        "id": "TECH_CONFIGURATION_MANAGEMENT_EASY_07",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of these is a common use case for Configuration Management? Question #13",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "In a team setting, why is Configuration Management valuable?",
         "options": [
-          "Option A for question 13",
-          "Option B for question 13",
-          "Option C for question 13",
-          "Option D for question 13"
+          "It guarantees zero planning is ever required on a project",
+          "It directly supports keeping server and software environments consistent and version-controlled",
+          "It replaces all testing, verification, and peer review",
+          "It eliminates the need for any communication or documentation"
         ],
-        "correct_answer": "Option A for question 13",
-        "explanation": "This is the explanation for question 13."
-      },
-      {
-        "id": "CONF_EASY_014",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Configuration Management stand for? Question #14",
+        "correct_answer": "It directly supports keeping server and software environments consistent and version-controlled",
+        "explanation": "Teams rely on Configuration Management specifically because it enables keeping server and software environments consistent and version-controlled.",
         "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
+          "configuration_management",
+          "team-value"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_EASY_015",
+        "id": "TECH_CONFIGURATION_MANAGEMENT_EASY_08",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the basic concept of Configuration Management? Question #15",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which statement accurately describes a basic building block of Configuration Management?",
         "options": [
-          "Option A for question 15",
-          "Option B for question 15",
-          "Option C for question 15",
-          "Option D for question 15"
+          "It operates without any structured rules, inputs, or feedback",
+          "It combines Ansible, Chef, Puppet, and versioned config to achieve keeping server and software environments consistent and version-controlled",
+          "It avoids Ansible, Chef, Puppet, and versioned config completely in favor of undocumented shortcuts",
+          "It is only useful when configuration drift incidents is completely ignored"
         ],
-        "correct_answer": "Option A for question 15",
-        "explanation": "This is the explanation for question 15."
-      },
-      {
-        "id": "CONF_EASY_016",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Configuration Management? Question #16",
+        "correct_answer": "It combines Ansible, Chef, Puppet, and versioned config to achieve keeping server and software environments consistent and version-controlled",
+        "explanation": "Configuration Management uses Ansible, Chef, Puppet, and versioned config in a structured way to achieve keeping server and software environments consistent and version-controlled.",
         "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
+          "configuration_management",
+          "building-blocks"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_EASY_017",
+        "id": "TECH_CONFIGURATION_MANAGEMENT_EASY_09",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which statement best describes Configuration Management? Question #17",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What indicates a healthy baseline implementation of Configuration Management?",
         "options": [
-          "Option A for question 17",
-          "Option B for question 17",
-          "Option C for question 17",
-          "Option D for question 17"
+          "Consistent use of treating all environment configuration as code in Git with peer review with positive configuration drift incidents",
+          "Leaving configurations and expectations undocumented",
+          "Bypassing quality checks to rush initial delivery",
+          "Frequent ad-hoc fixes without tracking root causes"
         ],
-        "correct_answer": "Option A for question 17",
-        "explanation": "This is the explanation for question 17."
-      },
-      {
-        "id": "CONF_EASY_018",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Configuration Management? Question #18",
+        "correct_answer": "Consistent use of treating all environment configuration as code in Git with peer review with positive configuration drift incidents",
+        "explanation": "A strong baseline in Configuration Management demonstrates treating all environment configuration as code in Git with peer review and healthy configuration drift incidents.",
         "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
+          "configuration_management",
+          "baseline"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_EASY_019",
+        "id": "TECH_CONFIGURATION_MANAGEMENT_EASY_10",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of these is a common use case for Configuration Management? Question #19",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which of the following would be considered a common beginner mistake in Configuration Management?",
         "options": [
-          "Option A for question 19",
-          "Option B for question 19",
-          "Option C for question 19",
-          "Option D for question 19"
-        ],
-        "correct_answer": "Option A for question 19",
-        "explanation": "This is the explanation for question 19."
-      },
-      {
-        "id": "CONF_EASY_020",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Configuration Management? Question #20",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_021",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Configuration Management? Question #21",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 21",
-          "Option B for question 21",
-          "Option C for question 21",
-          "Option D for question 21"
-        ],
-        "correct_answer": "Option A for question 21",
-        "explanation": "This is the explanation for question 21."
-      },
-      {
-        "id": "CONF_EASY_022",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Configuration Management? Question #22",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_023",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Configuration Management benefit software development? Question #23",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 23",
-          "Option B for question 23",
-          "Option C for question 23",
-          "Option D for question 23"
-        ],
-        "correct_answer": "Option A for question 23",
-        "explanation": "This is the explanation for question 23."
-      },
-      {
-        "id": "CONF_EASY_024",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Configuration Management? Question #24",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_025",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Configuration Management benefit software development? Question #25",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 25",
-          "Option B for question 25",
-          "Option C for question 25",
-          "Option D for question 25"
-        ],
-        "correct_answer": "Option A for question 25",
-        "explanation": "This is the explanation for question 25."
-      },
-      {
-        "id": "CONF_EASY_026",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Configuration Management? Question #26",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_027",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Configuration Management? Question #27",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 27",
-          "Option B for question 27",
-          "Option C for question 27",
-          "Option D for question 27"
-        ],
-        "correct_answer": "Option A for question 27",
-        "explanation": "This is the explanation for question 27."
-      },
-      {
-        "id": "CONF_EASY_028",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Configuration Management? Question #28",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_029",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Configuration Management? Question #29",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 29",
-          "Option B for question 29",
-          "Option C for question 29",
-          "Option D for question 29"
-        ],
-        "correct_answer": "Option A for question 29",
-        "explanation": "This is the explanation for question 29."
-      },
-      {
-        "id": "CONF_EASY_030",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Configuration Management? Question #30",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_031",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Configuration Management? Question #31",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 31",
-          "Option B for question 31",
-          "Option C for question 31",
-          "Option D for question 31"
-        ],
-        "correct_answer": "Option A for question 31",
-        "explanation": "This is the explanation for question 31."
-      },
-      {
-        "id": "CONF_EASY_032",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Configuration Management stand for? Question #32",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_033",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Configuration Management? Question #33",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 33",
-          "Option B for question 33",
-          "Option C for question 33",
-          "Option D for question 33"
-        ],
-        "correct_answer": "Option A for question 33",
-        "explanation": "This is the explanation for question 33."
-      },
-      {
-        "id": "CONF_EASY_034",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Configuration Management? Question #34",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_035",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Configuration Management? Question #35",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 35",
-          "Option B for question 35",
-          "Option C for question 35",
-          "Option D for question 35"
-        ],
-        "correct_answer": "Option A for question 35",
-        "explanation": "This is the explanation for question 35."
-      },
-      {
-        "id": "CONF_EASY_036",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Configuration Management? Question #36",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_037",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Configuration Management stand for? Question #37",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 37",
-          "Option B for question 37",
-          "Option C for question 37",
-          "Option D for question 37"
-        ],
-        "correct_answer": "Option A for question 37",
-        "explanation": "This is the explanation for question 37."
-      },
-      {
-        "id": "CONF_EASY_038",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Configuration Management? Question #38",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_039",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Configuration Management stand for? Question #39",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 39",
-          "Option B for question 39",
-          "Option C for question 39",
-          "Option D for question 39"
-        ],
-        "correct_answer": "Option A for question 39",
-        "explanation": "This is the explanation for question 39."
-      },
-      {
-        "id": "CONF_EASY_040",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Configuration Management benefit software development? Question #40",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_041",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Configuration Management? Question #41",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 41",
-          "Option B for question 41",
-          "Option C for question 41",
-          "Option D for question 41"
-        ],
-        "correct_answer": "Option A for question 41",
-        "explanation": "This is the explanation for question 41."
-      },
-      {
-        "id": "CONF_EASY_042",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Configuration Management? Question #42",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_043",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Configuration Management? Question #43",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 43",
-          "Option B for question 43",
-          "Option C for question 43",
-          "Option D for question 43"
-        ],
-        "correct_answer": "Option A for question 43",
-        "explanation": "This is the explanation for question 43."
-      },
-      {
-        "id": "CONF_EASY_044",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Configuration Management? Question #44",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_045",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Configuration Management? Question #45",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 45",
-          "Option B for question 45",
-          "Option C for question 45",
-          "Option D for question 45"
-        ],
-        "correct_answer": "Option A for question 45",
-        "explanation": "This is the explanation for question 45."
-      },
-      {
-        "id": "CONF_EASY_046",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Configuration Management? Question #46",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_047",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Configuration Management? Question #47",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 47",
-          "Option B for question 47",
-          "Option C for question 47",
-          "Option D for question 47"
-        ],
-        "correct_answer": "Option A for question 47",
-        "explanation": "This is the explanation for question 47."
-      },
-      {
-        "id": "CONF_EASY_048",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Configuration Management stand for? Question #48",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_049",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Configuration Management? Question #49",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 49",
-          "Option B for question 49",
-          "Option C for question 49",
-          "Option D for question 49"
-        ],
-        "correct_answer": "Option A for question 49",
-        "explanation": "This is the explanation for question 49."
-      },
-      {
-        "id": "CONF_EASY_050",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Configuration Management? Question #50",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_051",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Configuration Management? Question #51",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 51",
-          "Option B for question 51",
-          "Option C for question 51",
-          "Option D for question 51"
-        ],
-        "correct_answer": "Option A for question 51",
-        "explanation": "This is the explanation for question 51."
-      },
-      {
-        "id": "CONF_EASY_052",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Configuration Management benefit software development? Question #52",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_053",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Configuration Management? Question #53",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 53",
-          "Option B for question 53",
-          "Option C for question 53",
-          "Option D for question 53"
-        ],
-        "correct_answer": "Option A for question 53",
-        "explanation": "This is the explanation for question 53."
-      },
-      {
-        "id": "CONF_EASY_054",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Configuration Management? Question #54",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_055",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Configuration Management? Question #55",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 55",
-          "Option B for question 55",
-          "Option C for question 55",
-          "Option D for question 55"
-        ],
-        "correct_answer": "Option A for question 55",
-        "explanation": "This is the explanation for question 55."
-      },
-      {
-        "id": "CONF_EASY_056",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Configuration Management? Question #56",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_057",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Configuration Management? Question #57",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 57",
-          "Option B for question 57",
-          "Option C for question 57",
-          "Option D for question 57"
-        ],
-        "correct_answer": "Option A for question 57",
-        "explanation": "This is the explanation for question 57."
-      },
-      {
-        "id": "CONF_EASY_058",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Configuration Management? Question #58",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_059",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Configuration Management? Question #59",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 59",
-          "Option B for question 59",
-          "Option C for question 59",
-          "Option D for question 59"
-        ],
-        "correct_answer": "Option A for question 59",
-        "explanation": "This is the explanation for question 59."
-      },
-      {
-        "id": "CONF_EASY_060",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Configuration Management? Question #60",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_061",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Configuration Management? Question #61",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 61",
-          "Option B for question 61",
-          "Option C for question 61",
-          "Option D for question 61"
-        ],
-        "correct_answer": "Option A for question 61",
-        "explanation": "This is the explanation for question 61."
-      },
-      {
-        "id": "CONF_EASY_062",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Configuration Management? Question #62",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_063",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Configuration Management stand for? Question #63",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 63",
-          "Option B for question 63",
-          "Option C for question 63",
-          "Option D for question 63"
-        ],
-        "correct_answer": "Option A for question 63",
-        "explanation": "This is the explanation for question 63."
-      },
-      {
-        "id": "CONF_EASY_064",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Configuration Management? Question #64",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_065",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Configuration Management? Question #65",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 65",
-          "Option B for question 65",
-          "Option C for question 65",
-          "Option D for question 65"
-        ],
-        "correct_answer": "Option A for question 65",
-        "explanation": "This is the explanation for question 65."
-      },
-      {
-        "id": "CONF_EASY_066",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Configuration Management? Question #66",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_067",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Configuration Management? Question #67",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 67",
-          "Option B for question 67",
-          "Option C for question 67",
-          "Option D for question 67"
-        ],
-        "correct_answer": "Option A for question 67",
-        "explanation": "This is the explanation for question 67."
-      },
-      {
-        "id": "CONF_EASY_068",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Configuration Management? Question #68",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_069",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Configuration Management? Question #69",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 69",
-          "Option B for question 69",
-          "Option C for question 69",
-          "Option D for question 69"
-        ],
-        "correct_answer": "Option A for question 69",
-        "explanation": "This is the explanation for question 69."
-      },
-      {
-        "id": "CONF_EASY_070",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Configuration Management benefit software development? Question #70",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_071",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Configuration Management? Question #71",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 71",
-          "Option B for question 71",
-          "Option C for question 71",
-          "Option D for question 71"
-        ],
-        "correct_answer": "Option A for question 71",
-        "explanation": "This is the explanation for question 71."
-      },
-      {
-        "id": "CONF_EASY_072",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Configuration Management? Question #72",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_073",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Configuration Management? Question #73",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 73",
-          "Option B for question 73",
-          "Option C for question 73",
-          "Option D for question 73"
-        ],
-        "correct_answer": "Option A for question 73",
-        "explanation": "This is the explanation for question 73."
-      },
-      {
-        "id": "CONF_EASY_074",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Configuration Management? Question #74",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_075",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Configuration Management? Question #75",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 75",
-          "Option B for question 75",
-          "Option C for question 75",
-          "Option D for question 75"
-        ],
-        "correct_answer": "Option A for question 75",
-        "explanation": "This is the explanation for question 75."
-      },
-      {
-        "id": "CONF_EASY_076",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Configuration Management benefit software development? Question #76",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_077",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Configuration Management? Question #77",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 77",
-          "Option B for question 77",
-          "Option C for question 77",
-          "Option D for question 77"
-        ],
-        "correct_answer": "Option A for question 77",
-        "explanation": "This is the explanation for question 77."
-      },
-      {
-        "id": "CONF_EASY_078",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Configuration Management? Question #78",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_079",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Configuration Management? Question #79",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 79",
-          "Option B for question 79",
-          "Option C for question 79",
-          "Option D for question 79"
-        ],
-        "correct_answer": "Option A for question 79",
-        "explanation": "This is the explanation for question 79."
-      },
-      {
-        "id": "CONF_EASY_080",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Configuration Management? Question #80",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_081",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Configuration Management? Question #81",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 81",
-          "Option B for question 81",
-          "Option C for question 81",
-          "Option D for question 81"
-        ],
-        "correct_answer": "Option A for question 81",
-        "explanation": "This is the explanation for question 81."
-      },
-      {
-        "id": "CONF_EASY_082",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Configuration Management? Question #82",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_083",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Configuration Management? Question #83",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 83",
-          "Option B for question 83",
-          "Option C for question 83",
-          "Option D for question 83"
-        ],
-        "correct_answer": "Option A for question 83",
-        "explanation": "This is the explanation for question 83."
-      },
-      {
-        "id": "CONF_EASY_084",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Configuration Management? Question #84",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_085",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Configuration Management? Question #85",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 85",
-          "Option B for question 85",
-          "Option C for question 85",
-          "Option D for question 85"
-        ],
-        "correct_answer": "Option A for question 85",
-        "explanation": "This is the explanation for question 85."
-      },
-      {
-        "id": "CONF_EASY_086",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Configuration Management? Question #86",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_087",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Configuration Management? Question #87",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 87",
-          "Option B for question 87",
-          "Option C for question 87",
-          "Option D for question 87"
-        ],
-        "correct_answer": "Option A for question 87",
-        "explanation": "This is the explanation for question 87."
-      },
-      {
-        "id": "CONF_EASY_088",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Configuration Management? Question #88",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_089",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Configuration Management? Question #89",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 89",
-          "Option B for question 89",
-          "Option C for question 89",
-          "Option D for question 89"
-        ],
-        "correct_answer": "Option A for question 89",
-        "explanation": "This is the explanation for question 89."
-      },
-      {
-        "id": "CONF_EASY_090",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Configuration Management? Question #90",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_091",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Configuration Management? Question #91",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 91",
-          "Option B for question 91",
-          "Option C for question 91",
-          "Option D for question 91"
-        ],
-        "correct_answer": "Option A for question 91",
-        "explanation": "This is the explanation for question 91."
-      },
-      {
-        "id": "CONF_EASY_092",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Configuration Management? Question #92",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_093",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Configuration Management stand for? Question #93",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 93",
-          "Option B for question 93",
-          "Option C for question 93",
-          "Option D for question 93"
-        ],
-        "correct_answer": "Option A for question 93",
-        "explanation": "This is the explanation for question 93."
-      },
-      {
-        "id": "CONF_EASY_094",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Configuration Management? Question #94",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_095",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Configuration Management? Question #95",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 95",
-          "Option B for question 95",
-          "Option C for question 95",
-          "Option D for question 95"
-        ],
-        "correct_answer": "Option A for question 95",
-        "explanation": "This is the explanation for question 95."
-      },
-      {
-        "id": "CONF_EASY_096",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Configuration Management? Question #96",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_097",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Configuration Management? Question #97",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 97",
-          "Option B for question 97",
-          "Option C for question 97",
-          "Option D for question 97"
-        ],
-        "correct_answer": "Option A for question 97",
-        "explanation": "This is the explanation for question 97."
-      },
-      {
-        "id": "CONF_EASY_098",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Configuration Management? Question #98",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_EASY_099",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Configuration Management benefit software development? Question #99",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 99",
-          "Option B for question 99",
-          "Option C for question 99",
-          "Option D for question 99"
-        ],
-        "correct_answer": "Option A for question 99",
-        "explanation": "This is the explanation for question 99."
-      },
-      {
-        "id": "CONF_EASY_100",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Configuration Management benefit software development? Question #100",
-        "keywords": [
-          "configuration management",
-          "basic",
-          "fundamental"
+          "Neglecting eliminating configuration drift between dev, staging, and production and failing to apply treating all environment configuration as code in Git with peer review",
+          "Carefully utilizing Ansible, Chef, Puppet, and versioned config according to established standards",
+          "Aligning deliverables with keeping server and software environments consistent and version-controlled",
+          "Monitoring configuration drift incidents to confirm outcomes"
+        ],
+        "correct_answer": "Neglecting eliminating configuration drift between dev, staging, and production and failing to apply treating all environment configuration as code in Git with peer review",
+        "explanation": "Beginners often overlook eliminating configuration drift between dev, staging, and production or skip treating all environment configuration as code in Git with peer review, causing preventable errors.",
+        "keywords": [
+          "configuration_management",
+          "mistakes"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -1707,1701 +211,202 @@
     ],
     "medium": [
       {
-        "id": "CONF_MEDIUM_001",
+        "id": "TECH_CONFIGURATION_MANAGEMENT_MED_01",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How would you implement Configuration Management in a real-world scenario? Question #1",
+        "question": "Which intermediate technique or mechanism is essential for effective Configuration Management?",
+        "options": [
+          "Versioning, lifecycle rules, server-side encryption (sse), and presigned urls",
+          "Idempotent playbooks, inventory grouping, and encrypted secrets (vault)",
+          "Schema transformation, idempotent webhook consumers, and retry with exponential backoff",
+          "Automated testing gates, blue-green/canary deployments, and immutable infrastructure"
+        ],
+        "correct_answer": "Idempotent playbooks, inventory grouping, and encrypted secrets (vault)",
+        "explanation": "At an intermediate level, Configuration Management requires mastering idempotent playbooks, inventory grouping, and encrypted secrets (Vault).",
         "keywords": [
-          "configuration management",
+          "configuration_management",
           "intermediate",
-          "application"
+          "technique"
         ],
         "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 1",
-          "Option B for medium question 1",
-          "Option C for medium question 1",
-          "Option D for medium question 1"
-        ],
-        "correct_answer": "Option B for medium question 1",
-        "explanation": "This is the explanation for medium question 1."
+        "round_type": "mcq"
       },
       {
-        "id": "CONF_MEDIUM_002",
-        "type": "open",
+        "id": "TECH_CONFIGURATION_MANAGEMENT_MED_02",
+        "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Configuration Management compare to alternative approaches? Question #2",
+        "question": "When applying Configuration Management to a real project, how does idempotent playbooks help?",
+        "options": [
+          "It removes the need to measure configuration drift incidents",
+          "It intentionally increases complexity with no measurable benefit",
+          "It improves reliability and supports keeping server and software environments consistent and version-controlled",
+          "It prevents other team members from reviewing your work"
+        ],
+        "correct_answer": "It improves reliability and supports keeping server and software environments consistent and version-controlled",
+        "explanation": "Using idempotent playbooks strengthens execution and directly supports keeping server and software environments consistent and version-controlled.",
         "keywords": [
-          "configuration management",
-          "intermediate",
+          "configuration_management",
           "application"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_MEDIUM_003",
+        "id": "TECH_CONFIGURATION_MANAGEMENT_MED_03",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the key challenges when working with Configuration Management? Question #3",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "If quality drops during a Configuration Management workflow, what is the most effective diagnostic step?",
         "options": [
-          "Option A for medium question 3",
-          "Option B for medium question 3",
-          "Option C for medium question 3",
-          "Option D for medium question 3"
+          "Proceed to final delivery without investigating the cause",
+          "Review how Ansible, Chef, Puppet, and versioned config are applied and verify configuration drift incidents",
+          "Ignore edge cases since they rarely occur in testing",
+          "Disable logging and metrics to speed up execution"
         ],
-        "correct_answer": "Option B for medium question 3",
-        "explanation": "This is the explanation for medium question 3."
-      },
-      {
-        "id": "CONF_MEDIUM_004",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Configuration Management integrate with other technologies? Question #4",
+        "correct_answer": "Review how Ansible, Chef, Puppet, and versioned config are applied and verify configuration drift incidents",
+        "explanation": "Checking Ansible, Chef, Puppet, and versioned config usage and configuration drift incidents quickly isolates where Configuration Management is failing.",
         "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
+          "configuration_management",
+          "diagnostics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_MEDIUM_005",
+        "id": "TECH_CONFIGURATION_MANAGEMENT_MED_04",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "In what situations should Configuration Management be avoided? Question #5",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "How do Ansible, Chef, Puppet, and versioned config relate to idempotent playbooks in Configuration Management?",
         "options": [
-          "Option A for medium question 5",
-          "Option B for medium question 5",
-          "Option C for medium question 5",
-          "Option D for medium question 5"
+          "They are mutually exclusive and cannot be used together",
+          "Ansible, Chef, Puppet, and versioned config provide the concrete foundation for executing idempotent playbooks",
+          "Neither has any impact on project outcomes",
+          "Ansible, Chef, Puppet, and versioned config only apply after idempotent playbooks is removed"
         ],
-        "correct_answer": "Option B for medium question 5",
-        "explanation": "This is the explanation for medium question 5."
-      },
-      {
-        "id": "CONF_MEDIUM_006",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Configuration Management? Question #6",
+        "correct_answer": "Ansible, Chef, Puppet, and versioned config provide the concrete foundation for executing idempotent playbooks",
+        "explanation": "Practitioners use Ansible, Chef, Puppet, and versioned config to implement idempotent playbooks effectively.",
         "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
+          "configuration_management",
+          "integration"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_MEDIUM_007",
+        "id": "TECH_CONFIGURATION_MANAGEMENT_MED_05",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Configuration Management integrate with other technologies? Question #7",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which approach best prevents recurring mistakes in Configuration Management?",
         "options": [
-          "Option A for medium question 7",
-          "Option B for medium question 7",
-          "Option C for medium question 7",
-          "Option D for medium question 7"
+          "Standardizing treating all environment configuration as code in Git with peer review and tracking configuration drift incidents consistently",
+          "Skipping peer review whenever timelines are tight",
+          "Making undocumented changes directly in final deliverables",
+          "Relying solely on memory during high-pressure deadlines"
         ],
-        "correct_answer": "Option B for medium question 7",
-        "explanation": "This is the explanation for medium question 7."
-      },
-      {
-        "id": "CONF_MEDIUM_008",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Configuration Management for better results? Question #8",
+        "correct_answer": "Standardizing treating all environment configuration as code in Git with peer review and tracking configuration drift incidents consistently",
+        "explanation": "Consistent treating all environment configuration as code in Git with peer review paired with configuration drift incidents tracking prevents repeat defects.",
         "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
+          "configuration_management",
+          "quality"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_MEDIUM_009",
+        "id": "TECH_CONFIGURATION_MANAGEMENT_MED_06",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Configuration Management integrate with other technologies? Question #9",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which scenario shows proper intermediate mastery of Configuration Management?",
         "options": [
-          "Option A for medium question 9",
-          "Option B for medium question 9",
-          "Option C for medium question 9",
-          "Option D for medium question 9"
+          "Optimizing vanity outputs while ignoring core stakeholder needs",
+          "Applying idempotent playbooks, inventory grouping, and encrypted secrets (Vault) while upholding treating all environment configuration as code in Git with peer review",
+          "Working in isolation without validating assumptions",
+          "Copying unverified templates without adapting them to requirements"
         ],
-        "correct_answer": "Option B for medium question 9",
-        "explanation": "This is the explanation for medium question 9."
-      },
-      {
-        "id": "CONF_MEDIUM_010",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Configuration Management? Question #10",
+        "correct_answer": "Applying idempotent playbooks, inventory grouping, and encrypted secrets (Vault) while upholding treating all environment configuration as code in Git with peer review",
+        "explanation": "Intermediate proficiency combines idempotent playbooks, inventory grouping, and encrypted secrets (Vault) with treating all environment configuration as code in Git with peer review.",
         "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
+          "configuration_management",
+          "mastery"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_MEDIUM_011",
+        "id": "TECH_CONFIGURATION_MANAGEMENT_MED_07",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "In what situations should Configuration Management be avoided? Question #11",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When scaling Configuration Management across a growing team, what becomes most critical?",
         "options": [
-          "Option A for medium question 11",
-          "Option B for medium question 11",
-          "Option C for medium question 11",
-          "Option D for medium question 11"
+          "Hiding {metric} results from contributors",
+          "Removing all automated or peer verification steps",
+          "Clear standards around eliminating configuration drift between dev, staging, and production and treating all environment configuration as code in Git with peer review",
+          "Allowing every team member to invent incompatible conventions"
         ],
-        "correct_answer": "Option B for medium question 11",
-        "explanation": "This is the explanation for medium question 11."
-      },
-      {
-        "id": "CONF_MEDIUM_012",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Configuration Management be avoided? Question #12",
+        "correct_answer": "Clear standards around eliminating configuration drift between dev, staging, and production and treating all environment configuration as code in Git with peer review",
+        "explanation": "Scaling Configuration Management depends on shared standards for eliminating configuration drift between dev, staging, and production and treating all environment configuration as code in Git with peer review.",
         "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
+          "configuration_management",
+          "scaling"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_MEDIUM_013",
+        "id": "TECH_CONFIGURATION_MANAGEMENT_MED_08",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "In what situations should Configuration Management be avoided? Question #13",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "During a review of Configuration Management deliverables, which question is most important to ask?",
         "options": [
-          "Option A for medium question 13",
-          "Option B for medium question 13",
-          "Option C for medium question 13",
-          "Option D for medium question 13"
+          "How can we avoid documenting the rationale behind key choices?",
+          "Can we ship this without checking edge cases or requirements?",
+          "Does this satisfy treating all environment configuration as code in Git with peer review and measurably improve configuration drift incidents?",
+          "Which verification steps can be skipped permanently?"
         ],
-        "correct_answer": "Option B for medium question 13",
-        "explanation": "This is the explanation for medium question 13."
-      },
-      {
-        "id": "CONF_MEDIUM_014",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Configuration Management? Question #14",
+        "correct_answer": "Does this satisfy treating all environment configuration as code in Git with peer review and measurably improve configuration drift incidents?",
+        "explanation": "Effective reviews verify adherence to treating all environment configuration as code in Git with peer review and impact on configuration drift incidents.",
         "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
+          "configuration_management",
+          "review"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_MEDIUM_015",
+        "id": "TECH_CONFIGURATION_MANAGEMENT_MED_09",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are common pitfalls when using Configuration Management? Question #15",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which trade-off must practitioners manage regularly in Configuration Management?",
         "options": [
-          "Option A for medium question 15",
-          "Option B for medium question 15",
-          "Option C for medium question 15",
-          "Option D for medium question 15"
+          "Balancing delivery speed against treating all environment configuration as code in Git with peer review and configuration drift incidents",
+          "Choosing between accurate results and complete guesswork",
+          "Avoiding all collaboration with adjacent roles",
+          "Deciding whether to track any requirements at all"
         ],
-        "correct_answer": "Option B for medium question 15",
-        "explanation": "This is the explanation for medium question 15."
-      },
-      {
-        "id": "CONF_MEDIUM_016",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Configuration Management? Question #16",
+        "correct_answer": "Balancing delivery speed against treating all environment configuration as code in Git with peer review and configuration drift incidents",
+        "explanation": "Real-world Configuration Management requires balancing speed with treating all environment configuration as code in Git with peer review and strong configuration drift incidents.",
         "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
+          "configuration_management",
+          "tradeoffs"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_MEDIUM_017",
+        "id": "TECH_CONFIGURATION_MANAGEMENT_MED_10",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How can you optimize Configuration Management for better results? Question #17",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What distinguishes an intermediate Configuration Management practitioner from a beginner?",
         "options": [
-          "Option A for medium question 17",
-          "Option B for medium question 17",
-          "Option C for medium question 17",
-          "Option D for medium question 17"
-        ],
-        "correct_answer": "Option B for medium question 17",
-        "explanation": "This is the explanation for medium question 17."
-      },
-      {
-        "id": "CONF_MEDIUM_018",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Configuration Management? Question #18",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_019",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Configuration Management? Question #19",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 19",
-          "Option B for medium question 19",
-          "Option C for medium question 19",
-          "Option D for medium question 19"
-        ],
-        "correct_answer": "Option B for medium question 19",
-        "explanation": "This is the explanation for medium question 19."
-      },
-      {
-        "id": "CONF_MEDIUM_020",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Configuration Management for better results? Question #20",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_021",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Configuration Management in a project? Question #21",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 21",
-          "Option B for medium question 21",
-          "Option C for medium question 21",
-          "Option D for medium question 21"
-        ],
-        "correct_answer": "Option B for medium question 21",
-        "explanation": "This is the explanation for medium question 21."
-      },
-      {
-        "id": "CONF_MEDIUM_022",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Configuration Management? Question #22",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_023",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Configuration Management for better results? Question #23",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 23",
-          "Option B for medium question 23",
-          "Option C for medium question 23",
-          "Option D for medium question 23"
-        ],
-        "correct_answer": "Option B for medium question 23",
-        "explanation": "This is the explanation for medium question 23."
-      },
-      {
-        "id": "CONF_MEDIUM_024",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Configuration Management be avoided? Question #24",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_025",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Configuration Management integrate with other technologies? Question #25",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 25",
-          "Option B for medium question 25",
-          "Option C for medium question 25",
-          "Option D for medium question 25"
-        ],
-        "correct_answer": "Option B for medium question 25",
-        "explanation": "This is the explanation for medium question 25."
-      },
-      {
-        "id": "CONF_MEDIUM_026",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Configuration Management for better results? Question #26",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_027",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Configuration Management be avoided? Question #27",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 27",
-          "Option B for medium question 27",
-          "Option C for medium question 27",
-          "Option D for medium question 27"
-        ],
-        "correct_answer": "Option B for medium question 27",
-        "explanation": "This is the explanation for medium question 27."
-      },
-      {
-        "id": "CONF_MEDIUM_028",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Configuration Management compare to alternative approaches? Question #28",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_029",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Configuration Management in a real-world scenario? Question #29",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 29",
-          "Option B for medium question 29",
-          "Option C for medium question 29",
-          "Option D for medium question 29"
-        ],
-        "correct_answer": "Option B for medium question 29",
-        "explanation": "This is the explanation for medium question 29."
-      },
-      {
-        "id": "CONF_MEDIUM_030",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Configuration Management in a project? Question #30",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_031",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Configuration Management in a project? Question #31",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 31",
-          "Option B for medium question 31",
-          "Option C for medium question 31",
-          "Option D for medium question 31"
-        ],
-        "correct_answer": "Option B for medium question 31",
-        "explanation": "This is the explanation for medium question 31."
-      },
-      {
-        "id": "CONF_MEDIUM_032",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Configuration Management integrate with other technologies? Question #32",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_033",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Configuration Management in a real-world scenario? Question #33",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 33",
-          "Option B for medium question 33",
-          "Option C for medium question 33",
-          "Option D for medium question 33"
-        ],
-        "correct_answer": "Option B for medium question 33",
-        "explanation": "This is the explanation for medium question 33."
-      },
-      {
-        "id": "CONF_MEDIUM_034",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Configuration Management? Question #34",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_035",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Configuration Management? Question #35",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 35",
-          "Option B for medium question 35",
-          "Option C for medium question 35",
-          "Option D for medium question 35"
-        ],
-        "correct_answer": "Option B for medium question 35",
-        "explanation": "This is the explanation for medium question 35."
-      },
-      {
-        "id": "CONF_MEDIUM_036",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Configuration Management in a project? Question #36",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_037",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Configuration Management in a real-world scenario? Question #37",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 37",
-          "Option B for medium question 37",
-          "Option C for medium question 37",
-          "Option D for medium question 37"
-        ],
-        "correct_answer": "Option B for medium question 37",
-        "explanation": "This is the explanation for medium question 37."
-      },
-      {
-        "id": "CONF_MEDIUM_038",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Configuration Management in a project? Question #38",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_039",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Configuration Management in a project? Question #39",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 39",
-          "Option B for medium question 39",
-          "Option C for medium question 39",
-          "Option D for medium question 39"
-        ],
-        "correct_answer": "Option B for medium question 39",
-        "explanation": "This is the explanation for medium question 39."
-      },
-      {
-        "id": "CONF_MEDIUM_040",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Configuration Management integrate with other technologies? Question #40",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_041",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Configuration Management? Question #41",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 41",
-          "Option B for medium question 41",
-          "Option C for medium question 41",
-          "Option D for medium question 41"
-        ],
-        "correct_answer": "Option B for medium question 41",
-        "explanation": "This is the explanation for medium question 41."
-      },
-      {
-        "id": "CONF_MEDIUM_042",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Configuration Management? Question #42",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_043",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Configuration Management for better results? Question #43",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 43",
-          "Option B for medium question 43",
-          "Option C for medium question 43",
-          "Option D for medium question 43"
-        ],
-        "correct_answer": "Option B for medium question 43",
-        "explanation": "This is the explanation for medium question 43."
-      },
-      {
-        "id": "CONF_MEDIUM_044",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Configuration Management? Question #44",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_045",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Configuration Management? Question #45",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 45",
-          "Option B for medium question 45",
-          "Option C for medium question 45",
-          "Option D for medium question 45"
-        ],
-        "correct_answer": "Option B for medium question 45",
-        "explanation": "This is the explanation for medium question 45."
-      },
-      {
-        "id": "CONF_MEDIUM_046",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Configuration Management in a real-world scenario? Question #46",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_047",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Configuration Management compare to alternative approaches? Question #47",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 47",
-          "Option B for medium question 47",
-          "Option C for medium question 47",
-          "Option D for medium question 47"
-        ],
-        "correct_answer": "Option B for medium question 47",
-        "explanation": "This is the explanation for medium question 47."
-      },
-      {
-        "id": "CONF_MEDIUM_048",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Configuration Management for better results? Question #48",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_049",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Configuration Management? Question #49",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 49",
-          "Option B for medium question 49",
-          "Option C for medium question 49",
-          "Option D for medium question 49"
-        ],
-        "correct_answer": "Option B for medium question 49",
-        "explanation": "This is the explanation for medium question 49."
-      },
-      {
-        "id": "CONF_MEDIUM_050",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Configuration Management in a real-world scenario? Question #50",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_051",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Configuration Management in a project? Question #51",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 51",
-          "Option B for medium question 51",
-          "Option C for medium question 51",
-          "Option D for medium question 51"
-        ],
-        "correct_answer": "Option B for medium question 51",
-        "explanation": "This is the explanation for medium question 51."
-      },
-      {
-        "id": "CONF_MEDIUM_052",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Configuration Management integrate with other technologies? Question #52",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_053",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Configuration Management? Question #53",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 53",
-          "Option B for medium question 53",
-          "Option C for medium question 53",
-          "Option D for medium question 53"
-        ],
-        "correct_answer": "Option B for medium question 53",
-        "explanation": "This is the explanation for medium question 53."
-      },
-      {
-        "id": "CONF_MEDIUM_054",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Configuration Management for better results? Question #54",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_055",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Configuration Management in a real-world scenario? Question #55",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 55",
-          "Option B for medium question 55",
-          "Option C for medium question 55",
-          "Option D for medium question 55"
-        ],
-        "correct_answer": "Option B for medium question 55",
-        "explanation": "This is the explanation for medium question 55."
-      },
-      {
-        "id": "CONF_MEDIUM_056",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Configuration Management integrate with other technologies? Question #56",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_057",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Configuration Management in a project? Question #57",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 57",
-          "Option B for medium question 57",
-          "Option C for medium question 57",
-          "Option D for medium question 57"
-        ],
-        "correct_answer": "Option B for medium question 57",
-        "explanation": "This is the explanation for medium question 57."
-      },
-      {
-        "id": "CONF_MEDIUM_058",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Configuration Management integrate with other technologies? Question #58",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_059",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Configuration Management? Question #59",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 59",
-          "Option B for medium question 59",
-          "Option C for medium question 59",
-          "Option D for medium question 59"
-        ],
-        "correct_answer": "Option B for medium question 59",
-        "explanation": "This is the explanation for medium question 59."
-      },
-      {
-        "id": "CONF_MEDIUM_060",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Configuration Management? Question #60",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_061",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Configuration Management? Question #61",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 61",
-          "Option B for medium question 61",
-          "Option C for medium question 61",
-          "Option D for medium question 61"
-        ],
-        "correct_answer": "Option B for medium question 61",
-        "explanation": "This is the explanation for medium question 61."
-      },
-      {
-        "id": "CONF_MEDIUM_062",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Configuration Management in a project? Question #62",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_063",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Configuration Management? Question #63",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 63",
-          "Option B for medium question 63",
-          "Option C for medium question 63",
-          "Option D for medium question 63"
-        ],
-        "correct_answer": "Option B for medium question 63",
-        "explanation": "This is the explanation for medium question 63."
-      },
-      {
-        "id": "CONF_MEDIUM_064",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Configuration Management be avoided? Question #64",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_065",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Configuration Management? Question #65",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 65",
-          "Option B for medium question 65",
-          "Option C for medium question 65",
-          "Option D for medium question 65"
-        ],
-        "correct_answer": "Option B for medium question 65",
-        "explanation": "This is the explanation for medium question 65."
-      },
-      {
-        "id": "CONF_MEDIUM_066",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Configuration Management in a project? Question #66",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_067",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Configuration Management in a real-world scenario? Question #67",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 67",
-          "Option B for medium question 67",
-          "Option C for medium question 67",
-          "Option D for medium question 67"
-        ],
-        "correct_answer": "Option B for medium question 67",
-        "explanation": "This is the explanation for medium question 67."
-      },
-      {
-        "id": "CONF_MEDIUM_068",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Configuration Management? Question #68",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_069",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Configuration Management? Question #69",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 69",
-          "Option B for medium question 69",
-          "Option C for medium question 69",
-          "Option D for medium question 69"
-        ],
-        "correct_answer": "Option B for medium question 69",
-        "explanation": "This is the explanation for medium question 69."
-      },
-      {
-        "id": "CONF_MEDIUM_070",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Configuration Management compare to alternative approaches? Question #70",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_071",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Configuration Management? Question #71",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 71",
-          "Option B for medium question 71",
-          "Option C for medium question 71",
-          "Option D for medium question 71"
-        ],
-        "correct_answer": "Option B for medium question 71",
-        "explanation": "This is the explanation for medium question 71."
-      },
-      {
-        "id": "CONF_MEDIUM_072",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Configuration Management? Question #72",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_073",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Configuration Management in a project? Question #73",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 73",
-          "Option B for medium question 73",
-          "Option C for medium question 73",
-          "Option D for medium question 73"
-        ],
-        "correct_answer": "Option B for medium question 73",
-        "explanation": "This is the explanation for medium question 73."
-      },
-      {
-        "id": "CONF_MEDIUM_074",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Configuration Management? Question #74",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_075",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Configuration Management? Question #75",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 75",
-          "Option B for medium question 75",
-          "Option C for medium question 75",
-          "Option D for medium question 75"
-        ],
-        "correct_answer": "Option B for medium question 75",
-        "explanation": "This is the explanation for medium question 75."
-      },
-      {
-        "id": "CONF_MEDIUM_076",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Configuration Management in a real-world scenario? Question #76",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_077",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Configuration Management compare to alternative approaches? Question #77",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 77",
-          "Option B for medium question 77",
-          "Option C for medium question 77",
-          "Option D for medium question 77"
-        ],
-        "correct_answer": "Option B for medium question 77",
-        "explanation": "This is the explanation for medium question 77."
-      },
-      {
-        "id": "CONF_MEDIUM_078",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Configuration Management in a real-world scenario? Question #78",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_079",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Configuration Management compare to alternative approaches? Question #79",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 79",
-          "Option B for medium question 79",
-          "Option C for medium question 79",
-          "Option D for medium question 79"
-        ],
-        "correct_answer": "Option B for medium question 79",
-        "explanation": "This is the explanation for medium question 79."
-      },
-      {
-        "id": "CONF_MEDIUM_080",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Configuration Management? Question #80",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_081",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Configuration Management in a real-world scenario? Question #81",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 81",
-          "Option B for medium question 81",
-          "Option C for medium question 81",
-          "Option D for medium question 81"
-        ],
-        "correct_answer": "Option B for medium question 81",
-        "explanation": "This is the explanation for medium question 81."
-      },
-      {
-        "id": "CONF_MEDIUM_082",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Configuration Management compare to alternative approaches? Question #82",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_083",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Configuration Management integrate with other technologies? Question #83",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 83",
-          "Option B for medium question 83",
-          "Option C for medium question 83",
-          "Option D for medium question 83"
-        ],
-        "correct_answer": "Option B for medium question 83",
-        "explanation": "This is the explanation for medium question 83."
-      },
-      {
-        "id": "CONF_MEDIUM_084",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Configuration Management in a real-world scenario? Question #84",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_085",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Configuration Management integrate with other technologies? Question #85",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 85",
-          "Option B for medium question 85",
-          "Option C for medium question 85",
-          "Option D for medium question 85"
-        ],
-        "correct_answer": "Option B for medium question 85",
-        "explanation": "This is the explanation for medium question 85."
-      },
-      {
-        "id": "CONF_MEDIUM_086",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Configuration Management in a project? Question #86",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_087",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Configuration Management? Question #87",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 87",
-          "Option B for medium question 87",
-          "Option C for medium question 87",
-          "Option D for medium question 87"
-        ],
-        "correct_answer": "Option B for medium question 87",
-        "explanation": "This is the explanation for medium question 87."
-      },
-      {
-        "id": "CONF_MEDIUM_088",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Configuration Management? Question #88",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_089",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Configuration Management in a project? Question #89",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 89",
-          "Option B for medium question 89",
-          "Option C for medium question 89",
-          "Option D for medium question 89"
-        ],
-        "correct_answer": "Option B for medium question 89",
-        "explanation": "This is the explanation for medium question 89."
-      },
-      {
-        "id": "CONF_MEDIUM_090",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Configuration Management integrate with other technologies? Question #90",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_091",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Configuration Management in a project? Question #91",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 91",
-          "Option B for medium question 91",
-          "Option C for medium question 91",
-          "Option D for medium question 91"
-        ],
-        "correct_answer": "Option B for medium question 91",
-        "explanation": "This is the explanation for medium question 91."
-      },
-      {
-        "id": "CONF_MEDIUM_092",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Configuration Management in a real-world scenario? Question #92",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_093",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Configuration Management integrate with other technologies? Question #93",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 93",
-          "Option B for medium question 93",
-          "Option C for medium question 93",
-          "Option D for medium question 93"
-        ],
-        "correct_answer": "Option B for medium question 93",
-        "explanation": "This is the explanation for medium question 93."
-      },
-      {
-        "id": "CONF_MEDIUM_094",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Configuration Management integrate with other technologies? Question #94",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_095",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Configuration Management? Question #95",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 95",
-          "Option B for medium question 95",
-          "Option C for medium question 95",
-          "Option D for medium question 95"
-        ],
-        "correct_answer": "Option B for medium question 95",
-        "explanation": "This is the explanation for medium question 95."
-      },
-      {
-        "id": "CONF_MEDIUM_096",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Configuration Management in a project? Question #96",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_097",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Configuration Management in a real-world scenario? Question #97",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 97",
-          "Option B for medium question 97",
-          "Option C for medium question 97",
-          "Option D for medium question 97"
-        ],
-        "correct_answer": "Option B for medium question 97",
-        "explanation": "This is the explanation for medium question 97."
-      },
-      {
-        "id": "CONF_MEDIUM_098",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Configuration Management for better results? Question #98",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_MEDIUM_099",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Configuration Management integrate with other technologies? Question #99",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 99",
-          "Option B for medium question 99",
-          "Option C for medium question 99",
-          "Option D for medium question 99"
-        ],
-        "correct_answer": "Option B for medium question 99",
-        "explanation": "This is the explanation for medium question 99."
-      },
-      {
-        "id": "CONF_MEDIUM_100",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Configuration Management? Question #100",
-        "keywords": [
-          "configuration management",
-          "intermediate",
-          "application"
+          "Applying one rigid template regardless of context",
+          "Memorizing buzzwords without applying them to real workflows",
+          "Fluency with idempotent playbooks, inventory grouping, and encrypted secrets (Vault) and proactive handling of edge cases",
+          "Avoiding feedback so work appears complete faster"
+        ],
+        "correct_answer": "Fluency with idempotent playbooks, inventory grouping, and encrypted secrets (Vault) and proactive handling of edge cases",
+        "explanation": "Intermediate practitioners apply idempotent playbooks, inventory grouping, and encrypted secrets (Vault) thoughtfully to handle real-world edge cases.",
+        "keywords": [
+          "configuration_management",
+          "proficiency"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -3409,1401 +414,202 @@
     ],
     "advanced": [
       {
-        "id": "CONF_ADVANCED_001",
-        "type": "open",
+        "id": "TECH_CONFIGURATION_MANAGEMENT_ADV_01",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Configuration Management in enterprise environments. Question #1",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_002",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Configuration Management in enterprise environments. Question #2",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_003",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Configuration Management implementations. Question #3",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_004",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Configuration Management in high-volume applications. Question #4",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_005",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Configuration Management. Question #5",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_006",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Configuration Management and related technologies. Question #6",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_007",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Configuration Management technology. Question #7",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_008",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Configuration Management and their trade-offs. Question #8",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_009",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Configuration Management in an organization. Question #9",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_010",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Configuration Management in an organization. Question #10",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_011",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Configuration Management in enterprise environments. Question #11",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_012",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Configuration Management and their trade-offs. Question #12",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_013",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Configuration Management. Question #13",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_014",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Configuration Management. Question #14",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_015",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Configuration Management in an organization. Question #15",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_016",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Configuration Management contributes to organizational success in complex scenarios. Question #16",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_017",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Configuration Management in enterprise environments. Question #17",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_018",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Configuration Management in high-volume applications. Question #18",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_019",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Configuration Management in an organization. Question #19",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_020",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Configuration Management in an organization. Question #20",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_021",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Configuration Management and related technologies. Question #21",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_022",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Configuration Management and their trade-offs. Question #22",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_023",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Configuration Management and their trade-offs. Question #23",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_024",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Configuration Management and related technologies. Question #24",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_025",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Configuration Management in high-volume applications. Question #25",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_026",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Configuration Management in an organization. Question #26",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_027",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Configuration Management in an organization. Question #27",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_028",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Configuration Management and their trade-offs. Question #28",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_029",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Configuration Management. Question #29",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_030",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Configuration Management technology. Question #30",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_031",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Configuration Management in an organization. Question #31",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_032",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Configuration Management in production systems. Question #32",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_033",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Configuration Management in an organization. Question #33",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_034",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Configuration Management in enterprise environments. Question #34",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_035",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Configuration Management in high-volume applications. Question #35",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_036",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Configuration Management. Question #36",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_037",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Configuration Management. Question #37",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_038",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Configuration Management implementations. Question #38",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_039",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Configuration Management contributes to organizational success in complex scenarios. Question #39",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_040",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Configuration Management. Question #40",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_041",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Configuration Management implementations. Question #41",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_042",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Configuration Management. Question #42",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_043",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Configuration Management in an organization. Question #43",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_044",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Configuration Management technology. Question #44",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_045",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Configuration Management and their trade-offs. Question #45",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_046",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Configuration Management in an organization. Question #46",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_047",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Configuration Management in high-volume applications. Question #47",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_048",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Configuration Management implementations. Question #48",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_049",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Configuration Management technology. Question #49",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_050",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Configuration Management and related technologies. Question #50",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_051",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Configuration Management in an organization. Question #51",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_052",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Configuration Management contributes to organizational success in complex scenarios. Question #52",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_053",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Configuration Management technology. Question #53",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_054",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Configuration Management and related technologies. Question #54",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_055",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Configuration Management. Question #55",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_056",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Configuration Management contributes to organizational success in complex scenarios. Question #56",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_057",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Configuration Management in high-volume applications. Question #57",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_058",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Configuration Management in production systems. Question #58",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_059",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Configuration Management in enterprise environments. Question #59",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_060",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Configuration Management in an organization. Question #60",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_061",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Configuration Management technology. Question #61",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_062",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Configuration Management and related technologies. Question #62",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_063",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Configuration Management in enterprise environments. Question #63",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_064",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Configuration Management in high-volume applications. Question #64",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_065",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Configuration Management in high-volume applications. Question #65",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_066",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Configuration Management in production systems. Question #66",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_067",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Configuration Management in an organization. Question #67",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_068",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Configuration Management in enterprise environments. Question #68",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_069",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Configuration Management implementations. Question #69",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_070",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Configuration Management. Question #70",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_071",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Configuration Management in high-volume applications. Question #71",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_072",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Configuration Management technology. Question #72",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_073",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Configuration Management and related technologies. Question #73",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_074",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Configuration Management in enterprise environments. Question #74",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_075",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Configuration Management contributes to organizational success in complex scenarios. Question #75",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_076",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Configuration Management in high-volume applications. Question #76",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_077",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Configuration Management in an organization. Question #77",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_078",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Configuration Management in an organization. Question #78",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_079",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Configuration Management in production systems. Question #79",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_080",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Configuration Management implementations. Question #80",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_081",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Configuration Management contributes to organizational success in complex scenarios. Question #81",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which complex challenge is characteristic of senior-level Configuration Management?",
+        "options": [
+          "Preventing stress concentrations, thermal expansion binding, and assembly stack-up errors",
+          "Orchestrating rolling config updates safely across thousands of nodes",
+          "Scaling tests with selenium grid and handling shadow dom/iframes reliably",
+          "Optimizing typeclass implicits/givens and avoiding jvm serialization bottlenecks"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_082",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Configuration Management implementations. Question #82",
+        "correct_answer": "Orchestrating rolling config updates safely across thousands of nodes",
+        "explanation": "At an advanced level, Configuration Management involves resolving orchestrating rolling config updates safely across thousands of nodes.",
         "keywords": [
-          "configuration management",
+          "configuration_management",
           "advanced",
-          "strategic",
-          "complex"
+          "challenge"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_ADVANCED_083",
-        "type": "open",
+        "id": "TECH_CONFIGURATION_MANAGEMENT_ADV_02",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Configuration Management and their trade-offs. Question #83",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When confronted with orchestrating rolling config updates safely across thousands of nodes in Configuration Management, what is the strongest architectural or strategic response?",
+        "options": [
+          "Add unmonitored complexity without clear ownership",
+          "Ignore the warning signs until a major failure forces an emergency halt",
+          "Apply temporary surface patches without measuring downstream effects",
+          "Address root causes systematically using treating all environment configuration as code in Git with peer review and verify via configuration drift incidents"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_084",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Configuration Management contributes to organizational success in complex scenarios. Question #84",
+        "correct_answer": "Address root causes systematically using treating all environment configuration as code in Git with peer review and verify via configuration drift incidents",
+        "explanation": "Senior execution resolves orchestrating rolling config updates safely across thousands of nodes at the root while measuring configuration drift incidents.",
         "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
+          "configuration_management",
+          "strategy"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_ADVANCED_085",
-        "type": "open",
+        "id": "TECH_CONFIGURATION_MANAGEMENT_ADV_03",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Configuration Management in high-volume applications. Question #85",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "How does orchestrating rolling config updates safely across thousands of nodes impact overall outcomes if left unaddressed in Configuration Management?",
+        "options": [
+          "It degrades configuration drift incidents and undermines keeping server and software environments consistent and version-controlled",
+          "It simplifies maintenance by removing guardrails",
+          "It only affects cosmetic details with zero operational risk",
+          "It automatically improves reliability over time"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_086",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Configuration Management technology. Question #86",
+        "correct_answer": "It degrades configuration drift incidents and undermines keeping server and software environments consistent and version-controlled",
+        "explanation": "Unresolved orchestrating rolling config updates safely across thousands of nodes directly harms configuration drift incidents and compromises keeping server and software environments consistent and version-controlled.",
         "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
+          "configuration_management",
+          "risk"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_ADVANCED_087",
-        "type": "open",
+        "id": "TECH_CONFIGURATION_MANAGEMENT_ADV_04",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Configuration Management in high-volume applications. Question #87",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "In high-stakes environments, how should a lead practitioner govern Configuration Management?",
+        "options": [
+          "Establish measurable guardrails around configuration drift incidents and audit treating all environment configuration as code in Git with peer review",
+          "Mandate manual sign-offs for every minor change without automation",
+          "Optimize exclusively for short-term speed regardless of failure risk",
+          "Eliminate retrospectives to save meeting time"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_088",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Configuration Management in high-volume applications. Question #88",
+        "correct_answer": "Establish measurable guardrails around configuration drift incidents and audit treating all environment configuration as code in Git with peer review",
+        "explanation": "Strong governance pairs treating all environment configuration as code in Git with peer review with continuous tracking of configuration drift incidents.",
         "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
+          "configuration_management",
+          "governance"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_ADVANCED_089",
-        "type": "open",
+        "id": "TECH_CONFIGURATION_MANAGEMENT_ADV_05",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Explain the complex interactions between Configuration Management and related technologies. Question #89",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which advanced integration pattern elevates Configuration Management across an organization?",
+        "options": [
+          "Combining idempotent playbooks, inventory grouping, and encrypted secrets (Vault) with automated feedback loops on configuration drift incidents",
+          "Replacing structured standards with ad-hoc tribal knowledge",
+          "Deferring all quality checks until after customer impact",
+          "Siloing {name} knowledge with a single individual"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_090",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Configuration Management technology. Question #90",
+        "correct_answer": "Combining idempotent playbooks, inventory grouping, and encrypted secrets (Vault) with automated feedback loops on configuration drift incidents",
+        "explanation": "High-maturity organizations connect idempotent playbooks, inventory grouping, and encrypted secrets (Vault) to continuous configuration drift incidents feedback.",
         "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
+          "configuration_management",
+          "maturity"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_ADVANCED_091",
-        "type": "open",
+        "id": "TECH_CONFIGURATION_MANAGEMENT_ADV_06",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Configuration Management technology. Question #91",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When mentoring a team on Configuration Management, which principle should you emphasize most?",
+        "options": [
+          "Treating all environment configuration as code in git with peer review as the safeguard against orchestrating rolling config updates safely across thousands of nodes",
+          "Avoiding cross-functional reviews to move faster",
+          "Never questioning legacy conventions even when requirements change",
+          "Treating symptoms quickly instead of investigating root causes"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_092",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Configuration Management in high-volume applications. Question #92",
+        "correct_answer": "Treating all environment configuration as code in git with peer review as the safeguard against orchestrating rolling config updates safely across thousands of nodes",
+        "explanation": "Emphasizing treating all environment configuration as code in Git with peer review equips teams to prevent orchestrating rolling config updates safely across thousands of nodes.",
         "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
+          "configuration_management",
+          "mentoring"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_ADVANCED_093",
-        "type": "open",
+        "id": "TECH_CONFIGURATION_MANAGEMENT_ADV_07",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Configuration Management in enterprise environments. Question #93",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "If two senior proposals for Configuration Management conflict, how should you decide between them?",
+        "options": [
+          "Select whichever proposal has the longest slide deck",
+          "Avoid deciding and run both incompatible approaches simultaneously",
+          "Evaluate both objectively against configuration drift incidents, risks of orchestrating rolling config updates safely across thousands of nodes, and keeping server and software environments consistent and version-controlled",
+          "Choose the newest trend without checking fit or risk"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_094",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Configuration Management and their trade-offs. Question #94",
+        "correct_answer": "Evaluate both objectively against configuration drift incidents, risks of orchestrating rolling config updates safely across thousands of nodes, and keeping server and software environments consistent and version-controlled",
+        "explanation": "Objective evaluation weighs configuration drift incidents, orchestrating rolling config updates safely across thousands of nodes risk, and alignment with keeping server and software environments consistent and version-controlled.",
         "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
+          "configuration_management",
+          "decision-making"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_ADVANCED_095",
-        "type": "open",
+        "id": "TECH_CONFIGURATION_MANAGEMENT_ADV_08",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Configuration Management in enterprise environments. Question #95",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "What is the subtle risk of over-engineering Configuration Management?",
+        "options": [
+          "Making workflows too simple and easy to maintain",
+          "Introducing unnecessary friction while failing to improve configuration drift incidents or keeping server and software environments consistent and version-controlled",
+          "Achieving excessively clear documentation for new team members",
+          "Reducing error rates faster than planned"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_096",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Configuration Management and their trade-offs. Question #96",
+        "correct_answer": "Introducing unnecessary friction while failing to improve configuration drift incidents or keeping server and software environments consistent and version-controlled",
+        "explanation": "Over-engineering adds complexity without proportional gains in configuration drift incidents or keeping server and software environments consistent and version-controlled.",
         "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
+          "configuration_management",
+          "over-engineering"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_ADVANCED_097",
-        "type": "open",
+        "id": "TECH_CONFIGURATION_MANAGEMENT_ADV_09",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Assess the security implications of using Configuration Management in production systems. Question #97",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "After an incident involving orchestrating rolling config updates safely across thousands of nodes in Configuration Management, what should happen next?",
+        "options": [
+          "Conduct a blameless root-cause review and strengthen treating all environment configuration as code in Git with peer review",
+          "Stop using {tools} altogether without a replacement plan",
+          "Blame a single contributor without improving the underlying workflow",
+          "Hide the incident metrics so dashboards look unchanged"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_098",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Configuration Management technology. Question #98",
+        "correct_answer": "Conduct a blameless root-cause review and strengthen treating all environment configuration as code in Git with peer review",
+        "explanation": "Blameless postmortems turn orchestrating rolling config updates safely across thousands of nodes incidents into durable improvements in treating all environment configuration as code in Git with peer review.",
         "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
+          "configuration_management",
+          "postmortem"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "CONF_ADVANCED_099",
-        "type": "open",
+        "id": "TECH_CONFIGURATION_MANAGEMENT_ADV_10",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Describe how Configuration Management contributes to organizational success in complex scenarios. Question #99",
-        "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which outcome best demonstrates senior mastery of Configuration Management?",
+        "options": [
+          "Ignoring evolving requirements once initial setup is finished",
+          "Delivering one-off results that cannot be repeated by the rest of the team",
+          "Sustaining high configuration drift incidents at scale while proactively preventing orchestrating rolling config updates safely across thousands of nodes",
+          "Requiring constant heroic firefighting to keep basic workflows alive"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "CONF_ADVANCED_100",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Configuration Management in an organization. Question #100",
+        "correct_answer": "Sustaining high configuration drift incidents at scale while proactively preventing orchestrating rolling config updates safely across thousands of nodes",
+        "explanation": "Senior mastery means repeatable excellence in configuration drift incidents and resilience against orchestrating rolling config updates safely across thousands of nodes.",
         "keywords": [
-          "configuration management",
-          "advanced",
-          "strategic",
-          "complex"
+          "configuration_management",
+          "senior-mastery"
         ],
         "track": "technical",
         "round_type": "mcq"

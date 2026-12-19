@@ -1,1705 +1,209 @@
 {
-  "skill_name": "Performance Testing Extended",
-  "skill_id": "performance_testing_extended",
-  "description": "Comprehensive Performance Testing concepts and applications with extensive question coverage",
+  "skill_name": "Performance Testing",
+  "skill_id": "performance_testing",
+  "track": "technical",
+  "description": "Technical assessment questions for Performance Testing",
   "questions": {
     "easy": [
       {
-        "id": "PERF_EASY_001",
+        "id": "TECH_PERFORMANCE_TESTING_EASY_01",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What are the basic components of Performance Testing? Question #1",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What is the primary purpose of Performance Testing?",
         "options": [
-          "Option A for question 1",
-          "Option B for question 1",
-          "Option C for question 1",
-          "Option D for question 1"
+          "Evaluating application speed, scalability, and stability under simulated load",
+          "Connecting devices and services reliably using layered communication protocols",
+          "Forwarding layer 2 frames within local area networks efficiently",
+          "Writing low-level system software, kernels, and embedded firmware with direct memory control"
         ],
-        "correct_answer": "Option A for question 1",
-        "explanation": "This is the explanation for question 1."
-      },
-      {
-        "id": "PERF_EASY_002",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Performance Testing? Question #2",
+        "correct_answer": "Evaluating application speed, scalability, and stability under simulated load",
+        "explanation": "Performance Testing focuses on evaluating application speed, scalability, and stability under simulated load.",
         "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
+          "performance_testing",
+          "fundamentals",
+          "purpose"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "PERF_EASY_003",
+        "id": "TECH_PERFORMANCE_TESTING_EASY_02",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of these is a common use case for Performance Testing? Question #3",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which tools, elements, or concepts are most directly associated with Performance Testing?",
         "options": [
-          "Option A for question 3",
-          "Option B for question 3",
-          "Option C for question 3",
-          "Option D for question 3"
+          "Power Query, Star Schema, DAX measures, and Visualizations",
+          "Routing Tables, Static Routes, OSPF, and BGP",
+          "OAuth 2.0, OIDC, JWT, MFA, and Password Hashing",
+          "Load, Stress, Spike, and Soak testing"
         ],
-        "correct_answer": "Option A for question 3",
-        "explanation": "This is the explanation for question 3."
-      },
-      {
-        "id": "PERF_EASY_004",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Performance Testing? Question #4",
+        "correct_answer": "Load, Stress, Spike, and Soak testing",
+        "explanation": "Performance Testing commonly relies on Load, Stress, Spike, and Soak testing.",
         "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
+          "performance_testing",
+          "tools",
+          "basics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "PERF_EASY_005",
+        "id": "TECH_PERFORMANCE_TESTING_EASY_03",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What are the basic components of Performance Testing? Question #5",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which foundational concept is central to understanding Performance Testing?",
         "options": [
-          "Option A for question 5",
-          "Option B for question 5",
-          "Option C for question 5",
-          "Option D for question 5"
+          "Differentiating load testing (expected traffic) from stress testing (breaking point)",
+          "Querying clean metrics, avoiding double-counting joins, and clear formatting",
+          "Following standardized naming, date, and capitalization rules",
+          "Semantic html, keyboard focus order, alt text, and sufficient color contrast"
         ],
-        "correct_answer": "Option A for question 5",
-        "explanation": "This is the explanation for question 5."
-      },
-      {
-        "id": "PERF_EASY_006",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Performance Testing? Question #6",
+        "correct_answer": "Differentiating load testing (expected traffic) from stress testing (breaking point)",
+        "explanation": "A core foundation of Performance Testing is differentiating load testing (expected traffic) from stress testing (breaking point).",
         "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
+          "performance_testing",
+          "core",
+          "concept"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "PERF_EASY_007",
+        "id": "TECH_PERFORMANCE_TESTING_EASY_04",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "How does Performance Testing benefit software development? Question #7",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which practice is recommended as a standard best practice in Performance Testing?",
         "options": [
-          "Option A for question 7",
-          "Option B for question 7",
-          "Option C for question 7",
-          "Option D for question 7"
+          "Building carrier redundancy and real-time shipment visibility for critical lanes",
+          "Committing lockfiles (package-lock.json) so every build uses identical dependency versions",
+          "Testing with realistic production-like data volumes and warm caches",
+          "Making serverless handlers idempotent because cloud events may be delivered at least once"
         ],
-        "correct_answer": "Option A for question 7",
-        "explanation": "This is the explanation for question 7."
-      },
-      {
-        "id": "PERF_EASY_008",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Performance Testing benefit software development? Question #8",
+        "correct_answer": "Testing with realistic production-like data volumes and warm caches",
+        "explanation": "In Performance Testing, testing with realistic production-like data volumes and warm caches helps ensure consistent, reliable outcomes.",
         "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
+          "performance_testing",
+          "best-practice"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "PERF_EASY_009",
+        "id": "TECH_PERFORMANCE_TESTING_EASY_05",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Performance Testing? Question #9",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which metric or standard is commonly tracked to evaluate success in Performance Testing?",
         "options": [
-          "Option A for question 9",
-          "Option B for question 9",
-          "Option C for question 9",
-          "Option D for question 9"
+          "Formula audit accuracy and workbook refresh speed",
+          "Pipeline duration and change failure rate",
+          "P95 latency, throughput (rps), and error %",
+          "Css bundle size and accessibility score"
         ],
-        "correct_answer": "Option A for question 9",
-        "explanation": "This is the explanation for question 9."
-      },
-      {
-        "id": "PERF_EASY_010",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Performance Testing? Question #10",
+        "correct_answer": "P95 latency, throughput (rps), and error %",
+        "explanation": "P95 latency, throughput (rps), and error % is a standard indicator used to assess Performance Testing.",
         "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
+          "performance_testing",
+          "metrics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "PERF_EASY_011",
+        "id": "TECH_PERFORMANCE_TESTING_EASY_06",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the basic concept of Performance Testing? Question #11",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When starting a task involving Performance Testing, what should you prioritize first?",
         "options": [
-          "Option A for question 11",
-          "Option B for question 11",
-          "Option C for question 11",
-          "Option D for question 11"
+          "Applying random changes without checking requirements or inputs",
+          "Replacing Load, Stress, Spike, and Soak testing with unverified manual guesswork",
+          "Understanding differentiating load testing (expected traffic) from stress testing (breaking point) and applying testing with realistic production-like data volumes and warm caches",
+          "Skipping validation and ignoring p95 latency, throughput (RPS), and error %"
         ],
-        "correct_answer": "Option A for question 11",
-        "explanation": "This is the explanation for question 11."
-      },
-      {
-        "id": "PERF_EASY_012",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Performance Testing? Question #12",
+        "correct_answer": "Understanding differentiating load testing (expected traffic) from stress testing (breaking point) and applying testing with realistic production-like data volumes and warm caches",
+        "explanation": "Effective work in Performance Testing starts with understanding differentiating load testing (expected traffic) from stress testing (breaking point) and following testing with realistic production-like data volumes and warm caches.",
         "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
+          "performance_testing",
+          "getting-started"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "PERF_EASY_013",
+        "id": "TECH_PERFORMANCE_TESTING_EASY_07",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the basic concept of Performance Testing? Question #13",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "In a team setting, why is Performance Testing valuable?",
         "options": [
-          "Option A for question 13",
-          "Option B for question 13",
-          "Option C for question 13",
-          "Option D for question 13"
+          "It eliminates the need for any communication or documentation",
+          "It directly supports evaluating application speed, scalability, and stability under simulated load",
+          "It replaces all testing, verification, and peer review",
+          "It guarantees zero planning is ever required on a project"
         ],
-        "correct_answer": "Option A for question 13",
-        "explanation": "This is the explanation for question 13."
-      },
-      {
-        "id": "PERF_EASY_014",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Performance Testing benefit software development? Question #14",
+        "correct_answer": "It directly supports evaluating application speed, scalability, and stability under simulated load",
+        "explanation": "Teams rely on Performance Testing specifically because it enables evaluating application speed, scalability, and stability under simulated load.",
         "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
+          "performance_testing",
+          "team-value"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "PERF_EASY_015",
+        "id": "TECH_PERFORMANCE_TESTING_EASY_08",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which statement best describes Performance Testing? Question #15",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which statement accurately describes a basic building block of Performance Testing?",
         "options": [
-          "Option A for question 15",
-          "Option B for question 15",
-          "Option C for question 15",
-          "Option D for question 15"
+          "It combines Load, Stress, Spike, and Soak testing to achieve evaluating application speed, scalability, and stability under simulated load",
+          "It is only useful when p95 latency, throughput (RPS), and error % is completely ignored",
+          "It avoids Load, Stress, Spike, and Soak testing completely in favor of undocumented shortcuts",
+          "It operates without any structured rules, inputs, or feedback"
         ],
-        "correct_answer": "Option A for question 15",
-        "explanation": "This is the explanation for question 15."
-      },
-      {
-        "id": "PERF_EASY_016",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Performance Testing stand for? Question #16",
+        "correct_answer": "It combines Load, Stress, Spike, and Soak testing to achieve evaluating application speed, scalability, and stability under simulated load",
+        "explanation": "Performance Testing uses Load, Stress, Spike, and Soak testing in a structured way to achieve evaluating application speed, scalability, and stability under simulated load.",
         "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
+          "performance_testing",
+          "building-blocks"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "PERF_EASY_017",
+        "id": "TECH_PERFORMANCE_TESTING_EASY_09",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "How does Performance Testing benefit software development? Question #17",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What indicates a healthy baseline implementation of Performance Testing?",
         "options": [
-          "Option A for question 17",
-          "Option B for question 17",
-          "Option C for question 17",
-          "Option D for question 17"
+          "Frequent ad-hoc fixes without tracking root causes",
+          "Bypassing quality checks to rush initial delivery",
+          "Consistent use of testing with realistic production-like data volumes and warm caches with positive p95 latency, throughput (RPS), and error %",
+          "Leaving configurations and expectations undocumented"
         ],
-        "correct_answer": "Option A for question 17",
-        "explanation": "This is the explanation for question 17."
-      },
-      {
-        "id": "PERF_EASY_018",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Performance Testing? Question #18",
+        "correct_answer": "Consistent use of testing with realistic production-like data volumes and warm caches with positive p95 latency, throughput (RPS), and error %",
+        "explanation": "A strong baseline in Performance Testing demonstrates testing with realistic production-like data volumes and warm caches and healthy p95 latency, throughput (RPS), and error %.",
         "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
+          "performance_testing",
+          "baseline"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "PERF_EASY_019",
+        "id": "TECH_PERFORMANCE_TESTING_EASY_10",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the main advantage of using Performance Testing? Question #19",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which of the following would be considered a common beginner mistake in Performance Testing?",
         "options": [
-          "Option A for question 19",
-          "Option B for question 19",
-          "Option C for question 19",
-          "Option D for question 19"
-        ],
-        "correct_answer": "Option A for question 19",
-        "explanation": "This is the explanation for question 19."
-      },
-      {
-        "id": "PERF_EASY_020",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Performance Testing? Question #20",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_EASY_021",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Performance Testing benefit software development? Question #21",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 21",
-          "Option B for question 21",
-          "Option C for question 21",
-          "Option D for question 21"
-        ],
-        "correct_answer": "Option A for question 21",
-        "explanation": "This is the explanation for question 21."
-      },
-      {
-        "id": "PERF_EASY_022",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Performance Testing? Question #22",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_EASY_023",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Performance Testing? Question #23",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 23",
-          "Option B for question 23",
-          "Option C for question 23",
-          "Option D for question 23"
-        ],
-        "correct_answer": "Option A for question 23",
-        "explanation": "This is the explanation for question 23."
-      },
-      {
-        "id": "PERF_EASY_024",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Performance Testing? Question #24",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_EASY_025",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Performance Testing? Question #25",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 25",
-          "Option B for question 25",
-          "Option C for question 25",
-          "Option D for question 25"
-        ],
-        "correct_answer": "Option A for question 25",
-        "explanation": "This is the explanation for question 25."
-      },
-      {
-        "id": "PERF_EASY_026",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Performance Testing? Question #26",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_EASY_027",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Performance Testing? Question #27",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 27",
-          "Option B for question 27",
-          "Option C for question 27",
-          "Option D for question 27"
-        ],
-        "correct_answer": "Option A for question 27",
-        "explanation": "This is the explanation for question 27."
-      },
-      {
-        "id": "PERF_EASY_028",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Performance Testing? Question #28",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_EASY_029",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Performance Testing? Question #29",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 29",
-          "Option B for question 29",
-          "Option C for question 29",
-          "Option D for question 29"
-        ],
-        "correct_answer": "Option A for question 29",
-        "explanation": "This is the explanation for question 29."
-      },
-      {
-        "id": "PERF_EASY_030",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Performance Testing? Question #30",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_EASY_031",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Performance Testing? Question #31",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 31",
-          "Option B for question 31",
-          "Option C for question 31",
-          "Option D for question 31"
-        ],
-        "correct_answer": "Option A for question 31",
-        "explanation": "This is the explanation for question 31."
-      },
-      {
-        "id": "PERF_EASY_032",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Performance Testing benefit software development? Question #32",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_EASY_033",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Performance Testing stand for? Question #33",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 33",
-          "Option B for question 33",
-          "Option C for question 33",
-          "Option D for question 33"
-        ],
-        "correct_answer": "Option A for question 33",
-        "explanation": "This is the explanation for question 33."
-      },
-      {
-        "id": "PERF_EASY_034",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Performance Testing benefit software development? Question #34",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_EASY_035",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Performance Testing? Question #35",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 35",
-          "Option B for question 35",
-          "Option C for question 35",
-          "Option D for question 35"
-        ],
-        "correct_answer": "Option A for question 35",
-        "explanation": "This is the explanation for question 35."
-      },
-      {
-        "id": "PERF_EASY_036",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Performance Testing? Question #36",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_EASY_037",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Performance Testing? Question #37",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 37",
-          "Option B for question 37",
-          "Option C for question 37",
-          "Option D for question 37"
-        ],
-        "correct_answer": "Option A for question 37",
-        "explanation": "This is the explanation for question 37."
-      },
-      {
-        "id": "PERF_EASY_038",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Performance Testing? Question #38",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_EASY_039",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Performance Testing? Question #39",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 39",
-          "Option B for question 39",
-          "Option C for question 39",
-          "Option D for question 39"
-        ],
-        "correct_answer": "Option A for question 39",
-        "explanation": "This is the explanation for question 39."
-      },
-      {
-        "id": "PERF_EASY_040",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Performance Testing? Question #40",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_EASY_041",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Performance Testing? Question #41",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 41",
-          "Option B for question 41",
-          "Option C for question 41",
-          "Option D for question 41"
-        ],
-        "correct_answer": "Option A for question 41",
-        "explanation": "This is the explanation for question 41."
-      },
-      {
-        "id": "PERF_EASY_042",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Performance Testing? Question #42",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_EASY_043",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Performance Testing? Question #43",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 43",
-          "Option B for question 43",
-          "Option C for question 43",
-          "Option D for question 43"
-        ],
-        "correct_answer": "Option A for question 43",
-        "explanation": "This is the explanation for question 43."
-      },
-      {
-        "id": "PERF_EASY_044",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Performance Testing benefit software development? Question #44",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_EASY_045",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Performance Testing? Question #45",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 45",
-          "Option B for question 45",
-          "Option C for question 45",
-          "Option D for question 45"
-        ],
-        "correct_answer": "Option A for question 45",
-        "explanation": "This is the explanation for question 45."
-      },
-      {
-        "id": "PERF_EASY_046",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Performance Testing? Question #46",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_EASY_047",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Performance Testing? Question #47",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 47",
-          "Option B for question 47",
-          "Option C for question 47",
-          "Option D for question 47"
-        ],
-        "correct_answer": "Option A for question 47",
-        "explanation": "This is the explanation for question 47."
-      },
-      {
-        "id": "PERF_EASY_048",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Performance Testing? Question #48",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_EASY_049",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Performance Testing? Question #49",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 49",
-          "Option B for question 49",
-          "Option C for question 49",
-          "Option D for question 49"
-        ],
-        "correct_answer": "Option A for question 49",
-        "explanation": "This is the explanation for question 49."
-      },
-      {
-        "id": "PERF_EASY_050",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Performance Testing? Question #50",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_EASY_051",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Performance Testing? Question #51",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 51",
-          "Option B for question 51",
-          "Option C for question 51",
-          "Option D for question 51"
-        ],
-        "correct_answer": "Option A for question 51",
-        "explanation": "This is the explanation for question 51."
-      },
-      {
-        "id": "PERF_EASY_052",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Performance Testing? Question #52",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_EASY_053",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Performance Testing? Question #53",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 53",
-          "Option B for question 53",
-          "Option C for question 53",
-          "Option D for question 53"
-        ],
-        "correct_answer": "Option A for question 53",
-        "explanation": "This is the explanation for question 53."
-      },
-      {
-        "id": "PERF_EASY_054",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Performance Testing? Question #54",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_EASY_055",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Performance Testing? Question #55",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 55",
-          "Option B for question 55",
-          "Option C for question 55",
-          "Option D for question 55"
-        ],
-        "correct_answer": "Option A for question 55",
-        "explanation": "This is the explanation for question 55."
-      },
-      {
-        "id": "PERF_EASY_056",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Performance Testing? Question #56",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_EASY_057",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Performance Testing stand for? Question #57",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 57",
-          "Option B for question 57",
-          "Option C for question 57",
-          "Option D for question 57"
-        ],
-        "correct_answer": "Option A for question 57",
-        "explanation": "This is the explanation for question 57."
-      },
-      {
-        "id": "PERF_EASY_058",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Performance Testing? Question #58",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_EASY_059",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Performance Testing? Question #59",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 59",
-          "Option B for question 59",
-          "Option C for question 59",
-          "Option D for question 59"
-        ],
-        "correct_answer": "Option A for question 59",
-        "explanation": "This is the explanation for question 59."
-      },
-      {
-        "id": "PERF_EASY_060",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Performance Testing? Question #60",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_EASY_061",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Performance Testing? Question #61",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 61",
-          "Option B for question 61",
-          "Option C for question 61",
-          "Option D for question 61"
-        ],
-        "correct_answer": "Option A for question 61",
-        "explanation": "This is the explanation for question 61."
-      },
-      {
-        "id": "PERF_EASY_062",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Performance Testing? Question #62",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_EASY_063",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Performance Testing stand for? Question #63",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 63",
-          "Option B for question 63",
-          "Option C for question 63",
-          "Option D for question 63"
-        ],
-        "correct_answer": "Option A for question 63",
-        "explanation": "This is the explanation for question 63."
-      },
-      {
-        "id": "PERF_EASY_064",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Performance Testing benefit software development? Question #64",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_EASY_065",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Performance Testing? Question #65",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 65",
-          "Option B for question 65",
-          "Option C for question 65",
-          "Option D for question 65"
-        ],
-        "correct_answer": "Option A for question 65",
-        "explanation": "This is the explanation for question 65."
-      },
-      {
-        "id": "PERF_EASY_066",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Performance Testing stand for? Question #66",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_EASY_067",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Performance Testing? Question #67",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 67",
-          "Option B for question 67",
-          "Option C for question 67",
-          "Option D for question 67"
-        ],
-        "correct_answer": "Option A for question 67",
-        "explanation": "This is the explanation for question 67."
-      },
-      {
-        "id": "PERF_EASY_068",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Performance Testing? Question #68",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_EASY_069",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Performance Testing? Question #69",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 69",
-          "Option B for question 69",
-          "Option C for question 69",
-          "Option D for question 69"
-        ],
-        "correct_answer": "Option A for question 69",
-        "explanation": "This is the explanation for question 69."
-      },
-      {
-        "id": "PERF_EASY_070",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Performance Testing stand for? Question #70",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_EASY_071",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Performance Testing? Question #71",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 71",
-          "Option B for question 71",
-          "Option C for question 71",
-          "Option D for question 71"
-        ],
-        "correct_answer": "Option A for question 71",
-        "explanation": "This is the explanation for question 71."
-      },
-      {
-        "id": "PERF_EASY_072",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Performance Testing? Question #72",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_EASY_073",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Performance Testing? Question #73",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 73",
-          "Option B for question 73",
-          "Option C for question 73",
-          "Option D for question 73"
-        ],
-        "correct_answer": "Option A for question 73",
-        "explanation": "This is the explanation for question 73."
-      },
-      {
-        "id": "PERF_EASY_074",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Performance Testing? Question #74",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_EASY_075",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Performance Testing stand for? Question #75",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 75",
-          "Option B for question 75",
-          "Option C for question 75",
-          "Option D for question 75"
-        ],
-        "correct_answer": "Option A for question 75",
-        "explanation": "This is the explanation for question 75."
-      },
-      {
-        "id": "PERF_EASY_076",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Performance Testing? Question #76",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_EASY_077",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Performance Testing? Question #77",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 77",
-          "Option B for question 77",
-          "Option C for question 77",
-          "Option D for question 77"
-        ],
-        "correct_answer": "Option A for question 77",
-        "explanation": "This is the explanation for question 77."
-      },
-      {
-        "id": "PERF_EASY_078",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Performance Testing? Question #78",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_EASY_079",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Performance Testing? Question #79",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 79",
-          "Option B for question 79",
-          "Option C for question 79",
-          "Option D for question 79"
-        ],
-        "correct_answer": "Option A for question 79",
-        "explanation": "This is the explanation for question 79."
-      },
-      {
-        "id": "PERF_EASY_080",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Performance Testing? Question #80",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_EASY_081",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Performance Testing? Question #81",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 81",
-          "Option B for question 81",
-          "Option C for question 81",
-          "Option D for question 81"
-        ],
-        "correct_answer": "Option A for question 81",
-        "explanation": "This is the explanation for question 81."
-      },
-      {
-        "id": "PERF_EASY_082",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Performance Testing? Question #82",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_EASY_083",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Performance Testing? Question #83",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 83",
-          "Option B for question 83",
-          "Option C for question 83",
-          "Option D for question 83"
-        ],
-        "correct_answer": "Option A for question 83",
-        "explanation": "This is the explanation for question 83."
-      },
-      {
-        "id": "PERF_EASY_084",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Performance Testing? Question #84",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_EASY_085",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Performance Testing? Question #85",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 85",
-          "Option B for question 85",
-          "Option C for question 85",
-          "Option D for question 85"
-        ],
-        "correct_answer": "Option A for question 85",
-        "explanation": "This is the explanation for question 85."
-      },
-      {
-        "id": "PERF_EASY_086",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Performance Testing? Question #86",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_EASY_087",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Performance Testing benefit software development? Question #87",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 87",
-          "Option B for question 87",
-          "Option C for question 87",
-          "Option D for question 87"
-        ],
-        "correct_answer": "Option A for question 87",
-        "explanation": "This is the explanation for question 87."
-      },
-      {
-        "id": "PERF_EASY_088",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Performance Testing? Question #88",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_EASY_089",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Performance Testing? Question #89",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 89",
-          "Option B for question 89",
-          "Option C for question 89",
-          "Option D for question 89"
-        ],
-        "correct_answer": "Option A for question 89",
-        "explanation": "This is the explanation for question 89."
-      },
-      {
-        "id": "PERF_EASY_090",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Performance Testing? Question #90",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_EASY_091",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Performance Testing? Question #91",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 91",
-          "Option B for question 91",
-          "Option C for question 91",
-          "Option D for question 91"
-        ],
-        "correct_answer": "Option A for question 91",
-        "explanation": "This is the explanation for question 91."
-      },
-      {
-        "id": "PERF_EASY_092",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Performance Testing? Question #92",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_EASY_093",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Performance Testing? Question #93",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 93",
-          "Option B for question 93",
-          "Option C for question 93",
-          "Option D for question 93"
-        ],
-        "correct_answer": "Option A for question 93",
-        "explanation": "This is the explanation for question 93."
-      },
-      {
-        "id": "PERF_EASY_094",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Performance Testing? Question #94",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_EASY_095",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Performance Testing? Question #95",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 95",
-          "Option B for question 95",
-          "Option C for question 95",
-          "Option D for question 95"
-        ],
-        "correct_answer": "Option A for question 95",
-        "explanation": "This is the explanation for question 95."
-      },
-      {
-        "id": "PERF_EASY_096",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Performance Testing stand for? Question #96",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_EASY_097",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Performance Testing? Question #97",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 97",
-          "Option B for question 97",
-          "Option C for question 97",
-          "Option D for question 97"
-        ],
-        "correct_answer": "Option A for question 97",
-        "explanation": "This is the explanation for question 97."
-      },
-      {
-        "id": "PERF_EASY_098",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Performance Testing? Question #98",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_EASY_099",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Performance Testing stand for? Question #99",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 99",
-          "Option B for question 99",
-          "Option C for question 99",
-          "Option D for question 99"
-        ],
-        "correct_answer": "Option A for question 99",
-        "explanation": "This is the explanation for question 99."
-      },
-      {
-        "id": "PERF_EASY_100",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Performance Testing? Question #100",
-        "keywords": [
-          "performance testing",
-          "basic",
-          "fundamental"
+          "Monitoring p95 latency, throughput (RPS), and error % to confirm outcomes",
+          "Aligning deliverables with evaluating application speed, scalability, and stability under simulated load",
+          "Carefully utilizing Load, Stress, Spike, and Soak testing according to established standards",
+          "Neglecting differentiating load testing (expected traffic) from stress testing (breaking point) and failing to apply testing with realistic production-like data volumes and warm caches"
+        ],
+        "correct_answer": "Neglecting differentiating load testing (expected traffic) from stress testing (breaking point) and failing to apply testing with realistic production-like data volumes and warm caches",
+        "explanation": "Beginners often overlook differentiating load testing (expected traffic) from stress testing (breaking point) or skip testing with realistic production-like data volumes and warm caches, causing preventable errors.",
+        "keywords": [
+          "performance_testing",
+          "mistakes"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -1707,1701 +211,202 @@
     ],
     "medium": [
       {
-        "id": "PERF_MEDIUM_001",
+        "id": "TECH_PERFORMANCE_TESTING_MED_01",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Performance Testing compare to alternative approaches? Question #1",
+        "question": "Which intermediate technique or mechanism is essential for effective Performance Testing?",
+        "options": [
+          "Stateful connection tracking, nat rules, and application-layer inspection (waf)",
+          "Handling overlapping speech, domain terminology, and [inaudible] timestamps",
+          "Tuning proportional, integral, and derivative (pid) gains and damping",
+          "Measuring throughput, response time percentiles (p95/p99), and error rates"
+        ],
+        "correct_answer": "Measuring throughput, response time percentiles (p95/p99), and error rates",
+        "explanation": "At an intermediate level, Performance Testing requires mastering measuring throughput, response time percentiles (p95/p99), and error rates.",
         "keywords": [
-          "performance testing",
+          "performance_testing",
           "intermediate",
-          "application"
+          "technique"
         ],
         "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 1",
-          "Option B for medium question 1",
-          "Option C for medium question 1",
-          "Option D for medium question 1"
-        ],
-        "correct_answer": "Option B for medium question 1",
-        "explanation": "This is the explanation for medium question 1."
+        "round_type": "mcq"
       },
       {
-        "id": "PERF_MEDIUM_002",
-        "type": "open",
+        "id": "TECH_PERFORMANCE_TESTING_MED_02",
+        "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the key challenges when working with Performance Testing? Question #2",
+        "question": "When applying Performance Testing to a real project, how does measuring throughput help?",
+        "options": [
+          "It intentionally increases complexity with no measurable benefit",
+          "It improves reliability and supports evaluating application speed, scalability, and stability under simulated load",
+          "It removes the need to measure p95 latency, throughput (RPS), and error %",
+          "It prevents other team members from reviewing your work"
+        ],
+        "correct_answer": "It improves reliability and supports evaluating application speed, scalability, and stability under simulated load",
+        "explanation": "Using measuring throughput strengthens execution and directly supports evaluating application speed, scalability, and stability under simulated load.",
         "keywords": [
-          "performance testing",
-          "intermediate",
+          "performance_testing",
           "application"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "PERF_MEDIUM_003",
+        "id": "TECH_PERFORMANCE_TESTING_MED_03",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "When should you use Performance Testing in a project? Question #3",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "If quality drops during a Performance Testing workflow, what is the most effective diagnostic step?",
         "options": [
-          "Option A for medium question 3",
-          "Option B for medium question 3",
-          "Option C for medium question 3",
-          "Option D for medium question 3"
+          "Review how Load, Stress, Spike, and Soak testing are applied and verify p95 latency, throughput (RPS), and error %",
+          "Ignore edge cases since they rarely occur in testing",
+          "Disable logging and metrics to speed up execution",
+          "Proceed to final delivery without investigating the cause"
         ],
-        "correct_answer": "Option B for medium question 3",
-        "explanation": "This is the explanation for medium question 3."
-      },
-      {
-        "id": "PERF_MEDIUM_004",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Performance Testing? Question #4",
+        "correct_answer": "Review how Load, Stress, Spike, and Soak testing are applied and verify p95 latency, throughput (RPS), and error %",
+        "explanation": "Checking Load, Stress, Spike, and Soak testing usage and p95 latency, throughput (RPS), and error % quickly isolates where Performance Testing is failing.",
         "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
+          "performance_testing",
+          "diagnostics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "PERF_MEDIUM_005",
+        "id": "TECH_PERFORMANCE_TESTING_MED_04",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Performance Testing integrate with other technologies? Question #5",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "How do Load, Stress, Spike, and Soak testing relate to measuring throughput in Performance Testing?",
         "options": [
-          "Option A for medium question 5",
-          "Option B for medium question 5",
-          "Option C for medium question 5",
-          "Option D for medium question 5"
+          "Load, Stress, Spike, and Soak testing provide the concrete foundation for executing measuring throughput",
+          "Load, Stress, Spike, and Soak testing only apply after measuring throughput is removed",
+          "They are mutually exclusive and cannot be used together",
+          "Neither has any impact on project outcomes"
         ],
-        "correct_answer": "Option B for medium question 5",
-        "explanation": "This is the explanation for medium question 5."
-      },
-      {
-        "id": "PERF_MEDIUM_006",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Performance Testing? Question #6",
+        "correct_answer": "Load, Stress, Spike, and Soak testing provide the concrete foundation for executing measuring throughput",
+        "explanation": "Practitioners use Load, Stress, Spike, and Soak testing to implement measuring throughput effectively.",
         "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
+          "performance_testing",
+          "integration"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "PERF_MEDIUM_007",
+        "id": "TECH_PERFORMANCE_TESTING_MED_05",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the key challenges when working with Performance Testing? Question #7",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which approach best prevents recurring mistakes in Performance Testing?",
         "options": [
-          "Option A for medium question 7",
-          "Option B for medium question 7",
-          "Option C for medium question 7",
-          "Option D for medium question 7"
+          "Skipping peer review whenever timelines are tight",
+          "Standardizing testing with realistic production-like data volumes and warm caches and tracking p95 latency, throughput (RPS), and error % consistently",
+          "Making undocumented changes directly in final deliverables",
+          "Relying solely on memory during high-pressure deadlines"
         ],
-        "correct_answer": "Option B for medium question 7",
-        "explanation": "This is the explanation for medium question 7."
-      },
-      {
-        "id": "PERF_MEDIUM_008",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Performance Testing? Question #8",
+        "correct_answer": "Standardizing testing with realistic production-like data volumes and warm caches and tracking p95 latency, throughput (RPS), and error % consistently",
+        "explanation": "Consistent testing with realistic production-like data volumes and warm caches paired with p95 latency, throughput (RPS), and error % tracking prevents repeat defects.",
         "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
+          "performance_testing",
+          "quality"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "PERF_MEDIUM_009",
+        "id": "TECH_PERFORMANCE_TESTING_MED_06",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How would you implement Performance Testing in a real-world scenario? Question #9",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which scenario shows proper intermediate mastery of Performance Testing?",
         "options": [
-          "Option A for medium question 9",
-          "Option B for medium question 9",
-          "Option C for medium question 9",
-          "Option D for medium question 9"
+          "Applying measuring throughput, response time percentiles (p95/p99), and error rates while upholding testing with realistic production-like data volumes and warm caches",
+          "Working in isolation without validating assumptions",
+          "Optimizing vanity outputs while ignoring core stakeholder needs",
+          "Copying unverified templates without adapting them to requirements"
         ],
-        "correct_answer": "Option B for medium question 9",
-        "explanation": "This is the explanation for medium question 9."
-      },
-      {
-        "id": "PERF_MEDIUM_010",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Performance Testing compare to alternative approaches? Question #10",
+        "correct_answer": "Applying measuring throughput, response time percentiles (p95/p99), and error rates while upholding testing with realistic production-like data volumes and warm caches",
+        "explanation": "Intermediate proficiency combines measuring throughput, response time percentiles (p95/p99), and error rates with testing with realistic production-like data volumes and warm caches.",
         "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
+          "performance_testing",
+          "mastery"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "PERF_MEDIUM_011",
+        "id": "TECH_PERFORMANCE_TESTING_MED_07",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How would you implement Performance Testing in a real-world scenario? Question #11",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When scaling Performance Testing across a growing team, what becomes most critical?",
         "options": [
-          "Option A for medium question 11",
-          "Option B for medium question 11",
-          "Option C for medium question 11",
-          "Option D for medium question 11"
+          "Removing all automated or peer verification steps",
+          "Clear standards around differentiating load testing (expected traffic) from stress testing (breaking point) and testing with realistic production-like data volumes and warm caches",
+          "Allowing every team member to invent incompatible conventions",
+          "Hiding {metric} results from contributors"
         ],
-        "correct_answer": "Option B for medium question 11",
-        "explanation": "This is the explanation for medium question 11."
-      },
-      {
-        "id": "PERF_MEDIUM_012",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Performance Testing integrate with other technologies? Question #12",
+        "correct_answer": "Clear standards around differentiating load testing (expected traffic) from stress testing (breaking point) and testing with realistic production-like data volumes and warm caches",
+        "explanation": "Scaling Performance Testing depends on shared standards for differentiating load testing (expected traffic) from stress testing (breaking point) and testing with realistic production-like data volumes and warm caches.",
         "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
+          "performance_testing",
+          "scaling"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "PERF_MEDIUM_013",
+        "id": "TECH_PERFORMANCE_TESTING_MED_08",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the performance considerations for Performance Testing? Question #13",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "During a review of Performance Testing deliverables, which question is most important to ask?",
         "options": [
-          "Option A for medium question 13",
-          "Option B for medium question 13",
-          "Option C for medium question 13",
-          "Option D for medium question 13"
+          "Can we ship this without checking edge cases or requirements?",
+          "How can we avoid documenting the rationale behind key choices?",
+          "Which verification steps can be skipped permanently?",
+          "Does this satisfy testing with realistic production-like data volumes and warm caches and measurably improve p95 latency, throughput (RPS), and error %?"
         ],
-        "correct_answer": "Option B for medium question 13",
-        "explanation": "This is the explanation for medium question 13."
-      },
-      {
-        "id": "PERF_MEDIUM_014",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Performance Testing compare to alternative approaches? Question #14",
+        "correct_answer": "Does this satisfy testing with realistic production-like data volumes and warm caches and measurably improve p95 latency, throughput (RPS), and error %?",
+        "explanation": "Effective reviews verify adherence to testing with realistic production-like data volumes and warm caches and impact on p95 latency, throughput (RPS), and error %.",
         "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
+          "performance_testing",
+          "review"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "PERF_MEDIUM_015",
+        "id": "TECH_PERFORMANCE_TESTING_MED_09",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What best practices should be followed for Performance Testing? Question #15",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which trade-off must practitioners manage regularly in Performance Testing?",
         "options": [
-          "Option A for medium question 15",
-          "Option B for medium question 15",
-          "Option C for medium question 15",
-          "Option D for medium question 15"
+          "Avoiding all collaboration with adjacent roles",
+          "Deciding whether to track any requirements at all",
+          "Choosing between accurate results and complete guesswork",
+          "Balancing delivery speed against testing with realistic production-like data volumes and warm caches and p95 latency, throughput (RPS), and error %"
         ],
-        "correct_answer": "Option B for medium question 15",
-        "explanation": "This is the explanation for medium question 15."
-      },
-      {
-        "id": "PERF_MEDIUM_016",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Performance Testing be avoided? Question #16",
+        "correct_answer": "Balancing delivery speed against testing with realistic production-like data volumes and warm caches and p95 latency, throughput (RPS), and error %",
+        "explanation": "Real-world Performance Testing requires balancing speed with testing with realistic production-like data volumes and warm caches and strong p95 latency, throughput (RPS), and error %.",
         "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
+          "performance_testing",
+          "tradeoffs"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "PERF_MEDIUM_017",
+        "id": "TECH_PERFORMANCE_TESTING_MED_10",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are common pitfalls when using Performance Testing? Question #17",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What distinguishes an intermediate Performance Testing practitioner from a beginner?",
         "options": [
-          "Option A for medium question 17",
-          "Option B for medium question 17",
-          "Option C for medium question 17",
-          "Option D for medium question 17"
-        ],
-        "correct_answer": "Option B for medium question 17",
-        "explanation": "This is the explanation for medium question 17."
-      },
-      {
-        "id": "PERF_MEDIUM_018",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Performance Testing integrate with other technologies? Question #18",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_MEDIUM_019",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Performance Testing compare to alternative approaches? Question #19",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 19",
-          "Option B for medium question 19",
-          "Option C for medium question 19",
-          "Option D for medium question 19"
-        ],
-        "correct_answer": "Option B for medium question 19",
-        "explanation": "This is the explanation for medium question 19."
-      },
-      {
-        "id": "PERF_MEDIUM_020",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Performance Testing? Question #20",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_MEDIUM_021",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Performance Testing in a project? Question #21",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 21",
-          "Option B for medium question 21",
-          "Option C for medium question 21",
-          "Option D for medium question 21"
-        ],
-        "correct_answer": "Option B for medium question 21",
-        "explanation": "This is the explanation for medium question 21."
-      },
-      {
-        "id": "PERF_MEDIUM_022",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Performance Testing in a project? Question #22",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_MEDIUM_023",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Performance Testing? Question #23",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 23",
-          "Option B for medium question 23",
-          "Option C for medium question 23",
-          "Option D for medium question 23"
-        ],
-        "correct_answer": "Option B for medium question 23",
-        "explanation": "This is the explanation for medium question 23."
-      },
-      {
-        "id": "PERF_MEDIUM_024",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Performance Testing for better results? Question #24",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_MEDIUM_025",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Performance Testing? Question #25",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 25",
-          "Option B for medium question 25",
-          "Option C for medium question 25",
-          "Option D for medium question 25"
-        ],
-        "correct_answer": "Option B for medium question 25",
-        "explanation": "This is the explanation for medium question 25."
-      },
-      {
-        "id": "PERF_MEDIUM_026",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Performance Testing? Question #26",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_MEDIUM_027",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Performance Testing compare to alternative approaches? Question #27",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 27",
-          "Option B for medium question 27",
-          "Option C for medium question 27",
-          "Option D for medium question 27"
-        ],
-        "correct_answer": "Option B for medium question 27",
-        "explanation": "This is the explanation for medium question 27."
-      },
-      {
-        "id": "PERF_MEDIUM_028",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Performance Testing compare to alternative approaches? Question #28",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_MEDIUM_029",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Performance Testing? Question #29",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 29",
-          "Option B for medium question 29",
-          "Option C for medium question 29",
-          "Option D for medium question 29"
-        ],
-        "correct_answer": "Option B for medium question 29",
-        "explanation": "This is the explanation for medium question 29."
-      },
-      {
-        "id": "PERF_MEDIUM_030",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Performance Testing be avoided? Question #30",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_MEDIUM_031",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Performance Testing? Question #31",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 31",
-          "Option B for medium question 31",
-          "Option C for medium question 31",
-          "Option D for medium question 31"
-        ],
-        "correct_answer": "Option B for medium question 31",
-        "explanation": "This is the explanation for medium question 31."
-      },
-      {
-        "id": "PERF_MEDIUM_032",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Performance Testing? Question #32",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_MEDIUM_033",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Performance Testing for better results? Question #33",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 33",
-          "Option B for medium question 33",
-          "Option C for medium question 33",
-          "Option D for medium question 33"
-        ],
-        "correct_answer": "Option B for medium question 33",
-        "explanation": "This is the explanation for medium question 33."
-      },
-      {
-        "id": "PERF_MEDIUM_034",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Performance Testing? Question #34",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_MEDIUM_035",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Performance Testing compare to alternative approaches? Question #35",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 35",
-          "Option B for medium question 35",
-          "Option C for medium question 35",
-          "Option D for medium question 35"
-        ],
-        "correct_answer": "Option B for medium question 35",
-        "explanation": "This is the explanation for medium question 35."
-      },
-      {
-        "id": "PERF_MEDIUM_036",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Performance Testing? Question #36",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_MEDIUM_037",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Performance Testing in a real-world scenario? Question #37",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 37",
-          "Option B for medium question 37",
-          "Option C for medium question 37",
-          "Option D for medium question 37"
-        ],
-        "correct_answer": "Option B for medium question 37",
-        "explanation": "This is the explanation for medium question 37."
-      },
-      {
-        "id": "PERF_MEDIUM_038",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Performance Testing? Question #38",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_MEDIUM_039",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Performance Testing? Question #39",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 39",
-          "Option B for medium question 39",
-          "Option C for medium question 39",
-          "Option D for medium question 39"
-        ],
-        "correct_answer": "Option B for medium question 39",
-        "explanation": "This is the explanation for medium question 39."
-      },
-      {
-        "id": "PERF_MEDIUM_040",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Performance Testing compare to alternative approaches? Question #40",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_MEDIUM_041",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Performance Testing integrate with other technologies? Question #41",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 41",
-          "Option B for medium question 41",
-          "Option C for medium question 41",
-          "Option D for medium question 41"
-        ],
-        "correct_answer": "Option B for medium question 41",
-        "explanation": "This is the explanation for medium question 41."
-      },
-      {
-        "id": "PERF_MEDIUM_042",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Performance Testing in a real-world scenario? Question #42",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_MEDIUM_043",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Performance Testing? Question #43",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 43",
-          "Option B for medium question 43",
-          "Option C for medium question 43",
-          "Option D for medium question 43"
-        ],
-        "correct_answer": "Option B for medium question 43",
-        "explanation": "This is the explanation for medium question 43."
-      },
-      {
-        "id": "PERF_MEDIUM_044",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Performance Testing in a project? Question #44",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_MEDIUM_045",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Performance Testing? Question #45",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 45",
-          "Option B for medium question 45",
-          "Option C for medium question 45",
-          "Option D for medium question 45"
-        ],
-        "correct_answer": "Option B for medium question 45",
-        "explanation": "This is the explanation for medium question 45."
-      },
-      {
-        "id": "PERF_MEDIUM_046",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Performance Testing? Question #46",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_MEDIUM_047",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Performance Testing? Question #47",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 47",
-          "Option B for medium question 47",
-          "Option C for medium question 47",
-          "Option D for medium question 47"
-        ],
-        "correct_answer": "Option B for medium question 47",
-        "explanation": "This is the explanation for medium question 47."
-      },
-      {
-        "id": "PERF_MEDIUM_048",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Performance Testing compare to alternative approaches? Question #48",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_MEDIUM_049",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Performance Testing? Question #49",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 49",
-          "Option B for medium question 49",
-          "Option C for medium question 49",
-          "Option D for medium question 49"
-        ],
-        "correct_answer": "Option B for medium question 49",
-        "explanation": "This is the explanation for medium question 49."
-      },
-      {
-        "id": "PERF_MEDIUM_050",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Performance Testing compare to alternative approaches? Question #50",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_MEDIUM_051",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Performance Testing? Question #51",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 51",
-          "Option B for medium question 51",
-          "Option C for medium question 51",
-          "Option D for medium question 51"
-        ],
-        "correct_answer": "Option B for medium question 51",
-        "explanation": "This is the explanation for medium question 51."
-      },
-      {
-        "id": "PERF_MEDIUM_052",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Performance Testing compare to alternative approaches? Question #52",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_MEDIUM_053",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Performance Testing integrate with other technologies? Question #53",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 53",
-          "Option B for medium question 53",
-          "Option C for medium question 53",
-          "Option D for medium question 53"
-        ],
-        "correct_answer": "Option B for medium question 53",
-        "explanation": "This is the explanation for medium question 53."
-      },
-      {
-        "id": "PERF_MEDIUM_054",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Performance Testing? Question #54",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_MEDIUM_055",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Performance Testing? Question #55",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 55",
-          "Option B for medium question 55",
-          "Option C for medium question 55",
-          "Option D for medium question 55"
-        ],
-        "correct_answer": "Option B for medium question 55",
-        "explanation": "This is the explanation for medium question 55."
-      },
-      {
-        "id": "PERF_MEDIUM_056",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Performance Testing be avoided? Question #56",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_MEDIUM_057",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Performance Testing be avoided? Question #57",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 57",
-          "Option B for medium question 57",
-          "Option C for medium question 57",
-          "Option D for medium question 57"
-        ],
-        "correct_answer": "Option B for medium question 57",
-        "explanation": "This is the explanation for medium question 57."
-      },
-      {
-        "id": "PERF_MEDIUM_058",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Performance Testing? Question #58",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_MEDIUM_059",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Performance Testing compare to alternative approaches? Question #59",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 59",
-          "Option B for medium question 59",
-          "Option C for medium question 59",
-          "Option D for medium question 59"
-        ],
-        "correct_answer": "Option B for medium question 59",
-        "explanation": "This is the explanation for medium question 59."
-      },
-      {
-        "id": "PERF_MEDIUM_060",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Performance Testing? Question #60",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_MEDIUM_061",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Performance Testing? Question #61",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 61",
-          "Option B for medium question 61",
-          "Option C for medium question 61",
-          "Option D for medium question 61"
-        ],
-        "correct_answer": "Option B for medium question 61",
-        "explanation": "This is the explanation for medium question 61."
-      },
-      {
-        "id": "PERF_MEDIUM_062",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Performance Testing integrate with other technologies? Question #62",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_MEDIUM_063",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Performance Testing integrate with other technologies? Question #63",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 63",
-          "Option B for medium question 63",
-          "Option C for medium question 63",
-          "Option D for medium question 63"
-        ],
-        "correct_answer": "Option B for medium question 63",
-        "explanation": "This is the explanation for medium question 63."
-      },
-      {
-        "id": "PERF_MEDIUM_064",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Performance Testing in a project? Question #64",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_MEDIUM_065",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Performance Testing? Question #65",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 65",
-          "Option B for medium question 65",
-          "Option C for medium question 65",
-          "Option D for medium question 65"
-        ],
-        "correct_answer": "Option B for medium question 65",
-        "explanation": "This is the explanation for medium question 65."
-      },
-      {
-        "id": "PERF_MEDIUM_066",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Performance Testing integrate with other technologies? Question #66",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_MEDIUM_067",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Performance Testing in a project? Question #67",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 67",
-          "Option B for medium question 67",
-          "Option C for medium question 67",
-          "Option D for medium question 67"
-        ],
-        "correct_answer": "Option B for medium question 67",
-        "explanation": "This is the explanation for medium question 67."
-      },
-      {
-        "id": "PERF_MEDIUM_068",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Performance Testing? Question #68",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_MEDIUM_069",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Performance Testing compare to alternative approaches? Question #69",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 69",
-          "Option B for medium question 69",
-          "Option C for medium question 69",
-          "Option D for medium question 69"
-        ],
-        "correct_answer": "Option B for medium question 69",
-        "explanation": "This is the explanation for medium question 69."
-      },
-      {
-        "id": "PERF_MEDIUM_070",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Performance Testing in a project? Question #70",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_MEDIUM_071",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Performance Testing? Question #71",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 71",
-          "Option B for medium question 71",
-          "Option C for medium question 71",
-          "Option D for medium question 71"
-        ],
-        "correct_answer": "Option B for medium question 71",
-        "explanation": "This is the explanation for medium question 71."
-      },
-      {
-        "id": "PERF_MEDIUM_072",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Performance Testing be avoided? Question #72",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_MEDIUM_073",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Performance Testing compare to alternative approaches? Question #73",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 73",
-          "Option B for medium question 73",
-          "Option C for medium question 73",
-          "Option D for medium question 73"
-        ],
-        "correct_answer": "Option B for medium question 73",
-        "explanation": "This is the explanation for medium question 73."
-      },
-      {
-        "id": "PERF_MEDIUM_074",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Performance Testing? Question #74",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_MEDIUM_075",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Performance Testing for better results? Question #75",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 75",
-          "Option B for medium question 75",
-          "Option C for medium question 75",
-          "Option D for medium question 75"
-        ],
-        "correct_answer": "Option B for medium question 75",
-        "explanation": "This is the explanation for medium question 75."
-      },
-      {
-        "id": "PERF_MEDIUM_076",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Performance Testing? Question #76",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_MEDIUM_077",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Performance Testing? Question #77",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 77",
-          "Option B for medium question 77",
-          "Option C for medium question 77",
-          "Option D for medium question 77"
-        ],
-        "correct_answer": "Option B for medium question 77",
-        "explanation": "This is the explanation for medium question 77."
-      },
-      {
-        "id": "PERF_MEDIUM_078",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Performance Testing in a real-world scenario? Question #78",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_MEDIUM_079",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Performance Testing for better results? Question #79",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 79",
-          "Option B for medium question 79",
-          "Option C for medium question 79",
-          "Option D for medium question 79"
-        ],
-        "correct_answer": "Option B for medium question 79",
-        "explanation": "This is the explanation for medium question 79."
-      },
-      {
-        "id": "PERF_MEDIUM_080",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Performance Testing for better results? Question #80",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_MEDIUM_081",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Performance Testing in a real-world scenario? Question #81",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 81",
-          "Option B for medium question 81",
-          "Option C for medium question 81",
-          "Option D for medium question 81"
-        ],
-        "correct_answer": "Option B for medium question 81",
-        "explanation": "This is the explanation for medium question 81."
-      },
-      {
-        "id": "PERF_MEDIUM_082",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Performance Testing? Question #82",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_MEDIUM_083",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Performance Testing compare to alternative approaches? Question #83",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 83",
-          "Option B for medium question 83",
-          "Option C for medium question 83",
-          "Option D for medium question 83"
-        ],
-        "correct_answer": "Option B for medium question 83",
-        "explanation": "This is the explanation for medium question 83."
-      },
-      {
-        "id": "PERF_MEDIUM_084",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Performance Testing? Question #84",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_MEDIUM_085",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Performance Testing compare to alternative approaches? Question #85",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 85",
-          "Option B for medium question 85",
-          "Option C for medium question 85",
-          "Option D for medium question 85"
-        ],
-        "correct_answer": "Option B for medium question 85",
-        "explanation": "This is the explanation for medium question 85."
-      },
-      {
-        "id": "PERF_MEDIUM_086",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Performance Testing? Question #86",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_MEDIUM_087",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Performance Testing for better results? Question #87",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 87",
-          "Option B for medium question 87",
-          "Option C for medium question 87",
-          "Option D for medium question 87"
-        ],
-        "correct_answer": "Option B for medium question 87",
-        "explanation": "This is the explanation for medium question 87."
-      },
-      {
-        "id": "PERF_MEDIUM_088",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Performance Testing integrate with other technologies? Question #88",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_MEDIUM_089",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Performance Testing? Question #89",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 89",
-          "Option B for medium question 89",
-          "Option C for medium question 89",
-          "Option D for medium question 89"
-        ],
-        "correct_answer": "Option B for medium question 89",
-        "explanation": "This is the explanation for medium question 89."
-      },
-      {
-        "id": "PERF_MEDIUM_090",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Performance Testing? Question #90",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_MEDIUM_091",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Performance Testing compare to alternative approaches? Question #91",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 91",
-          "Option B for medium question 91",
-          "Option C for medium question 91",
-          "Option D for medium question 91"
-        ],
-        "correct_answer": "Option B for medium question 91",
-        "explanation": "This is the explanation for medium question 91."
-      },
-      {
-        "id": "PERF_MEDIUM_092",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Performance Testing in a project? Question #92",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_MEDIUM_093",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Performance Testing for better results? Question #93",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 93",
-          "Option B for medium question 93",
-          "Option C for medium question 93",
-          "Option D for medium question 93"
-        ],
-        "correct_answer": "Option B for medium question 93",
-        "explanation": "This is the explanation for medium question 93."
-      },
-      {
-        "id": "PERF_MEDIUM_094",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Performance Testing integrate with other technologies? Question #94",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_MEDIUM_095",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Performance Testing? Question #95",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 95",
-          "Option B for medium question 95",
-          "Option C for medium question 95",
-          "Option D for medium question 95"
-        ],
-        "correct_answer": "Option B for medium question 95",
-        "explanation": "This is the explanation for medium question 95."
-      },
-      {
-        "id": "PERF_MEDIUM_096",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Performance Testing? Question #96",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_MEDIUM_097",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Performance Testing? Question #97",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 97",
-          "Option B for medium question 97",
-          "Option C for medium question 97",
-          "Option D for medium question 97"
-        ],
-        "correct_answer": "Option B for medium question 97",
-        "explanation": "This is the explanation for medium question 97."
-      },
-      {
-        "id": "PERF_MEDIUM_098",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Performance Testing in a project? Question #98",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_MEDIUM_099",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Performance Testing compare to alternative approaches? Question #99",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 99",
-          "Option B for medium question 99",
-          "Option C for medium question 99",
-          "Option D for medium question 99"
-        ],
-        "correct_answer": "Option B for medium question 99",
-        "explanation": "This is the explanation for medium question 99."
-      },
-      {
-        "id": "PERF_MEDIUM_100",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Performance Testing? Question #100",
-        "keywords": [
-          "performance testing",
-          "intermediate",
-          "application"
+          "Fluency with measuring throughput, response time percentiles (p95/p99), and error rates and proactive handling of edge cases",
+          "Avoiding feedback so work appears complete faster",
+          "Applying one rigid template regardless of context",
+          "Memorizing buzzwords without applying them to real workflows"
+        ],
+        "correct_answer": "Fluency with measuring throughput, response time percentiles (p95/p99), and error rates and proactive handling of edge cases",
+        "explanation": "Intermediate practitioners apply measuring throughput, response time percentiles (p95/p99), and error rates thoughtfully to handle real-world edge cases.",
+        "keywords": [
+          "performance_testing",
+          "proficiency"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -3409,1401 +414,202 @@
     ],
     "advanced": [
       {
-        "id": "PERF_ADVANCED_001",
-        "type": "open",
+        "id": "TECH_PERFORMANCE_TESTING_ADV_01",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Performance Testing. Question #1",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_002",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Performance Testing in an organization. Question #2",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_003",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Performance Testing technology. Question #3",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_004",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Performance Testing. Question #4",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_005",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Performance Testing and related technologies. Question #5",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_006",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Performance Testing and their trade-offs. Question #6",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_007",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Performance Testing in high-volume applications. Question #7",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_008",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Performance Testing. Question #8",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_009",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Performance Testing technology. Question #9",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_010",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Performance Testing technology. Question #10",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_011",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Performance Testing technology. Question #11",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_012",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Performance Testing. Question #12",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_013",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Performance Testing implementations. Question #13",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_014",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Performance Testing. Question #14",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_015",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Performance Testing and their trade-offs. Question #15",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_016",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Performance Testing and related technologies. Question #16",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_017",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Performance Testing. Question #17",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_018",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Performance Testing in an organization. Question #18",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_019",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Performance Testing implementations. Question #19",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_020",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Performance Testing technology. Question #20",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_021",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Performance Testing contributes to organizational success in complex scenarios. Question #21",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_022",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Performance Testing in an organization. Question #22",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_023",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Performance Testing in enterprise environments. Question #23",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_024",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Performance Testing technology. Question #24",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_025",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Performance Testing in high-volume applications. Question #25",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_026",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Performance Testing in high-volume applications. Question #26",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_027",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Performance Testing technology. Question #27",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_028",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Performance Testing and related technologies. Question #28",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_029",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Performance Testing implementations. Question #29",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_030",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Performance Testing in production systems. Question #30",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_031",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Performance Testing in production systems. Question #31",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_032",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Performance Testing and related technologies. Question #32",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_033",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Performance Testing technology. Question #33",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_034",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Performance Testing technology. Question #34",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_035",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Performance Testing in enterprise environments. Question #35",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_036",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Performance Testing and related technologies. Question #36",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_037",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Performance Testing contributes to organizational success in complex scenarios. Question #37",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_038",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Performance Testing in high-volume applications. Question #38",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_039",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Performance Testing in high-volume applications. Question #39",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_040",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Performance Testing in production systems. Question #40",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_041",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Performance Testing in enterprise environments. Question #41",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_042",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Performance Testing and their trade-offs. Question #42",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_043",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Performance Testing implementations. Question #43",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_044",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Performance Testing in production systems. Question #44",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_045",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Performance Testing in high-volume applications. Question #45",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_046",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Performance Testing contributes to organizational success in complex scenarios. Question #46",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_047",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Performance Testing in enterprise environments. Question #47",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_048",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Performance Testing and their trade-offs. Question #48",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_049",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Performance Testing in an organization. Question #49",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_050",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Performance Testing in an organization. Question #50",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_051",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Performance Testing in high-volume applications. Question #51",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_052",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Performance Testing in an organization. Question #52",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_053",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Performance Testing in high-volume applications. Question #53",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_054",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Performance Testing in production systems. Question #54",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_055",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Performance Testing and their trade-offs. Question #55",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_056",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Performance Testing in an organization. Question #56",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_057",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Performance Testing in production systems. Question #57",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_058",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Performance Testing contributes to organizational success in complex scenarios. Question #58",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_059",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Performance Testing. Question #59",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_060",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Performance Testing. Question #60",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_061",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Performance Testing technology. Question #61",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_062",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Performance Testing in production systems. Question #62",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_063",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Performance Testing in production systems. Question #63",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_064",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Performance Testing. Question #64",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_065",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Performance Testing in high-volume applications. Question #65",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_066",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Performance Testing in enterprise environments. Question #66",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_067",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Performance Testing in high-volume applications. Question #67",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_068",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Performance Testing in high-volume applications. Question #68",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_069",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Performance Testing technology. Question #69",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_070",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Performance Testing in production systems. Question #70",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_071",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Performance Testing in enterprise environments. Question #71",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_072",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Performance Testing in high-volume applications. Question #72",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_073",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Performance Testing in production systems. Question #73",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_074",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Performance Testing in enterprise environments. Question #74",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_075",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Performance Testing contributes to organizational success in complex scenarios. Question #75",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_076",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Performance Testing and their trade-offs. Question #76",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_077",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Performance Testing and their trade-offs. Question #77",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_078",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Performance Testing and their trade-offs. Question #78",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_079",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Performance Testing technology. Question #79",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_080",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Performance Testing technology. Question #80",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_081",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Performance Testing in high-volume applications. Question #81",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which complex challenge is characteristic of senior-level Performance Testing?",
+        "options": [
+          "Managing implicit resolution and variance",
+          "Isolating bottlenecks across db connections, thread pools, and gc pauses",
+          "Scaling tests with selenium grid and handling shadow dom/iframes reliably",
+          "Re-assessing supply-chain and third-party vendor risks after architecture changes"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_082",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Performance Testing implementations. Question #82",
+        "correct_answer": "Isolating bottlenecks across db connections, thread pools, and gc pauses",
+        "explanation": "At an advanced level, Performance Testing involves resolving isolating bottlenecks across DB connections, thread pools, and GC pauses.",
         "keywords": [
-          "performance testing",
+          "performance_testing",
           "advanced",
-          "strategic",
-          "complex"
+          "challenge"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "PERF_ADVANCED_083",
-        "type": "open",
+        "id": "TECH_PERFORMANCE_TESTING_ADV_02",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Performance Testing in an organization. Question #83",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When confronted with isolating bottlenecks across DB connections, thread pools, and GC pauses in Performance Testing, what is the strongest architectural or strategic response?",
+        "options": [
+          "Address root causes systematically using testing with realistic production-like data volumes and warm caches and verify via p95 latency, throughput (RPS), and error %",
+          "Add unmonitored complexity without clear ownership",
+          "Apply temporary surface patches without measuring downstream effects",
+          "Ignore the warning signs until a major failure forces an emergency halt"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_084",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Performance Testing in high-volume applications. Question #84",
+        "correct_answer": "Address root causes systematically using testing with realistic production-like data volumes and warm caches and verify via p95 latency, throughput (RPS), and error %",
+        "explanation": "Senior execution resolves isolating bottlenecks across DB connections, thread pools, and GC pauses at the root while measuring p95 latency, throughput (RPS), and error %.",
         "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
+          "performance_testing",
+          "strategy"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "PERF_ADVANCED_085",
-        "type": "open",
+        "id": "TECH_PERFORMANCE_TESTING_ADV_03",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Performance Testing implementations. Question #85",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "How does isolating bottlenecks across DB connections, thread pools, and GC pauses impact overall outcomes if left unaddressed in Performance Testing?",
+        "options": [
+          "It automatically improves reliability over time",
+          "It only affects cosmetic details with zero operational risk",
+          "It degrades p95 latency, throughput (RPS), and error % and undermines evaluating application speed, scalability, and stability under simulated load",
+          "It simplifies maintenance by removing guardrails"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_086",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Performance Testing contributes to organizational success in complex scenarios. Question #86",
+        "correct_answer": "It degrades p95 latency, throughput (RPS), and error % and undermines evaluating application speed, scalability, and stability under simulated load",
+        "explanation": "Unresolved isolating bottlenecks across DB connections, thread pools, and GC pauses directly harms p95 latency, throughput (RPS), and error % and compromises evaluating application speed, scalability, and stability under simulated load.",
         "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
+          "performance_testing",
+          "risk"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "PERF_ADVANCED_087",
-        "type": "open",
+        "id": "TECH_PERFORMANCE_TESTING_ADV_04",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Performance Testing in an organization. Question #87",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "In high-stakes environments, how should a lead practitioner govern Performance Testing?",
+        "options": [
+          "Eliminate retrospectives to save meeting time",
+          "Mandate manual sign-offs for every minor change without automation",
+          "Optimize exclusively for short-term speed regardless of failure risk",
+          "Establish measurable guardrails around p95 latency, throughput (RPS), and error % and audit testing with realistic production-like data volumes and warm caches"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_088",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Performance Testing in production systems. Question #88",
+        "correct_answer": "Establish measurable guardrails around p95 latency, throughput (RPS), and error % and audit testing with realistic production-like data volumes and warm caches",
+        "explanation": "Strong governance pairs testing with realistic production-like data volumes and warm caches with continuous tracking of p95 latency, throughput (RPS), and error %.",
         "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
+          "performance_testing",
+          "governance"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "PERF_ADVANCED_089",
-        "type": "open",
+        "id": "TECH_PERFORMANCE_TESTING_ADV_05",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Performance Testing technology. Question #89",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which advanced integration pattern elevates Performance Testing across an organization?",
+        "options": [
+          "Deferring all quality checks until after customer impact",
+          "Combining measuring throughput, response time percentiles (p95/p99), and error rates with automated feedback loops on p95 latency, throughput (RPS), and error %",
+          "Siloing {name} knowledge with a single individual",
+          "Replacing structured standards with ad-hoc tribal knowledge"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_090",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Performance Testing contributes to organizational success in complex scenarios. Question #90",
+        "correct_answer": "Combining measuring throughput, response time percentiles (p95/p99), and error rates with automated feedback loops on p95 latency, throughput (RPS), and error %",
+        "explanation": "High-maturity organizations connect measuring throughput, response time percentiles (p95/p99), and error rates to continuous p95 latency, throughput (RPS), and error % feedback.",
         "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
+          "performance_testing",
+          "maturity"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "PERF_ADVANCED_091",
-        "type": "open",
+        "id": "TECH_PERFORMANCE_TESTING_ADV_06",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Performance Testing implementations. Question #91",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When mentoring a team on Performance Testing, which principle should you emphasize most?",
+        "options": [
+          "Avoiding cross-functional reviews to move faster",
+          "Treating symptoms quickly instead of investigating root causes",
+          "Never questioning legacy conventions even when requirements change",
+          "Testing with realistic production-like data volumes and warm caches as the safeguard against isolating bottlenecks across DB connections, thread pools, and GC pauses"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_092",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Performance Testing and their trade-offs. Question #92",
+        "correct_answer": "Testing with realistic production-like data volumes and warm caches as the safeguard against isolating bottlenecks across DB connections, thread pools, and GC pauses",
+        "explanation": "Emphasizing testing with realistic production-like data volumes and warm caches equips teams to prevent isolating bottlenecks across DB connections, thread pools, and GC pauses.",
         "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
+          "performance_testing",
+          "mentoring"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "PERF_ADVANCED_093",
-        "type": "open",
+        "id": "TECH_PERFORMANCE_TESTING_ADV_07",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Describe how Performance Testing contributes to organizational success in complex scenarios. Question #93",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "If two senior proposals for Performance Testing conflict, how should you decide between them?",
+        "options": [
+          "Evaluate both objectively against p95 latency, throughput (RPS), and error %, risks of isolating bottlenecks across DB connections, thread pools, and GC pauses, and evaluating application speed, scalability, and stability under simulated load",
+          "Avoid deciding and run both incompatible approaches simultaneously",
+          "Choose the newest trend without checking fit or risk",
+          "Select whichever proposal has the longest slide deck"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_094",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Performance Testing in production systems. Question #94",
+        "correct_answer": "Evaluate both objectively against p95 latency, throughput (RPS), and error %, risks of isolating bottlenecks across DB connections, thread pools, and GC pauses, and evaluating application speed, scalability, and stability under simulated load",
+        "explanation": "Objective evaluation weighs p95 latency, throughput (RPS), and error %, isolating bottlenecks across DB connections, thread pools, and GC pauses risk, and alignment with evaluating application speed, scalability, and stability under simulated load.",
         "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
+          "performance_testing",
+          "decision-making"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "PERF_ADVANCED_095",
-        "type": "open",
+        "id": "TECH_PERFORMANCE_TESTING_ADV_08",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Performance Testing and their trade-offs. Question #95",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "What is the subtle risk of over-engineering Performance Testing?",
+        "options": [
+          "Achieving excessively clear documentation for new team members",
+          "Introducing unnecessary friction while failing to improve p95 latency, throughput (RPS), and error % or evaluating application speed, scalability, and stability under simulated load",
+          "Reducing error rates faster than planned",
+          "Making workflows too simple and easy to maintain"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_096",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Performance Testing technology. Question #96",
+        "correct_answer": "Introducing unnecessary friction while failing to improve p95 latency, throughput (RPS), and error % or evaluating application speed, scalability, and stability under simulated load",
+        "explanation": "Over-engineering adds complexity without proportional gains in p95 latency, throughput (RPS), and error % or evaluating application speed, scalability, and stability under simulated load.",
         "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
+          "performance_testing",
+          "over-engineering"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "PERF_ADVANCED_097",
-        "type": "open",
+        "id": "TECH_PERFORMANCE_TESTING_ADV_09",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Explain the complex interactions between Performance Testing and related technologies. Question #97",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "After an incident involving isolating bottlenecks across DB connections, thread pools, and GC pauses in Performance Testing, what should happen next?",
+        "options": [
+          "Blame a single contributor without improving the underlying workflow",
+          "Hide the incident metrics so dashboards look unchanged",
+          "Conduct a blameless root-cause review and strengthen testing with realistic production-like data volumes and warm caches",
+          "Stop using {tools} altogether without a replacement plan"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_098",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Performance Testing technology. Question #98",
+        "correct_answer": "Conduct a blameless root-cause review and strengthen testing with realistic production-like data volumes and warm caches",
+        "explanation": "Blameless postmortems turn isolating bottlenecks across DB connections, thread pools, and GC pauses incidents into durable improvements in testing with realistic production-like data volumes and warm caches.",
         "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
+          "performance_testing",
+          "postmortem"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "PERF_ADVANCED_099",
-        "type": "open",
+        "id": "TECH_PERFORMANCE_TESTING_ADV_10",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Performance Testing and their trade-offs. Question #99",
-        "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which outcome best demonstrates senior mastery of Performance Testing?",
+        "options": [
+          "Delivering one-off results that cannot be repeated by the rest of the team",
+          "Sustaining high p95 latency, throughput (RPS), and error % at scale while proactively preventing isolating bottlenecks across DB connections, thread pools, and GC pauses",
+          "Requiring constant heroic firefighting to keep basic workflows alive",
+          "Ignoring evolving requirements once initial setup is finished"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "PERF_ADVANCED_100",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Performance Testing technology. Question #100",
+        "correct_answer": "Sustaining high p95 latency, throughput (RPS), and error % at scale while proactively preventing isolating bottlenecks across DB connections, thread pools, and GC pauses",
+        "explanation": "Senior mastery means repeatable excellence in p95 latency, throughput (RPS), and error % and resilience against isolating bottlenecks across DB connections, thread pools, and GC pauses.",
         "keywords": [
-          "performance testing",
-          "advanced",
-          "strategic",
-          "complex"
+          "performance_testing",
+          "senior-mastery"
         ],
         "track": "technical",
         "round_type": "mcq"

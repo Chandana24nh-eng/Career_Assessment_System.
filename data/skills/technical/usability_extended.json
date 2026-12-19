@@ -1,0 +1,619 @@
+{
+  "skill_name": "Usability",
+  "skill_id": "usability",
+  "track": "technical",
+  "description": "Technical assessment questions for Usability",
+  "questions": {
+    "easy": [
+      {
+        "id": "TECH_USABILITY_EASY_01",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the primary purpose of Usability?",
+        "options": [
+          "Structuring test suites with runners, fixtures, assertions, and reporting",
+          "Measuring how easily and effectively users can accomplish tasks in a product",
+          "Building component-based interactive single-page user interfaces",
+          "Planning and executing the efficient movement and storage of goods"
+        ],
+        "correct_answer": "Measuring how easily and effectively users can accomplish tasks in a product",
+        "explanation": "Usability focuses on measuring how easily and effectively users can accomplish tasks in a product.",
+        "keywords": [
+          "usability",
+          "fundamentals",
+          "purpose"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_USABILITY_EASY_02",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which tools, elements, or concepts are most directly associated with Usability?",
+        "options": [
+          "OpenXR, Unity/Unreal XR, and stereoscopic rendering",
+          "Nielsen's 10 Usability Heuristics and usability testing",
+          "HCL, Providers, State files (tfstate), and plan/apply",
+          "Pandas, regex, deduplication, and schema validation"
+        ],
+        "correct_answer": "Nielsen's 10 Usability Heuristics and usability testing",
+        "explanation": "Usability commonly relies on Nielsen's 10 Usability Heuristics and usability testing.",
+        "keywords": [
+          "usability",
+          "tools",
+          "basics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_USABILITY_EASY_03",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which foundational concept is central to understanding Usability?",
+        "options": [
+          "Distinguishing defect prevention (qa) from defect detection (qc)",
+          "Learnability, efficiency, memorability, error prevention, and satisfaction",
+          "Open-loop vs closed-loop feedback and setpoint error calculation",
+          "Locating elements by id/css and interacting via webdriver commands"
+        ],
+        "correct_answer": "Learnability, efficiency, memorability, error prevention, and satisfaction",
+        "explanation": "A core foundation of Usability is learnability, efficiency, memorability, error prevention, and satisfaction.",
+        "keywords": [
+          "usability",
+          "core",
+          "concept"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_USABILITY_EASY_04",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which practice is recommended as a standard best practice in Usability?",
+        "options": [
+          "Providing clear feedback, forgiving undo actions, and consistent navigation",
+          "Combining small files into parquet/orc blocks to maximize hdfs throughput",
+          "Validating data quality and documenting assumptions before presenting findings",
+          "Programming to interfaces and using try-with-resources for streams"
+        ],
+        "correct_answer": "Providing clear feedback, forgiving undo actions, and consistent navigation",
+        "explanation": "In Usability, providing clear feedback, forgiving undo actions, and consistent navigation helps ensure consistent, reliable outcomes.",
+        "keywords": [
+          "usability",
+          "best-practice"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_USABILITY_EASY_05",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which metric or standard is commonly tracked to evaluate success in Usability?",
+        "options": [
+          "Task success rate and time-on-task",
+          "Convergence time and packet delivery",
+          "First-pass yield and defect rate",
+          "Mean time to isolate root cause"
+        ],
+        "correct_answer": "Task success rate and time-on-task",
+        "explanation": "Task success rate and time-on-task is a standard indicator used to assess Usability.",
+        "keywords": [
+          "usability",
+          "metrics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_USABILITY_EASY_06",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "When starting a task involving Usability, what should you prioritize first?",
+        "options": [
+          "Applying random changes without checking requirements or inputs",
+          "Skipping validation and ignoring task success rate and time-on-task",
+          "Replacing Nielsen's 10 Usability Heuristics and usability testing with unverified manual guesswork",
+          "Understanding learnability, efficiency, memorability, error prevention, and satisfaction and applying providing clear feedback, forgiving undo actions, and consistent navigation"
+        ],
+        "correct_answer": "Understanding learnability, efficiency, memorability, error prevention, and satisfaction and applying providing clear feedback, forgiving undo actions, and consistent navigation",
+        "explanation": "Effective work in Usability starts with understanding learnability, efficiency, memorability, error prevention, and satisfaction and following providing clear feedback, forgiving undo actions, and consistent navigation.",
+        "keywords": [
+          "usability",
+          "getting-started"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_USABILITY_EASY_07",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "In a team setting, why is Usability valuable?",
+        "options": [
+          "It guarantees zero planning is ever required on a project",
+          "It directly supports measuring how easily and effectively users can accomplish tasks in a product",
+          "It replaces all testing, verification, and peer review",
+          "It eliminates the need for any communication or documentation"
+        ],
+        "correct_answer": "It directly supports measuring how easily and effectively users can accomplish tasks in a product",
+        "explanation": "Teams rely on Usability specifically because it enables measuring how easily and effectively users can accomplish tasks in a product.",
+        "keywords": [
+          "usability",
+          "team-value"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_USABILITY_EASY_08",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which statement accurately describes a basic building block of Usability?",
+        "options": [
+          "It is only useful when task success rate and time-on-task is completely ignored",
+          "It operates without any structured rules, inputs, or feedback",
+          "It combines Nielsen's 10 Usability Heuristics and usability testing to achieve measuring how easily and effectively users can accomplish tasks in a product",
+          "It avoids Nielsen's 10 Usability Heuristics and usability testing completely in favor of undocumented shortcuts"
+        ],
+        "correct_answer": "It combines Nielsen's 10 Usability Heuristics and usability testing to achieve measuring how easily and effectively users can accomplish tasks in a product",
+        "explanation": "Usability uses Nielsen's 10 Usability Heuristics and usability testing in a structured way to achieve measuring how easily and effectively users can accomplish tasks in a product.",
+        "keywords": [
+          "usability",
+          "building-blocks"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_USABILITY_EASY_09",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What indicates a healthy baseline implementation of Usability?",
+        "options": [
+          "Leaving configurations and expectations undocumented",
+          "Bypassing quality checks to rush initial delivery",
+          "Frequent ad-hoc fixes without tracking root causes",
+          "Consistent use of providing clear feedback, forgiving undo actions, and consistent navigation with positive task success rate and time-on-task"
+        ],
+        "correct_answer": "Consistent use of providing clear feedback, forgiving undo actions, and consistent navigation with positive task success rate and time-on-task",
+        "explanation": "A strong baseline in Usability demonstrates providing clear feedback, forgiving undo actions, and consistent navigation and healthy task success rate and time-on-task.",
+        "keywords": [
+          "usability",
+          "baseline"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_USABILITY_EASY_10",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which of the following would be considered a common beginner mistake in Usability?",
+        "options": [
+          "Carefully utilizing Nielsen's 10 Usability Heuristics and usability testing according to established standards",
+          "Monitoring task success rate and time-on-task to confirm outcomes",
+          "Neglecting learnability, efficiency, memorability, error prevention, and satisfaction and failing to apply providing clear feedback, forgiving undo actions, and consistent navigation",
+          "Aligning deliverables with measuring how easily and effectively users can accomplish tasks in a product"
+        ],
+        "correct_answer": "Neglecting learnability, efficiency, memorability, error prevention, and satisfaction and failing to apply providing clear feedback, forgiving undo actions, and consistent navigation",
+        "explanation": "Beginners often overlook learnability, efficiency, memorability, error prevention, and satisfaction or skip providing clear feedback, forgiving undo actions, and consistent navigation, causing preventable errors.",
+        "keywords": [
+          "usability",
+          "mistakes"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ],
+    "medium": [
+      {
+        "id": "TECH_USABILITY_MED_01",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which intermediate technique or mechanism is essential for effective Usability?",
+        "options": [
+          "Pointer arithmetic, bitwise operations, and header/source separation",
+          "Moderated/unmoderated usability testing and heuristic evaluations",
+          "Handling pending/reverted transaction states, network switching, and event indexing",
+          "Automated report pipelines, parameterized dashboards, and anomaly alerts"
+        ],
+        "correct_answer": "Moderated/unmoderated usability testing and heuristic evaluations",
+        "explanation": "At an intermediate level, Usability requires mastering moderated/unmoderated usability testing and heuristic evaluations.",
+        "keywords": [
+          "usability",
+          "intermediate",
+          "technique"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_USABILITY_MED_02",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "When applying Usability to a real project, how does moderated/unmoderated usability testing and heuristic evaluations help?",
+        "options": [
+          "It intentionally increases complexity with no measurable benefit",
+          "It prevents other team members from reviewing your work",
+          "It improves reliability and supports measuring how easily and effectively users can accomplish tasks in a product",
+          "It removes the need to measure task success rate and time-on-task"
+        ],
+        "correct_answer": "It improves reliability and supports measuring how easily and effectively users can accomplish tasks in a product",
+        "explanation": "Using moderated/unmoderated usability testing and heuristic evaluations strengthens execution and directly supports measuring how easily and effectively users can accomplish tasks in a product.",
+        "keywords": [
+          "usability",
+          "application"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_USABILITY_MED_03",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "If quality drops during a Usability workflow, what is the most effective diagnostic step?",
+        "options": [
+          "Ignore edge cases since they rarely occur in testing",
+          "Review how Nielsen's 10 Usability Heuristics and usability testing are applied and verify task success rate and time-on-task",
+          "Disable logging and metrics to speed up execution",
+          "Proceed to final delivery without investigating the cause"
+        ],
+        "correct_answer": "Review how Nielsen's 10 Usability Heuristics and usability testing are applied and verify task success rate and time-on-task",
+        "explanation": "Checking Nielsen's 10 Usability Heuristics and usability testing usage and task success rate and time-on-task quickly isolates where Usability is failing.",
+        "keywords": [
+          "usability",
+          "diagnostics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_USABILITY_MED_04",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "How do Nielsen's 10 Usability Heuristics and usability testing relate to moderated/unmoderated usability testing and heuristic evaluations in Usability?",
+        "options": [
+          "Nielsen's 10 Usability Heuristics and usability testing only apply after moderated/unmoderated usability testing and heuristic evaluations is removed",
+          "Neither has any impact on project outcomes",
+          "Nielsen's 10 Usability Heuristics and usability testing provide the concrete foundation for executing moderated/unmoderated usability testing and heuristic evaluations",
+          "They are mutually exclusive and cannot be used together"
+        ],
+        "correct_answer": "Nielsen's 10 Usability Heuristics and usability testing provide the concrete foundation for executing moderated/unmoderated usability testing and heuristic evaluations",
+        "explanation": "Practitioners use Nielsen's 10 Usability Heuristics and usability testing to implement moderated/unmoderated usability testing and heuristic evaluations effectively.",
+        "keywords": [
+          "usability",
+          "integration"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_USABILITY_MED_05",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which approach best prevents recurring mistakes in Usability?",
+        "options": [
+          "Standardizing providing clear feedback, forgiving undo actions, and consistent navigation and tracking task success rate and time-on-task consistently",
+          "Skipping peer review whenever timelines are tight",
+          "Relying solely on memory during high-pressure deadlines",
+          "Making undocumented changes directly in final deliverables"
+        ],
+        "correct_answer": "Standardizing providing clear feedback, forgiving undo actions, and consistent navigation and tracking task success rate and time-on-task consistently",
+        "explanation": "Consistent providing clear feedback, forgiving undo actions, and consistent navigation paired with task success rate and time-on-task tracking prevents repeat defects.",
+        "keywords": [
+          "usability",
+          "quality"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_USABILITY_MED_06",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which scenario shows proper intermediate mastery of Usability?",
+        "options": [
+          "Applying moderated/unmoderated usability testing and heuristic evaluations while upholding providing clear feedback, forgiving undo actions, and consistent navigation",
+          "Optimizing vanity outputs while ignoring core stakeholder needs",
+          "Copying unverified templates without adapting them to requirements",
+          "Working in isolation without validating assumptions"
+        ],
+        "correct_answer": "Applying moderated/unmoderated usability testing and heuristic evaluations while upholding providing clear feedback, forgiving undo actions, and consistent navigation",
+        "explanation": "Intermediate proficiency combines moderated/unmoderated usability testing and heuristic evaluations with providing clear feedback, forgiving undo actions, and consistent navigation.",
+        "keywords": [
+          "usability",
+          "mastery"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_USABILITY_MED_07",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "When scaling Usability across a growing team, what becomes most critical?",
+        "options": [
+          "Removing all automated or peer verification steps",
+          "Allowing every team member to invent incompatible conventions",
+          "Clear standards around learnability, efficiency, memorability, error prevention, and satisfaction and providing clear feedback, forgiving undo actions, and consistent navigation",
+          "Hiding {metric} results from contributors"
+        ],
+        "correct_answer": "Clear standards around learnability, efficiency, memorability, error prevention, and satisfaction and providing clear feedback, forgiving undo actions, and consistent navigation",
+        "explanation": "Scaling Usability depends on shared standards for learnability, efficiency, memorability, error prevention, and satisfaction and providing clear feedback, forgiving undo actions, and consistent navigation.",
+        "keywords": [
+          "usability",
+          "scaling"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_USABILITY_MED_08",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "During a review of Usability deliverables, which question is most important to ask?",
+        "options": [
+          "Does this satisfy providing clear feedback, forgiving undo actions, and consistent navigation and measurably improve task success rate and time-on-task?",
+          "How can we avoid documenting the rationale behind key choices?",
+          "Can we ship this without checking edge cases or requirements?",
+          "Which verification steps can be skipped permanently?"
+        ],
+        "correct_answer": "Does this satisfy providing clear feedback, forgiving undo actions, and consistent navigation and measurably improve task success rate and time-on-task?",
+        "explanation": "Effective reviews verify adherence to providing clear feedback, forgiving undo actions, and consistent navigation and impact on task success rate and time-on-task.",
+        "keywords": [
+          "usability",
+          "review"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_USABILITY_MED_09",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which trade-off must practitioners manage regularly in Usability?",
+        "options": [
+          "Choosing between accurate results and complete guesswork",
+          "Avoiding all collaboration with adjacent roles",
+          "Deciding whether to track any requirements at all",
+          "Balancing delivery speed against providing clear feedback, forgiving undo actions, and consistent navigation and task success rate and time-on-task"
+        ],
+        "correct_answer": "Balancing delivery speed against providing clear feedback, forgiving undo actions, and consistent navigation and task success rate and time-on-task",
+        "explanation": "Real-world Usability requires balancing speed with providing clear feedback, forgiving undo actions, and consistent navigation and strong task success rate and time-on-task.",
+        "keywords": [
+          "usability",
+          "tradeoffs"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_USABILITY_MED_10",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What distinguishes an intermediate Usability practitioner from a beginner?",
+        "options": [
+          "Avoiding feedback so work appears complete faster",
+          "Fluency with moderated/unmoderated usability testing and heuristic evaluations and proactive handling of edge cases",
+          "Memorizing buzzwords without applying them to real workflows",
+          "Applying one rigid template regardless of context"
+        ],
+        "correct_answer": "Fluency with moderated/unmoderated usability testing and heuristic evaluations and proactive handling of edge cases",
+        "explanation": "Intermediate practitioners apply moderated/unmoderated usability testing and heuristic evaluations thoughtfully to handle real-world edge cases.",
+        "keywords": [
+          "usability",
+          "proficiency"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ],
+    "advanced": [
+      {
+        "id": "TECH_USABILITY_ADV_01",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "Which complex challenge is characteristic of senior-level Usability?",
+        "options": [
+          "Identifying subtle friction points in multi-step onboarding or complex forms",
+          "Reducing heap allocations with span<t> and avoiding async deadlocks",
+          "Detecting living-off-the-land techniques and lateral movement across logs",
+          "Resolving intermittent race conditions and distributed microservice cascading failures"
+        ],
+        "correct_answer": "Identifying subtle friction points in multi-step onboarding or complex forms",
+        "explanation": "At an advanced level, Usability involves resolving identifying subtle friction points in multi-step onboarding or complex forms.",
+        "keywords": [
+          "usability",
+          "advanced",
+          "challenge"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_USABILITY_ADV_02",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "When confronted with identifying subtle friction points in multi-step onboarding or complex forms in Usability, what is the strongest architectural or strategic response?",
+        "options": [
+          "Apply temporary surface patches without measuring downstream effects",
+          "Ignore the warning signs until a major failure forces an emergency halt",
+          "Add unmonitored complexity without clear ownership",
+          "Address root causes systematically using providing clear feedback, forgiving undo actions, and consistent navigation and verify via task success rate and time-on-task"
+        ],
+        "correct_answer": "Address root causes systematically using providing clear feedback, forgiving undo actions, and consistent navigation and verify via task success rate and time-on-task",
+        "explanation": "Senior execution resolves identifying subtle friction points in multi-step onboarding or complex forms at the root while measuring task success rate and time-on-task.",
+        "keywords": [
+          "usability",
+          "strategy"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_USABILITY_ADV_03",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "How does identifying subtle friction points in multi-step onboarding or complex forms impact overall outcomes if left unaddressed in Usability?",
+        "options": [
+          "It simplifies maintenance by removing guardrails",
+          "It automatically improves reliability over time",
+          "It degrades task success rate and time-on-task and undermines measuring how easily and effectively users can accomplish tasks in a product",
+          "It only affects cosmetic details with zero operational risk"
+        ],
+        "correct_answer": "It degrades task success rate and time-on-task and undermines measuring how easily and effectively users can accomplish tasks in a product",
+        "explanation": "Unresolved identifying subtle friction points in multi-step onboarding or complex forms directly harms task success rate and time-on-task and compromises measuring how easily and effectively users can accomplish tasks in a product.",
+        "keywords": [
+          "usability",
+          "risk"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_USABILITY_ADV_04",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "In high-stakes environments, how should a lead practitioner govern Usability?",
+        "options": [
+          "Establish measurable guardrails around task success rate and time-on-task and audit providing clear feedback, forgiving undo actions, and consistent navigation",
+          "Optimize exclusively for short-term speed regardless of failure risk",
+          "Mandate manual sign-offs for every minor change without automation",
+          "Eliminate retrospectives to save meeting time"
+        ],
+        "correct_answer": "Establish measurable guardrails around task success rate and time-on-task and audit providing clear feedback, forgiving undo actions, and consistent navigation",
+        "explanation": "Strong governance pairs providing clear feedback, forgiving undo actions, and consistent navigation with continuous tracking of task success rate and time-on-task.",
+        "keywords": [
+          "usability",
+          "governance"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_USABILITY_ADV_05",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "Which advanced integration pattern elevates Usability across an organization?",
+        "options": [
+          "Replacing structured standards with ad-hoc tribal knowledge",
+          "Combining moderated/unmoderated usability testing and heuristic evaluations with automated feedback loops on task success rate and time-on-task",
+          "Deferring all quality checks until after customer impact",
+          "Siloing {name} knowledge with a single individual"
+        ],
+        "correct_answer": "Combining moderated/unmoderated usability testing and heuristic evaluations with automated feedback loops on task success rate and time-on-task",
+        "explanation": "High-maturity organizations connect moderated/unmoderated usability testing and heuristic evaluations to continuous task success rate and time-on-task feedback.",
+        "keywords": [
+          "usability",
+          "maturity"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_USABILITY_ADV_06",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "When mentoring a team on Usability, which principle should you emphasize most?",
+        "options": [
+          "Avoiding cross-functional reviews to move faster",
+          "Treating symptoms quickly instead of investigating root causes",
+          "Never questioning legacy conventions even when requirements change",
+          "Providing clear feedback, forgiving undo actions, and consistent navigation as the safeguard against identifying subtle friction points in multi-step onboarding or complex forms"
+        ],
+        "correct_answer": "Providing clear feedback, forgiving undo actions, and consistent navigation as the safeguard against identifying subtle friction points in multi-step onboarding or complex forms",
+        "explanation": "Emphasizing providing clear feedback, forgiving undo actions, and consistent navigation equips teams to prevent identifying subtle friction points in multi-step onboarding or complex forms.",
+        "keywords": [
+          "usability",
+          "mentoring"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_USABILITY_ADV_07",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "If two senior proposals for Usability conflict, how should you decide between them?",
+        "options": [
+          "Evaluate both objectively against task success rate and time-on-task, risks of identifying subtle friction points in multi-step onboarding or complex forms, and measuring how easily and effectively users can accomplish tasks in a product",
+          "Select whichever proposal has the longest slide deck",
+          "Avoid deciding and run both incompatible approaches simultaneously",
+          "Choose the newest trend without checking fit or risk"
+        ],
+        "correct_answer": "Evaluate both objectively against task success rate and time-on-task, risks of identifying subtle friction points in multi-step onboarding or complex forms, and measuring how easily and effectively users can accomplish tasks in a product",
+        "explanation": "Objective evaluation weighs task success rate and time-on-task, identifying subtle friction points in multi-step onboarding or complex forms risk, and alignment with measuring how easily and effectively users can accomplish tasks in a product.",
+        "keywords": [
+          "usability",
+          "decision-making"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_USABILITY_ADV_08",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "What is the subtle risk of over-engineering Usability?",
+        "options": [
+          "Achieving excessively clear documentation for new team members",
+          "Introducing unnecessary friction while failing to improve task success rate and time-on-task or measuring how easily and effectively users can accomplish tasks in a product",
+          "Reducing error rates faster than planned",
+          "Making workflows too simple and easy to maintain"
+        ],
+        "correct_answer": "Introducing unnecessary friction while failing to improve task success rate and time-on-task or measuring how easily and effectively users can accomplish tasks in a product",
+        "explanation": "Over-engineering adds complexity without proportional gains in task success rate and time-on-task or measuring how easily and effectively users can accomplish tasks in a product.",
+        "keywords": [
+          "usability",
+          "over-engineering"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_USABILITY_ADV_09",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "After an incident involving identifying subtle friction points in multi-step onboarding or complex forms in Usability, what should happen next?",
+        "options": [
+          "Conduct a blameless root-cause review and strengthen providing clear feedback, forgiving undo actions, and consistent navigation",
+          "Blame a single contributor without improving the underlying workflow",
+          "Stop using {tools} altogether without a replacement plan",
+          "Hide the incident metrics so dashboards look unchanged"
+        ],
+        "correct_answer": "Conduct a blameless root-cause review and strengthen providing clear feedback, forgiving undo actions, and consistent navigation",
+        "explanation": "Blameless postmortems turn identifying subtle friction points in multi-step onboarding or complex forms incidents into durable improvements in providing clear feedback, forgiving undo actions, and consistent navigation.",
+        "keywords": [
+          "usability",
+          "postmortem"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_USABILITY_ADV_10",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "Which outcome best demonstrates senior mastery of Usability?",
+        "options": [
+          "Delivering one-off results that cannot be repeated by the rest of the team",
+          "Requiring constant heroic firefighting to keep basic workflows alive",
+          "Sustaining high task success rate and time-on-task at scale while proactively preventing identifying subtle friction points in multi-step onboarding or complex forms",
+          "Ignoring evolving requirements once initial setup is finished"
+        ],
+        "correct_answer": "Sustaining high task success rate and time-on-task at scale while proactively preventing identifying subtle friction points in multi-step onboarding or complex forms",
+        "explanation": "Senior mastery means repeatable excellence in task success rate and time-on-task and resilience against identifying subtle friction points in multi-step onboarding or complex forms.",
+        "keywords": [
+          "usability",
+          "senior-mastery"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ]
+  }
+}

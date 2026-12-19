@@ -1,0 +1,619 @@
+{
+  "skill_name": "Load Testing",
+  "skill_id": "load_testing",
+  "track": "technical",
+  "description": "Technical assessment questions for Load Testing",
+  "questions": {
+    "easy": [
+      {
+        "id": "TECH_LOAD_TESTING_EASY_01",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the primary purpose of Load Testing?",
+        "options": [
+          "Ensuring smooth daily workplace operations, supplies, safety, and vendor support",
+          "Balancing stock availability against holding costs and stockout risks",
+          "Simulating realistic concurrent user traffic to verify capacity and slas",
+          "Leveraging ides, debuggers, linters, and browser devtools to ship quality software faster"
+        ],
+        "correct_answer": "Simulating realistic concurrent user traffic to verify capacity and slas",
+        "explanation": "Load Testing focuses on simulating realistic concurrent user traffic to verify capacity and SLAs.",
+        "keywords": [
+          "load_testing",
+          "fundamentals",
+          "purpose"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LOAD_TESTING_EASY_02",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which tools, elements, or concepts are most directly associated with Load Testing?",
+        "options": [
+          "Virtual Users, Ramp-up, Think Time, and SLAs",
+          "HDFS, YARN, and MapReduce",
+          "SQL Aggregations, Scheduled Reports, and KPIs",
+          "ER diagrams, normalization (1NF-3NF), and constraints"
+        ],
+        "correct_answer": "Virtual Users, Ramp-up, Think Time, and SLAs",
+        "explanation": "Load Testing commonly relies on Virtual Users, Ramp-up, Think Time, and SLAs.",
+        "keywords": [
+          "load_testing",
+          "tools",
+          "basics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LOAD_TESTING_EASY_03",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which foundational concept is central to understanding Load Testing?",
+        "options": [
+          "Low-fidelity wireframes progressing to high-fidelity interactive prototypes",
+          "Handling nulls, standardizing date/text formats, and removing duplicates",
+          "Rules of engagement/authorization and black-box vs gray-box testing",
+          "Configuring ramp-up curves, concurrent virtual users, and think times"
+        ],
+        "correct_answer": "Configuring ramp-up curves, concurrent virtual users, and think times",
+        "explanation": "A core foundation of Load Testing is configuring ramp-up curves, concurrent virtual users, and think times.",
+        "keywords": [
+          "load_testing",
+          "core",
+          "concept"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LOAD_TESTING_EASY_04",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which practice is recommended as a standard best practice in Load Testing?",
+        "options": [
+          "Validating required environment variables on app startup and never committing secrets",
+          "Batching static geometry and using mipmaps/lods to sustain target frame rates",
+          "Ramping load gradually and running long enough to reach steady state",
+          "Keeping interrupt service routines (isrs) short and marking shared flags volatile"
+        ],
+        "correct_answer": "Ramping load gradually and running long enough to reach steady state",
+        "explanation": "In Load Testing, ramping load gradually and running long enough to reach steady state helps ensure consistent, reliable outcomes.",
+        "keywords": [
+          "load_testing",
+          "best-practice"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LOAD_TESTING_EASY_05",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which metric or standard is commonly tracked to evaluate success in Load Testing?",
+        "options": [
+          "Max concurrent users within sla",
+          "Alert triage sla and log coverage",
+          "Replication lag and query p99 latency",
+          "Frame rate stability and motion-to-photon latency"
+        ],
+        "correct_answer": "Max concurrent users within sla",
+        "explanation": "Max concurrent users within sla is a standard indicator used to assess Load Testing.",
+        "keywords": [
+          "load_testing",
+          "metrics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LOAD_TESTING_EASY_06",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "When starting a task involving Load Testing, what should you prioritize first?",
+        "options": [
+          "Replacing Virtual Users, Ramp-up, Think Time, and SLAs with unverified manual guesswork",
+          "Understanding configuring ramp-up curves, concurrent virtual users, and think times and applying ramping load gradually and running long enough to reach steady state",
+          "Applying random changes without checking requirements or inputs",
+          "Skipping validation and ignoring max concurrent users within SLA"
+        ],
+        "correct_answer": "Understanding configuring ramp-up curves, concurrent virtual users, and think times and applying ramping load gradually and running long enough to reach steady state",
+        "explanation": "Effective work in Load Testing starts with understanding configuring ramp-up curves, concurrent virtual users, and think times and following ramping load gradually and running long enough to reach steady state.",
+        "keywords": [
+          "load_testing",
+          "getting-started"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LOAD_TESTING_EASY_07",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "In a team setting, why is Load Testing valuable?",
+        "options": [
+          "It eliminates the need for any communication or documentation",
+          "It replaces all testing, verification, and peer review",
+          "It guarantees zero planning is ever required on a project",
+          "It directly supports simulating realistic concurrent user traffic to verify capacity and SLAs"
+        ],
+        "correct_answer": "It directly supports simulating realistic concurrent user traffic to verify capacity and SLAs",
+        "explanation": "Teams rely on Load Testing specifically because it enables simulating realistic concurrent user traffic to verify capacity and SLAs.",
+        "keywords": [
+          "load_testing",
+          "team-value"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LOAD_TESTING_EASY_08",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which statement accurately describes a basic building block of Load Testing?",
+        "options": [
+          "It avoids Virtual Users, Ramp-up, Think Time, and SLAs completely in favor of undocumented shortcuts",
+          "It operates without any structured rules, inputs, or feedback",
+          "It is only useful when max concurrent users within SLA is completely ignored",
+          "It combines Virtual Users, Ramp-up, Think Time, and SLAs to achieve simulating realistic concurrent user traffic to verify capacity and SLAs"
+        ],
+        "correct_answer": "It combines Virtual Users, Ramp-up, Think Time, and SLAs to achieve simulating realistic concurrent user traffic to verify capacity and SLAs",
+        "explanation": "Load Testing uses Virtual Users, Ramp-up, Think Time, and SLAs in a structured way to achieve simulating realistic concurrent user traffic to verify capacity and SLAs.",
+        "keywords": [
+          "load_testing",
+          "building-blocks"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LOAD_TESTING_EASY_09",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What indicates a healthy baseline implementation of Load Testing?",
+        "options": [
+          "Bypassing quality checks to rush initial delivery",
+          "Consistent use of ramping load gradually and running long enough to reach steady state with positive max concurrent users within SLA",
+          "Frequent ad-hoc fixes without tracking root causes",
+          "Leaving configurations and expectations undocumented"
+        ],
+        "correct_answer": "Consistent use of ramping load gradually and running long enough to reach steady state with positive max concurrent users within SLA",
+        "explanation": "A strong baseline in Load Testing demonstrates ramping load gradually and running long enough to reach steady state and healthy max concurrent users within SLA.",
+        "keywords": [
+          "load_testing",
+          "baseline"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LOAD_TESTING_EASY_10",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which of the following would be considered a common beginner mistake in Load Testing?",
+        "options": [
+          "Carefully utilizing Virtual Users, Ramp-up, Think Time, and SLAs according to established standards",
+          "Neglecting configuring ramp-up curves, concurrent virtual users, and think times and failing to apply ramping load gradually and running long enough to reach steady state",
+          "Monitoring max concurrent users within SLA to confirm outcomes",
+          "Aligning deliverables with simulating realistic concurrent user traffic to verify capacity and SLAs"
+        ],
+        "correct_answer": "Neglecting configuring ramp-up curves, concurrent virtual users, and think times and failing to apply ramping load gradually and running long enough to reach steady state",
+        "explanation": "Beginners often overlook configuring ramp-up curves, concurrent virtual users, and think times or skip ramping load gradually and running long enough to reach steady state, causing preventable errors.",
+        "keywords": [
+          "load_testing",
+          "mistakes"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ],
+    "medium": [
+      {
+        "id": "TECH_LOAD_TESTING_MED_01",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which intermediate technique or mechanism is essential for effective Load Testing?",
+        "options": [
+          "Artifact caching, environment promotion (dev/staging/prod), and rollback automation",
+          "Auto scaling groups, elastic load balancers, spot vs reserved instances, and user data",
+          "Central limit theorem, bayes' theorem, p-values, and statistical power",
+          "Correlating response time degradation with server cpu/memory/db metrics"
+        ],
+        "correct_answer": "Correlating response time degradation with server cpu/memory/db metrics",
+        "explanation": "At an intermediate level, Load Testing requires mastering correlating response time degradation with server CPU/memory/DB metrics.",
+        "keywords": [
+          "load_testing",
+          "intermediate",
+          "technique"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LOAD_TESTING_MED_02",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "When applying Load Testing to a real project, how does correlating response time degradation with server CPU/memory/DB metrics help?",
+        "options": [
+          "It intentionally increases complexity with no measurable benefit",
+          "It prevents other team members from reviewing your work",
+          "It removes the need to measure max concurrent users within SLA",
+          "It improves reliability and supports simulating realistic concurrent user traffic to verify capacity and SLAs"
+        ],
+        "correct_answer": "It improves reliability and supports simulating realistic concurrent user traffic to verify capacity and SLAs",
+        "explanation": "Using correlating response time degradation with server CPU/memory/DB metrics strengthens execution and directly supports simulating realistic concurrent user traffic to verify capacity and SLAs.",
+        "keywords": [
+          "load_testing",
+          "application"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LOAD_TESTING_MED_03",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "If quality drops during a Load Testing workflow, what is the most effective diagnostic step?",
+        "options": [
+          "Ignore edge cases since they rarely occur in testing",
+          "Review how Virtual Users, Ramp-up, Think Time, and SLAs are applied and verify max concurrent users within SLA",
+          "Proceed to final delivery without investigating the cause",
+          "Disable logging and metrics to speed up execution"
+        ],
+        "correct_answer": "Review how Virtual Users, Ramp-up, Think Time, and SLAs are applied and verify max concurrent users within SLA",
+        "explanation": "Checking Virtual Users, Ramp-up, Think Time, and SLAs usage and max concurrent users within SLA quickly isolates where Load Testing is failing.",
+        "keywords": [
+          "load_testing",
+          "diagnostics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LOAD_TESTING_MED_04",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "How do Virtual Users, Ramp-up, Think Time, and SLAs relate to correlating response time degradation with server CPU/memory/DB metrics in Load Testing?",
+        "options": [
+          "Virtual Users, Ramp-up, Think Time, and SLAs provide the concrete foundation for executing correlating response time degradation with server CPU/memory/DB metrics",
+          "Neither has any impact on project outcomes",
+          "Virtual Users, Ramp-up, Think Time, and SLAs only apply after correlating response time degradation with server CPU/memory/DB metrics is removed",
+          "They are mutually exclusive and cannot be used together"
+        ],
+        "correct_answer": "Virtual Users, Ramp-up, Think Time, and SLAs provide the concrete foundation for executing correlating response time degradation with server CPU/memory/DB metrics",
+        "explanation": "Practitioners use Virtual Users, Ramp-up, Think Time, and SLAs to implement correlating response time degradation with server CPU/memory/DB metrics effectively.",
+        "keywords": [
+          "load_testing",
+          "integration"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LOAD_TESTING_MED_05",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which approach best prevents recurring mistakes in Load Testing?",
+        "options": [
+          "Making undocumented changes directly in final deliverables",
+          "Skipping peer review whenever timelines are tight",
+          "Relying solely on memory during high-pressure deadlines",
+          "Standardizing ramping load gradually and running long enough to reach steady state and tracking max concurrent users within SLA consistently"
+        ],
+        "correct_answer": "Standardizing ramping load gradually and running long enough to reach steady state and tracking max concurrent users within SLA consistently",
+        "explanation": "Consistent ramping load gradually and running long enough to reach steady state paired with max concurrent users within SLA tracking prevents repeat defects.",
+        "keywords": [
+          "load_testing",
+          "quality"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LOAD_TESTING_MED_06",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which scenario shows proper intermediate mastery of Load Testing?",
+        "options": [
+          "Copying unverified templates without adapting them to requirements",
+          "Working in isolation without validating assumptions",
+          "Applying correlating response time degradation with server CPU/memory/DB metrics while upholding ramping load gradually and running long enough to reach steady state",
+          "Optimizing vanity outputs while ignoring core stakeholder needs"
+        ],
+        "correct_answer": "Applying correlating response time degradation with server CPU/memory/DB metrics while upholding ramping load gradually and running long enough to reach steady state",
+        "explanation": "Intermediate proficiency combines correlating response time degradation with server CPU/memory/DB metrics with ramping load gradually and running long enough to reach steady state.",
+        "keywords": [
+          "load_testing",
+          "mastery"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LOAD_TESTING_MED_07",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "When scaling Load Testing across a growing team, what becomes most critical?",
+        "options": [
+          "Removing all automated or peer verification steps",
+          "Hiding {metric} results from contributors",
+          "Allowing every team member to invent incompatible conventions",
+          "Clear standards around configuring ramp-up curves, concurrent virtual users, and think times and ramping load gradually and running long enough to reach steady state"
+        ],
+        "correct_answer": "Clear standards around configuring ramp-up curves, concurrent virtual users, and think times and ramping load gradually and running long enough to reach steady state",
+        "explanation": "Scaling Load Testing depends on shared standards for configuring ramp-up curves, concurrent virtual users, and think times and ramping load gradually and running long enough to reach steady state.",
+        "keywords": [
+          "load_testing",
+          "scaling"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LOAD_TESTING_MED_08",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "During a review of Load Testing deliverables, which question is most important to ask?",
+        "options": [
+          "Which verification steps can be skipped permanently?",
+          "Does this satisfy ramping load gradually and running long enough to reach steady state and measurably improve max concurrent users within SLA?",
+          "Can we ship this without checking edge cases or requirements?",
+          "How can we avoid documenting the rationale behind key choices?"
+        ],
+        "correct_answer": "Does this satisfy ramping load gradually and running long enough to reach steady state and measurably improve max concurrent users within SLA?",
+        "explanation": "Effective reviews verify adherence to ramping load gradually and running long enough to reach steady state and impact on max concurrent users within SLA.",
+        "keywords": [
+          "load_testing",
+          "review"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LOAD_TESTING_MED_09",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which trade-off must practitioners manage regularly in Load Testing?",
+        "options": [
+          "Balancing delivery speed against ramping load gradually and running long enough to reach steady state and max concurrent users within SLA",
+          "Choosing between accurate results and complete guesswork",
+          "Deciding whether to track any requirements at all",
+          "Avoiding all collaboration with adjacent roles"
+        ],
+        "correct_answer": "Balancing delivery speed against ramping load gradually and running long enough to reach steady state and max concurrent users within SLA",
+        "explanation": "Real-world Load Testing requires balancing speed with ramping load gradually and running long enough to reach steady state and strong max concurrent users within SLA.",
+        "keywords": [
+          "load_testing",
+          "tradeoffs"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LOAD_TESTING_MED_10",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What distinguishes an intermediate Load Testing practitioner from a beginner?",
+        "options": [
+          "Fluency with correlating response time degradation with server CPU/memory/DB metrics and proactive handling of edge cases",
+          "Memorizing buzzwords without applying them to real workflows",
+          "Applying one rigid template regardless of context",
+          "Avoiding feedback so work appears complete faster"
+        ],
+        "correct_answer": "Fluency with correlating response time degradation with server CPU/memory/DB metrics and proactive handling of edge cases",
+        "explanation": "Intermediate practitioners apply correlating response time degradation with server CPU/memory/DB metrics thoughtfully to handle real-world edge cases.",
+        "keywords": [
+          "load_testing",
+          "proficiency"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ],
+    "advanced": [
+      {
+        "id": "TECH_LOAD_TESTING_ADV_01",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "Which complex challenge is characteristic of senior-level Load Testing?",
+        "options": [
+          "Preventing integral windup, actuator saturation, and phase-margin instability",
+          "Optimizing dom depth, lazy loading media, and preventing xss in markup",
+          "Avoiding hotspotting with sequential object names and configuring dual-region replication",
+          "Modeling realistic traffic mixes instead of hitting a single cached endpoint"
+        ],
+        "correct_answer": "Modeling realistic traffic mixes instead of hitting a single cached endpoint",
+        "explanation": "At an advanced level, Load Testing involves resolving modeling realistic traffic mixes instead of hitting a single cached endpoint.",
+        "keywords": [
+          "load_testing",
+          "advanced",
+          "challenge"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LOAD_TESTING_ADV_02",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "When confronted with modeling realistic traffic mixes instead of hitting a single cached endpoint in Load Testing, what is the strongest architectural or strategic response?",
+        "options": [
+          "Add unmonitored complexity without clear ownership",
+          "Apply temporary surface patches without measuring downstream effects",
+          "Ignore the warning signs until a major failure forces an emergency halt",
+          "Address root causes systematically using ramping load gradually and running long enough to reach steady state and verify via max concurrent users within SLA"
+        ],
+        "correct_answer": "Address root causes systematically using ramping load gradually and running long enough to reach steady state and verify via max concurrent users within SLA",
+        "explanation": "Senior execution resolves modeling realistic traffic mixes instead of hitting a single cached endpoint at the root while measuring max concurrent users within SLA.",
+        "keywords": [
+          "load_testing",
+          "strategy"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LOAD_TESTING_ADV_03",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "How does modeling realistic traffic mixes instead of hitting a single cached endpoint impact overall outcomes if left unaddressed in Load Testing?",
+        "options": [
+          "It only affects cosmetic details with zero operational risk",
+          "It simplifies maintenance by removing guardrails",
+          "It degrades max concurrent users within SLA and undermines simulating realistic concurrent user traffic to verify capacity and SLAs",
+          "It automatically improves reliability over time"
+        ],
+        "correct_answer": "It degrades max concurrent users within SLA and undermines simulating realistic concurrent user traffic to verify capacity and SLAs",
+        "explanation": "Unresolved modeling realistic traffic mixes instead of hitting a single cached endpoint directly harms max concurrent users within SLA and compromises simulating realistic concurrent user traffic to verify capacity and SLAs.",
+        "keywords": [
+          "load_testing",
+          "risk"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LOAD_TESTING_ADV_04",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "In high-stakes environments, how should a lead practitioner govern Load Testing?",
+        "options": [
+          "Optimize exclusively for short-term speed regardless of failure risk",
+          "Mandate manual sign-offs for every minor change without automation",
+          "Eliminate retrospectives to save meeting time",
+          "Establish measurable guardrails around max concurrent users within SLA and audit ramping load gradually and running long enough to reach steady state"
+        ],
+        "correct_answer": "Establish measurable guardrails around max concurrent users within SLA and audit ramping load gradually and running long enough to reach steady state",
+        "explanation": "Strong governance pairs ramping load gradually and running long enough to reach steady state with continuous tracking of max concurrent users within SLA.",
+        "keywords": [
+          "load_testing",
+          "governance"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LOAD_TESTING_ADV_05",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "Which advanced integration pattern elevates Load Testing across an organization?",
+        "options": [
+          "Siloing {name} knowledge with a single individual",
+          "Deferring all quality checks until after customer impact",
+          "Combining correlating response time degradation with server CPU/memory/DB metrics with automated feedback loops on max concurrent users within SLA",
+          "Replacing structured standards with ad-hoc tribal knowledge"
+        ],
+        "correct_answer": "Combining correlating response time degradation with server CPU/memory/DB metrics with automated feedback loops on max concurrent users within SLA",
+        "explanation": "High-maturity organizations connect correlating response time degradation with server CPU/memory/DB metrics to continuous max concurrent users within SLA feedback.",
+        "keywords": [
+          "load_testing",
+          "maturity"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LOAD_TESTING_ADV_06",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "When mentoring a team on Load Testing, which principle should you emphasize most?",
+        "options": [
+          "Avoiding cross-functional reviews to move faster",
+          "Treating symptoms quickly instead of investigating root causes",
+          "Ramping load gradually and running long enough to reach steady state as the safeguard against modeling realistic traffic mixes instead of hitting a single cached endpoint",
+          "Never questioning legacy conventions even when requirements change"
+        ],
+        "correct_answer": "Ramping load gradually and running long enough to reach steady state as the safeguard against modeling realistic traffic mixes instead of hitting a single cached endpoint",
+        "explanation": "Emphasizing ramping load gradually and running long enough to reach steady state equips teams to prevent modeling realistic traffic mixes instead of hitting a single cached endpoint.",
+        "keywords": [
+          "load_testing",
+          "mentoring"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LOAD_TESTING_ADV_07",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "If two senior proposals for Load Testing conflict, how should you decide between them?",
+        "options": [
+          "Avoid deciding and run both incompatible approaches simultaneously",
+          "Evaluate both objectively against max concurrent users within SLA, risks of modeling realistic traffic mixes instead of hitting a single cached endpoint, and simulating realistic concurrent user traffic to verify capacity and SLAs",
+          "Choose the newest trend without checking fit or risk",
+          "Select whichever proposal has the longest slide deck"
+        ],
+        "correct_answer": "Evaluate both objectively against max concurrent users within SLA, risks of modeling realistic traffic mixes instead of hitting a single cached endpoint, and simulating realistic concurrent user traffic to verify capacity and SLAs",
+        "explanation": "Objective evaluation weighs max concurrent users within SLA, modeling realistic traffic mixes instead of hitting a single cached endpoint risk, and alignment with simulating realistic concurrent user traffic to verify capacity and SLAs.",
+        "keywords": [
+          "load_testing",
+          "decision-making"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LOAD_TESTING_ADV_08",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "What is the subtle risk of over-engineering Load Testing?",
+        "options": [
+          "Reducing error rates faster than planned",
+          "Achieving excessively clear documentation for new team members",
+          "Making workflows too simple and easy to maintain",
+          "Introducing unnecessary friction while failing to improve max concurrent users within SLA or simulating realistic concurrent user traffic to verify capacity and SLAs"
+        ],
+        "correct_answer": "Introducing unnecessary friction while failing to improve max concurrent users within SLA or simulating realistic concurrent user traffic to verify capacity and SLAs",
+        "explanation": "Over-engineering adds complexity without proportional gains in max concurrent users within SLA or simulating realistic concurrent user traffic to verify capacity and SLAs.",
+        "keywords": [
+          "load_testing",
+          "over-engineering"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LOAD_TESTING_ADV_09",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "After an incident involving modeling realistic traffic mixes instead of hitting a single cached endpoint in Load Testing, what should happen next?",
+        "options": [
+          "Hide the incident metrics so dashboards look unchanged",
+          "Stop using {tools} altogether without a replacement plan",
+          "Conduct a blameless root-cause review and strengthen ramping load gradually and running long enough to reach steady state",
+          "Blame a single contributor without improving the underlying workflow"
+        ],
+        "correct_answer": "Conduct a blameless root-cause review and strengthen ramping load gradually and running long enough to reach steady state",
+        "explanation": "Blameless postmortems turn modeling realistic traffic mixes instead of hitting a single cached endpoint incidents into durable improvements in ramping load gradually and running long enough to reach steady state.",
+        "keywords": [
+          "load_testing",
+          "postmortem"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_LOAD_TESTING_ADV_10",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "Which outcome best demonstrates senior mastery of Load Testing?",
+        "options": [
+          "Delivering one-off results that cannot be repeated by the rest of the team",
+          "Ignoring evolving requirements once initial setup is finished",
+          "Requiring constant heroic firefighting to keep basic workflows alive",
+          "Sustaining high max concurrent users within SLA at scale while proactively preventing modeling realistic traffic mixes instead of hitting a single cached endpoint"
+        ],
+        "correct_answer": "Sustaining high max concurrent users within SLA at scale while proactively preventing modeling realistic traffic mixes instead of hitting a single cached endpoint",
+        "explanation": "Senior mastery means repeatable excellence in max concurrent users within SLA and resilience against modeling realistic traffic mixes instead of hitting a single cached endpoint.",
+        "keywords": [
+          "load_testing",
+          "senior-mastery"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ]
+  }
+}

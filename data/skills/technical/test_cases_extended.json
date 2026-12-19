@@ -1,1705 +1,209 @@
 {
-  "skill_name": "Test Cases Extended",
-  "skill_id": "test_cases_extended",
-  "description": "Comprehensive Test Cases concepts and applications with extensive question coverage",
+  "skill_name": "Test Case Design",
+  "skill_id": "test_cases",
+  "track": "technical",
+  "description": "Technical assessment questions for Test Case Design",
   "questions": {
     "easy": [
       {
-        "id": "TEST_EASY_001",
+        "id": "TECH_TEST_CASES_EASY_01",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the primary purpose of Test Cases? Question #1",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What is the primary purpose of Test Case Design?",
         "options": [
-          "Option A for question 1",
-          "Option B for question 1",
-          "Option C for question 1",
-          "Option D for question 1"
+          "Ensuring software and cloud systems satisfy gdpr, hipaa, pci-dss, or soc 2 rules",
+          "Authoring clear, traceable scenarios that verify both happy paths and edge cases",
+          "Compiling, testing, linting, and packaging software reproducibly without manual steps",
+          "Connecting physical sensor devices securely to cloud analytics and control"
         ],
-        "correct_answer": "Option A for question 1",
-        "explanation": "This is the explanation for question 1."
-      },
-      {
-        "id": "TEST_EASY_002",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Test Cases? Question #2",
+        "correct_answer": "Authoring clear, traceable scenarios that verify both happy paths and edge cases",
+        "explanation": "Test Case Design focuses on authoring clear, traceable scenarios that verify both happy paths and edge cases.",
         "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
+          "test_cases",
+          "fundamentals",
+          "purpose"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "TEST_EASY_003",
+        "id": "TECH_TEST_CASES_EASY_02",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the primary purpose of Test Cases? Question #3",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which tools, elements, or concepts are most directly associated with Test Case Design?",
         "options": [
-          "Option A for question 3",
-          "Option B for question 3",
-          "Option C for question 3",
-          "Option D for question 3"
+          "Preconditions, Test Steps, Expected Results, and Traceability",
+          "PyTorch/TensorFlow, Backpropagation, CNNs, and Transformers",
+          "bar/line/scatter charts, Matplotlib, Tableau, and Power BI",
+          "Log Ingestion, Correlation Rules, and Dashboards"
         ],
-        "correct_answer": "Option A for question 3",
-        "explanation": "This is the explanation for question 3."
-      },
-      {
-        "id": "TEST_EASY_004",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Test Cases? Question #4",
+        "correct_answer": "Preconditions, Test Steps, Expected Results, and Traceability",
+        "explanation": "Test Case Design commonly relies on Preconditions, Test Steps, Expected Results, and Traceability.",
         "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
+          "test_cases",
+          "tools",
+          "basics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "TEST_EASY_005",
+        "id": "TECH_TEST_CASES_EASY_03",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which statement best describes Test Cases? Question #5",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which foundational concept is central to understanding Test Case Design?",
         "options": [
-          "Option A for question 5",
-          "Option B for question 5",
-          "Option C for question 5",
-          "Option D for question 5"
+          "Staging vs committing, branching, and resolving merge conflicts",
+          "Writing clear preconditions, inputs, and verifiable expected outputs",
+          "Routine inspections, lubrication, calibration, and spare-parts readiness",
+          "Eliminating configuration drift between dev, staging, and production"
         ],
-        "correct_answer": "Option A for question 5",
-        "explanation": "This is the explanation for question 5."
-      },
-      {
-        "id": "TEST_EASY_006",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Test Cases? Question #6",
+        "correct_answer": "Writing clear preconditions, inputs, and verifiable expected outputs",
+        "explanation": "A core foundation of Test Case Design is writing clear preconditions, inputs, and verifiable expected outputs.",
         "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
+          "test_cases",
+          "core",
+          "concept"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "TEST_EASY_007",
+        "id": "TECH_TEST_CASES_EASY_04",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Test Cases? Question #7",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which practice is recommended as a standard best practice in Test Case Design?",
         "options": [
-          "Option A for question 7",
-          "Option B for question 7",
-          "Option C for question 7",
-          "Option D for question 7"
+          "Enabling bpdu guard on access ports and separating management/guest vlans",
+          "Embedding quality checks throughout the sdlc rather than only before release",
+          "Evaluating nlp models on domain-representative test sets with error analysis",
+          "Covering invalid inputs, boundary values, and error messages alongside happy paths"
         ],
-        "correct_answer": "Option A for question 7",
-        "explanation": "This is the explanation for question 7."
-      },
-      {
-        "id": "TEST_EASY_008",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Test Cases? Question #8",
+        "correct_answer": "Covering invalid inputs, boundary values, and error messages alongside happy paths",
+        "explanation": "In Test Case Design, covering invalid inputs, boundary values, and error messages alongside happy paths helps ensure consistent, reliable outcomes.",
         "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
+          "test_cases",
+          "best-practice"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "TEST_EASY_009",
+        "id": "TECH_TEST_CASES_EASY_05",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Test Cases? Question #9",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which metric or standard is commonly tracked to evaluate success in Test Case Design?",
         "options": [
-          "Option A for question 9",
-          "Option B for question 9",
-          "Option C for question 9",
-          "Option D for question 9"
+          "Mttd (mean time to detect) and slo compliance",
+          "Verified vulnerabilities remediated",
+          "P95 api latency and 5xx error rate",
+          "Requirements coverage (%)"
         ],
-        "correct_answer": "Option A for question 9",
-        "explanation": "This is the explanation for question 9."
-      },
-      {
-        "id": "TEST_EASY_010",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Test Cases? Question #10",
+        "correct_answer": "Requirements coverage (%)",
+        "explanation": "Requirements coverage (%) is a standard indicator used to assess Test Case Design.",
         "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
+          "test_cases",
+          "metrics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "TEST_EASY_011",
+        "id": "TECH_TEST_CASES_EASY_06",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "How does Test Cases benefit software development? Question #11",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When starting a task involving Test Case Design, what should you prioritize first?",
         "options": [
-          "Option A for question 11",
-          "Option B for question 11",
-          "Option C for question 11",
-          "Option D for question 11"
+          "Skipping validation and ignoring requirements coverage (%)",
+          "Applying random changes without checking requirements or inputs",
+          "Replacing Preconditions, Test Steps, Expected Results, and Traceability with unverified manual guesswork",
+          "Understanding writing clear preconditions, inputs, and verifiable expected outputs and applying covering invalid inputs, boundary values, and error messages alongside happy paths"
         ],
-        "correct_answer": "Option A for question 11",
-        "explanation": "This is the explanation for question 11."
-      },
-      {
-        "id": "TEST_EASY_012",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Test Cases? Question #12",
+        "correct_answer": "Understanding writing clear preconditions, inputs, and verifiable expected outputs and applying covering invalid inputs, boundary values, and error messages alongside happy paths",
+        "explanation": "Effective work in Test Case Design starts with understanding writing clear preconditions, inputs, and verifiable expected outputs and following covering invalid inputs, boundary values, and error messages alongside happy paths.",
         "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
+          "test_cases",
+          "getting-started"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "TEST_EASY_013",
+        "id": "TECH_TEST_CASES_EASY_07",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of these is a common use case for Test Cases? Question #13",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "In a team setting, why is Test Case Design valuable?",
         "options": [
-          "Option A for question 13",
-          "Option B for question 13",
-          "Option C for question 13",
-          "Option D for question 13"
+          "It eliminates the need for any communication or documentation",
+          "It directly supports authoring clear, traceable scenarios that verify both happy paths and edge cases",
+          "It guarantees zero planning is ever required on a project",
+          "It replaces all testing, verification, and peer review"
         ],
-        "correct_answer": "Option A for question 13",
-        "explanation": "This is the explanation for question 13."
-      },
-      {
-        "id": "TEST_EASY_014",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Test Cases? Question #14",
+        "correct_answer": "It directly supports authoring clear, traceable scenarios that verify both happy paths and edge cases",
+        "explanation": "Teams rely on Test Case Design specifically because it enables authoring clear, traceable scenarios that verify both happy paths and edge cases.",
         "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
+          "test_cases",
+          "team-value"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "TEST_EASY_015",
+        "id": "TECH_TEST_CASES_EASY_08",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of these is a common use case for Test Cases? Question #15",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which statement accurately describes a basic building block of Test Case Design?",
         "options": [
-          "Option A for question 15",
-          "Option B for question 15",
-          "Option C for question 15",
-          "Option D for question 15"
+          "It combines Preconditions, Test Steps, Expected Results, and Traceability to achieve authoring clear, traceable scenarios that verify both happy paths and edge cases",
+          "It avoids Preconditions, Test Steps, Expected Results, and Traceability completely in favor of undocumented shortcuts",
+          "It operates without any structured rules, inputs, or feedback",
+          "It is only useful when requirements coverage (%) is completely ignored"
         ],
-        "correct_answer": "Option A for question 15",
-        "explanation": "This is the explanation for question 15."
-      },
-      {
-        "id": "TEST_EASY_016",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Test Cases? Question #16",
+        "correct_answer": "It combines Preconditions, Test Steps, Expected Results, and Traceability to achieve authoring clear, traceable scenarios that verify both happy paths and edge cases",
+        "explanation": "Test Case Design uses Preconditions, Test Steps, Expected Results, and Traceability in a structured way to achieve authoring clear, traceable scenarios that verify both happy paths and edge cases.",
         "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
+          "test_cases",
+          "building-blocks"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "TEST_EASY_017",
+        "id": "TECH_TEST_CASES_EASY_09",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the primary purpose of Test Cases? Question #17",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What indicates a healthy baseline implementation of Test Case Design?",
         "options": [
-          "Option A for question 17",
-          "Option B for question 17",
-          "Option C for question 17",
-          "Option D for question 17"
+          "Frequent ad-hoc fixes without tracking root causes",
+          "Bypassing quality checks to rush initial delivery",
+          "Consistent use of covering invalid inputs, boundary values, and error messages alongside happy paths with positive requirements coverage (%)",
+          "Leaving configurations and expectations undocumented"
         ],
-        "correct_answer": "Option A for question 17",
-        "explanation": "This is the explanation for question 17."
-      },
-      {
-        "id": "TEST_EASY_018",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Test Cases stand for? Question #18",
+        "correct_answer": "Consistent use of covering invalid inputs, boundary values, and error messages alongside happy paths with positive requirements coverage (%)",
+        "explanation": "A strong baseline in Test Case Design demonstrates covering invalid inputs, boundary values, and error messages alongside happy paths and healthy requirements coverage (%).",
         "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
+          "test_cases",
+          "baseline"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "TEST_EASY_019",
+        "id": "TECH_TEST_CASES_EASY_10",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What does Test Cases stand for? Question #19",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which of the following would be considered a common beginner mistake in Test Case Design?",
         "options": [
-          "Option A for question 19",
-          "Option B for question 19",
-          "Option C for question 19",
-          "Option D for question 19"
-        ],
-        "correct_answer": "Option A for question 19",
-        "explanation": "This is the explanation for question 19."
-      },
-      {
-        "id": "TEST_EASY_020",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Test Cases? Question #20",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_EASY_021",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Test Cases? Question #21",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 21",
-          "Option B for question 21",
-          "Option C for question 21",
-          "Option D for question 21"
-        ],
-        "correct_answer": "Option A for question 21",
-        "explanation": "This is the explanation for question 21."
-      },
-      {
-        "id": "TEST_EASY_022",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Test Cases benefit software development? Question #22",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_EASY_023",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Test Cases? Question #23",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 23",
-          "Option B for question 23",
-          "Option C for question 23",
-          "Option D for question 23"
-        ],
-        "correct_answer": "Option A for question 23",
-        "explanation": "This is the explanation for question 23."
-      },
-      {
-        "id": "TEST_EASY_024",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Test Cases benefit software development? Question #24",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_EASY_025",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Test Cases stand for? Question #25",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 25",
-          "Option B for question 25",
-          "Option C for question 25",
-          "Option D for question 25"
-        ],
-        "correct_answer": "Option A for question 25",
-        "explanation": "This is the explanation for question 25."
-      },
-      {
-        "id": "TEST_EASY_026",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Test Cases? Question #26",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_EASY_027",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Test Cases? Question #27",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 27",
-          "Option B for question 27",
-          "Option C for question 27",
-          "Option D for question 27"
-        ],
-        "correct_answer": "Option A for question 27",
-        "explanation": "This is the explanation for question 27."
-      },
-      {
-        "id": "TEST_EASY_028",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Test Cases? Question #28",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_EASY_029",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Test Cases stand for? Question #29",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 29",
-          "Option B for question 29",
-          "Option C for question 29",
-          "Option D for question 29"
-        ],
-        "correct_answer": "Option A for question 29",
-        "explanation": "This is the explanation for question 29."
-      },
-      {
-        "id": "TEST_EASY_030",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Test Cases? Question #30",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_EASY_031",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Test Cases? Question #31",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 31",
-          "Option B for question 31",
-          "Option C for question 31",
-          "Option D for question 31"
-        ],
-        "correct_answer": "Option A for question 31",
-        "explanation": "This is the explanation for question 31."
-      },
-      {
-        "id": "TEST_EASY_032",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Test Cases? Question #32",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_EASY_033",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Test Cases? Question #33",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 33",
-          "Option B for question 33",
-          "Option C for question 33",
-          "Option D for question 33"
-        ],
-        "correct_answer": "Option A for question 33",
-        "explanation": "This is the explanation for question 33."
-      },
-      {
-        "id": "TEST_EASY_034",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Test Cases benefit software development? Question #34",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_EASY_035",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Test Cases? Question #35",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 35",
-          "Option B for question 35",
-          "Option C for question 35",
-          "Option D for question 35"
-        ],
-        "correct_answer": "Option A for question 35",
-        "explanation": "This is the explanation for question 35."
-      },
-      {
-        "id": "TEST_EASY_036",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Test Cases? Question #36",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_EASY_037",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Test Cases? Question #37",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 37",
-          "Option B for question 37",
-          "Option C for question 37",
-          "Option D for question 37"
-        ],
-        "correct_answer": "Option A for question 37",
-        "explanation": "This is the explanation for question 37."
-      },
-      {
-        "id": "TEST_EASY_038",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Test Cases? Question #38",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_EASY_039",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Test Cases? Question #39",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 39",
-          "Option B for question 39",
-          "Option C for question 39",
-          "Option D for question 39"
-        ],
-        "correct_answer": "Option A for question 39",
-        "explanation": "This is the explanation for question 39."
-      },
-      {
-        "id": "TEST_EASY_040",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Test Cases stand for? Question #40",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_EASY_041",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Test Cases? Question #41",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 41",
-          "Option B for question 41",
-          "Option C for question 41",
-          "Option D for question 41"
-        ],
-        "correct_answer": "Option A for question 41",
-        "explanation": "This is the explanation for question 41."
-      },
-      {
-        "id": "TEST_EASY_042",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Test Cases? Question #42",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_EASY_043",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Test Cases? Question #43",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 43",
-          "Option B for question 43",
-          "Option C for question 43",
-          "Option D for question 43"
-        ],
-        "correct_answer": "Option A for question 43",
-        "explanation": "This is the explanation for question 43."
-      },
-      {
-        "id": "TEST_EASY_044",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Test Cases stand for? Question #44",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_EASY_045",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Test Cases? Question #45",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 45",
-          "Option B for question 45",
-          "Option C for question 45",
-          "Option D for question 45"
-        ],
-        "correct_answer": "Option A for question 45",
-        "explanation": "This is the explanation for question 45."
-      },
-      {
-        "id": "TEST_EASY_046",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Test Cases? Question #46",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_EASY_047",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Test Cases? Question #47",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 47",
-          "Option B for question 47",
-          "Option C for question 47",
-          "Option D for question 47"
-        ],
-        "correct_answer": "Option A for question 47",
-        "explanation": "This is the explanation for question 47."
-      },
-      {
-        "id": "TEST_EASY_048",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Test Cases? Question #48",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_EASY_049",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Test Cases? Question #49",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 49",
-          "Option B for question 49",
-          "Option C for question 49",
-          "Option D for question 49"
-        ],
-        "correct_answer": "Option A for question 49",
-        "explanation": "This is the explanation for question 49."
-      },
-      {
-        "id": "TEST_EASY_050",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Test Cases? Question #50",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_EASY_051",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Test Cases? Question #51",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 51",
-          "Option B for question 51",
-          "Option C for question 51",
-          "Option D for question 51"
-        ],
-        "correct_answer": "Option A for question 51",
-        "explanation": "This is the explanation for question 51."
-      },
-      {
-        "id": "TEST_EASY_052",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Test Cases? Question #52",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_EASY_053",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Test Cases? Question #53",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 53",
-          "Option B for question 53",
-          "Option C for question 53",
-          "Option D for question 53"
-        ],
-        "correct_answer": "Option A for question 53",
-        "explanation": "This is the explanation for question 53."
-      },
-      {
-        "id": "TEST_EASY_054",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Test Cases? Question #54",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_EASY_055",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Test Cases? Question #55",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 55",
-          "Option B for question 55",
-          "Option C for question 55",
-          "Option D for question 55"
-        ],
-        "correct_answer": "Option A for question 55",
-        "explanation": "This is the explanation for question 55."
-      },
-      {
-        "id": "TEST_EASY_056",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Test Cases? Question #56",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_EASY_057",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Test Cases? Question #57",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 57",
-          "Option B for question 57",
-          "Option C for question 57",
-          "Option D for question 57"
-        ],
-        "correct_answer": "Option A for question 57",
-        "explanation": "This is the explanation for question 57."
-      },
-      {
-        "id": "TEST_EASY_058",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Test Cases? Question #58",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_EASY_059",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Test Cases? Question #59",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 59",
-          "Option B for question 59",
-          "Option C for question 59",
-          "Option D for question 59"
-        ],
-        "correct_answer": "Option A for question 59",
-        "explanation": "This is the explanation for question 59."
-      },
-      {
-        "id": "TEST_EASY_060",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Test Cases benefit software development? Question #60",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_EASY_061",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Test Cases? Question #61",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 61",
-          "Option B for question 61",
-          "Option C for question 61",
-          "Option D for question 61"
-        ],
-        "correct_answer": "Option A for question 61",
-        "explanation": "This is the explanation for question 61."
-      },
-      {
-        "id": "TEST_EASY_062",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Test Cases? Question #62",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_EASY_063",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Test Cases? Question #63",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 63",
-          "Option B for question 63",
-          "Option C for question 63",
-          "Option D for question 63"
-        ],
-        "correct_answer": "Option A for question 63",
-        "explanation": "This is the explanation for question 63."
-      },
-      {
-        "id": "TEST_EASY_064",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Test Cases benefit software development? Question #64",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_EASY_065",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Test Cases? Question #65",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 65",
-          "Option B for question 65",
-          "Option C for question 65",
-          "Option D for question 65"
-        ],
-        "correct_answer": "Option A for question 65",
-        "explanation": "This is the explanation for question 65."
-      },
-      {
-        "id": "TEST_EASY_066",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Test Cases? Question #66",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_EASY_067",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Test Cases? Question #67",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 67",
-          "Option B for question 67",
-          "Option C for question 67",
-          "Option D for question 67"
-        ],
-        "correct_answer": "Option A for question 67",
-        "explanation": "This is the explanation for question 67."
-      },
-      {
-        "id": "TEST_EASY_068",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Test Cases? Question #68",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_EASY_069",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Test Cases benefit software development? Question #69",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 69",
-          "Option B for question 69",
-          "Option C for question 69",
-          "Option D for question 69"
-        ],
-        "correct_answer": "Option A for question 69",
-        "explanation": "This is the explanation for question 69."
-      },
-      {
-        "id": "TEST_EASY_070",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Test Cases? Question #70",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_EASY_071",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Test Cases? Question #71",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 71",
-          "Option B for question 71",
-          "Option C for question 71",
-          "Option D for question 71"
-        ],
-        "correct_answer": "Option A for question 71",
-        "explanation": "This is the explanation for question 71."
-      },
-      {
-        "id": "TEST_EASY_072",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Test Cases stand for? Question #72",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_EASY_073",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Test Cases benefit software development? Question #73",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 73",
-          "Option B for question 73",
-          "Option C for question 73",
-          "Option D for question 73"
-        ],
-        "correct_answer": "Option A for question 73",
-        "explanation": "This is the explanation for question 73."
-      },
-      {
-        "id": "TEST_EASY_074",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Test Cases? Question #74",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_EASY_075",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Test Cases benefit software development? Question #75",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 75",
-          "Option B for question 75",
-          "Option C for question 75",
-          "Option D for question 75"
-        ],
-        "correct_answer": "Option A for question 75",
-        "explanation": "This is the explanation for question 75."
-      },
-      {
-        "id": "TEST_EASY_076",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Test Cases stand for? Question #76",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_EASY_077",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Test Cases? Question #77",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 77",
-          "Option B for question 77",
-          "Option C for question 77",
-          "Option D for question 77"
-        ],
-        "correct_answer": "Option A for question 77",
-        "explanation": "This is the explanation for question 77."
-      },
-      {
-        "id": "TEST_EASY_078",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Test Cases? Question #78",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_EASY_079",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Test Cases? Question #79",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 79",
-          "Option B for question 79",
-          "Option C for question 79",
-          "Option D for question 79"
-        ],
-        "correct_answer": "Option A for question 79",
-        "explanation": "This is the explanation for question 79."
-      },
-      {
-        "id": "TEST_EASY_080",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Test Cases? Question #80",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_EASY_081",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Test Cases? Question #81",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 81",
-          "Option B for question 81",
-          "Option C for question 81",
-          "Option D for question 81"
-        ],
-        "correct_answer": "Option A for question 81",
-        "explanation": "This is the explanation for question 81."
-      },
-      {
-        "id": "TEST_EASY_082",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Test Cases? Question #82",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_EASY_083",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Test Cases? Question #83",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 83",
-          "Option B for question 83",
-          "Option C for question 83",
-          "Option D for question 83"
-        ],
-        "correct_answer": "Option A for question 83",
-        "explanation": "This is the explanation for question 83."
-      },
-      {
-        "id": "TEST_EASY_084",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Test Cases? Question #84",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_EASY_085",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Test Cases benefit software development? Question #85",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 85",
-          "Option B for question 85",
-          "Option C for question 85",
-          "Option D for question 85"
-        ],
-        "correct_answer": "Option A for question 85",
-        "explanation": "This is the explanation for question 85."
-      },
-      {
-        "id": "TEST_EASY_086",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Test Cases? Question #86",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_EASY_087",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Test Cases? Question #87",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 87",
-          "Option B for question 87",
-          "Option C for question 87",
-          "Option D for question 87"
-        ],
-        "correct_answer": "Option A for question 87",
-        "explanation": "This is the explanation for question 87."
-      },
-      {
-        "id": "TEST_EASY_088",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Test Cases stand for? Question #88",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_EASY_089",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Test Cases? Question #89",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 89",
-          "Option B for question 89",
-          "Option C for question 89",
-          "Option D for question 89"
-        ],
-        "correct_answer": "Option A for question 89",
-        "explanation": "This is the explanation for question 89."
-      },
-      {
-        "id": "TEST_EASY_090",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Test Cases benefit software development? Question #90",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_EASY_091",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Test Cases? Question #91",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 91",
-          "Option B for question 91",
-          "Option C for question 91",
-          "Option D for question 91"
-        ],
-        "correct_answer": "Option A for question 91",
-        "explanation": "This is the explanation for question 91."
-      },
-      {
-        "id": "TEST_EASY_092",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Test Cases benefit software development? Question #92",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_EASY_093",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Test Cases? Question #93",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 93",
-          "Option B for question 93",
-          "Option C for question 93",
-          "Option D for question 93"
-        ],
-        "correct_answer": "Option A for question 93",
-        "explanation": "This is the explanation for question 93."
-      },
-      {
-        "id": "TEST_EASY_094",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Test Cases? Question #94",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_EASY_095",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Test Cases benefit software development? Question #95",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 95",
-          "Option B for question 95",
-          "Option C for question 95",
-          "Option D for question 95"
-        ],
-        "correct_answer": "Option A for question 95",
-        "explanation": "This is the explanation for question 95."
-      },
-      {
-        "id": "TEST_EASY_096",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Test Cases? Question #96",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_EASY_097",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Test Cases? Question #97",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 97",
-          "Option B for question 97",
-          "Option C for question 97",
-          "Option D for question 97"
-        ],
-        "correct_answer": "Option A for question 97",
-        "explanation": "This is the explanation for question 97."
-      },
-      {
-        "id": "TEST_EASY_098",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Test Cases? Question #98",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_EASY_099",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Test Cases? Question #99",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 99",
-          "Option B for question 99",
-          "Option C for question 99",
-          "Option D for question 99"
-        ],
-        "correct_answer": "Option A for question 99",
-        "explanation": "This is the explanation for question 99."
-      },
-      {
-        "id": "TEST_EASY_100",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Test Cases? Question #100",
-        "keywords": [
-          "test cases",
-          "basic",
-          "fundamental"
+          "Neglecting writing clear preconditions, inputs, and verifiable expected outputs and failing to apply covering invalid inputs, boundary values, and error messages alongside happy paths",
+          "Aligning deliverables with authoring clear, traceable scenarios that verify both happy paths and edge cases",
+          "Monitoring requirements coverage (%) to confirm outcomes",
+          "Carefully utilizing Preconditions, Test Steps, Expected Results, and Traceability according to established standards"
+        ],
+        "correct_answer": "Neglecting writing clear preconditions, inputs, and verifiable expected outputs and failing to apply covering invalid inputs, boundary values, and error messages alongside happy paths",
+        "explanation": "Beginners often overlook writing clear preconditions, inputs, and verifiable expected outputs or skip covering invalid inputs, boundary values, and error messages alongside happy paths, causing preventable errors.",
+        "keywords": [
+          "test_cases",
+          "mistakes"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -1707,1701 +211,202 @@
     ],
     "medium": [
       {
-        "id": "TEST_MEDIUM_001",
+        "id": "TECH_TEST_CASES_MED_01",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the key challenges when working with Test Cases? Question #1",
+        "question": "Which intermediate technique or mechanism is essential for effective Test Case Design?",
+        "options": [
+          "Boundary value analysis, state transition tables, and requirement traceability",
+          "Group policy (gpo), active directory users/groups, and windows firewall rules",
+          "Where-object, select-object, error handling (try/catch), and remote sessions (winrm)",
+          "Thresholding, edge detection, contour extraction, and camera calibration"
+        ],
+        "correct_answer": "Boundary value analysis, state transition tables, and requirement traceability",
+        "explanation": "At an intermediate level, Test Case Design requires mastering boundary value analysis, state transition tables, and requirement traceability.",
         "keywords": [
-          "test cases",
+          "test_cases",
           "intermediate",
-          "application"
+          "technique"
         ],
         "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 1",
-          "Option B for medium question 1",
-          "Option C for medium question 1",
-          "Option D for medium question 1"
-        ],
-        "correct_answer": "Option B for medium question 1",
-        "explanation": "This is the explanation for medium question 1."
+        "round_type": "mcq"
       },
       {
-        "id": "TEST_MEDIUM_002",
-        "type": "open",
+        "id": "TECH_TEST_CASES_MED_02",
+        "type": "mcq",
         "difficulty": "medium",
-        "question": "How can you optimize Test Cases for better results? Question #2",
+        "question": "When applying Test Case Design to a real project, how does boundary value analysis help?",
+        "options": [
+          "It removes the need to measure requirements coverage (%)",
+          "It intentionally increases complexity with no measurable benefit",
+          "It improves reliability and supports authoring clear, traceable scenarios that verify both happy paths and edge cases",
+          "It prevents other team members from reviewing your work"
+        ],
+        "correct_answer": "It improves reliability and supports authoring clear, traceable scenarios that verify both happy paths and edge cases",
+        "explanation": "Using boundary value analysis strengthens execution and directly supports authoring clear, traceable scenarios that verify both happy paths and edge cases.",
         "keywords": [
-          "test cases",
-          "intermediate",
+          "test_cases",
           "application"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "TEST_MEDIUM_003",
+        "id": "TECH_TEST_CASES_MED_03",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How would you implement Test Cases in a real-world scenario? Question #3",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "If quality drops during a Test Case Design workflow, what is the most effective diagnostic step?",
         "options": [
-          "Option A for medium question 3",
-          "Option B for medium question 3",
-          "Option C for medium question 3",
-          "Option D for medium question 3"
+          "Proceed to final delivery without investigating the cause",
+          "Ignore edge cases since they rarely occur in testing",
+          "Disable logging and metrics to speed up execution",
+          "Review how Preconditions, Test Steps, Expected Results, and Traceability are applied and verify requirements coverage (%)"
         ],
-        "correct_answer": "Option B for medium question 3",
-        "explanation": "This is the explanation for medium question 3."
-      },
-      {
-        "id": "TEST_MEDIUM_004",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Test Cases compare to alternative approaches? Question #4",
+        "correct_answer": "Review how Preconditions, Test Steps, Expected Results, and Traceability are applied and verify requirements coverage (%)",
+        "explanation": "Checking Preconditions, Test Steps, Expected Results, and Traceability usage and requirements coverage (%) quickly isolates where Test Case Design is failing.",
         "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
+          "test_cases",
+          "diagnostics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "TEST_MEDIUM_005",
+        "id": "TECH_TEST_CASES_MED_04",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are common pitfalls when using Test Cases? Question #5",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "How do Preconditions, Test Steps, Expected Results, and Traceability relate to boundary value analysis in Test Case Design?",
         "options": [
-          "Option A for medium question 5",
-          "Option B for medium question 5",
-          "Option C for medium question 5",
-          "Option D for medium question 5"
+          "They are mutually exclusive and cannot be used together",
+          "Preconditions, Test Steps, Expected Results, and Traceability only apply after boundary value analysis is removed",
+          "Preconditions, Test Steps, Expected Results, and Traceability provide the concrete foundation for executing boundary value analysis",
+          "Neither has any impact on project outcomes"
         ],
-        "correct_answer": "Option B for medium question 5",
-        "explanation": "This is the explanation for medium question 5."
-      },
-      {
-        "id": "TEST_MEDIUM_006",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Test Cases for better results? Question #6",
+        "correct_answer": "Preconditions, Test Steps, Expected Results, and Traceability provide the concrete foundation for executing boundary value analysis",
+        "explanation": "Practitioners use Preconditions, Test Steps, Expected Results, and Traceability to implement boundary value analysis effectively.",
         "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
+          "test_cases",
+          "integration"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "TEST_MEDIUM_007",
+        "id": "TECH_TEST_CASES_MED_05",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the key challenges when working with Test Cases? Question #7",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which approach best prevents recurring mistakes in Test Case Design?",
         "options": [
-          "Option A for medium question 7",
-          "Option B for medium question 7",
-          "Option C for medium question 7",
-          "Option D for medium question 7"
+          "Skipping peer review whenever timelines are tight",
+          "Making undocumented changes directly in final deliverables",
+          "Relying solely on memory during high-pressure deadlines",
+          "Standardizing covering invalid inputs, boundary values, and error messages alongside happy paths and tracking requirements coverage (%) consistently"
         ],
-        "correct_answer": "Option B for medium question 7",
-        "explanation": "This is the explanation for medium question 7."
-      },
-      {
-        "id": "TEST_MEDIUM_008",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Test Cases? Question #8",
+        "correct_answer": "Standardizing covering invalid inputs, boundary values, and error messages alongside happy paths and tracking requirements coverage (%) consistently",
+        "explanation": "Consistent covering invalid inputs, boundary values, and error messages alongside happy paths paired with requirements coverage (%) tracking prevents repeat defects.",
         "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
+          "test_cases",
+          "quality"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "TEST_MEDIUM_009",
+        "id": "TECH_TEST_CASES_MED_06",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Test Cases integrate with other technologies? Question #9",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which scenario shows proper intermediate mastery of Test Case Design?",
         "options": [
-          "Option A for medium question 9",
-          "Option B for medium question 9",
-          "Option C for medium question 9",
-          "Option D for medium question 9"
+          "Working in isolation without validating assumptions",
+          "Copying unverified templates without adapting them to requirements",
+          "Optimizing vanity outputs while ignoring core stakeholder needs",
+          "Applying boundary value analysis, state transition tables, and requirement traceability while upholding covering invalid inputs, boundary values, and error messages alongside happy paths"
         ],
-        "correct_answer": "Option B for medium question 9",
-        "explanation": "This is the explanation for medium question 9."
-      },
-      {
-        "id": "TEST_MEDIUM_010",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Test Cases? Question #10",
+        "correct_answer": "Applying boundary value analysis, state transition tables, and requirement traceability while upholding covering invalid inputs, boundary values, and error messages alongside happy paths",
+        "explanation": "Intermediate proficiency combines boundary value analysis, state transition tables, and requirement traceability with covering invalid inputs, boundary values, and error messages alongside happy paths.",
         "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
+          "test_cases",
+          "mastery"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "TEST_MEDIUM_011",
+        "id": "TECH_TEST_CASES_MED_07",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the performance considerations for Test Cases? Question #11",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When scaling Test Case Design across a growing team, what becomes most critical?",
         "options": [
-          "Option A for medium question 11",
-          "Option B for medium question 11",
-          "Option C for medium question 11",
-          "Option D for medium question 11"
+          "Clear standards around writing clear preconditions, inputs, and verifiable expected outputs and covering invalid inputs, boundary values, and error messages alongside happy paths",
+          "Removing all automated or peer verification steps",
+          "Allowing every team member to invent incompatible conventions",
+          "Hiding {metric} results from contributors"
         ],
-        "correct_answer": "Option B for medium question 11",
-        "explanation": "This is the explanation for medium question 11."
-      },
-      {
-        "id": "TEST_MEDIUM_012",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Test Cases compare to alternative approaches? Question #12",
+        "correct_answer": "Clear standards around writing clear preconditions, inputs, and verifiable expected outputs and covering invalid inputs, boundary values, and error messages alongside happy paths",
+        "explanation": "Scaling Test Case Design depends on shared standards for writing clear preconditions, inputs, and verifiable expected outputs and covering invalid inputs, boundary values, and error messages alongside happy paths.",
         "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
+          "test_cases",
+          "scaling"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "TEST_MEDIUM_013",
+        "id": "TECH_TEST_CASES_MED_08",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What best practices should be followed for Test Cases? Question #13",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "During a review of Test Case Design deliverables, which question is most important to ask?",
         "options": [
-          "Option A for medium question 13",
-          "Option B for medium question 13",
-          "Option C for medium question 13",
-          "Option D for medium question 13"
+          "Does this satisfy covering invalid inputs, boundary values, and error messages alongside happy paths and measurably improve requirements coverage (%)?",
+          "How can we avoid documenting the rationale behind key choices?",
+          "Which verification steps can be skipped permanently?",
+          "Can we ship this without checking edge cases or requirements?"
         ],
-        "correct_answer": "Option B for medium question 13",
-        "explanation": "This is the explanation for medium question 13."
-      },
-      {
-        "id": "TEST_MEDIUM_014",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Test Cases compare to alternative approaches? Question #14",
+        "correct_answer": "Does this satisfy covering invalid inputs, boundary values, and error messages alongside happy paths and measurably improve requirements coverage (%)?",
+        "explanation": "Effective reviews verify adherence to covering invalid inputs, boundary values, and error messages alongside happy paths and impact on requirements coverage (%).",
         "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
+          "test_cases",
+          "review"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "TEST_MEDIUM_015",
+        "id": "TECH_TEST_CASES_MED_09",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are common pitfalls when using Test Cases? Question #15",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which trade-off must practitioners manage regularly in Test Case Design?",
         "options": [
-          "Option A for medium question 15",
-          "Option B for medium question 15",
-          "Option C for medium question 15",
-          "Option D for medium question 15"
+          "Avoiding all collaboration with adjacent roles",
+          "Balancing delivery speed against covering invalid inputs, boundary values, and error messages alongside happy paths and requirements coverage (%)",
+          "Choosing between accurate results and complete guesswork",
+          "Deciding whether to track any requirements at all"
         ],
-        "correct_answer": "Option B for medium question 15",
-        "explanation": "This is the explanation for medium question 15."
-      },
-      {
-        "id": "TEST_MEDIUM_016",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Test Cases? Question #16",
+        "correct_answer": "Balancing delivery speed against covering invalid inputs, boundary values, and error messages alongside happy paths and requirements coverage (%)",
+        "explanation": "Real-world Test Case Design requires balancing speed with covering invalid inputs, boundary values, and error messages alongside happy paths and strong requirements coverage (%).",
         "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
+          "test_cases",
+          "tradeoffs"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "TEST_MEDIUM_017",
+        "id": "TECH_TEST_CASES_MED_10",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How would you implement Test Cases in a real-world scenario? Question #17",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What distinguishes an intermediate Test Case Design practitioner from a beginner?",
         "options": [
-          "Option A for medium question 17",
-          "Option B for medium question 17",
-          "Option C for medium question 17",
-          "Option D for medium question 17"
-        ],
-        "correct_answer": "Option B for medium question 17",
-        "explanation": "This is the explanation for medium question 17."
-      },
-      {
-        "id": "TEST_MEDIUM_018",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Test Cases in a project? Question #18",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_MEDIUM_019",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Test Cases in a project? Question #19",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 19",
-          "Option B for medium question 19",
-          "Option C for medium question 19",
-          "Option D for medium question 19"
-        ],
-        "correct_answer": "Option B for medium question 19",
-        "explanation": "This is the explanation for medium question 19."
-      },
-      {
-        "id": "TEST_MEDIUM_020",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Test Cases? Question #20",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_MEDIUM_021",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Test Cases compare to alternative approaches? Question #21",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 21",
-          "Option B for medium question 21",
-          "Option C for medium question 21",
-          "Option D for medium question 21"
-        ],
-        "correct_answer": "Option B for medium question 21",
-        "explanation": "This is the explanation for medium question 21."
-      },
-      {
-        "id": "TEST_MEDIUM_022",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Test Cases in a project? Question #22",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_MEDIUM_023",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Test Cases? Question #23",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 23",
-          "Option B for medium question 23",
-          "Option C for medium question 23",
-          "Option D for medium question 23"
-        ],
-        "correct_answer": "Option B for medium question 23",
-        "explanation": "This is the explanation for medium question 23."
-      },
-      {
-        "id": "TEST_MEDIUM_024",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Test Cases in a real-world scenario? Question #24",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_MEDIUM_025",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Test Cases for better results? Question #25",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 25",
-          "Option B for medium question 25",
-          "Option C for medium question 25",
-          "Option D for medium question 25"
-        ],
-        "correct_answer": "Option B for medium question 25",
-        "explanation": "This is the explanation for medium question 25."
-      },
-      {
-        "id": "TEST_MEDIUM_026",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Test Cases? Question #26",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_MEDIUM_027",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Test Cases integrate with other technologies? Question #27",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 27",
-          "Option B for medium question 27",
-          "Option C for medium question 27",
-          "Option D for medium question 27"
-        ],
-        "correct_answer": "Option B for medium question 27",
-        "explanation": "This is the explanation for medium question 27."
-      },
-      {
-        "id": "TEST_MEDIUM_028",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Test Cases integrate with other technologies? Question #28",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_MEDIUM_029",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Test Cases? Question #29",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 29",
-          "Option B for medium question 29",
-          "Option C for medium question 29",
-          "Option D for medium question 29"
-        ],
-        "correct_answer": "Option B for medium question 29",
-        "explanation": "This is the explanation for medium question 29."
-      },
-      {
-        "id": "TEST_MEDIUM_030",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Test Cases in a real-world scenario? Question #30",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_MEDIUM_031",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Test Cases? Question #31",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 31",
-          "Option B for medium question 31",
-          "Option C for medium question 31",
-          "Option D for medium question 31"
-        ],
-        "correct_answer": "Option B for medium question 31",
-        "explanation": "This is the explanation for medium question 31."
-      },
-      {
-        "id": "TEST_MEDIUM_032",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Test Cases integrate with other technologies? Question #32",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_MEDIUM_033",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Test Cases? Question #33",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 33",
-          "Option B for medium question 33",
-          "Option C for medium question 33",
-          "Option D for medium question 33"
-        ],
-        "correct_answer": "Option B for medium question 33",
-        "explanation": "This is the explanation for medium question 33."
-      },
-      {
-        "id": "TEST_MEDIUM_034",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Test Cases for better results? Question #34",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_MEDIUM_035",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Test Cases? Question #35",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 35",
-          "Option B for medium question 35",
-          "Option C for medium question 35",
-          "Option D for medium question 35"
-        ],
-        "correct_answer": "Option B for medium question 35",
-        "explanation": "This is the explanation for medium question 35."
-      },
-      {
-        "id": "TEST_MEDIUM_036",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Test Cases compare to alternative approaches? Question #36",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_MEDIUM_037",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Test Cases? Question #37",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 37",
-          "Option B for medium question 37",
-          "Option C for medium question 37",
-          "Option D for medium question 37"
-        ],
-        "correct_answer": "Option B for medium question 37",
-        "explanation": "This is the explanation for medium question 37."
-      },
-      {
-        "id": "TEST_MEDIUM_038",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Test Cases be avoided? Question #38",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_MEDIUM_039",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Test Cases? Question #39",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 39",
-          "Option B for medium question 39",
-          "Option C for medium question 39",
-          "Option D for medium question 39"
-        ],
-        "correct_answer": "Option B for medium question 39",
-        "explanation": "This is the explanation for medium question 39."
-      },
-      {
-        "id": "TEST_MEDIUM_040",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Test Cases in a project? Question #40",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_MEDIUM_041",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Test Cases for better results? Question #41",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 41",
-          "Option B for medium question 41",
-          "Option C for medium question 41",
-          "Option D for medium question 41"
-        ],
-        "correct_answer": "Option B for medium question 41",
-        "explanation": "This is the explanation for medium question 41."
-      },
-      {
-        "id": "TEST_MEDIUM_042",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Test Cases? Question #42",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_MEDIUM_043",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Test Cases for better results? Question #43",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 43",
-          "Option B for medium question 43",
-          "Option C for medium question 43",
-          "Option D for medium question 43"
-        ],
-        "correct_answer": "Option B for medium question 43",
-        "explanation": "This is the explanation for medium question 43."
-      },
-      {
-        "id": "TEST_MEDIUM_044",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Test Cases in a project? Question #44",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_MEDIUM_045",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Test Cases be avoided? Question #45",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 45",
-          "Option B for medium question 45",
-          "Option C for medium question 45",
-          "Option D for medium question 45"
-        ],
-        "correct_answer": "Option B for medium question 45",
-        "explanation": "This is the explanation for medium question 45."
-      },
-      {
-        "id": "TEST_MEDIUM_046",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Test Cases? Question #46",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_MEDIUM_047",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Test Cases? Question #47",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 47",
-          "Option B for medium question 47",
-          "Option C for medium question 47",
-          "Option D for medium question 47"
-        ],
-        "correct_answer": "Option B for medium question 47",
-        "explanation": "This is the explanation for medium question 47."
-      },
-      {
-        "id": "TEST_MEDIUM_048",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Test Cases compare to alternative approaches? Question #48",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_MEDIUM_049",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Test Cases? Question #49",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 49",
-          "Option B for medium question 49",
-          "Option C for medium question 49",
-          "Option D for medium question 49"
-        ],
-        "correct_answer": "Option B for medium question 49",
-        "explanation": "This is the explanation for medium question 49."
-      },
-      {
-        "id": "TEST_MEDIUM_050",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Test Cases? Question #50",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_MEDIUM_051",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Test Cases? Question #51",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 51",
-          "Option B for medium question 51",
-          "Option C for medium question 51",
-          "Option D for medium question 51"
-        ],
-        "correct_answer": "Option B for medium question 51",
-        "explanation": "This is the explanation for medium question 51."
-      },
-      {
-        "id": "TEST_MEDIUM_052",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Test Cases? Question #52",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_MEDIUM_053",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Test Cases? Question #53",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 53",
-          "Option B for medium question 53",
-          "Option C for medium question 53",
-          "Option D for medium question 53"
-        ],
-        "correct_answer": "Option B for medium question 53",
-        "explanation": "This is the explanation for medium question 53."
-      },
-      {
-        "id": "TEST_MEDIUM_054",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Test Cases compare to alternative approaches? Question #54",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_MEDIUM_055",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Test Cases integrate with other technologies? Question #55",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 55",
-          "Option B for medium question 55",
-          "Option C for medium question 55",
-          "Option D for medium question 55"
-        ],
-        "correct_answer": "Option B for medium question 55",
-        "explanation": "This is the explanation for medium question 55."
-      },
-      {
-        "id": "TEST_MEDIUM_056",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Test Cases compare to alternative approaches? Question #56",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_MEDIUM_057",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Test Cases compare to alternative approaches? Question #57",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 57",
-          "Option B for medium question 57",
-          "Option C for medium question 57",
-          "Option D for medium question 57"
-        ],
-        "correct_answer": "Option B for medium question 57",
-        "explanation": "This is the explanation for medium question 57."
-      },
-      {
-        "id": "TEST_MEDIUM_058",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Test Cases for better results? Question #58",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_MEDIUM_059",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Test Cases in a real-world scenario? Question #59",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 59",
-          "Option B for medium question 59",
-          "Option C for medium question 59",
-          "Option D for medium question 59"
-        ],
-        "correct_answer": "Option B for medium question 59",
-        "explanation": "This is the explanation for medium question 59."
-      },
-      {
-        "id": "TEST_MEDIUM_060",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Test Cases integrate with other technologies? Question #60",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_MEDIUM_061",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Test Cases? Question #61",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 61",
-          "Option B for medium question 61",
-          "Option C for medium question 61",
-          "Option D for medium question 61"
-        ],
-        "correct_answer": "Option B for medium question 61",
-        "explanation": "This is the explanation for medium question 61."
-      },
-      {
-        "id": "TEST_MEDIUM_062",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Test Cases integrate with other technologies? Question #62",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_MEDIUM_063",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Test Cases integrate with other technologies? Question #63",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 63",
-          "Option B for medium question 63",
-          "Option C for medium question 63",
-          "Option D for medium question 63"
-        ],
-        "correct_answer": "Option B for medium question 63",
-        "explanation": "This is the explanation for medium question 63."
-      },
-      {
-        "id": "TEST_MEDIUM_064",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Test Cases? Question #64",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_MEDIUM_065",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Test Cases in a project? Question #65",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 65",
-          "Option B for medium question 65",
-          "Option C for medium question 65",
-          "Option D for medium question 65"
-        ],
-        "correct_answer": "Option B for medium question 65",
-        "explanation": "This is the explanation for medium question 65."
-      },
-      {
-        "id": "TEST_MEDIUM_066",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Test Cases be avoided? Question #66",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_MEDIUM_067",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Test Cases? Question #67",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 67",
-          "Option B for medium question 67",
-          "Option C for medium question 67",
-          "Option D for medium question 67"
-        ],
-        "correct_answer": "Option B for medium question 67",
-        "explanation": "This is the explanation for medium question 67."
-      },
-      {
-        "id": "TEST_MEDIUM_068",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Test Cases compare to alternative approaches? Question #68",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_MEDIUM_069",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Test Cases in a real-world scenario? Question #69",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 69",
-          "Option B for medium question 69",
-          "Option C for medium question 69",
-          "Option D for medium question 69"
-        ],
-        "correct_answer": "Option B for medium question 69",
-        "explanation": "This is the explanation for medium question 69."
-      },
-      {
-        "id": "TEST_MEDIUM_070",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Test Cases? Question #70",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_MEDIUM_071",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Test Cases be avoided? Question #71",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 71",
-          "Option B for medium question 71",
-          "Option C for medium question 71",
-          "Option D for medium question 71"
-        ],
-        "correct_answer": "Option B for medium question 71",
-        "explanation": "This is the explanation for medium question 71."
-      },
-      {
-        "id": "TEST_MEDIUM_072",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Test Cases? Question #72",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_MEDIUM_073",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Test Cases? Question #73",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 73",
-          "Option B for medium question 73",
-          "Option C for medium question 73",
-          "Option D for medium question 73"
-        ],
-        "correct_answer": "Option B for medium question 73",
-        "explanation": "This is the explanation for medium question 73."
-      },
-      {
-        "id": "TEST_MEDIUM_074",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Test Cases compare to alternative approaches? Question #74",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_MEDIUM_075",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Test Cases? Question #75",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 75",
-          "Option B for medium question 75",
-          "Option C for medium question 75",
-          "Option D for medium question 75"
-        ],
-        "correct_answer": "Option B for medium question 75",
-        "explanation": "This is the explanation for medium question 75."
-      },
-      {
-        "id": "TEST_MEDIUM_076",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Test Cases compare to alternative approaches? Question #76",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_MEDIUM_077",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Test Cases in a project? Question #77",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 77",
-          "Option B for medium question 77",
-          "Option C for medium question 77",
-          "Option D for medium question 77"
-        ],
-        "correct_answer": "Option B for medium question 77",
-        "explanation": "This is the explanation for medium question 77."
-      },
-      {
-        "id": "TEST_MEDIUM_078",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Test Cases for better results? Question #78",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_MEDIUM_079",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Test Cases? Question #79",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 79",
-          "Option B for medium question 79",
-          "Option C for medium question 79",
-          "Option D for medium question 79"
-        ],
-        "correct_answer": "Option B for medium question 79",
-        "explanation": "This is the explanation for medium question 79."
-      },
-      {
-        "id": "TEST_MEDIUM_080",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Test Cases for better results? Question #80",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_MEDIUM_081",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Test Cases in a real-world scenario? Question #81",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 81",
-          "Option B for medium question 81",
-          "Option C for medium question 81",
-          "Option D for medium question 81"
-        ],
-        "correct_answer": "Option B for medium question 81",
-        "explanation": "This is the explanation for medium question 81."
-      },
-      {
-        "id": "TEST_MEDIUM_082",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Test Cases? Question #82",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_MEDIUM_083",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Test Cases integrate with other technologies? Question #83",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 83",
-          "Option B for medium question 83",
-          "Option C for medium question 83",
-          "Option D for medium question 83"
-        ],
-        "correct_answer": "Option B for medium question 83",
-        "explanation": "This is the explanation for medium question 83."
-      },
-      {
-        "id": "TEST_MEDIUM_084",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Test Cases? Question #84",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_MEDIUM_085",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Test Cases be avoided? Question #85",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 85",
-          "Option B for medium question 85",
-          "Option C for medium question 85",
-          "Option D for medium question 85"
-        ],
-        "correct_answer": "Option B for medium question 85",
-        "explanation": "This is the explanation for medium question 85."
-      },
-      {
-        "id": "TEST_MEDIUM_086",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Test Cases in a real-world scenario? Question #86",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_MEDIUM_087",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Test Cases for better results? Question #87",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 87",
-          "Option B for medium question 87",
-          "Option C for medium question 87",
-          "Option D for medium question 87"
-        ],
-        "correct_answer": "Option B for medium question 87",
-        "explanation": "This is the explanation for medium question 87."
-      },
-      {
-        "id": "TEST_MEDIUM_088",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Test Cases in a project? Question #88",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_MEDIUM_089",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Test Cases in a real-world scenario? Question #89",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 89",
-          "Option B for medium question 89",
-          "Option C for medium question 89",
-          "Option D for medium question 89"
-        ],
-        "correct_answer": "Option B for medium question 89",
-        "explanation": "This is the explanation for medium question 89."
-      },
-      {
-        "id": "TEST_MEDIUM_090",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Test Cases? Question #90",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_MEDIUM_091",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Test Cases compare to alternative approaches? Question #91",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 91",
-          "Option B for medium question 91",
-          "Option C for medium question 91",
-          "Option D for medium question 91"
-        ],
-        "correct_answer": "Option B for medium question 91",
-        "explanation": "This is the explanation for medium question 91."
-      },
-      {
-        "id": "TEST_MEDIUM_092",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Test Cases in a project? Question #92",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_MEDIUM_093",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Test Cases? Question #93",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 93",
-          "Option B for medium question 93",
-          "Option C for medium question 93",
-          "Option D for medium question 93"
-        ],
-        "correct_answer": "Option B for medium question 93",
-        "explanation": "This is the explanation for medium question 93."
-      },
-      {
-        "id": "TEST_MEDIUM_094",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Test Cases integrate with other technologies? Question #94",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_MEDIUM_095",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Test Cases? Question #95",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 95",
-          "Option B for medium question 95",
-          "Option C for medium question 95",
-          "Option D for medium question 95"
-        ],
-        "correct_answer": "Option B for medium question 95",
-        "explanation": "This is the explanation for medium question 95."
-      },
-      {
-        "id": "TEST_MEDIUM_096",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Test Cases? Question #96",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_MEDIUM_097",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Test Cases for better results? Question #97",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 97",
-          "Option B for medium question 97",
-          "Option C for medium question 97",
-          "Option D for medium question 97"
-        ],
-        "correct_answer": "Option B for medium question 97",
-        "explanation": "This is the explanation for medium question 97."
-      },
-      {
-        "id": "TEST_MEDIUM_098",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Test Cases integrate with other technologies? Question #98",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_MEDIUM_099",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Test Cases for better results? Question #99",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 99",
-          "Option B for medium question 99",
-          "Option C for medium question 99",
-          "Option D for medium question 99"
-        ],
-        "correct_answer": "Option B for medium question 99",
-        "explanation": "This is the explanation for medium question 99."
-      },
-      {
-        "id": "TEST_MEDIUM_100",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Test Cases in a project? Question #100",
-        "keywords": [
-          "test cases",
-          "intermediate",
-          "application"
+          "Avoiding feedback so work appears complete faster",
+          "Fluency with boundary value analysis, state transition tables, and requirement traceability and proactive handling of edge cases",
+          "Memorizing buzzwords without applying them to real workflows",
+          "Applying one rigid template regardless of context"
+        ],
+        "correct_answer": "Fluency with boundary value analysis, state transition tables, and requirement traceability and proactive handling of edge cases",
+        "explanation": "Intermediate practitioners apply boundary value analysis, state transition tables, and requirement traceability thoughtfully to handle real-world edge cases.",
+        "keywords": [
+          "test_cases",
+          "proficiency"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -3409,1401 +414,202 @@
     ],
     "advanced": [
       {
-        "id": "TEST_ADVANCED_001",
-        "type": "open",
+        "id": "TECH_TEST_CASES_ADV_01",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Test Cases. Question #1",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_002",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Test Cases in production systems. Question #2",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_003",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Test Cases and related technologies. Question #3",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_004",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Test Cases in production systems. Question #4",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_005",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Test Cases in high-volume applications. Question #5",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_006",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Test Cases in an organization. Question #6",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_007",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Test Cases in production systems. Question #7",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_008",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Test Cases in high-volume applications. Question #8",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_009",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Test Cases in high-volume applications. Question #9",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_010",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Test Cases in an organization. Question #10",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_011",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Test Cases contributes to organizational success in complex scenarios. Question #11",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_012",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Test Cases in an organization. Question #12",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_013",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Test Cases in high-volume applications. Question #13",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_014",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Test Cases and related technologies. Question #14",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_015",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Test Cases contributes to organizational success in complex scenarios. Question #15",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_016",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Test Cases. Question #16",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_017",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Test Cases contributes to organizational success in complex scenarios. Question #17",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_018",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Test Cases. Question #18",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_019",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Test Cases and related technologies. Question #19",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_020",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Test Cases in enterprise environments. Question #20",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_021",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Test Cases contributes to organizational success in complex scenarios. Question #21",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_022",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Test Cases in an organization. Question #22",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_023",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Test Cases. Question #23",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_024",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Test Cases in production systems. Question #24",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_025",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Test Cases contributes to organizational success in complex scenarios. Question #25",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_026",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Test Cases contributes to organizational success in complex scenarios. Question #26",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_027",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Test Cases in enterprise environments. Question #27",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_028",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Test Cases. Question #28",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_029",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Test Cases in high-volume applications. Question #29",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_030",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Test Cases and their trade-offs. Question #30",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_031",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Test Cases technology. Question #31",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_032",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Test Cases and related technologies. Question #32",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_033",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Test Cases and their trade-offs. Question #33",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_034",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Test Cases in an organization. Question #34",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_035",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Test Cases in an organization. Question #35",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_036",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Test Cases. Question #36",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_037",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Test Cases contributes to organizational success in complex scenarios. Question #37",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_038",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Test Cases and related technologies. Question #38",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_039",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Test Cases. Question #39",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_040",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Test Cases and related technologies. Question #40",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_041",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Test Cases in an organization. Question #41",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_042",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Test Cases in enterprise environments. Question #42",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_043",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Test Cases contributes to organizational success in complex scenarios. Question #43",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_044",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Test Cases in enterprise environments. Question #44",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_045",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Test Cases implementations. Question #45",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_046",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Test Cases in enterprise environments. Question #46",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_047",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Test Cases in enterprise environments. Question #47",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_048",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Test Cases contributes to organizational success in complex scenarios. Question #48",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_049",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Test Cases contributes to organizational success in complex scenarios. Question #49",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_050",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Test Cases implementations. Question #50",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_051",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Test Cases and their trade-offs. Question #51",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_052",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Test Cases in high-volume applications. Question #52",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_053",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Test Cases and related technologies. Question #53",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_054",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Test Cases and related technologies. Question #54",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_055",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Test Cases technology. Question #55",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_056",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Test Cases in high-volume applications. Question #56",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_057",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Test Cases technology. Question #57",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_058",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Test Cases in production systems. Question #58",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_059",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Test Cases implementations. Question #59",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_060",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Test Cases technology. Question #60",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_061",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Test Cases technology. Question #61",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_062",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Test Cases. Question #62",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_063",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Test Cases in enterprise environments. Question #63",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_064",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Test Cases technology. Question #64",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_065",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Test Cases in production systems. Question #65",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_066",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Test Cases and their trade-offs. Question #66",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_067",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Test Cases and related technologies. Question #67",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_068",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Test Cases in production systems. Question #68",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_069",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Test Cases and their trade-offs. Question #69",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_070",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Test Cases technology. Question #70",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_071",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Test Cases in production systems. Question #71",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_072",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Test Cases and their trade-offs. Question #72",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_073",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Test Cases in enterprise environments. Question #73",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_074",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Test Cases and related technologies. Question #74",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_075",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Test Cases implementations. Question #75",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_076",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Test Cases and their trade-offs. Question #76",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_077",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Test Cases in an organization. Question #77",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_078",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Test Cases. Question #78",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_079",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Test Cases in an organization. Question #79",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_080",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Test Cases in production systems. Question #80",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_081",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Test Cases. Question #81",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which complex challenge is characteristic of senior-level Test Case Design?",
+        "options": [
+          "Maximizing defect coverage while minimizing redundant test cases",
+          "Preventing misconfigured production rollouts with automated config validation",
+          "Mitigating single-source supply risk and negotiating volume/sla protections",
+          "Optimizing np-hard approximations, dp state compression, and streaming algorithms"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_082",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Test Cases in enterprise environments. Question #82",
+        "correct_answer": "Maximizing defect coverage while minimizing redundant test cases",
+        "explanation": "At an advanced level, Test Case Design involves resolving maximizing defect coverage while minimizing redundant test cases.",
         "keywords": [
-          "test cases",
+          "test_cases",
           "advanced",
-          "strategic",
-          "complex"
+          "challenge"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "TEST_ADVANCED_083",
-        "type": "open",
+        "id": "TECH_TEST_CASES_ADV_02",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Explain the complex interactions between Test Cases and related technologies. Question #83",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When confronted with maximizing defect coverage while minimizing redundant test cases in Test Case Design, what is the strongest architectural or strategic response?",
+        "options": [
+          "Address root causes systematically using covering invalid inputs, boundary values, and error messages alongside happy paths and verify via requirements coverage (%)",
+          "Add unmonitored complexity without clear ownership",
+          "Apply temporary surface patches without measuring downstream effects",
+          "Ignore the warning signs until a major failure forces an emergency halt"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_084",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Test Cases in enterprise environments. Question #84",
+        "correct_answer": "Address root causes systematically using covering invalid inputs, boundary values, and error messages alongside happy paths and verify via requirements coverage (%)",
+        "explanation": "Senior execution resolves maximizing defect coverage while minimizing redundant test cases at the root while measuring requirements coverage (%).",
         "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
+          "test_cases",
+          "strategy"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "TEST_ADVANCED_085",
-        "type": "open",
+        "id": "TECH_TEST_CASES_ADV_03",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Test Cases in enterprise environments. Question #85",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "How does maximizing defect coverage while minimizing redundant test cases impact overall outcomes if left unaddressed in Test Case Design?",
+        "options": [
+          "It simplifies maintenance by removing guardrails",
+          "It automatically improves reliability over time",
+          "It only affects cosmetic details with zero operational risk",
+          "It degrades requirements coverage (%) and undermines authoring clear, traceable scenarios that verify both happy paths and edge cases"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_086",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Test Cases in enterprise environments. Question #86",
+        "correct_answer": "It degrades requirements coverage (%) and undermines authoring clear, traceable scenarios that verify both happy paths and edge cases",
+        "explanation": "Unresolved maximizing defect coverage while minimizing redundant test cases directly harms requirements coverage (%) and compromises authoring clear, traceable scenarios that verify both happy paths and edge cases.",
         "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
+          "test_cases",
+          "risk"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "TEST_ADVANCED_087",
-        "type": "open",
+        "id": "TECH_TEST_CASES_ADV_04",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Test Cases in enterprise environments. Question #87",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "In high-stakes environments, how should a lead practitioner govern Test Case Design?",
+        "options": [
+          "Mandate manual sign-offs for every minor change without automation",
+          "Eliminate retrospectives to save meeting time",
+          "Establish measurable guardrails around requirements coverage (%) and audit covering invalid inputs, boundary values, and error messages alongside happy paths",
+          "Optimize exclusively for short-term speed regardless of failure risk"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_088",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Test Cases and their trade-offs. Question #88",
+        "correct_answer": "Establish measurable guardrails around requirements coverage (%) and audit covering invalid inputs, boundary values, and error messages alongside happy paths",
+        "explanation": "Strong governance pairs covering invalid inputs, boundary values, and error messages alongside happy paths with continuous tracking of requirements coverage (%).",
         "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
+          "test_cases",
+          "governance"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "TEST_ADVANCED_089",
-        "type": "open",
+        "id": "TECH_TEST_CASES_ADV_05",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Explain the complex interactions between Test Cases and related technologies. Question #89",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which advanced integration pattern elevates Test Case Design across an organization?",
+        "options": [
+          "Combining boundary value analysis, state transition tables, and requirement traceability with automated feedback loops on requirements coverage (%)",
+          "Replacing structured standards with ad-hoc tribal knowledge",
+          "Deferring all quality checks until after customer impact",
+          "Siloing {name} knowledge with a single individual"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_090",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Test Cases in an organization. Question #90",
+        "correct_answer": "Combining boundary value analysis, state transition tables, and requirement traceability with automated feedback loops on requirements coverage (%)",
+        "explanation": "High-maturity organizations connect boundary value analysis, state transition tables, and requirement traceability to continuous requirements coverage (%) feedback.",
         "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
+          "test_cases",
+          "maturity"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "TEST_ADVANCED_091",
-        "type": "open",
+        "id": "TECH_TEST_CASES_ADV_06",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Test Cases in high-volume applications. Question #91",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When mentoring a team on Test Case Design, which principle should you emphasize most?",
+        "options": [
+          "Avoiding cross-functional reviews to move faster",
+          "Covering invalid inputs, boundary values, and error messages alongside happy paths as the safeguard against maximizing defect coverage while minimizing redundant test cases",
+          "Never questioning legacy conventions even when requirements change",
+          "Treating symptoms quickly instead of investigating root causes"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_092",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Test Cases in an organization. Question #92",
+        "correct_answer": "Covering invalid inputs, boundary values, and error messages alongside happy paths as the safeguard against maximizing defect coverage while minimizing redundant test cases",
+        "explanation": "Emphasizing covering invalid inputs, boundary values, and error messages alongside happy paths equips teams to prevent maximizing defect coverage while minimizing redundant test cases.",
         "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
+          "test_cases",
+          "mentoring"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "TEST_ADVANCED_093",
-        "type": "open",
+        "id": "TECH_TEST_CASES_ADV_07",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Test Cases technology. Question #93",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "If two senior proposals for Test Case Design conflict, how should you decide between them?",
+        "options": [
+          "Choose the newest trend without checking fit or risk",
+          "Avoid deciding and run both incompatible approaches simultaneously",
+          "Select whichever proposal has the longest slide deck",
+          "Evaluate both objectively against requirements coverage (%), risks of maximizing defect coverage while minimizing redundant test cases, and authoring clear, traceable scenarios that verify both happy paths and edge cases"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_094",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Test Cases in enterprise environments. Question #94",
+        "correct_answer": "Evaluate both objectively against requirements coverage (%), risks of maximizing defect coverage while minimizing redundant test cases, and authoring clear, traceable scenarios that verify both happy paths and edge cases",
+        "explanation": "Objective evaluation weighs requirements coverage (%), maximizing defect coverage while minimizing redundant test cases risk, and alignment with authoring clear, traceable scenarios that verify both happy paths and edge cases.",
         "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
+          "test_cases",
+          "decision-making"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "TEST_ADVANCED_095",
-        "type": "open",
+        "id": "TECH_TEST_CASES_ADV_08",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Test Cases technology. Question #95",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "What is the subtle risk of over-engineering Test Case Design?",
+        "options": [
+          "Making workflows too simple and easy to maintain",
+          "Introducing unnecessary friction while failing to improve requirements coverage (%) or authoring clear, traceable scenarios that verify both happy paths and edge cases",
+          "Reducing error rates faster than planned",
+          "Achieving excessively clear documentation for new team members"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_096",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Test Cases in enterprise environments. Question #96",
+        "correct_answer": "Introducing unnecessary friction while failing to improve requirements coverage (%) or authoring clear, traceable scenarios that verify both happy paths and edge cases",
+        "explanation": "Over-engineering adds complexity without proportional gains in requirements coverage (%) or authoring clear, traceable scenarios that verify both happy paths and edge cases.",
         "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
+          "test_cases",
+          "over-engineering"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "TEST_ADVANCED_097",
-        "type": "open",
+        "id": "TECH_TEST_CASES_ADV_09",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Test Cases in enterprise environments. Question #97",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "After an incident involving maximizing defect coverage while minimizing redundant test cases in Test Case Design, what should happen next?",
+        "options": [
+          "Blame a single contributor without improving the underlying workflow",
+          "Conduct a blameless root-cause review and strengthen covering invalid inputs, boundary values, and error messages alongside happy paths",
+          "Hide the incident metrics so dashboards look unchanged",
+          "Stop using {tools} altogether without a replacement plan"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_098",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Test Cases technology. Question #98",
+        "correct_answer": "Conduct a blameless root-cause review and strengthen covering invalid inputs, boundary values, and error messages alongside happy paths",
+        "explanation": "Blameless postmortems turn maximizing defect coverage while minimizing redundant test cases incidents into durable improvements in covering invalid inputs, boundary values, and error messages alongside happy paths.",
         "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
+          "test_cases",
+          "postmortem"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "TEST_ADVANCED_099",
-        "type": "open",
+        "id": "TECH_TEST_CASES_ADV_10",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Test Cases implementations. Question #99",
-        "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which outcome best demonstrates senior mastery of Test Case Design?",
+        "options": [
+          "Requiring constant heroic firefighting to keep basic workflows alive",
+          "Ignoring evolving requirements once initial setup is finished",
+          "Sustaining high requirements coverage (%) at scale while proactively preventing maximizing defect coverage while minimizing redundant test cases",
+          "Delivering one-off results that cannot be repeated by the rest of the team"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "TEST_ADVANCED_100",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Test Cases implementations. Question #100",
+        "correct_answer": "Sustaining high requirements coverage (%) at scale while proactively preventing maximizing defect coverage while minimizing redundant test cases",
+        "explanation": "Senior mastery means repeatable excellence in requirements coverage (%) and resilience against maximizing defect coverage while minimizing redundant test cases.",
         "keywords": [
-          "test cases",
-          "advanced",
-          "strategic",
-          "complex"
+          "test_cases",
+          "senior-mastery"
         ],
         "track": "technical",
         "round_type": "mcq"

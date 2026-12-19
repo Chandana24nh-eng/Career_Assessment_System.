@@ -1,0 +1,220 @@
+{
+  "tasks": [
+    {
+      "id": "SQL_TASK_001",
+      "title": "Filter High-Salary Employees",
+      "question": "Filter High-Salary Employees",
+      "description": "Write a SQL SELECT query to retrieve name and salary of employees from table `employees` whose salary > 60000, ordered by salary descending.",
+      "difficulty": "easy",
+      "language": "sql",
+      "template": "SELECT name, salary\nFROM employees\nWHERE salary > 60000\nORDER BY salary DESC;",
+      "inputFormat": "Table: employees(id, name, department, salary)",
+      "outputFormat": "Rows: name, salary",
+      "constraints": "Standard ANSI SQL",
+      "sampleInput": "employees table with 5 rows",
+      "sampleOutput": "Alice 85000\nBob 72000",
+      "expectedInputOutput": "SELECT name, salary FROM employees WHERE salary > 60000 ORDER BY salary DESC;",
+      "testCases": {
+        "visible": [
+          {
+            "input": "salary > 60000",
+            "output": "SELECT name, salary FROM employees WHERE salary > 60000 ORDER BY salary DESC;"
+          }
+        ],
+        "hidden": []
+      }
+    },
+    {
+      "id": "SQL_TASK_002",
+      "title": "Count Users Per Department",
+      "question": "Count Users Per Department",
+      "description": "Write a SQL query to count the number of employees in each department from `employees`, showing only departments with at least 3 employees.",
+      "difficulty": "easy",
+      "language": "sql",
+      "template": "SELECT department, COUNT(*) AS emp_count\nFROM employees\nGROUP BY department\nHAVING COUNT(*) >= 3;",
+      "inputFormat": "Table: employees(id, name, department, salary)",
+      "outputFormat": "Rows: department, emp_count",
+      "constraints": "Use GROUP BY and HAVING",
+      "sampleInput": "employees table",
+      "sampleOutput": "Engineering 5\nSales 3",
+      "expectedInputOutput": "SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department HAVING COUNT(*) >= 3;",
+      "testCases": {
+        "visible": [
+          {
+            "input": "GROUP BY department HAVING >= 3",
+            "output": "department, emp_count"
+          }
+        ],
+        "hidden": []
+      }
+    },
+    {
+      "id": "SQL_TASK_003",
+      "title": "Orders Without Payments (LEFT JOIN)",
+      "question": "Orders Without Payments (LEFT JOIN)",
+      "description": "Write a SQL query to find all order IDs from `orders` that have no matching row in `payments`.",
+      "difficulty": "easy",
+      "language": "sql",
+      "template": "SELECT o.id\nFROM orders o\nLEFT JOIN payments p ON o.id = p.order_id\nWHERE p.id IS NULL;",
+      "inputFormat": "Tables: orders(id, user_id, total), payments(id, order_id, status)",
+      "outputFormat": "Rows: id",
+      "constraints": "Use LEFT JOIN or NOT EXISTS",
+      "sampleInput": "orders + payments",
+      "sampleOutput": "104\n109",
+      "expectedInputOutput": "SELECT o.id FROM orders o LEFT JOIN payments p ON o.id = p.order_id WHERE p.id IS NULL;",
+      "testCases": {
+        "visible": [
+          {
+            "input": "unpaid orders",
+            "output": "order ids without matching payment"
+          }
+        ],
+        "hidden": []
+      }
+    },
+    {
+      "id": "SQL_TASK_004",
+      "title": "Second Highest Salary",
+      "question": "Second Highest Salary",
+      "description": "Write a SQL query to find the second highest distinct salary from `employees`. Return NULL if none exists.",
+      "difficulty": "medium",
+      "language": "sql",
+      "template": "SELECT MAX(salary) AS second_highest_salary\nFROM employees\nWHERE salary < (SELECT MAX(salary) FROM employees);",
+      "inputFormat": "Table: employees(id, name, salary)",
+      "outputFormat": "Single column: second_highest_salary",
+      "constraints": "Handle ties using DISTINCT or DENSE_RANK()",
+      "sampleInput": "salaries: 100, 100, 80, 60",
+      "sampleOutput": "80",
+      "expectedInputOutput": "SELECT MAX(salary) AS second_highest_salary FROM employees WHERE salary < (SELECT MAX(salary) FROM employees);",
+      "testCases": {
+        "visible": [
+          {
+            "input": "100, 100, 80, 60",
+            "output": "80"
+          }
+        ],
+        "hidden": []
+      }
+    },
+    {
+      "id": "SQL_TASK_005",
+      "title": "Department Top Earner (Window Function)",
+      "question": "Department Top Earner (Window Function)",
+      "description": "Using a CTE and DENSE_RANK(), write a SQL query to find the highest-paid employee(s) in each department.",
+      "difficulty": "medium",
+      "language": "sql",
+      "template": "WITH ranked AS (\n  SELECT department, name, salary,\n         DENSE_RANK() OVER (PARTITION BY department ORDER BY salary DESC) AS rnk\n  FROM employees\n)\nSELECT department, name, salary\nFROM ranked\nWHERE rnk = 1;",
+      "inputFormat": "Table: employees(id, name, department, salary)",
+      "outputFormat": "Rows: department, name, salary",
+      "constraints": "Use window function DENSE_RANK()",
+      "sampleInput": "Engineering: Alice 95k, Bob 95k, Carol 80k",
+      "sampleOutput": "Engineering Alice 95000\nEngineering Bob 95000",
+      "expectedInputOutput": "WITH ranked AS (SELECT department, name, salary, DENSE_RANK() OVER (PARTITION BY department ORDER BY salary DESC) AS rnk FROM employees) SELECT department, name, salary FROM ranked WHERE rnk = 1;",
+      "testCases": {
+        "visible": [
+          {
+            "input": "DENSE_RANK per department",
+            "output": "rnk = 1 rows"
+          }
+        ],
+        "hidden": []
+      }
+    },
+    {
+      "id": "SQL_TASK_006",
+      "title": "Monthly Revenue Growth (LAG)",
+      "question": "Monthly Revenue Growth (LAG)",
+      "description": "Write a SQL query to compute monthly total revenue and month-over-month revenue difference using LAG() over `orders(order_date, amount)`.",
+      "difficulty": "medium",
+      "language": "sql",
+      "template": "WITH monthly AS (\n  SELECT strftime('%Y-%m', order_date) AS month, SUM(amount) AS revenue\n  FROM orders\n  GROUP BY 1\n)\nSELECT month, revenue,\n       revenue - LAG(revenue) OVER (ORDER BY month) AS mom_diff\nFROM monthly\nORDER BY month;",
+      "inputFormat": "Table: orders(id, order_date, amount)",
+      "outputFormat": "Rows: month, revenue, prev_month_revenue, diff",
+      "constraints": "Use DATE_TRUNC/strftime + LAG()",
+      "sampleInput": "Jan: 1000, Feb: 1500",
+      "sampleOutput": "2026-01 1000 NULL NULL\n2026-02 1500 1000 500",
+      "expectedInputOutput": "Use CTE for monthly sum, then LAG(revenue) OVER (ORDER BY month).",
+      "testCases": {
+        "visible": [
+          {
+            "input": "Jan 1000, Feb 1500",
+            "output": "diff = 500"
+          }
+        ],
+        "hidden": []
+      }
+    },
+    {
+      "id": "SQL_TASK_007",
+      "title": "7-Day Rolling Average Revenue",
+      "question": "7-Day Rolling Average Revenue",
+      "description": "Write a SQL query to calculate the 7-day rolling average daily revenue from `daily_sales(sale_date, revenue)`.",
+      "difficulty": "advanced",
+      "language": "sql",
+      "template": "SELECT sale_date, revenue,\n       ROUND(AVG(revenue) OVER (\n         ORDER BY sale_date\n         ROWS BETWEEN 6 PRECEDING AND CURRENT ROW\n       ), 2) AS rolling_7d_avg\nFROM daily_sales\nORDER BY sale_date;",
+      "inputFormat": "Table: daily_sales(sale_date, revenue)",
+      "outputFormat": "Rows: sale_date, revenue, rolling_7d_avg",
+      "constraints": "Use window frame ROWS BETWEEN 6 PRECEDING AND CURRENT ROW",
+      "sampleInput": "7+ daily rows",
+      "sampleOutput": "rolling 7-day average per day",
+      "expectedInputOutput": "AVG(revenue) OVER (ORDER BY sale_date ROWS BETWEEN 6 PRECEDING AND CURRENT ROW)",
+      "testCases": {
+        "visible": [
+          {
+            "input": "window frame 6 preceding",
+            "output": "rolling_7d_avg"
+          }
+        ],
+        "hidden": []
+      }
+    },
+    {
+      "id": "SQL_TASK_008",
+      "title": "Detect Consecutive Login Streaks",
+      "question": "Detect Consecutive Login Streaks",
+      "description": "Write a SQL query using ROW_NUMBER() gaps-and-islands technique to find users who logged in on at least 3 consecutive days.",
+      "difficulty": "advanced",
+      "language": "sql",
+      "template": "WITH distinct_logins AS (\n  SELECT DISTINCT user_id, DATE(login_date) AS dt FROM logins\n),\nislands AS (\n  SELECT user_id, dt,\n         DATE(dt, '-' || ROW_NUMBER() OVER (PARTITION BY user_id ORDER BY dt) || ' days') AS grp\n  FROM distinct_logins\n)\nSELECT user_id, COUNT(*) AS streak_length\nFROM islands\nGROUP BY user_id, grp\nHAVING COUNT(*) >= 3;",
+      "inputFormat": "Table: logins(user_id, login_date)",
+      "outputFormat": "Rows: user_id, streak_length",
+      "constraints": "Deduplicate (user_id, login_date) first",
+      "sampleInput": "user 1: Mar 1, Mar 2, Mar 3",
+      "sampleOutput": "user_id=1, streak=3",
+      "expectedInputOutput": "Subtract ROW_NUMBER() days from login_date to group consecutive islands.",
+      "testCases": {
+        "visible": [
+          {
+            "input": "3 consecutive days",
+            "output": "streak_length >= 3"
+          }
+        ],
+        "hidden": []
+      }
+    },
+    {
+      "id": "SQL_TASK_009",
+      "title": "Optimize Slow Multi-Join Query & Indexing",
+      "question": "Optimize Slow Multi-Join Query & Indexing",
+      "description": "Given `orders(id, customer_id, created_at, status)` with 50M rows, write the SQL query + composite index definition to fetch the 20 most recent completed orders for a specific customer.",
+      "difficulty": "advanced",
+      "language": "sql",
+      "template": "CREATE INDEX idx_orders_cust_status_created\nON orders(customer_id, status, created_at DESC);\n\nSELECT id, created_at, status\nFROM orders\nWHERE customer_id = 42 AND status = 'COMPLETED'\nORDER BY created_at DESC\nLIMIT 20;",
+      "inputFormat": "Table: orders(id, customer_id, created_at, status)",
+      "outputFormat": "Index DDL + SELECT query",
+      "constraints": "Avoid full table scan",
+      "sampleInput": "customer_id=42, status='COMPLETED'",
+      "sampleOutput": "Top 20 recent orders in <5ms",
+      "expectedInputOutput": "CREATE INDEX idx_orders_cust_status_created ON orders(customer_id, status, created_at DESC);",
+      "testCases": {
+        "visible": [
+          {
+            "input": "composite index order",
+            "output": "(customer_id, status, created_at DESC)"
+          }
+        ],
+        "hidden": []
+      }
+    }
+  ]
+}

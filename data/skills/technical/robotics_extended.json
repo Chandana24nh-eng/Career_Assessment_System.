@@ -1,1705 +1,209 @@
 {
-  "skill_name": "Robotics Extended",
-  "skill_id": "robotics_extended",
-  "description": "Comprehensive Robotics concepts and applications with extensive question coverage",
+  "skill_name": "Robotics",
+  "skill_id": "robotics",
+  "track": "technical",
+  "description": "Technical assessment questions for Robotics",
   "questions": {
     "easy": [
       {
-        "id": "ROBO_EASY_001",
+        "id": "TECH_ROBOTICS_EASY_01",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of these is a common use case for Robotics? Question #1",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What is the primary purpose of Robotics?",
         "options": [
-          "Option A for question 1",
-          "Option B for question 1",
-          "Option C for question 1",
-          "Option D for question 1"
+          "Building autonomous physical systems that sense, plan, and act in the real world",
+          "Structuring schemas for data integrity, low redundancy, and fast queries",
+          "Regulating dynamic physical processes using feedback loops and controllers",
+          "Performing numerical matrix computation, signal processing, and control simulation"
         ],
-        "correct_answer": "Option A for question 1",
-        "explanation": "This is the explanation for question 1."
-      },
-      {
-        "id": "ROBO_EASY_002",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Robotics stand for? Question #2",
+        "correct_answer": "Building autonomous physical systems that sense, plan, and act in the real world",
+        "explanation": "Robotics focuses on building autonomous physical systems that sense, plan, and act in the real world.",
         "keywords": [
           "robotics",
-          "basic",
-          "fundamental"
+          "fundamentals",
+          "purpose"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ROBO_EASY_003",
+        "id": "TECH_ROBOTICS_EASY_02",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the main advantage of using Robotics? Question #3",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which tools, elements, or concepts are most directly associated with Robotics?",
         "options": [
-          "Option A for question 3",
-          "Option B for question 3",
-          "Option C for question 3",
-          "Option D for question 3"
+          "ROS/ROS2, Kinematics, Sensors, and Actuators",
+          "replication, vacuum/maintenance jobs, and monitoring",
+          "KiCad/Altium, Gerber files, Traces, Vias, and Ground Planes",
+          "Run-of-Show, Vendor Contracts, Budgets, and Contingencies"
         ],
-        "correct_answer": "Option A for question 3",
-        "explanation": "This is the explanation for question 3."
-      },
-      {
-        "id": "ROBO_EASY_004",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Robotics? Question #4",
+        "correct_answer": "ROS/ROS2, Kinematics, Sensors, and Actuators",
+        "explanation": "Robotics commonly relies on ROS/ROS2, Kinematics, Sensors, and Actuators.",
         "keywords": [
           "robotics",
-          "basic",
-          "fundamental"
+          "tools",
+          "basics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ROBO_EASY_005",
+        "id": "TECH_ROBOTICS_EASY_03",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What are the basic components of Robotics? Question #5",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which foundational concept is central to understanding Robotics?",
         "options": [
-          "Option A for question 5",
-          "Option B for question 5",
-          "Option C for question 5",
-          "Option D for question 5"
+          "Reproducing the error, checking recent deployments, and reading error logs",
+          "Distinguishing monitoring (known thresholds) from observability (explaining unknown states)",
+          "Forward vs inverse kinematics, sensor feedback loops, and actuators",
+          "Measuring latency, throughput, cpu, and memory before optimizing"
         ],
-        "correct_answer": "Option A for question 5",
-        "explanation": "This is the explanation for question 5."
-      },
-      {
-        "id": "ROBO_EASY_006",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Robotics stand for? Question #6",
+        "correct_answer": "Forward vs inverse kinematics, sensor feedback loops, and actuators",
+        "explanation": "A core foundation of Robotics is forward vs inverse kinematics, sensor feedback loops, and actuators.",
         "keywords": [
           "robotics",
-          "basic",
-          "fundamental"
+          "core",
+          "concept"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ROBO_EASY_007",
+        "id": "TECH_ROBOTICS_EASY_04",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What are the basic components of Robotics? Question #7",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which practice is recommended as a standard best practice in Robotics?",
         "options": [
-          "Option A for question 7",
-          "Option B for question 7",
-          "Option C for question 7",
-          "Option D for question 7"
+          "Testing control loops in simulation (gazebo) before deploying to physical hardware",
+          "Maintaining tested playbooks and offline immutable backups before incidents strike",
+          "Using spark dataframes/sql with broadcast joins for small lookup tables",
+          "Defining single-source-of-truth metric definitions across all dashboards"
         ],
-        "correct_answer": "Option A for question 7",
-        "explanation": "This is the explanation for question 7."
-      },
-      {
-        "id": "ROBO_EASY_008",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Robotics? Question #8",
+        "correct_answer": "Testing control loops in simulation (gazebo) before deploying to physical hardware",
+        "explanation": "In Robotics, testing control loops in simulation (Gazebo) before deploying to physical hardware helps ensure consistent, reliable outcomes.",
         "keywords": [
           "robotics",
-          "basic",
-          "fundamental"
+          "best-practice"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ROBO_EASY_009",
+        "id": "TECH_ROBOTICS_EASY_05",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the primary purpose of Robotics? Question #9",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which metric or standard is commonly tracked to evaluate success in Robotics?",
         "options": [
-          "Option A for question 9",
-          "Option B for question 9",
-          "Option C for question 9",
-          "Option D for question 9"
+          "Player retention and session engagement",
+          "Trajectory accuracy and control loop rate",
+          "Completeness",
+          "Samples/sec and error %"
         ],
-        "correct_answer": "Option A for question 9",
-        "explanation": "This is the explanation for question 9."
-      },
-      {
-        "id": "ROBO_EASY_010",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Robotics? Question #10",
+        "correct_answer": "Trajectory accuracy and control loop rate",
+        "explanation": "Trajectory accuracy and control loop rate is a standard indicator used to assess Robotics.",
         "keywords": [
           "robotics",
-          "basic",
-          "fundamental"
+          "metrics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ROBO_EASY_011",
+        "id": "TECH_ROBOTICS_EASY_06",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of these is a common use case for Robotics? Question #11",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When starting a task involving Robotics, what should you prioritize first?",
         "options": [
-          "Option A for question 11",
-          "Option B for question 11",
-          "Option C for question 11",
-          "Option D for question 11"
+          "Applying random changes without checking requirements or inputs",
+          "Replacing ROS/ROS2, Kinematics, Sensors, and Actuators with unverified manual guesswork",
+          "Understanding forward vs inverse kinematics, sensor feedback loops, and actuators and applying testing control loops in simulation (Gazebo) before deploying to physical hardware",
+          "Skipping validation and ignoring trajectory accuracy and control loop rate"
         ],
-        "correct_answer": "Option A for question 11",
-        "explanation": "This is the explanation for question 11."
-      },
-      {
-        "id": "ROBO_EASY_012",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Robotics benefit software development? Question #12",
+        "correct_answer": "Understanding forward vs inverse kinematics, sensor feedback loops, and actuators and applying testing control loops in simulation (Gazebo) before deploying to physical hardware",
+        "explanation": "Effective work in Robotics starts with understanding forward vs inverse kinematics, sensor feedback loops, and actuators and following testing control loops in simulation (Gazebo) before deploying to physical hardware.",
         "keywords": [
           "robotics",
-          "basic",
-          "fundamental"
+          "getting-started"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ROBO_EASY_013",
+        "id": "TECH_ROBOTICS_EASY_07",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "How does Robotics benefit software development? Question #13",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "In a team setting, why is Robotics valuable?",
         "options": [
-          "Option A for question 13",
-          "Option B for question 13",
-          "Option C for question 13",
-          "Option D for question 13"
+          "It guarantees zero planning is ever required on a project",
+          "It directly supports building autonomous physical systems that sense, plan, and act in the real world",
+          "It replaces all testing, verification, and peer review",
+          "It eliminates the need for any communication or documentation"
         ],
-        "correct_answer": "Option A for question 13",
-        "explanation": "This is the explanation for question 13."
-      },
-      {
-        "id": "ROBO_EASY_014",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Robotics? Question #14",
+        "correct_answer": "It directly supports building autonomous physical systems that sense, plan, and act in the real world",
+        "explanation": "Teams rely on Robotics specifically because it enables building autonomous physical systems that sense, plan, and act in the real world.",
         "keywords": [
           "robotics",
-          "basic",
-          "fundamental"
+          "team-value"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ROBO_EASY_015",
+        "id": "TECH_ROBOTICS_EASY_08",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the primary purpose of Robotics? Question #15",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which statement accurately describes a basic building block of Robotics?",
         "options": [
-          "Option A for question 15",
-          "Option B for question 15",
-          "Option C for question 15",
-          "Option D for question 15"
+          "It is only useful when trajectory accuracy and control loop rate is completely ignored",
+          "It avoids ROS/ROS2, Kinematics, Sensors, and Actuators completely in favor of undocumented shortcuts",
+          "It combines ROS/ROS2, Kinematics, Sensors, and Actuators to achieve building autonomous physical systems that sense, plan, and act in the real world",
+          "It operates without any structured rules, inputs, or feedback"
         ],
-        "correct_answer": "Option A for question 15",
-        "explanation": "This is the explanation for question 15."
-      },
-      {
-        "id": "ROBO_EASY_016",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Robotics? Question #16",
+        "correct_answer": "It combines ROS/ROS2, Kinematics, Sensors, and Actuators to achieve building autonomous physical systems that sense, plan, and act in the real world",
+        "explanation": "Robotics uses ROS/ROS2, Kinematics, Sensors, and Actuators in a structured way to achieve building autonomous physical systems that sense, plan, and act in the real world.",
         "keywords": [
           "robotics",
-          "basic",
-          "fundamental"
+          "building-blocks"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ROBO_EASY_017",
+        "id": "TECH_ROBOTICS_EASY_09",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the basic concept of Robotics? Question #17",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What indicates a healthy baseline implementation of Robotics?",
         "options": [
-          "Option A for question 17",
-          "Option B for question 17",
-          "Option C for question 17",
-          "Option D for question 17"
+          "Bypassing quality checks to rush initial delivery",
+          "Frequent ad-hoc fixes without tracking root causes",
+          "Consistent use of testing control loops in simulation (Gazebo) before deploying to physical hardware with positive trajectory accuracy and control loop rate",
+          "Leaving configurations and expectations undocumented"
         ],
-        "correct_answer": "Option A for question 17",
-        "explanation": "This is the explanation for question 17."
-      },
-      {
-        "id": "ROBO_EASY_018",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Robotics? Question #18",
+        "correct_answer": "Consistent use of testing control loops in simulation (Gazebo) before deploying to physical hardware with positive trajectory accuracy and control loop rate",
+        "explanation": "A strong baseline in Robotics demonstrates testing control loops in simulation (Gazebo) before deploying to physical hardware and healthy trajectory accuracy and control loop rate.",
         "keywords": [
           "robotics",
-          "basic",
-          "fundamental"
+          "baseline"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ROBO_EASY_019",
+        "id": "TECH_ROBOTICS_EASY_10",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the primary purpose of Robotics? Question #19",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which of the following would be considered a common beginner mistake in Robotics?",
         "options": [
-          "Option A for question 19",
-          "Option B for question 19",
-          "Option C for question 19",
-          "Option D for question 19"
+          "Aligning deliverables with building autonomous physical systems that sense, plan, and act in the real world",
+          "Carefully utilizing ROS/ROS2, Kinematics, Sensors, and Actuators according to established standards",
+          "Monitoring trajectory accuracy and control loop rate to confirm outcomes",
+          "Neglecting forward vs inverse kinematics, sensor feedback loops, and actuators and failing to apply testing control loops in simulation (Gazebo) before deploying to physical hardware"
         ],
-        "correct_answer": "Option A for question 19",
-        "explanation": "This is the explanation for question 19."
-      },
-      {
-        "id": "ROBO_EASY_020",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Robotics? Question #20",
+        "correct_answer": "Neglecting forward vs inverse kinematics, sensor feedback loops, and actuators and failing to apply testing control loops in simulation (Gazebo) before deploying to physical hardware",
+        "explanation": "Beginners often overlook forward vs inverse kinematics, sensor feedback loops, and actuators or skip testing control loops in simulation (Gazebo) before deploying to physical hardware, causing preventable errors.",
         "keywords": [
           "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_EASY_021",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Robotics benefit software development? Question #21",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 21",
-          "Option B for question 21",
-          "Option C for question 21",
-          "Option D for question 21"
-        ],
-        "correct_answer": "Option A for question 21",
-        "explanation": "This is the explanation for question 21."
-      },
-      {
-        "id": "ROBO_EASY_022",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Robotics? Question #22",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_EASY_023",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Robotics? Question #23",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 23",
-          "Option B for question 23",
-          "Option C for question 23",
-          "Option D for question 23"
-        ],
-        "correct_answer": "Option A for question 23",
-        "explanation": "This is the explanation for question 23."
-      },
-      {
-        "id": "ROBO_EASY_024",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Robotics? Question #24",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_EASY_025",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Robotics? Question #25",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 25",
-          "Option B for question 25",
-          "Option C for question 25",
-          "Option D for question 25"
-        ],
-        "correct_answer": "Option A for question 25",
-        "explanation": "This is the explanation for question 25."
-      },
-      {
-        "id": "ROBO_EASY_026",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Robotics? Question #26",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_EASY_027",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Robotics? Question #27",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 27",
-          "Option B for question 27",
-          "Option C for question 27",
-          "Option D for question 27"
-        ],
-        "correct_answer": "Option A for question 27",
-        "explanation": "This is the explanation for question 27."
-      },
-      {
-        "id": "ROBO_EASY_028",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Robotics? Question #28",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_EASY_029",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Robotics? Question #29",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 29",
-          "Option B for question 29",
-          "Option C for question 29",
-          "Option D for question 29"
-        ],
-        "correct_answer": "Option A for question 29",
-        "explanation": "This is the explanation for question 29."
-      },
-      {
-        "id": "ROBO_EASY_030",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Robotics benefit software development? Question #30",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_EASY_031",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Robotics? Question #31",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 31",
-          "Option B for question 31",
-          "Option C for question 31",
-          "Option D for question 31"
-        ],
-        "correct_answer": "Option A for question 31",
-        "explanation": "This is the explanation for question 31."
-      },
-      {
-        "id": "ROBO_EASY_032",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Robotics? Question #32",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_EASY_033",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Robotics? Question #33",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 33",
-          "Option B for question 33",
-          "Option C for question 33",
-          "Option D for question 33"
-        ],
-        "correct_answer": "Option A for question 33",
-        "explanation": "This is the explanation for question 33."
-      },
-      {
-        "id": "ROBO_EASY_034",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Robotics? Question #34",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_EASY_035",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Robotics benefit software development? Question #35",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 35",
-          "Option B for question 35",
-          "Option C for question 35",
-          "Option D for question 35"
-        ],
-        "correct_answer": "Option A for question 35",
-        "explanation": "This is the explanation for question 35."
-      },
-      {
-        "id": "ROBO_EASY_036",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Robotics? Question #36",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_EASY_037",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Robotics benefit software development? Question #37",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 37",
-          "Option B for question 37",
-          "Option C for question 37",
-          "Option D for question 37"
-        ],
-        "correct_answer": "Option A for question 37",
-        "explanation": "This is the explanation for question 37."
-      },
-      {
-        "id": "ROBO_EASY_038",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Robotics? Question #38",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_EASY_039",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Robotics benefit software development? Question #39",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 39",
-          "Option B for question 39",
-          "Option C for question 39",
-          "Option D for question 39"
-        ],
-        "correct_answer": "Option A for question 39",
-        "explanation": "This is the explanation for question 39."
-      },
-      {
-        "id": "ROBO_EASY_040",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Robotics? Question #40",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_EASY_041",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Robotics? Question #41",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 41",
-          "Option B for question 41",
-          "Option C for question 41",
-          "Option D for question 41"
-        ],
-        "correct_answer": "Option A for question 41",
-        "explanation": "This is the explanation for question 41."
-      },
-      {
-        "id": "ROBO_EASY_042",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Robotics? Question #42",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_EASY_043",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Robotics? Question #43",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 43",
-          "Option B for question 43",
-          "Option C for question 43",
-          "Option D for question 43"
-        ],
-        "correct_answer": "Option A for question 43",
-        "explanation": "This is the explanation for question 43."
-      },
-      {
-        "id": "ROBO_EASY_044",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Robotics? Question #44",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_EASY_045",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Robotics benefit software development? Question #45",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 45",
-          "Option B for question 45",
-          "Option C for question 45",
-          "Option D for question 45"
-        ],
-        "correct_answer": "Option A for question 45",
-        "explanation": "This is the explanation for question 45."
-      },
-      {
-        "id": "ROBO_EASY_046",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Robotics? Question #46",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_EASY_047",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Robotics? Question #47",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 47",
-          "Option B for question 47",
-          "Option C for question 47",
-          "Option D for question 47"
-        ],
-        "correct_answer": "Option A for question 47",
-        "explanation": "This is the explanation for question 47."
-      },
-      {
-        "id": "ROBO_EASY_048",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Robotics? Question #48",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_EASY_049",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Robotics? Question #49",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 49",
-          "Option B for question 49",
-          "Option C for question 49",
-          "Option D for question 49"
-        ],
-        "correct_answer": "Option A for question 49",
-        "explanation": "This is the explanation for question 49."
-      },
-      {
-        "id": "ROBO_EASY_050",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Robotics? Question #50",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_EASY_051",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Robotics? Question #51",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 51",
-          "Option B for question 51",
-          "Option C for question 51",
-          "Option D for question 51"
-        ],
-        "correct_answer": "Option A for question 51",
-        "explanation": "This is the explanation for question 51."
-      },
-      {
-        "id": "ROBO_EASY_052",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Robotics? Question #52",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_EASY_053",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Robotics benefit software development? Question #53",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 53",
-          "Option B for question 53",
-          "Option C for question 53",
-          "Option D for question 53"
-        ],
-        "correct_answer": "Option A for question 53",
-        "explanation": "This is the explanation for question 53."
-      },
-      {
-        "id": "ROBO_EASY_054",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Robotics? Question #54",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_EASY_055",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Robotics? Question #55",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 55",
-          "Option B for question 55",
-          "Option C for question 55",
-          "Option D for question 55"
-        ],
-        "correct_answer": "Option A for question 55",
-        "explanation": "This is the explanation for question 55."
-      },
-      {
-        "id": "ROBO_EASY_056",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Robotics? Question #56",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_EASY_057",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Robotics? Question #57",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 57",
-          "Option B for question 57",
-          "Option C for question 57",
-          "Option D for question 57"
-        ],
-        "correct_answer": "Option A for question 57",
-        "explanation": "This is the explanation for question 57."
-      },
-      {
-        "id": "ROBO_EASY_058",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Robotics? Question #58",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_EASY_059",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Robotics stand for? Question #59",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 59",
-          "Option B for question 59",
-          "Option C for question 59",
-          "Option D for question 59"
-        ],
-        "correct_answer": "Option A for question 59",
-        "explanation": "This is the explanation for question 59."
-      },
-      {
-        "id": "ROBO_EASY_060",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Robotics? Question #60",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_EASY_061",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Robotics stand for? Question #61",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 61",
-          "Option B for question 61",
-          "Option C for question 61",
-          "Option D for question 61"
-        ],
-        "correct_answer": "Option A for question 61",
-        "explanation": "This is the explanation for question 61."
-      },
-      {
-        "id": "ROBO_EASY_062",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Robotics stand for? Question #62",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_EASY_063",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Robotics? Question #63",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 63",
-          "Option B for question 63",
-          "Option C for question 63",
-          "Option D for question 63"
-        ],
-        "correct_answer": "Option A for question 63",
-        "explanation": "This is the explanation for question 63."
-      },
-      {
-        "id": "ROBO_EASY_064",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Robotics? Question #64",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_EASY_065",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Robotics stand for? Question #65",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 65",
-          "Option B for question 65",
-          "Option C for question 65",
-          "Option D for question 65"
-        ],
-        "correct_answer": "Option A for question 65",
-        "explanation": "This is the explanation for question 65."
-      },
-      {
-        "id": "ROBO_EASY_066",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Robotics? Question #66",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_EASY_067",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Robotics? Question #67",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 67",
-          "Option B for question 67",
-          "Option C for question 67",
-          "Option D for question 67"
-        ],
-        "correct_answer": "Option A for question 67",
-        "explanation": "This is the explanation for question 67."
-      },
-      {
-        "id": "ROBO_EASY_068",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Robotics? Question #68",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_EASY_069",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Robotics stand for? Question #69",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 69",
-          "Option B for question 69",
-          "Option C for question 69",
-          "Option D for question 69"
-        ],
-        "correct_answer": "Option A for question 69",
-        "explanation": "This is the explanation for question 69."
-      },
-      {
-        "id": "ROBO_EASY_070",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Robotics? Question #70",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_EASY_071",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Robotics benefit software development? Question #71",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 71",
-          "Option B for question 71",
-          "Option C for question 71",
-          "Option D for question 71"
-        ],
-        "correct_answer": "Option A for question 71",
-        "explanation": "This is the explanation for question 71."
-      },
-      {
-        "id": "ROBO_EASY_072",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Robotics? Question #72",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_EASY_073",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Robotics stand for? Question #73",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 73",
-          "Option B for question 73",
-          "Option C for question 73",
-          "Option D for question 73"
-        ],
-        "correct_answer": "Option A for question 73",
-        "explanation": "This is the explanation for question 73."
-      },
-      {
-        "id": "ROBO_EASY_074",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Robotics? Question #74",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_EASY_075",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Robotics? Question #75",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 75",
-          "Option B for question 75",
-          "Option C for question 75",
-          "Option D for question 75"
-        ],
-        "correct_answer": "Option A for question 75",
-        "explanation": "This is the explanation for question 75."
-      },
-      {
-        "id": "ROBO_EASY_076",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Robotics? Question #76",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_EASY_077",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Robotics stand for? Question #77",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 77",
-          "Option B for question 77",
-          "Option C for question 77",
-          "Option D for question 77"
-        ],
-        "correct_answer": "Option A for question 77",
-        "explanation": "This is the explanation for question 77."
-      },
-      {
-        "id": "ROBO_EASY_078",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Robotics benefit software development? Question #78",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_EASY_079",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Robotics? Question #79",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 79",
-          "Option B for question 79",
-          "Option C for question 79",
-          "Option D for question 79"
-        ],
-        "correct_answer": "Option A for question 79",
-        "explanation": "This is the explanation for question 79."
-      },
-      {
-        "id": "ROBO_EASY_080",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Robotics? Question #80",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_EASY_081",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Robotics? Question #81",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 81",
-          "Option B for question 81",
-          "Option C for question 81",
-          "Option D for question 81"
-        ],
-        "correct_answer": "Option A for question 81",
-        "explanation": "This is the explanation for question 81."
-      },
-      {
-        "id": "ROBO_EASY_082",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Robotics stand for? Question #82",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_EASY_083",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Robotics? Question #83",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 83",
-          "Option B for question 83",
-          "Option C for question 83",
-          "Option D for question 83"
-        ],
-        "correct_answer": "Option A for question 83",
-        "explanation": "This is the explanation for question 83."
-      },
-      {
-        "id": "ROBO_EASY_084",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Robotics? Question #84",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_EASY_085",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Robotics? Question #85",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 85",
-          "Option B for question 85",
-          "Option C for question 85",
-          "Option D for question 85"
-        ],
-        "correct_answer": "Option A for question 85",
-        "explanation": "This is the explanation for question 85."
-      },
-      {
-        "id": "ROBO_EASY_086",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Robotics? Question #86",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_EASY_087",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Robotics? Question #87",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 87",
-          "Option B for question 87",
-          "Option C for question 87",
-          "Option D for question 87"
-        ],
-        "correct_answer": "Option A for question 87",
-        "explanation": "This is the explanation for question 87."
-      },
-      {
-        "id": "ROBO_EASY_088",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Robotics? Question #88",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_EASY_089",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Robotics? Question #89",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 89",
-          "Option B for question 89",
-          "Option C for question 89",
-          "Option D for question 89"
-        ],
-        "correct_answer": "Option A for question 89",
-        "explanation": "This is the explanation for question 89."
-      },
-      {
-        "id": "ROBO_EASY_090",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Robotics stand for? Question #90",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_EASY_091",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Robotics stand for? Question #91",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 91",
-          "Option B for question 91",
-          "Option C for question 91",
-          "Option D for question 91"
-        ],
-        "correct_answer": "Option A for question 91",
-        "explanation": "This is the explanation for question 91."
-      },
-      {
-        "id": "ROBO_EASY_092",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Robotics? Question #92",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_EASY_093",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Robotics? Question #93",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 93",
-          "Option B for question 93",
-          "Option C for question 93",
-          "Option D for question 93"
-        ],
-        "correct_answer": "Option A for question 93",
-        "explanation": "This is the explanation for question 93."
-      },
-      {
-        "id": "ROBO_EASY_094",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Robotics? Question #94",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_EASY_095",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Robotics stand for? Question #95",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 95",
-          "Option B for question 95",
-          "Option C for question 95",
-          "Option D for question 95"
-        ],
-        "correct_answer": "Option A for question 95",
-        "explanation": "This is the explanation for question 95."
-      },
-      {
-        "id": "ROBO_EASY_096",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Robotics? Question #96",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_EASY_097",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Robotics? Question #97",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 97",
-          "Option B for question 97",
-          "Option C for question 97",
-          "Option D for question 97"
-        ],
-        "correct_answer": "Option A for question 97",
-        "explanation": "This is the explanation for question 97."
-      },
-      {
-        "id": "ROBO_EASY_098",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Robotics stand for? Question #98",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_EASY_099",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Robotics? Question #99",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 99",
-          "Option B for question 99",
-          "Option C for question 99",
-          "Option D for question 99"
-        ],
-        "correct_answer": "Option A for question 99",
-        "explanation": "This is the explanation for question 99."
-      },
-      {
-        "id": "ROBO_EASY_100",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Robotics benefit software development? Question #100",
-        "keywords": [
-          "robotics",
-          "basic",
-          "fundamental"
+          "mistakes"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -1707,1701 +211,202 @@
     ],
     "medium": [
       {
-        "id": "ROBO_MEDIUM_001",
+        "id": "TECH_ROBOTICS_MED_01",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "In what situations should Robotics be avoided? Question #1",
+        "question": "Which intermediate technique or mechanism is essential for effective Robotics?",
+        "options": [
+          "Readiness/liveness probes, horizontalpodautoscaler, rbac, and persistentvolumes",
+          "Timeouts, retries, idempotency, and cold-start mitigation",
+          "Pid control, slam localization/mapping, and ros topic pub/sub messaging",
+          "Partition keys for ordering, consumer group rebalancing, and offset commits"
+        ],
+        "correct_answer": "Pid control, slam localization/mapping, and ros topic pub/sub messaging",
+        "explanation": "At an intermediate level, Robotics requires mastering PID control, SLAM localization/mapping, and ROS topic pub/sub messaging.",
         "keywords": [
           "robotics",
           "intermediate",
-          "application"
+          "technique"
         ],
         "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 1",
-          "Option B for medium question 1",
-          "Option C for medium question 1",
-          "Option D for medium question 1"
-        ],
-        "correct_answer": "Option B for medium question 1",
-        "explanation": "This is the explanation for medium question 1."
+        "round_type": "mcq"
       },
       {
-        "id": "ROBO_MEDIUM_002",
-        "type": "open",
+        "id": "TECH_ROBOTICS_MED_02",
+        "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the performance considerations for Robotics? Question #2",
+        "question": "When applying Robotics to a real project, how does PID control help?",
+        "options": [
+          "It improves reliability and supports building autonomous physical systems that sense, plan, and act in the real world",
+          "It prevents other team members from reviewing your work",
+          "It intentionally increases complexity with no measurable benefit",
+          "It removes the need to measure trajectory accuracy and control loop rate"
+        ],
+        "correct_answer": "It improves reliability and supports building autonomous physical systems that sense, plan, and act in the real world",
+        "explanation": "Using PID control strengthens execution and directly supports building autonomous physical systems that sense, plan, and act in the real world.",
         "keywords": [
           "robotics",
-          "intermediate",
           "application"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ROBO_MEDIUM_003",
+        "id": "TECH_ROBOTICS_MED_03",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "When should you use Robotics in a project? Question #3",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "If quality drops during a Robotics workflow, what is the most effective diagnostic step?",
         "options": [
-          "Option A for medium question 3",
-          "Option B for medium question 3",
-          "Option C for medium question 3",
-          "Option D for medium question 3"
+          "Proceed to final delivery without investigating the cause",
+          "Review how ROS/ROS2, Kinematics, Sensors, and Actuators are applied and verify trajectory accuracy and control loop rate",
+          "Ignore edge cases since they rarely occur in testing",
+          "Disable logging and metrics to speed up execution"
         ],
-        "correct_answer": "Option B for medium question 3",
-        "explanation": "This is the explanation for medium question 3."
-      },
-      {
-        "id": "ROBO_MEDIUM_004",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Robotics for better results? Question #4",
+        "correct_answer": "Review how ROS/ROS2, Kinematics, Sensors, and Actuators are applied and verify trajectory accuracy and control loop rate",
+        "explanation": "Checking ROS/ROS2, Kinematics, Sensors, and Actuators usage and trajectory accuracy and control loop rate quickly isolates where Robotics is failing.",
         "keywords": [
           "robotics",
-          "intermediate",
-          "application"
+          "diagnostics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ROBO_MEDIUM_005",
+        "id": "TECH_ROBOTICS_MED_04",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the performance considerations for Robotics? Question #5",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "How do ROS/ROS2, Kinematics, Sensors, and Actuators relate to PID control in Robotics?",
         "options": [
-          "Option A for medium question 5",
-          "Option B for medium question 5",
-          "Option C for medium question 5",
-          "Option D for medium question 5"
+          "They are mutually exclusive and cannot be used together",
+          "ROS/ROS2, Kinematics, Sensors, and Actuators only apply after PID control is removed",
+          "Neither has any impact on project outcomes",
+          "ROS/ROS2, Kinematics, Sensors, and Actuators provide the concrete foundation for executing PID control"
         ],
-        "correct_answer": "Option B for medium question 5",
-        "explanation": "This is the explanation for medium question 5."
-      },
-      {
-        "id": "ROBO_MEDIUM_006",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Robotics? Question #6",
+        "correct_answer": "ROS/ROS2, Kinematics, Sensors, and Actuators provide the concrete foundation for executing PID control",
+        "explanation": "Practitioners use ROS/ROS2, Kinematics, Sensors, and Actuators to implement PID control effectively.",
         "keywords": [
           "robotics",
-          "intermediate",
-          "application"
+          "integration"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ROBO_MEDIUM_007",
+        "id": "TECH_ROBOTICS_MED_05",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the key challenges when working with Robotics? Question #7",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which approach best prevents recurring mistakes in Robotics?",
         "options": [
-          "Option A for medium question 7",
-          "Option B for medium question 7",
-          "Option C for medium question 7",
-          "Option D for medium question 7"
+          "Relying solely on memory during high-pressure deadlines",
+          "Standardizing testing control loops in simulation (Gazebo) before deploying to physical hardware and tracking trajectory accuracy and control loop rate consistently",
+          "Making undocumented changes directly in final deliverables",
+          "Skipping peer review whenever timelines are tight"
         ],
-        "correct_answer": "Option B for medium question 7",
-        "explanation": "This is the explanation for medium question 7."
-      },
-      {
-        "id": "ROBO_MEDIUM_008",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Robotics? Question #8",
+        "correct_answer": "Standardizing testing control loops in simulation (Gazebo) before deploying to physical hardware and tracking trajectory accuracy and control loop rate consistently",
+        "explanation": "Consistent testing control loops in simulation (Gazebo) before deploying to physical hardware paired with trajectory accuracy and control loop rate tracking prevents repeat defects.",
         "keywords": [
           "robotics",
-          "intermediate",
-          "application"
+          "quality"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ROBO_MEDIUM_009",
+        "id": "TECH_ROBOTICS_MED_06",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "In what situations should Robotics be avoided? Question #9",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which scenario shows proper intermediate mastery of Robotics?",
         "options": [
-          "Option A for medium question 9",
-          "Option B for medium question 9",
-          "Option C for medium question 9",
-          "Option D for medium question 9"
+          "Applying PID control, SLAM localization/mapping, and ROS topic pub/sub messaging while upholding testing control loops in simulation (Gazebo) before deploying to physical hardware",
+          "Optimizing vanity outputs while ignoring core stakeholder needs",
+          "Working in isolation without validating assumptions",
+          "Copying unverified templates without adapting them to requirements"
         ],
-        "correct_answer": "Option B for medium question 9",
-        "explanation": "This is the explanation for medium question 9."
-      },
-      {
-        "id": "ROBO_MEDIUM_010",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Robotics compare to alternative approaches? Question #10",
+        "correct_answer": "Applying PID control, SLAM localization/mapping, and ROS topic pub/sub messaging while upholding testing control loops in simulation (Gazebo) before deploying to physical hardware",
+        "explanation": "Intermediate proficiency combines PID control, SLAM localization/mapping, and ROS topic pub/sub messaging with testing control loops in simulation (Gazebo) before deploying to physical hardware.",
         "keywords": [
           "robotics",
-          "intermediate",
-          "application"
+          "mastery"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ROBO_MEDIUM_011",
+        "id": "TECH_ROBOTICS_MED_07",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the performance considerations for Robotics? Question #11",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When scaling Robotics across a growing team, what becomes most critical?",
         "options": [
-          "Option A for medium question 11",
-          "Option B for medium question 11",
-          "Option C for medium question 11",
-          "Option D for medium question 11"
+          "Allowing every team member to invent incompatible conventions",
+          "Removing all automated or peer verification steps",
+          "Hiding {metric} results from contributors",
+          "Clear standards around forward vs inverse kinematics, sensor feedback loops, and actuators and testing control loops in simulation (Gazebo) before deploying to physical hardware"
         ],
-        "correct_answer": "Option B for medium question 11",
-        "explanation": "This is the explanation for medium question 11."
-      },
-      {
-        "id": "ROBO_MEDIUM_012",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Robotics compare to alternative approaches? Question #12",
+        "correct_answer": "Clear standards around forward vs inverse kinematics, sensor feedback loops, and actuators and testing control loops in simulation (Gazebo) before deploying to physical hardware",
+        "explanation": "Scaling Robotics depends on shared standards for forward vs inverse kinematics, sensor feedback loops, and actuators and testing control loops in simulation (Gazebo) before deploying to physical hardware.",
         "keywords": [
           "robotics",
-          "intermediate",
-          "application"
+          "scaling"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ROBO_MEDIUM_013",
+        "id": "TECH_ROBOTICS_MED_08",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "When should you use Robotics in a project? Question #13",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "During a review of Robotics deliverables, which question is most important to ask?",
         "options": [
-          "Option A for medium question 13",
-          "Option B for medium question 13",
-          "Option C for medium question 13",
-          "Option D for medium question 13"
+          "Which verification steps can be skipped permanently?",
+          "Can we ship this without checking edge cases or requirements?",
+          "Does this satisfy testing control loops in simulation (Gazebo) before deploying to physical hardware and measurably improve trajectory accuracy and control loop rate?",
+          "How can we avoid documenting the rationale behind key choices?"
         ],
-        "correct_answer": "Option B for medium question 13",
-        "explanation": "This is the explanation for medium question 13."
-      },
-      {
-        "id": "ROBO_MEDIUM_014",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Robotics compare to alternative approaches? Question #14",
+        "correct_answer": "Does this satisfy testing control loops in simulation (Gazebo) before deploying to physical hardware and measurably improve trajectory accuracy and control loop rate?",
+        "explanation": "Effective reviews verify adherence to testing control loops in simulation (Gazebo) before deploying to physical hardware and impact on trajectory accuracy and control loop rate.",
         "keywords": [
           "robotics",
-          "intermediate",
-          "application"
+          "review"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ROBO_MEDIUM_015",
+        "id": "TECH_ROBOTICS_MED_09",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the performance considerations for Robotics? Question #15",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which trade-off must practitioners manage regularly in Robotics?",
         "options": [
-          "Option A for medium question 15",
-          "Option B for medium question 15",
-          "Option C for medium question 15",
-          "Option D for medium question 15"
+          "Deciding whether to track any requirements at all",
+          "Balancing delivery speed against testing control loops in simulation (Gazebo) before deploying to physical hardware and trajectory accuracy and control loop rate",
+          "Avoiding all collaboration with adjacent roles",
+          "Choosing between accurate results and complete guesswork"
         ],
-        "correct_answer": "Option B for medium question 15",
-        "explanation": "This is the explanation for medium question 15."
-      },
-      {
-        "id": "ROBO_MEDIUM_016",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Robotics compare to alternative approaches? Question #16",
+        "correct_answer": "Balancing delivery speed against testing control loops in simulation (Gazebo) before deploying to physical hardware and trajectory accuracy and control loop rate",
+        "explanation": "Real-world Robotics requires balancing speed with testing control loops in simulation (Gazebo) before deploying to physical hardware and strong trajectory accuracy and control loop rate.",
         "keywords": [
           "robotics",
-          "intermediate",
-          "application"
+          "tradeoffs"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ROBO_MEDIUM_017",
+        "id": "TECH_ROBOTICS_MED_10",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the performance considerations for Robotics? Question #17",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What distinguishes an intermediate Robotics practitioner from a beginner?",
         "options": [
-          "Option A for medium question 17",
-          "Option B for medium question 17",
-          "Option C for medium question 17",
-          "Option D for medium question 17"
+          "Fluency with PID control, SLAM localization/mapping, and ROS topic pub/sub messaging and proactive handling of edge cases",
+          "Avoiding feedback so work appears complete faster",
+          "Memorizing buzzwords without applying them to real workflows",
+          "Applying one rigid template regardless of context"
         ],
-        "correct_answer": "Option B for medium question 17",
-        "explanation": "This is the explanation for medium question 17."
-      },
-      {
-        "id": "ROBO_MEDIUM_018",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Robotics for better results? Question #18",
+        "correct_answer": "Fluency with PID control, SLAM localization/mapping, and ROS topic pub/sub messaging and proactive handling of edge cases",
+        "explanation": "Intermediate practitioners apply PID control, SLAM localization/mapping, and ROS topic pub/sub messaging thoughtfully to handle real-world edge cases.",
         "keywords": [
           "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_MEDIUM_019",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Robotics integrate with other technologies? Question #19",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 19",
-          "Option B for medium question 19",
-          "Option C for medium question 19",
-          "Option D for medium question 19"
-        ],
-        "correct_answer": "Option B for medium question 19",
-        "explanation": "This is the explanation for medium question 19."
-      },
-      {
-        "id": "ROBO_MEDIUM_020",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Robotics be avoided? Question #20",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_MEDIUM_021",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Robotics? Question #21",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 21",
-          "Option B for medium question 21",
-          "Option C for medium question 21",
-          "Option D for medium question 21"
-        ],
-        "correct_answer": "Option B for medium question 21",
-        "explanation": "This is the explanation for medium question 21."
-      },
-      {
-        "id": "ROBO_MEDIUM_022",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Robotics? Question #22",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_MEDIUM_023",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Robotics? Question #23",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 23",
-          "Option B for medium question 23",
-          "Option C for medium question 23",
-          "Option D for medium question 23"
-        ],
-        "correct_answer": "Option B for medium question 23",
-        "explanation": "This is the explanation for medium question 23."
-      },
-      {
-        "id": "ROBO_MEDIUM_024",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Robotics in a real-world scenario? Question #24",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_MEDIUM_025",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Robotics? Question #25",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 25",
-          "Option B for medium question 25",
-          "Option C for medium question 25",
-          "Option D for medium question 25"
-        ],
-        "correct_answer": "Option B for medium question 25",
-        "explanation": "This is the explanation for medium question 25."
-      },
-      {
-        "id": "ROBO_MEDIUM_026",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Robotics? Question #26",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_MEDIUM_027",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Robotics for better results? Question #27",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 27",
-          "Option B for medium question 27",
-          "Option C for medium question 27",
-          "Option D for medium question 27"
-        ],
-        "correct_answer": "Option B for medium question 27",
-        "explanation": "This is the explanation for medium question 27."
-      },
-      {
-        "id": "ROBO_MEDIUM_028",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Robotics for better results? Question #28",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_MEDIUM_029",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Robotics? Question #29",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 29",
-          "Option B for medium question 29",
-          "Option C for medium question 29",
-          "Option D for medium question 29"
-        ],
-        "correct_answer": "Option B for medium question 29",
-        "explanation": "This is the explanation for medium question 29."
-      },
-      {
-        "id": "ROBO_MEDIUM_030",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Robotics compare to alternative approaches? Question #30",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_MEDIUM_031",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Robotics? Question #31",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 31",
-          "Option B for medium question 31",
-          "Option C for medium question 31",
-          "Option D for medium question 31"
-        ],
-        "correct_answer": "Option B for medium question 31",
-        "explanation": "This is the explanation for medium question 31."
-      },
-      {
-        "id": "ROBO_MEDIUM_032",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Robotics? Question #32",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_MEDIUM_033",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Robotics? Question #33",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 33",
-          "Option B for medium question 33",
-          "Option C for medium question 33",
-          "Option D for medium question 33"
-        ],
-        "correct_answer": "Option B for medium question 33",
-        "explanation": "This is the explanation for medium question 33."
-      },
-      {
-        "id": "ROBO_MEDIUM_034",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Robotics be avoided? Question #34",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_MEDIUM_035",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Robotics in a project? Question #35",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 35",
-          "Option B for medium question 35",
-          "Option C for medium question 35",
-          "Option D for medium question 35"
-        ],
-        "correct_answer": "Option B for medium question 35",
-        "explanation": "This is the explanation for medium question 35."
-      },
-      {
-        "id": "ROBO_MEDIUM_036",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Robotics in a real-world scenario? Question #36",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_MEDIUM_037",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Robotics? Question #37",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 37",
-          "Option B for medium question 37",
-          "Option C for medium question 37",
-          "Option D for medium question 37"
-        ],
-        "correct_answer": "Option B for medium question 37",
-        "explanation": "This is the explanation for medium question 37."
-      },
-      {
-        "id": "ROBO_MEDIUM_038",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Robotics be avoided? Question #38",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_MEDIUM_039",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Robotics? Question #39",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 39",
-          "Option B for medium question 39",
-          "Option C for medium question 39",
-          "Option D for medium question 39"
-        ],
-        "correct_answer": "Option B for medium question 39",
-        "explanation": "This is the explanation for medium question 39."
-      },
-      {
-        "id": "ROBO_MEDIUM_040",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Robotics? Question #40",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_MEDIUM_041",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Robotics in a real-world scenario? Question #41",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 41",
-          "Option B for medium question 41",
-          "Option C for medium question 41",
-          "Option D for medium question 41"
-        ],
-        "correct_answer": "Option B for medium question 41",
-        "explanation": "This is the explanation for medium question 41."
-      },
-      {
-        "id": "ROBO_MEDIUM_042",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Robotics in a real-world scenario? Question #42",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_MEDIUM_043",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Robotics integrate with other technologies? Question #43",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 43",
-          "Option B for medium question 43",
-          "Option C for medium question 43",
-          "Option D for medium question 43"
-        ],
-        "correct_answer": "Option B for medium question 43",
-        "explanation": "This is the explanation for medium question 43."
-      },
-      {
-        "id": "ROBO_MEDIUM_044",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Robotics? Question #44",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_MEDIUM_045",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Robotics compare to alternative approaches? Question #45",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 45",
-          "Option B for medium question 45",
-          "Option C for medium question 45",
-          "Option D for medium question 45"
-        ],
-        "correct_answer": "Option B for medium question 45",
-        "explanation": "This is the explanation for medium question 45."
-      },
-      {
-        "id": "ROBO_MEDIUM_046",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Robotics? Question #46",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_MEDIUM_047",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Robotics integrate with other technologies? Question #47",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 47",
-          "Option B for medium question 47",
-          "Option C for medium question 47",
-          "Option D for medium question 47"
-        ],
-        "correct_answer": "Option B for medium question 47",
-        "explanation": "This is the explanation for medium question 47."
-      },
-      {
-        "id": "ROBO_MEDIUM_048",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Robotics? Question #48",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_MEDIUM_049",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Robotics compare to alternative approaches? Question #49",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 49",
-          "Option B for medium question 49",
-          "Option C for medium question 49",
-          "Option D for medium question 49"
-        ],
-        "correct_answer": "Option B for medium question 49",
-        "explanation": "This is the explanation for medium question 49."
-      },
-      {
-        "id": "ROBO_MEDIUM_050",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Robotics compare to alternative approaches? Question #50",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_MEDIUM_051",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Robotics? Question #51",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 51",
-          "Option B for medium question 51",
-          "Option C for medium question 51",
-          "Option D for medium question 51"
-        ],
-        "correct_answer": "Option B for medium question 51",
-        "explanation": "This is the explanation for medium question 51."
-      },
-      {
-        "id": "ROBO_MEDIUM_052",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Robotics? Question #52",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_MEDIUM_053",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Robotics for better results? Question #53",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 53",
-          "Option B for medium question 53",
-          "Option C for medium question 53",
-          "Option D for medium question 53"
-        ],
-        "correct_answer": "Option B for medium question 53",
-        "explanation": "This is the explanation for medium question 53."
-      },
-      {
-        "id": "ROBO_MEDIUM_054",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Robotics compare to alternative approaches? Question #54",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_MEDIUM_055",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Robotics? Question #55",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 55",
-          "Option B for medium question 55",
-          "Option C for medium question 55",
-          "Option D for medium question 55"
-        ],
-        "correct_answer": "Option B for medium question 55",
-        "explanation": "This is the explanation for medium question 55."
-      },
-      {
-        "id": "ROBO_MEDIUM_056",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Robotics be avoided? Question #56",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_MEDIUM_057",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Robotics? Question #57",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 57",
-          "Option B for medium question 57",
-          "Option C for medium question 57",
-          "Option D for medium question 57"
-        ],
-        "correct_answer": "Option B for medium question 57",
-        "explanation": "This is the explanation for medium question 57."
-      },
-      {
-        "id": "ROBO_MEDIUM_058",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Robotics integrate with other technologies? Question #58",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_MEDIUM_059",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Robotics? Question #59",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 59",
-          "Option B for medium question 59",
-          "Option C for medium question 59",
-          "Option D for medium question 59"
-        ],
-        "correct_answer": "Option B for medium question 59",
-        "explanation": "This is the explanation for medium question 59."
-      },
-      {
-        "id": "ROBO_MEDIUM_060",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Robotics integrate with other technologies? Question #60",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_MEDIUM_061",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Robotics compare to alternative approaches? Question #61",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 61",
-          "Option B for medium question 61",
-          "Option C for medium question 61",
-          "Option D for medium question 61"
-        ],
-        "correct_answer": "Option B for medium question 61",
-        "explanation": "This is the explanation for medium question 61."
-      },
-      {
-        "id": "ROBO_MEDIUM_062",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Robotics? Question #62",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_MEDIUM_063",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Robotics? Question #63",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 63",
-          "Option B for medium question 63",
-          "Option C for medium question 63",
-          "Option D for medium question 63"
-        ],
-        "correct_answer": "Option B for medium question 63",
-        "explanation": "This is the explanation for medium question 63."
-      },
-      {
-        "id": "ROBO_MEDIUM_064",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Robotics in a real-world scenario? Question #64",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_MEDIUM_065",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Robotics for better results? Question #65",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 65",
-          "Option B for medium question 65",
-          "Option C for medium question 65",
-          "Option D for medium question 65"
-        ],
-        "correct_answer": "Option B for medium question 65",
-        "explanation": "This is the explanation for medium question 65."
-      },
-      {
-        "id": "ROBO_MEDIUM_066",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Robotics? Question #66",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_MEDIUM_067",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Robotics? Question #67",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 67",
-          "Option B for medium question 67",
-          "Option C for medium question 67",
-          "Option D for medium question 67"
-        ],
-        "correct_answer": "Option B for medium question 67",
-        "explanation": "This is the explanation for medium question 67."
-      },
-      {
-        "id": "ROBO_MEDIUM_068",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Robotics integrate with other technologies? Question #68",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_MEDIUM_069",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Robotics? Question #69",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 69",
-          "Option B for medium question 69",
-          "Option C for medium question 69",
-          "Option D for medium question 69"
-        ],
-        "correct_answer": "Option B for medium question 69",
-        "explanation": "This is the explanation for medium question 69."
-      },
-      {
-        "id": "ROBO_MEDIUM_070",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Robotics be avoided? Question #70",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_MEDIUM_071",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Robotics? Question #71",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 71",
-          "Option B for medium question 71",
-          "Option C for medium question 71",
-          "Option D for medium question 71"
-        ],
-        "correct_answer": "Option B for medium question 71",
-        "explanation": "This is the explanation for medium question 71."
-      },
-      {
-        "id": "ROBO_MEDIUM_072",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Robotics? Question #72",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_MEDIUM_073",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Robotics in a real-world scenario? Question #73",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 73",
-          "Option B for medium question 73",
-          "Option C for medium question 73",
-          "Option D for medium question 73"
-        ],
-        "correct_answer": "Option B for medium question 73",
-        "explanation": "This is the explanation for medium question 73."
-      },
-      {
-        "id": "ROBO_MEDIUM_074",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Robotics integrate with other technologies? Question #74",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_MEDIUM_075",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Robotics in a real-world scenario? Question #75",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 75",
-          "Option B for medium question 75",
-          "Option C for medium question 75",
-          "Option D for medium question 75"
-        ],
-        "correct_answer": "Option B for medium question 75",
-        "explanation": "This is the explanation for medium question 75."
-      },
-      {
-        "id": "ROBO_MEDIUM_076",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Robotics in a project? Question #76",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_MEDIUM_077",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Robotics for better results? Question #77",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 77",
-          "Option B for medium question 77",
-          "Option C for medium question 77",
-          "Option D for medium question 77"
-        ],
-        "correct_answer": "Option B for medium question 77",
-        "explanation": "This is the explanation for medium question 77."
-      },
-      {
-        "id": "ROBO_MEDIUM_078",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Robotics compare to alternative approaches? Question #78",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_MEDIUM_079",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Robotics? Question #79",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 79",
-          "Option B for medium question 79",
-          "Option C for medium question 79",
-          "Option D for medium question 79"
-        ],
-        "correct_answer": "Option B for medium question 79",
-        "explanation": "This is the explanation for medium question 79."
-      },
-      {
-        "id": "ROBO_MEDIUM_080",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Robotics? Question #80",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_MEDIUM_081",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Robotics? Question #81",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 81",
-          "Option B for medium question 81",
-          "Option C for medium question 81",
-          "Option D for medium question 81"
-        ],
-        "correct_answer": "Option B for medium question 81",
-        "explanation": "This is the explanation for medium question 81."
-      },
-      {
-        "id": "ROBO_MEDIUM_082",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Robotics? Question #82",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_MEDIUM_083",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Robotics? Question #83",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 83",
-          "Option B for medium question 83",
-          "Option C for medium question 83",
-          "Option D for medium question 83"
-        ],
-        "correct_answer": "Option B for medium question 83",
-        "explanation": "This is the explanation for medium question 83."
-      },
-      {
-        "id": "ROBO_MEDIUM_084",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Robotics? Question #84",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_MEDIUM_085",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Robotics in a real-world scenario? Question #85",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 85",
-          "Option B for medium question 85",
-          "Option C for medium question 85",
-          "Option D for medium question 85"
-        ],
-        "correct_answer": "Option B for medium question 85",
-        "explanation": "This is the explanation for medium question 85."
-      },
-      {
-        "id": "ROBO_MEDIUM_086",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Robotics? Question #86",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_MEDIUM_087",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Robotics be avoided? Question #87",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 87",
-          "Option B for medium question 87",
-          "Option C for medium question 87",
-          "Option D for medium question 87"
-        ],
-        "correct_answer": "Option B for medium question 87",
-        "explanation": "This is the explanation for medium question 87."
-      },
-      {
-        "id": "ROBO_MEDIUM_088",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Robotics? Question #88",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_MEDIUM_089",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Robotics? Question #89",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 89",
-          "Option B for medium question 89",
-          "Option C for medium question 89",
-          "Option D for medium question 89"
-        ],
-        "correct_answer": "Option B for medium question 89",
-        "explanation": "This is the explanation for medium question 89."
-      },
-      {
-        "id": "ROBO_MEDIUM_090",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Robotics be avoided? Question #90",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_MEDIUM_091",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Robotics? Question #91",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 91",
-          "Option B for medium question 91",
-          "Option C for medium question 91",
-          "Option D for medium question 91"
-        ],
-        "correct_answer": "Option B for medium question 91",
-        "explanation": "This is the explanation for medium question 91."
-      },
-      {
-        "id": "ROBO_MEDIUM_092",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Robotics integrate with other technologies? Question #92",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_MEDIUM_093",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Robotics be avoided? Question #93",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 93",
-          "Option B for medium question 93",
-          "Option C for medium question 93",
-          "Option D for medium question 93"
-        ],
-        "correct_answer": "Option B for medium question 93",
-        "explanation": "This is the explanation for medium question 93."
-      },
-      {
-        "id": "ROBO_MEDIUM_094",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Robotics integrate with other technologies? Question #94",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_MEDIUM_095",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Robotics? Question #95",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 95",
-          "Option B for medium question 95",
-          "Option C for medium question 95",
-          "Option D for medium question 95"
-        ],
-        "correct_answer": "Option B for medium question 95",
-        "explanation": "This is the explanation for medium question 95."
-      },
-      {
-        "id": "ROBO_MEDIUM_096",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Robotics in a project? Question #96",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_MEDIUM_097",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Robotics in a real-world scenario? Question #97",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 97",
-          "Option B for medium question 97",
-          "Option C for medium question 97",
-          "Option D for medium question 97"
-        ],
-        "correct_answer": "Option B for medium question 97",
-        "explanation": "This is the explanation for medium question 97."
-      },
-      {
-        "id": "ROBO_MEDIUM_098",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Robotics? Question #98",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_MEDIUM_099",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Robotics integrate with other technologies? Question #99",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 99",
-          "Option B for medium question 99",
-          "Option C for medium question 99",
-          "Option D for medium question 99"
-        ],
-        "correct_answer": "Option B for medium question 99",
-        "explanation": "This is the explanation for medium question 99."
-      },
-      {
-        "id": "ROBO_MEDIUM_100",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Robotics for better results? Question #100",
-        "keywords": [
-          "robotics",
-          "intermediate",
-          "application"
+          "proficiency"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -3409,1401 +414,202 @@
     ],
     "advanced": [
       {
-        "id": "ROBO_ADVANCED_001",
-        "type": "open",
+        "id": "TECH_ROBOTICS_ADV_01",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Robotics in an organization. Question #1",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_002",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Robotics contributes to organizational success in complex scenarios. Question #2",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_003",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Robotics in an organization. Question #3",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_004",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Robotics and their trade-offs. Question #4",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_005",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Robotics in an organization. Question #5",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_006",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Robotics in an organization. Question #6",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_007",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Robotics and related technologies. Question #7",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_008",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Robotics and related technologies. Question #8",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_009",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Robotics implementations. Question #9",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_010",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Robotics in enterprise environments. Question #10",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_011",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Robotics in an organization. Question #11",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_012",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Robotics and related technologies. Question #12",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_013",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Robotics technology. Question #13",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_014",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Robotics implementations. Question #14",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_015",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Robotics. Question #15",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_016",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Robotics and their trade-offs. Question #16",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_017",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Robotics technology. Question #17",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_018",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Robotics contributes to organizational success in complex scenarios. Question #18",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_019",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Robotics and related technologies. Question #19",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_020",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Robotics and related technologies. Question #20",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_021",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Robotics in high-volume applications. Question #21",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_022",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Robotics and related technologies. Question #22",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_023",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Robotics. Question #23",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_024",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Robotics in high-volume applications. Question #24",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_025",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Robotics and their trade-offs. Question #25",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_026",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Robotics and their trade-offs. Question #26",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_027",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Robotics contributes to organizational success in complex scenarios. Question #27",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_028",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Robotics. Question #28",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_029",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Robotics in production systems. Question #29",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_030",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Robotics in enterprise environments. Question #30",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_031",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Robotics technology. Question #31",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_032",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Robotics in high-volume applications. Question #32",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_033",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Robotics and related technologies. Question #33",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_034",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Robotics in an organization. Question #34",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_035",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Robotics and related technologies. Question #35",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_036",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Robotics technology. Question #36",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_037",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Robotics in an organization. Question #37",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_038",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Robotics. Question #38",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_039",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Robotics implementations. Question #39",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_040",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Robotics implementations. Question #40",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_041",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Robotics implementations. Question #41",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_042",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Robotics contributes to organizational success in complex scenarios. Question #42",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_043",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Robotics technology. Question #43",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_044",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Robotics implementations. Question #44",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_045",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Robotics. Question #45",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_046",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Robotics. Question #46",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_047",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Robotics technology. Question #47",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_048",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Robotics technology. Question #48",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_049",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Robotics in production systems. Question #49",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_050",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Robotics in production systems. Question #50",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_051",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Robotics contributes to organizational success in complex scenarios. Question #51",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_052",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Robotics contributes to organizational success in complex scenarios. Question #52",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_053",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Robotics in an organization. Question #53",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_054",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Robotics in production systems. Question #54",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_055",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Robotics technology. Question #55",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_056",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Robotics technology. Question #56",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_057",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Robotics in high-volume applications. Question #57",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_058",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Robotics in high-volume applications. Question #58",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_059",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Robotics in an organization. Question #59",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_060",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Robotics implementations. Question #60",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_061",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Robotics and related technologies. Question #61",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_062",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Robotics and their trade-offs. Question #62",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which complex challenge is characteristic of senior-level Robotics?",
+        "options": [
+          "Designing risk-based regression checklists when release timelines are tight",
+          "Signing scripts with executionpolicy, writing reusable modules, and parallelizing foreach",
+          "Fusing noisy imu/lidar data (kalman filters) under real-time hardware constraints",
+          "Conducting threat modeling (stride), secret rotation, and supply-chain verification"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_063",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Robotics technology. Question #63",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_064",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Robotics in enterprise environments. Question #64",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_065",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Robotics implementations. Question #65",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_066",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Robotics implementations. Question #66",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_067",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Robotics technology. Question #67",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_068",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Robotics contributes to organizational success in complex scenarios. Question #68",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_069",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Robotics. Question #69",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_070",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Robotics and their trade-offs. Question #70",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_071",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Robotics in production systems. Question #71",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_072",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Robotics implementations. Question #72",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_073",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Robotics in an organization. Question #73",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_074",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Robotics in an organization. Question #74",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_075",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Robotics technology. Question #75",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_076",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Robotics technology. Question #76",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_077",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Robotics in an organization. Question #77",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_078",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Robotics technology. Question #78",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_079",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Robotics technology. Question #79",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_080",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Robotics contributes to organizational success in complex scenarios. Question #80",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_081",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Robotics in an organization. Question #81",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_082",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Robotics in high-volume applications. Question #82",
+        "correct_answer": "Fusing noisy imu/lidar data (kalman filters) under real-time hardware constraints",
+        "explanation": "At an advanced level, Robotics involves resolving fusing noisy IMU/LiDAR data (Kalman filters) under real-time hardware constraints.",
         "keywords": [
           "robotics",
           "advanced",
-          "strategic",
-          "complex"
+          "challenge"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ROBO_ADVANCED_083",
-        "type": "open",
+        "id": "TECH_ROBOTICS_ADV_02",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Robotics in high-volume applications. Question #83",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When confronted with fusing noisy IMU/LiDAR data (Kalman filters) under real-time hardware constraints in Robotics, what is the strongest architectural or strategic response?",
+        "options": [
+          "Ignore the warning signs until a major failure forces an emergency halt",
+          "Add unmonitored complexity without clear ownership",
+          "Address root causes systematically using testing control loops in simulation (Gazebo) before deploying to physical hardware and verify via trajectory accuracy and control loop rate",
+          "Apply temporary surface patches without measuring downstream effects"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_084",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Robotics in an organization. Question #84",
+        "correct_answer": "Address root causes systematically using testing control loops in simulation (Gazebo) before deploying to physical hardware and verify via trajectory accuracy and control loop rate",
+        "explanation": "Senior execution resolves fusing noisy IMU/LiDAR data (Kalman filters) under real-time hardware constraints at the root while measuring trajectory accuracy and control loop rate.",
         "keywords": [
           "robotics",
-          "advanced",
-          "strategic",
-          "complex"
+          "strategy"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ROBO_ADVANCED_085",
-        "type": "open",
+        "id": "TECH_ROBOTICS_ADV_03",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Robotics in enterprise environments. Question #85",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "How does fusing noisy IMU/LiDAR data (Kalman filters) under real-time hardware constraints impact overall outcomes if left unaddressed in Robotics?",
+        "options": [
+          "It simplifies maintenance by removing guardrails",
+          "It degrades trajectory accuracy and control loop rate and undermines building autonomous physical systems that sense, plan, and act in the real world",
+          "It automatically improves reliability over time",
+          "It only affects cosmetic details with zero operational risk"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_086",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Robotics in an organization. Question #86",
+        "correct_answer": "It degrades trajectory accuracy and control loop rate and undermines building autonomous physical systems that sense, plan, and act in the real world",
+        "explanation": "Unresolved fusing noisy IMU/LiDAR data (Kalman filters) under real-time hardware constraints directly harms trajectory accuracy and control loop rate and compromises building autonomous physical systems that sense, plan, and act in the real world.",
         "keywords": [
           "robotics",
-          "advanced",
-          "strategic",
-          "complex"
+          "risk"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ROBO_ADVANCED_087",
-        "type": "open",
+        "id": "TECH_ROBOTICS_ADV_04",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Assess the security implications of using Robotics in production systems. Question #87",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "In high-stakes environments, how should a lead practitioner govern Robotics?",
+        "options": [
+          "Optimize exclusively for short-term speed regardless of failure risk",
+          "Establish measurable guardrails around trajectory accuracy and control loop rate and audit testing control loops in simulation (Gazebo) before deploying to physical hardware",
+          "Eliminate retrospectives to save meeting time",
+          "Mandate manual sign-offs for every minor change without automation"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_088",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Robotics technology. Question #88",
+        "correct_answer": "Establish measurable guardrails around trajectory accuracy and control loop rate and audit testing control loops in simulation (Gazebo) before deploying to physical hardware",
+        "explanation": "Strong governance pairs testing control loops in simulation (Gazebo) before deploying to physical hardware with continuous tracking of trajectory accuracy and control loop rate.",
         "keywords": [
           "robotics",
-          "advanced",
-          "strategic",
-          "complex"
+          "governance"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ROBO_ADVANCED_089",
-        "type": "open",
+        "id": "TECH_ROBOTICS_ADV_05",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Assess the security implications of using Robotics in production systems. Question #89",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which advanced integration pattern elevates Robotics across an organization?",
+        "options": [
+          "Deferring all quality checks until after customer impact",
+          "Siloing {name} knowledge with a single individual",
+          "Replacing structured standards with ad-hoc tribal knowledge",
+          "Combining PID control, SLAM localization/mapping, and ROS topic pub/sub messaging with automated feedback loops on trajectory accuracy and control loop rate"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_090",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Robotics in an organization. Question #90",
+        "correct_answer": "Combining PID control, SLAM localization/mapping, and ROS topic pub/sub messaging with automated feedback loops on trajectory accuracy and control loop rate",
+        "explanation": "High-maturity organizations connect PID control, SLAM localization/mapping, and ROS topic pub/sub messaging to continuous trajectory accuracy and control loop rate feedback.",
         "keywords": [
           "robotics",
-          "advanced",
-          "strategic",
-          "complex"
+          "maturity"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ROBO_ADVANCED_091",
-        "type": "open",
+        "id": "TECH_ROBOTICS_ADV_06",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Assess the security implications of using Robotics in production systems. Question #91",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When mentoring a team on Robotics, which principle should you emphasize most?",
+        "options": [
+          "Testing control loops in simulation (gazebo) before deploying to physical hardware as the safeguard against fusing noisy IMU/LiDAR data (Kalman filters) under real-time hardware constraints",
+          "Avoiding cross-functional reviews to move faster",
+          "Treating symptoms quickly instead of investigating root causes",
+          "Never questioning legacy conventions even when requirements change"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_092",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Robotics in enterprise environments. Question #92",
+        "correct_answer": "Testing control loops in simulation (gazebo) before deploying to physical hardware as the safeguard against fusing noisy IMU/LiDAR data (Kalman filters) under real-time hardware constraints",
+        "explanation": "Emphasizing testing control loops in simulation (Gazebo) before deploying to physical hardware equips teams to prevent fusing noisy IMU/LiDAR data (Kalman filters) under real-time hardware constraints.",
         "keywords": [
           "robotics",
-          "advanced",
-          "strategic",
-          "complex"
+          "mentoring"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ROBO_ADVANCED_093",
-        "type": "open",
+        "id": "TECH_ROBOTICS_ADV_07",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Robotics and their trade-offs. Question #93",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "If two senior proposals for Robotics conflict, how should you decide between them?",
+        "options": [
+          "Select whichever proposal has the longest slide deck",
+          "Avoid deciding and run both incompatible approaches simultaneously",
+          "Evaluate both objectively against trajectory accuracy and control loop rate, risks of fusing noisy IMU/LiDAR data (Kalman filters) under real-time hardware constraints, and building autonomous physical systems that sense, plan, and act in the real world",
+          "Choose the newest trend without checking fit or risk"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_094",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Robotics and their trade-offs. Question #94",
+        "correct_answer": "Evaluate both objectively against trajectory accuracy and control loop rate, risks of fusing noisy IMU/LiDAR data (Kalman filters) under real-time hardware constraints, and building autonomous physical systems that sense, plan, and act in the real world",
+        "explanation": "Objective evaluation weighs trajectory accuracy and control loop rate, fusing noisy IMU/LiDAR data (Kalman filters) under real-time hardware constraints risk, and alignment with building autonomous physical systems that sense, plan, and act in the real world.",
         "keywords": [
           "robotics",
-          "advanced",
-          "strategic",
-          "complex"
+          "decision-making"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ROBO_ADVANCED_095",
-        "type": "open",
+        "id": "TECH_ROBOTICS_ADV_08",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Robotics in enterprise environments. Question #95",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "What is the subtle risk of over-engineering Robotics?",
+        "options": [
+          "Introducing unnecessary friction while failing to improve trajectory accuracy and control loop rate or building autonomous physical systems that sense, plan, and act in the real world",
+          "Making workflows too simple and easy to maintain",
+          "Reducing error rates faster than planned",
+          "Achieving excessively clear documentation for new team members"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_096",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Robotics and related technologies. Question #96",
+        "correct_answer": "Introducing unnecessary friction while failing to improve trajectory accuracy and control loop rate or building autonomous physical systems that sense, plan, and act in the real world",
+        "explanation": "Over-engineering adds complexity without proportional gains in trajectory accuracy and control loop rate or building autonomous physical systems that sense, plan, and act in the real world.",
         "keywords": [
           "robotics",
-          "advanced",
-          "strategic",
-          "complex"
+          "over-engineering"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ROBO_ADVANCED_097",
-        "type": "open",
+        "id": "TECH_ROBOTICS_ADV_09",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Robotics in enterprise environments. Question #97",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "After an incident involving fusing noisy IMU/LiDAR data (Kalman filters) under real-time hardware constraints in Robotics, what should happen next?",
+        "options": [
+          "Blame a single contributor without improving the underlying workflow",
+          "Stop using {tools} altogether without a replacement plan",
+          "Hide the incident metrics so dashboards look unchanged",
+          "Conduct a blameless root-cause review and strengthen testing control loops in simulation (Gazebo) before deploying to physical hardware"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_098",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Robotics in enterprise environments. Question #98",
+        "correct_answer": "Conduct a blameless root-cause review and strengthen testing control loops in simulation (Gazebo) before deploying to physical hardware",
+        "explanation": "Blameless postmortems turn fusing noisy IMU/LiDAR data (Kalman filters) under real-time hardware constraints incidents into durable improvements in testing control loops in simulation (Gazebo) before deploying to physical hardware.",
         "keywords": [
           "robotics",
-          "advanced",
-          "strategic",
-          "complex"
+          "postmortem"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ROBO_ADVANCED_099",
-        "type": "open",
+        "id": "TECH_ROBOTICS_ADV_10",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Robotics. Question #99",
-        "keywords": [
-          "robotics",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which outcome best demonstrates senior mastery of Robotics?",
+        "options": [
+          "Delivering one-off results that cannot be repeated by the rest of the team",
+          "Ignoring evolving requirements once initial setup is finished",
+          "Requiring constant heroic firefighting to keep basic workflows alive",
+          "Sustaining high trajectory accuracy and control loop rate at scale while proactively preventing fusing noisy IMU/LiDAR data (Kalman filters) under real-time hardware constraints"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ROBO_ADVANCED_100",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Robotics. Question #100",
+        "correct_answer": "Sustaining high trajectory accuracy and control loop rate at scale while proactively preventing fusing noisy IMU/LiDAR data (Kalman filters) under real-time hardware constraints",
+        "explanation": "Senior mastery means repeatable excellence in trajectory accuracy and control loop rate and resilience against fusing noisy IMU/LiDAR data (Kalman filters) under real-time hardware constraints.",
         "keywords": [
           "robotics",
-          "advanced",
-          "strategic",
-          "complex"
+          "senior-mastery"
         ],
         "track": "technical",
         "round_type": "mcq"

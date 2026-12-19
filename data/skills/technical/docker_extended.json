@@ -1,1705 +1,209 @@
 {
-  "skill_name": "Docker Extended",
-  "skill_id": "docker_extended",
-  "description": "Comprehensive Docker concepts and applications with extensive question coverage",
+  "skill_name": "Docker",
+  "skill_id": "docker",
+  "track": "technical",
+  "description": "Technical assessment questions for Docker",
   "questions": {
     "easy": [
       {
-        "id": "DOCK_EASY_001",
+        "id": "TECH_DOCKER_EASY_01",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of these is a common use case for Docker? Question #1",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What is the primary purpose of Docker?",
         "options": [
-          "Option A for question 1",
-          "Option B for question 1",
-          "Option C for question 1",
-          "Option D for question 1"
+          "Writing reliable scripts that execute regression tests automatically on every build",
+          "Isolating root causes of hardware, network, or software failures systematically",
+          "Packaging applications and dependencies into portable lightweight containers",
+          "Measuring how easily and effectively users can accomplish tasks in a product"
         ],
-        "correct_answer": "Option A for question 1",
-        "explanation": "This is the explanation for question 1."
-      },
-      {
-        "id": "DOCK_EASY_002",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Docker? Question #2",
+        "correct_answer": "Packaging applications and dependencies into portable lightweight containers",
+        "explanation": "Docker focuses on packaging applications and dependencies into portable lightweight containers.",
         "keywords": [
           "docker",
-          "basic",
-          "fundamental"
+          "fundamentals",
+          "purpose"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DOCK_EASY_003",
+        "id": "TECH_DOCKER_EASY_02",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of these is a common use case for Docker? Question #3",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which tools, elements, or concepts are most directly associated with Docker?",
         "options": [
-          "Option A for question 3",
-          "Option B for question 3",
-          "Option C for question 3",
-          "Option D for question 3"
+          "Dockerfile, Images, Containers, and Docker Compose",
+          "IaaS, PaaS, SaaS, Elasticity, and Multi-tenancy",
+          "case classes, traits, and pattern matching",
+          "SOPs, Version Control, Templates, and Clarity"
         ],
-        "correct_answer": "Option A for question 3",
-        "explanation": "This is the explanation for question 3."
-      },
-      {
-        "id": "DOCK_EASY_004",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Docker? Question #4",
+        "correct_answer": "Dockerfile, Images, Containers, and Docker Compose",
+        "explanation": "Docker commonly relies on Dockerfile, Images, Containers, and Docker Compose.",
         "keywords": [
           "docker",
-          "basic",
-          "fundamental"
+          "tools",
+          "basics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DOCK_EASY_005",
+        "id": "TECH_DOCKER_EASY_03",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of these is a common use case for Docker? Question #5",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which foundational concept is central to understanding Docker?",
         "options": [
-          "Option A for question 5",
-          "Option B for question 5",
-          "Option C for question 5",
-          "Option D for question 5"
+          "Images vs running containers, layers, and port/volume mapping",
+          "Defining clear service level agreements (slas) and acceptance criteria",
+          "Qualitative interviews vs quantitative analytics and behavioral observation",
+          "Subscriptions, resource groups, and role-based access control (rbac)"
         ],
-        "correct_answer": "Option A for question 5",
-        "explanation": "This is the explanation for question 5."
-      },
-      {
-        "id": "DOCK_EASY_006",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Docker? Question #6",
+        "correct_answer": "Images vs running containers, layers, and port/volume mapping",
+        "explanation": "A core foundation of Docker is images vs running containers, layers, and port/volume mapping.",
         "keywords": [
           "docker",
-          "basic",
-          "fundamental"
+          "core",
+          "concept"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DOCK_EASY_007",
+        "id": "TECH_DOCKER_EASY_04",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the basic concept of Docker? Question #7",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which practice is recommended as a standard best practice in Docker?",
         "options": [
-          "Option A for question 7",
-          "Option B for question 7",
-          "Option C for question 7",
-          "Option D for question 7"
+          "Combining small files into parquet/orc blocks to maximize hdfs throughput",
+          "Embedding quality checks throughout the sdlc rather than only before release",
+          "Using multi-stage builds with slim base images and non-root user directives",
+          "Enabling bpdu guard on access ports and separating management/guest vlans"
         ],
-        "correct_answer": "Option A for question 7",
-        "explanation": "This is the explanation for question 7."
-      },
-      {
-        "id": "DOCK_EASY_008",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Docker? Question #8",
+        "correct_answer": "Using multi-stage builds with slim base images and non-root user directives",
+        "explanation": "In Docker, using multi-stage builds with slim base images and non-root USER directives helps ensure consistent, reliable outcomes.",
         "keywords": [
           "docker",
-          "basic",
-          "fundamental"
+          "best-practice"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DOCK_EASY_009",
+        "id": "TECH_DOCKER_EASY_05",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What are the basic components of Docker? Question #9",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which metric or standard is commonly tracked to evaluate success in Docker?",
         "options": [
-          "Option A for question 9",
-          "Option B for question 9",
-          "Option C for question 9",
-          "Option D for question 9"
+          "Samples/sec and error %",
+          "Alert triage sla and log coverage",
+          "Image size and container startup time",
+          "Time saved and automation failure rate"
         ],
-        "correct_answer": "Option A for question 9",
-        "explanation": "This is the explanation for question 9."
-      },
-      {
-        "id": "DOCK_EASY_010",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Docker? Question #10",
+        "correct_answer": "Image size and container startup time",
+        "explanation": "Image size and container startup time is a standard indicator used to assess Docker.",
         "keywords": [
           "docker",
-          "basic",
-          "fundamental"
+          "metrics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DOCK_EASY_011",
+        "id": "TECH_DOCKER_EASY_06",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the primary purpose of Docker? Question #11",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When starting a task involving Docker, what should you prioritize first?",
         "options": [
-          "Option A for question 11",
-          "Option B for question 11",
-          "Option C for question 11",
-          "Option D for question 11"
+          "Skipping validation and ignoring image size and container startup time",
+          "Applying random changes without checking requirements or inputs",
+          "Understanding images vs running containers, layers, and port/volume mapping and applying using multi-stage builds with slim base images and non-root USER directives",
+          "Replacing Dockerfile, Images, Containers, and Docker Compose with unverified manual guesswork"
         ],
-        "correct_answer": "Option A for question 11",
-        "explanation": "This is the explanation for question 11."
-      },
-      {
-        "id": "DOCK_EASY_012",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Docker? Question #12",
+        "correct_answer": "Understanding images vs running containers, layers, and port/volume mapping and applying using multi-stage builds with slim base images and non-root USER directives",
+        "explanation": "Effective work in Docker starts with understanding images vs running containers, layers, and port/volume mapping and following using multi-stage builds with slim base images and non-root USER directives.",
         "keywords": [
           "docker",
-          "basic",
-          "fundamental"
+          "getting-started"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DOCK_EASY_013",
+        "id": "TECH_DOCKER_EASY_07",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What does Docker stand for? Question #13",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "In a team setting, why is Docker valuable?",
         "options": [
-          "Option A for question 13",
-          "Option B for question 13",
-          "Option C for question 13",
-          "Option D for question 13"
+          "It directly supports packaging applications and dependencies into portable lightweight containers",
+          "It guarantees zero planning is ever required on a project",
+          "It eliminates the need for any communication or documentation",
+          "It replaces all testing, verification, and peer review"
         ],
-        "correct_answer": "Option A for question 13",
-        "explanation": "This is the explanation for question 13."
-      },
-      {
-        "id": "DOCK_EASY_014",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Docker stand for? Question #14",
+        "correct_answer": "It directly supports packaging applications and dependencies into portable lightweight containers",
+        "explanation": "Teams rely on Docker specifically because it enables packaging applications and dependencies into portable lightweight containers.",
         "keywords": [
           "docker",
-          "basic",
-          "fundamental"
+          "team-value"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DOCK_EASY_015",
+        "id": "TECH_DOCKER_EASY_08",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the primary purpose of Docker? Question #15",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which statement accurately describes a basic building block of Docker?",
         "options": [
-          "Option A for question 15",
-          "Option B for question 15",
-          "Option C for question 15",
-          "Option D for question 15"
+          "It combines Dockerfile, Images, Containers, and Docker Compose to achieve packaging applications and dependencies into portable lightweight containers",
+          "It avoids Dockerfile, Images, Containers, and Docker Compose completely in favor of undocumented shortcuts",
+          "It is only useful when image size and container startup time is completely ignored",
+          "It operates without any structured rules, inputs, or feedback"
         ],
-        "correct_answer": "Option A for question 15",
-        "explanation": "This is the explanation for question 15."
-      },
-      {
-        "id": "DOCK_EASY_016",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Docker benefit software development? Question #16",
+        "correct_answer": "It combines Dockerfile, Images, Containers, and Docker Compose to achieve packaging applications and dependencies into portable lightweight containers",
+        "explanation": "Docker uses Dockerfile, Images, Containers, and Docker Compose in a structured way to achieve packaging applications and dependencies into portable lightweight containers.",
         "keywords": [
           "docker",
-          "basic",
-          "fundamental"
+          "building-blocks"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DOCK_EASY_017",
+        "id": "TECH_DOCKER_EASY_09",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Docker? Question #17",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What indicates a healthy baseline implementation of Docker?",
         "options": [
-          "Option A for question 17",
-          "Option B for question 17",
-          "Option C for question 17",
-          "Option D for question 17"
+          "Bypassing quality checks to rush initial delivery",
+          "Leaving configurations and expectations undocumented",
+          "Consistent use of using multi-stage builds with slim base images and non-root USER directives with positive image size and container startup time",
+          "Frequent ad-hoc fixes without tracking root causes"
         ],
-        "correct_answer": "Option A for question 17",
-        "explanation": "This is the explanation for question 17."
-      },
-      {
-        "id": "DOCK_EASY_018",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Docker? Question #18",
+        "correct_answer": "Consistent use of using multi-stage builds with slim base images and non-root USER directives with positive image size and container startup time",
+        "explanation": "A strong baseline in Docker demonstrates using multi-stage builds with slim base images and non-root USER directives and healthy image size and container startup time.",
         "keywords": [
           "docker",
-          "basic",
-          "fundamental"
+          "baseline"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DOCK_EASY_019",
+        "id": "TECH_DOCKER_EASY_10",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the basic concept of Docker? Question #19",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which of the following would be considered a common beginner mistake in Docker?",
         "options": [
-          "Option A for question 19",
-          "Option B for question 19",
-          "Option C for question 19",
-          "Option D for question 19"
+          "Carefully utilizing Dockerfile, Images, Containers, and Docker Compose according to established standards",
+          "Neglecting images vs running containers, layers, and port/volume mapping and failing to apply using multi-stage builds with slim base images and non-root USER directives",
+          "Aligning deliverables with packaging applications and dependencies into portable lightweight containers",
+          "Monitoring image size and container startup time to confirm outcomes"
         ],
-        "correct_answer": "Option A for question 19",
-        "explanation": "This is the explanation for question 19."
-      },
-      {
-        "id": "DOCK_EASY_020",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Docker? Question #20",
+        "correct_answer": "Neglecting images vs running containers, layers, and port/volume mapping and failing to apply using multi-stage builds with slim base images and non-root USER directives",
+        "explanation": "Beginners often overlook images vs running containers, layers, and port/volume mapping or skip using multi-stage builds with slim base images and non-root USER directives, causing preventable errors.",
         "keywords": [
           "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_EASY_021",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Docker? Question #21",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 21",
-          "Option B for question 21",
-          "Option C for question 21",
-          "Option D for question 21"
-        ],
-        "correct_answer": "Option A for question 21",
-        "explanation": "This is the explanation for question 21."
-      },
-      {
-        "id": "DOCK_EASY_022",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Docker benefit software development? Question #22",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_EASY_023",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Docker? Question #23",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 23",
-          "Option B for question 23",
-          "Option C for question 23",
-          "Option D for question 23"
-        ],
-        "correct_answer": "Option A for question 23",
-        "explanation": "This is the explanation for question 23."
-      },
-      {
-        "id": "DOCK_EASY_024",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Docker? Question #24",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_EASY_025",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Docker? Question #25",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 25",
-          "Option B for question 25",
-          "Option C for question 25",
-          "Option D for question 25"
-        ],
-        "correct_answer": "Option A for question 25",
-        "explanation": "This is the explanation for question 25."
-      },
-      {
-        "id": "DOCK_EASY_026",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Docker? Question #26",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_EASY_027",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Docker benefit software development? Question #27",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 27",
-          "Option B for question 27",
-          "Option C for question 27",
-          "Option D for question 27"
-        ],
-        "correct_answer": "Option A for question 27",
-        "explanation": "This is the explanation for question 27."
-      },
-      {
-        "id": "DOCK_EASY_028",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Docker? Question #28",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_EASY_029",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Docker? Question #29",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 29",
-          "Option B for question 29",
-          "Option C for question 29",
-          "Option D for question 29"
-        ],
-        "correct_answer": "Option A for question 29",
-        "explanation": "This is the explanation for question 29."
-      },
-      {
-        "id": "DOCK_EASY_030",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Docker? Question #30",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_EASY_031",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Docker stand for? Question #31",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 31",
-          "Option B for question 31",
-          "Option C for question 31",
-          "Option D for question 31"
-        ],
-        "correct_answer": "Option A for question 31",
-        "explanation": "This is the explanation for question 31."
-      },
-      {
-        "id": "DOCK_EASY_032",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Docker? Question #32",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_EASY_033",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Docker? Question #33",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 33",
-          "Option B for question 33",
-          "Option C for question 33",
-          "Option D for question 33"
-        ],
-        "correct_answer": "Option A for question 33",
-        "explanation": "This is the explanation for question 33."
-      },
-      {
-        "id": "DOCK_EASY_034",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Docker? Question #34",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_EASY_035",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Docker? Question #35",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 35",
-          "Option B for question 35",
-          "Option C for question 35",
-          "Option D for question 35"
-        ],
-        "correct_answer": "Option A for question 35",
-        "explanation": "This is the explanation for question 35."
-      },
-      {
-        "id": "DOCK_EASY_036",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Docker? Question #36",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_EASY_037",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Docker benefit software development? Question #37",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 37",
-          "Option B for question 37",
-          "Option C for question 37",
-          "Option D for question 37"
-        ],
-        "correct_answer": "Option A for question 37",
-        "explanation": "This is the explanation for question 37."
-      },
-      {
-        "id": "DOCK_EASY_038",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Docker? Question #38",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_EASY_039",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Docker? Question #39",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 39",
-          "Option B for question 39",
-          "Option C for question 39",
-          "Option D for question 39"
-        ],
-        "correct_answer": "Option A for question 39",
-        "explanation": "This is the explanation for question 39."
-      },
-      {
-        "id": "DOCK_EASY_040",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Docker? Question #40",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_EASY_041",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Docker? Question #41",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 41",
-          "Option B for question 41",
-          "Option C for question 41",
-          "Option D for question 41"
-        ],
-        "correct_answer": "Option A for question 41",
-        "explanation": "This is the explanation for question 41."
-      },
-      {
-        "id": "DOCK_EASY_042",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Docker? Question #42",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_EASY_043",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Docker? Question #43",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 43",
-          "Option B for question 43",
-          "Option C for question 43",
-          "Option D for question 43"
-        ],
-        "correct_answer": "Option A for question 43",
-        "explanation": "This is the explanation for question 43."
-      },
-      {
-        "id": "DOCK_EASY_044",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Docker? Question #44",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_EASY_045",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Docker? Question #45",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 45",
-          "Option B for question 45",
-          "Option C for question 45",
-          "Option D for question 45"
-        ],
-        "correct_answer": "Option A for question 45",
-        "explanation": "This is the explanation for question 45."
-      },
-      {
-        "id": "DOCK_EASY_046",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Docker? Question #46",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_EASY_047",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Docker? Question #47",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 47",
-          "Option B for question 47",
-          "Option C for question 47",
-          "Option D for question 47"
-        ],
-        "correct_answer": "Option A for question 47",
-        "explanation": "This is the explanation for question 47."
-      },
-      {
-        "id": "DOCK_EASY_048",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Docker? Question #48",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_EASY_049",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Docker? Question #49",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 49",
-          "Option B for question 49",
-          "Option C for question 49",
-          "Option D for question 49"
-        ],
-        "correct_answer": "Option A for question 49",
-        "explanation": "This is the explanation for question 49."
-      },
-      {
-        "id": "DOCK_EASY_050",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Docker? Question #50",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_EASY_051",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Docker? Question #51",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 51",
-          "Option B for question 51",
-          "Option C for question 51",
-          "Option D for question 51"
-        ],
-        "correct_answer": "Option A for question 51",
-        "explanation": "This is the explanation for question 51."
-      },
-      {
-        "id": "DOCK_EASY_052",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Docker? Question #52",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_EASY_053",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Docker stand for? Question #53",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 53",
-          "Option B for question 53",
-          "Option C for question 53",
-          "Option D for question 53"
-        ],
-        "correct_answer": "Option A for question 53",
-        "explanation": "This is the explanation for question 53."
-      },
-      {
-        "id": "DOCK_EASY_054",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Docker? Question #54",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_EASY_055",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Docker? Question #55",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 55",
-          "Option B for question 55",
-          "Option C for question 55",
-          "Option D for question 55"
-        ],
-        "correct_answer": "Option A for question 55",
-        "explanation": "This is the explanation for question 55."
-      },
-      {
-        "id": "DOCK_EASY_056",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Docker benefit software development? Question #56",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_EASY_057",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Docker? Question #57",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 57",
-          "Option B for question 57",
-          "Option C for question 57",
-          "Option D for question 57"
-        ],
-        "correct_answer": "Option A for question 57",
-        "explanation": "This is the explanation for question 57."
-      },
-      {
-        "id": "DOCK_EASY_058",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Docker? Question #58",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_EASY_059",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Docker stand for? Question #59",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 59",
-          "Option B for question 59",
-          "Option C for question 59",
-          "Option D for question 59"
-        ],
-        "correct_answer": "Option A for question 59",
-        "explanation": "This is the explanation for question 59."
-      },
-      {
-        "id": "DOCK_EASY_060",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Docker? Question #60",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_EASY_061",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Docker? Question #61",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 61",
-          "Option B for question 61",
-          "Option C for question 61",
-          "Option D for question 61"
-        ],
-        "correct_answer": "Option A for question 61",
-        "explanation": "This is the explanation for question 61."
-      },
-      {
-        "id": "DOCK_EASY_062",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Docker stand for? Question #62",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_EASY_063",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Docker? Question #63",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 63",
-          "Option B for question 63",
-          "Option C for question 63",
-          "Option D for question 63"
-        ],
-        "correct_answer": "Option A for question 63",
-        "explanation": "This is the explanation for question 63."
-      },
-      {
-        "id": "DOCK_EASY_064",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Docker? Question #64",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_EASY_065",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Docker? Question #65",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 65",
-          "Option B for question 65",
-          "Option C for question 65",
-          "Option D for question 65"
-        ],
-        "correct_answer": "Option A for question 65",
-        "explanation": "This is the explanation for question 65."
-      },
-      {
-        "id": "DOCK_EASY_066",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Docker? Question #66",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_EASY_067",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Docker? Question #67",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 67",
-          "Option B for question 67",
-          "Option C for question 67",
-          "Option D for question 67"
-        ],
-        "correct_answer": "Option A for question 67",
-        "explanation": "This is the explanation for question 67."
-      },
-      {
-        "id": "DOCK_EASY_068",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Docker? Question #68",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_EASY_069",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Docker? Question #69",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 69",
-          "Option B for question 69",
-          "Option C for question 69",
-          "Option D for question 69"
-        ],
-        "correct_answer": "Option A for question 69",
-        "explanation": "This is the explanation for question 69."
-      },
-      {
-        "id": "DOCK_EASY_070",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Docker? Question #70",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_EASY_071",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Docker? Question #71",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 71",
-          "Option B for question 71",
-          "Option C for question 71",
-          "Option D for question 71"
-        ],
-        "correct_answer": "Option A for question 71",
-        "explanation": "This is the explanation for question 71."
-      },
-      {
-        "id": "DOCK_EASY_072",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Docker? Question #72",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_EASY_073",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Docker? Question #73",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 73",
-          "Option B for question 73",
-          "Option C for question 73",
-          "Option D for question 73"
-        ],
-        "correct_answer": "Option A for question 73",
-        "explanation": "This is the explanation for question 73."
-      },
-      {
-        "id": "DOCK_EASY_074",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Docker? Question #74",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_EASY_075",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Docker? Question #75",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 75",
-          "Option B for question 75",
-          "Option C for question 75",
-          "Option D for question 75"
-        ],
-        "correct_answer": "Option A for question 75",
-        "explanation": "This is the explanation for question 75."
-      },
-      {
-        "id": "DOCK_EASY_076",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Docker stand for? Question #76",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_EASY_077",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Docker? Question #77",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 77",
-          "Option B for question 77",
-          "Option C for question 77",
-          "Option D for question 77"
-        ],
-        "correct_answer": "Option A for question 77",
-        "explanation": "This is the explanation for question 77."
-      },
-      {
-        "id": "DOCK_EASY_078",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Docker? Question #78",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_EASY_079",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Docker stand for? Question #79",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 79",
-          "Option B for question 79",
-          "Option C for question 79",
-          "Option D for question 79"
-        ],
-        "correct_answer": "Option A for question 79",
-        "explanation": "This is the explanation for question 79."
-      },
-      {
-        "id": "DOCK_EASY_080",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Docker? Question #80",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_EASY_081",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Docker? Question #81",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 81",
-          "Option B for question 81",
-          "Option C for question 81",
-          "Option D for question 81"
-        ],
-        "correct_answer": "Option A for question 81",
-        "explanation": "This is the explanation for question 81."
-      },
-      {
-        "id": "DOCK_EASY_082",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Docker? Question #82",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_EASY_083",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Docker benefit software development? Question #83",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 83",
-          "Option B for question 83",
-          "Option C for question 83",
-          "Option D for question 83"
-        ],
-        "correct_answer": "Option A for question 83",
-        "explanation": "This is the explanation for question 83."
-      },
-      {
-        "id": "DOCK_EASY_084",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Docker? Question #84",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_EASY_085",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Docker benefit software development? Question #85",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 85",
-          "Option B for question 85",
-          "Option C for question 85",
-          "Option D for question 85"
-        ],
-        "correct_answer": "Option A for question 85",
-        "explanation": "This is the explanation for question 85."
-      },
-      {
-        "id": "DOCK_EASY_086",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Docker? Question #86",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_EASY_087",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Docker? Question #87",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 87",
-          "Option B for question 87",
-          "Option C for question 87",
-          "Option D for question 87"
-        ],
-        "correct_answer": "Option A for question 87",
-        "explanation": "This is the explanation for question 87."
-      },
-      {
-        "id": "DOCK_EASY_088",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Docker? Question #88",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_EASY_089",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Docker? Question #89",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 89",
-          "Option B for question 89",
-          "Option C for question 89",
-          "Option D for question 89"
-        ],
-        "correct_answer": "Option A for question 89",
-        "explanation": "This is the explanation for question 89."
-      },
-      {
-        "id": "DOCK_EASY_090",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Docker? Question #90",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_EASY_091",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Docker? Question #91",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 91",
-          "Option B for question 91",
-          "Option C for question 91",
-          "Option D for question 91"
-        ],
-        "correct_answer": "Option A for question 91",
-        "explanation": "This is the explanation for question 91."
-      },
-      {
-        "id": "DOCK_EASY_092",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Docker stand for? Question #92",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_EASY_093",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Docker? Question #93",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 93",
-          "Option B for question 93",
-          "Option C for question 93",
-          "Option D for question 93"
-        ],
-        "correct_answer": "Option A for question 93",
-        "explanation": "This is the explanation for question 93."
-      },
-      {
-        "id": "DOCK_EASY_094",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Docker? Question #94",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_EASY_095",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Docker? Question #95",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 95",
-          "Option B for question 95",
-          "Option C for question 95",
-          "Option D for question 95"
-        ],
-        "correct_answer": "Option A for question 95",
-        "explanation": "This is the explanation for question 95."
-      },
-      {
-        "id": "DOCK_EASY_096",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Docker? Question #96",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_EASY_097",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Docker? Question #97",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 97",
-          "Option B for question 97",
-          "Option C for question 97",
-          "Option D for question 97"
-        ],
-        "correct_answer": "Option A for question 97",
-        "explanation": "This is the explanation for question 97."
-      },
-      {
-        "id": "DOCK_EASY_098",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Docker stand for? Question #98",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_EASY_099",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Docker? Question #99",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 99",
-          "Option B for question 99",
-          "Option C for question 99",
-          "Option D for question 99"
-        ],
-        "correct_answer": "Option A for question 99",
-        "explanation": "This is the explanation for question 99."
-      },
-      {
-        "id": "DOCK_EASY_100",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Docker? Question #100",
-        "keywords": [
-          "docker",
-          "basic",
-          "fundamental"
+          "mistakes"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -1707,1701 +211,202 @@
     ],
     "medium": [
       {
-        "id": "DOCK_MEDIUM_001",
+        "id": "TECH_DOCKER_MED_01",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the performance considerations for Docker? Question #1",
+        "question": "Which intermediate technique or mechanism is essential for effective Docker?",
+        "options": [
+          "Bridging c++ performance with blueprint iteration, materials, and ai behavior trees",
+          "Designing preventive mitigations (reduce likelihood) vs contingency plans (reduce impact)",
+          "Testing permission boundaries, error states, and integration touchpoints",
+          "Multi-stage builds, .dockerignore, bridge networks, and non-root container users"
+        ],
+        "correct_answer": "Multi-stage builds, .dockerignore, bridge networks, and non-root container users",
+        "explanation": "At an intermediate level, Docker requires mastering multi-stage builds, .dockerignore, bridge networks, and non-root container users.",
         "keywords": [
           "docker",
           "intermediate",
-          "application"
+          "technique"
         ],
         "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 1",
-          "Option B for medium question 1",
-          "Option C for medium question 1",
-          "Option D for medium question 1"
-        ],
-        "correct_answer": "Option B for medium question 1",
-        "explanation": "This is the explanation for medium question 1."
+        "round_type": "mcq"
       },
       {
-        "id": "DOCK_MEDIUM_002",
-        "type": "open",
+        "id": "TECH_DOCKER_MED_02",
+        "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Docker compare to alternative approaches? Question #2",
+        "question": "When applying Docker to a real project, how does multi-stage builds help?",
+        "options": [
+          "It improves reliability and supports packaging applications and dependencies into portable lightweight containers",
+          "It intentionally increases complexity with no measurable benefit",
+          "It removes the need to measure image size and container startup time",
+          "It prevents other team members from reviewing your work"
+        ],
+        "correct_answer": "It improves reliability and supports packaging applications and dependencies into portable lightweight containers",
+        "explanation": "Using multi-stage builds strengthens execution and directly supports packaging applications and dependencies into portable lightweight containers.",
         "keywords": [
           "docker",
-          "intermediate",
           "application"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DOCK_MEDIUM_003",
+        "id": "TECH_DOCKER_MED_03",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Docker integrate with other technologies? Question #3",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "If quality drops during a Docker workflow, what is the most effective diagnostic step?",
         "options": [
-          "Option A for medium question 3",
-          "Option B for medium question 3",
-          "Option C for medium question 3",
-          "Option D for medium question 3"
+          "Ignore edge cases since they rarely occur in testing",
+          "Proceed to final delivery without investigating the cause",
+          "Review how Dockerfile, Images, Containers, and Docker Compose are applied and verify image size and container startup time",
+          "Disable logging and metrics to speed up execution"
         ],
-        "correct_answer": "Option B for medium question 3",
-        "explanation": "This is the explanation for medium question 3."
-      },
-      {
-        "id": "DOCK_MEDIUM_004",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Docker? Question #4",
+        "correct_answer": "Review how Dockerfile, Images, Containers, and Docker Compose are applied and verify image size and container startup time",
+        "explanation": "Checking Dockerfile, Images, Containers, and Docker Compose usage and image size and container startup time quickly isolates where Docker is failing.",
         "keywords": [
           "docker",
-          "intermediate",
-          "application"
+          "diagnostics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DOCK_MEDIUM_005",
+        "id": "TECH_DOCKER_MED_04",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Docker compare to alternative approaches? Question #5",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "How do Dockerfile, Images, Containers, and Docker Compose relate to multi-stage builds in Docker?",
         "options": [
-          "Option A for medium question 5",
-          "Option B for medium question 5",
-          "Option C for medium question 5",
-          "Option D for medium question 5"
+          "Neither has any impact on project outcomes",
+          "Dockerfile, Images, Containers, and Docker Compose provide the concrete foundation for executing multi-stage builds",
+          "Dockerfile, Images, Containers, and Docker Compose only apply after multi-stage builds is removed",
+          "They are mutually exclusive and cannot be used together"
         ],
-        "correct_answer": "Option B for medium question 5",
-        "explanation": "This is the explanation for medium question 5."
-      },
-      {
-        "id": "DOCK_MEDIUM_006",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Docker for better results? Question #6",
+        "correct_answer": "Dockerfile, Images, Containers, and Docker Compose provide the concrete foundation for executing multi-stage builds",
+        "explanation": "Practitioners use Dockerfile, Images, Containers, and Docker Compose to implement multi-stage builds effectively.",
         "keywords": [
           "docker",
-          "intermediate",
-          "application"
+          "integration"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DOCK_MEDIUM_007",
+        "id": "TECH_DOCKER_MED_05",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the performance considerations for Docker? Question #7",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which approach best prevents recurring mistakes in Docker?",
         "options": [
-          "Option A for medium question 7",
-          "Option B for medium question 7",
-          "Option C for medium question 7",
-          "Option D for medium question 7"
+          "Standardizing using multi-stage builds with slim base images and non-root USER directives and tracking image size and container startup time consistently",
+          "Skipping peer review whenever timelines are tight",
+          "Relying solely on memory during high-pressure deadlines",
+          "Making undocumented changes directly in final deliverables"
         ],
-        "correct_answer": "Option B for medium question 7",
-        "explanation": "This is the explanation for medium question 7."
-      },
-      {
-        "id": "DOCK_MEDIUM_008",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Docker? Question #8",
+        "correct_answer": "Standardizing using multi-stage builds with slim base images and non-root USER directives and tracking image size and container startup time consistently",
+        "explanation": "Consistent using multi-stage builds with slim base images and non-root USER directives paired with image size and container startup time tracking prevents repeat defects.",
         "keywords": [
           "docker",
-          "intermediate",
-          "application"
+          "quality"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DOCK_MEDIUM_009",
+        "id": "TECH_DOCKER_MED_06",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the key challenges when working with Docker? Question #9",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which scenario shows proper intermediate mastery of Docker?",
         "options": [
-          "Option A for medium question 9",
-          "Option B for medium question 9",
-          "Option C for medium question 9",
-          "Option D for medium question 9"
+          "Optimizing vanity outputs while ignoring core stakeholder needs",
+          "Working in isolation without validating assumptions",
+          "Applying multi-stage builds, .dockerignore, bridge networks, and non-root container users while upholding using multi-stage builds with slim base images and non-root USER directives",
+          "Copying unverified templates without adapting them to requirements"
         ],
-        "correct_answer": "Option B for medium question 9",
-        "explanation": "This is the explanation for medium question 9."
-      },
-      {
-        "id": "DOCK_MEDIUM_010",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Docker in a project? Question #10",
+        "correct_answer": "Applying multi-stage builds, .dockerignore, bridge networks, and non-root container users while upholding using multi-stage builds with slim base images and non-root USER directives",
+        "explanation": "Intermediate proficiency combines multi-stage builds, .dockerignore, bridge networks, and non-root container users with using multi-stage builds with slim base images and non-root USER directives.",
         "keywords": [
           "docker",
-          "intermediate",
-          "application"
+          "mastery"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DOCK_MEDIUM_011",
+        "id": "TECH_DOCKER_MED_07",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "When should you use Docker in a project? Question #11",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When scaling Docker across a growing team, what becomes most critical?",
         "options": [
-          "Option A for medium question 11",
-          "Option B for medium question 11",
-          "Option C for medium question 11",
-          "Option D for medium question 11"
+          "Hiding {metric} results from contributors",
+          "Removing all automated or peer verification steps",
+          "Clear standards around images vs running containers, layers, and port/volume mapping and using multi-stage builds with slim base images and non-root USER directives",
+          "Allowing every team member to invent incompatible conventions"
         ],
-        "correct_answer": "Option B for medium question 11",
-        "explanation": "This is the explanation for medium question 11."
-      },
-      {
-        "id": "DOCK_MEDIUM_012",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Docker in a project? Question #12",
+        "correct_answer": "Clear standards around images vs running containers, layers, and port/volume mapping and using multi-stage builds with slim base images and non-root USER directives",
+        "explanation": "Scaling Docker depends on shared standards for images vs running containers, layers, and port/volume mapping and using multi-stage builds with slim base images and non-root USER directives.",
         "keywords": [
           "docker",
-          "intermediate",
-          "application"
+          "scaling"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DOCK_MEDIUM_013",
+        "id": "TECH_DOCKER_MED_08",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What best practices should be followed for Docker? Question #13",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "During a review of Docker deliverables, which question is most important to ask?",
         "options": [
-          "Option A for medium question 13",
-          "Option B for medium question 13",
-          "Option C for medium question 13",
-          "Option D for medium question 13"
+          "How can we avoid documenting the rationale behind key choices?",
+          "Which verification steps can be skipped permanently?",
+          "Does this satisfy using multi-stage builds with slim base images and non-root USER directives and measurably improve image size and container startup time?",
+          "Can we ship this without checking edge cases or requirements?"
         ],
-        "correct_answer": "Option B for medium question 13",
-        "explanation": "This is the explanation for medium question 13."
-      },
-      {
-        "id": "DOCK_MEDIUM_014",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Docker? Question #14",
+        "correct_answer": "Does this satisfy using multi-stage builds with slim base images and non-root USER directives and measurably improve image size and container startup time?",
+        "explanation": "Effective reviews verify adherence to using multi-stage builds with slim base images and non-root USER directives and impact on image size and container startup time.",
         "keywords": [
           "docker",
-          "intermediate",
-          "application"
+          "review"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DOCK_MEDIUM_015",
+        "id": "TECH_DOCKER_MED_09",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How can you optimize Docker for better results? Question #15",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which trade-off must practitioners manage regularly in Docker?",
         "options": [
-          "Option A for medium question 15",
-          "Option B for medium question 15",
-          "Option C for medium question 15",
-          "Option D for medium question 15"
+          "Avoiding all collaboration with adjacent roles",
+          "Deciding whether to track any requirements at all",
+          "Choosing between accurate results and complete guesswork",
+          "Balancing delivery speed against using multi-stage builds with slim base images and non-root USER directives and image size and container startup time"
         ],
-        "correct_answer": "Option B for medium question 15",
-        "explanation": "This is the explanation for medium question 15."
-      },
-      {
-        "id": "DOCK_MEDIUM_016",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Docker? Question #16",
+        "correct_answer": "Balancing delivery speed against using multi-stage builds with slim base images and non-root USER directives and image size and container startup time",
+        "explanation": "Real-world Docker requires balancing speed with using multi-stage builds with slim base images and non-root USER directives and strong image size and container startup time.",
         "keywords": [
           "docker",
-          "intermediate",
-          "application"
+          "tradeoffs"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DOCK_MEDIUM_017",
+        "id": "TECH_DOCKER_MED_10",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are common pitfalls when using Docker? Question #17",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What distinguishes an intermediate Docker practitioner from a beginner?",
         "options": [
-          "Option A for medium question 17",
-          "Option B for medium question 17",
-          "Option C for medium question 17",
-          "Option D for medium question 17"
+          "Memorizing buzzwords without applying them to real workflows",
+          "Applying one rigid template regardless of context",
+          "Avoiding feedback so work appears complete faster",
+          "Fluency with multi-stage builds, .dockerignore, bridge networks, and non-root container users and proactive handling of edge cases"
         ],
-        "correct_answer": "Option B for medium question 17",
-        "explanation": "This is the explanation for medium question 17."
-      },
-      {
-        "id": "DOCK_MEDIUM_018",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Docker in a project? Question #18",
+        "correct_answer": "Fluency with multi-stage builds, .dockerignore, bridge networks, and non-root container users and proactive handling of edge cases",
+        "explanation": "Intermediate practitioners apply multi-stage builds, .dockerignore, bridge networks, and non-root container users thoughtfully to handle real-world edge cases.",
         "keywords": [
           "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_MEDIUM_019",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Docker? Question #19",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 19",
-          "Option B for medium question 19",
-          "Option C for medium question 19",
-          "Option D for medium question 19"
-        ],
-        "correct_answer": "Option B for medium question 19",
-        "explanation": "This is the explanation for medium question 19."
-      },
-      {
-        "id": "DOCK_MEDIUM_020",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Docker? Question #20",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_MEDIUM_021",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Docker be avoided? Question #21",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 21",
-          "Option B for medium question 21",
-          "Option C for medium question 21",
-          "Option D for medium question 21"
-        ],
-        "correct_answer": "Option B for medium question 21",
-        "explanation": "This is the explanation for medium question 21."
-      },
-      {
-        "id": "DOCK_MEDIUM_022",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Docker integrate with other technologies? Question #22",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_MEDIUM_023",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Docker in a project? Question #23",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 23",
-          "Option B for medium question 23",
-          "Option C for medium question 23",
-          "Option D for medium question 23"
-        ],
-        "correct_answer": "Option B for medium question 23",
-        "explanation": "This is the explanation for medium question 23."
-      },
-      {
-        "id": "DOCK_MEDIUM_024",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Docker compare to alternative approaches? Question #24",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_MEDIUM_025",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Docker in a real-world scenario? Question #25",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 25",
-          "Option B for medium question 25",
-          "Option C for medium question 25",
-          "Option D for medium question 25"
-        ],
-        "correct_answer": "Option B for medium question 25",
-        "explanation": "This is the explanation for medium question 25."
-      },
-      {
-        "id": "DOCK_MEDIUM_026",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Docker? Question #26",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_MEDIUM_027",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Docker integrate with other technologies? Question #27",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 27",
-          "Option B for medium question 27",
-          "Option C for medium question 27",
-          "Option D for medium question 27"
-        ],
-        "correct_answer": "Option B for medium question 27",
-        "explanation": "This is the explanation for medium question 27."
-      },
-      {
-        "id": "DOCK_MEDIUM_028",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Docker be avoided? Question #28",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_MEDIUM_029",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Docker for better results? Question #29",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 29",
-          "Option B for medium question 29",
-          "Option C for medium question 29",
-          "Option D for medium question 29"
-        ],
-        "correct_answer": "Option B for medium question 29",
-        "explanation": "This is the explanation for medium question 29."
-      },
-      {
-        "id": "DOCK_MEDIUM_030",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Docker integrate with other technologies? Question #30",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_MEDIUM_031",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Docker? Question #31",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 31",
-          "Option B for medium question 31",
-          "Option C for medium question 31",
-          "Option D for medium question 31"
-        ],
-        "correct_answer": "Option B for medium question 31",
-        "explanation": "This is the explanation for medium question 31."
-      },
-      {
-        "id": "DOCK_MEDIUM_032",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Docker integrate with other technologies? Question #32",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_MEDIUM_033",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Docker integrate with other technologies? Question #33",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 33",
-          "Option B for medium question 33",
-          "Option C for medium question 33",
-          "Option D for medium question 33"
-        ],
-        "correct_answer": "Option B for medium question 33",
-        "explanation": "This is the explanation for medium question 33."
-      },
-      {
-        "id": "DOCK_MEDIUM_034",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Docker in a real-world scenario? Question #34",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_MEDIUM_035",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Docker? Question #35",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 35",
-          "Option B for medium question 35",
-          "Option C for medium question 35",
-          "Option D for medium question 35"
-        ],
-        "correct_answer": "Option B for medium question 35",
-        "explanation": "This is the explanation for medium question 35."
-      },
-      {
-        "id": "DOCK_MEDIUM_036",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Docker for better results? Question #36",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_MEDIUM_037",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Docker be avoided? Question #37",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 37",
-          "Option B for medium question 37",
-          "Option C for medium question 37",
-          "Option D for medium question 37"
-        ],
-        "correct_answer": "Option B for medium question 37",
-        "explanation": "This is the explanation for medium question 37."
-      },
-      {
-        "id": "DOCK_MEDIUM_038",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Docker? Question #38",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_MEDIUM_039",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Docker in a real-world scenario? Question #39",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 39",
-          "Option B for medium question 39",
-          "Option C for medium question 39",
-          "Option D for medium question 39"
-        ],
-        "correct_answer": "Option B for medium question 39",
-        "explanation": "This is the explanation for medium question 39."
-      },
-      {
-        "id": "DOCK_MEDIUM_040",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Docker compare to alternative approaches? Question #40",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_MEDIUM_041",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Docker compare to alternative approaches? Question #41",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 41",
-          "Option B for medium question 41",
-          "Option C for medium question 41",
-          "Option D for medium question 41"
-        ],
-        "correct_answer": "Option B for medium question 41",
-        "explanation": "This is the explanation for medium question 41."
-      },
-      {
-        "id": "DOCK_MEDIUM_042",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Docker in a real-world scenario? Question #42",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_MEDIUM_043",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Docker in a project? Question #43",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 43",
-          "Option B for medium question 43",
-          "Option C for medium question 43",
-          "Option D for medium question 43"
-        ],
-        "correct_answer": "Option B for medium question 43",
-        "explanation": "This is the explanation for medium question 43."
-      },
-      {
-        "id": "DOCK_MEDIUM_044",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Docker? Question #44",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_MEDIUM_045",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Docker in a project? Question #45",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 45",
-          "Option B for medium question 45",
-          "Option C for medium question 45",
-          "Option D for medium question 45"
-        ],
-        "correct_answer": "Option B for medium question 45",
-        "explanation": "This is the explanation for medium question 45."
-      },
-      {
-        "id": "DOCK_MEDIUM_046",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Docker? Question #46",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_MEDIUM_047",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Docker in a project? Question #47",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 47",
-          "Option B for medium question 47",
-          "Option C for medium question 47",
-          "Option D for medium question 47"
-        ],
-        "correct_answer": "Option B for medium question 47",
-        "explanation": "This is the explanation for medium question 47."
-      },
-      {
-        "id": "DOCK_MEDIUM_048",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Docker integrate with other technologies? Question #48",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_MEDIUM_049",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Docker compare to alternative approaches? Question #49",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 49",
-          "Option B for medium question 49",
-          "Option C for medium question 49",
-          "Option D for medium question 49"
-        ],
-        "correct_answer": "Option B for medium question 49",
-        "explanation": "This is the explanation for medium question 49."
-      },
-      {
-        "id": "DOCK_MEDIUM_050",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Docker compare to alternative approaches? Question #50",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_MEDIUM_051",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Docker? Question #51",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 51",
-          "Option B for medium question 51",
-          "Option C for medium question 51",
-          "Option D for medium question 51"
-        ],
-        "correct_answer": "Option B for medium question 51",
-        "explanation": "This is the explanation for medium question 51."
-      },
-      {
-        "id": "DOCK_MEDIUM_052",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Docker in a real-world scenario? Question #52",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_MEDIUM_053",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Docker compare to alternative approaches? Question #53",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 53",
-          "Option B for medium question 53",
-          "Option C for medium question 53",
-          "Option D for medium question 53"
-        ],
-        "correct_answer": "Option B for medium question 53",
-        "explanation": "This is the explanation for medium question 53."
-      },
-      {
-        "id": "DOCK_MEDIUM_054",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Docker in a real-world scenario? Question #54",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_MEDIUM_055",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Docker in a project? Question #55",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 55",
-          "Option B for medium question 55",
-          "Option C for medium question 55",
-          "Option D for medium question 55"
-        ],
-        "correct_answer": "Option B for medium question 55",
-        "explanation": "This is the explanation for medium question 55."
-      },
-      {
-        "id": "DOCK_MEDIUM_056",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Docker? Question #56",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_MEDIUM_057",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Docker in a real-world scenario? Question #57",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 57",
-          "Option B for medium question 57",
-          "Option C for medium question 57",
-          "Option D for medium question 57"
-        ],
-        "correct_answer": "Option B for medium question 57",
-        "explanation": "This is the explanation for medium question 57."
-      },
-      {
-        "id": "DOCK_MEDIUM_058",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Docker compare to alternative approaches? Question #58",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_MEDIUM_059",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Docker compare to alternative approaches? Question #59",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 59",
-          "Option B for medium question 59",
-          "Option C for medium question 59",
-          "Option D for medium question 59"
-        ],
-        "correct_answer": "Option B for medium question 59",
-        "explanation": "This is the explanation for medium question 59."
-      },
-      {
-        "id": "DOCK_MEDIUM_060",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Docker? Question #60",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_MEDIUM_061",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Docker in a project? Question #61",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 61",
-          "Option B for medium question 61",
-          "Option C for medium question 61",
-          "Option D for medium question 61"
-        ],
-        "correct_answer": "Option B for medium question 61",
-        "explanation": "This is the explanation for medium question 61."
-      },
-      {
-        "id": "DOCK_MEDIUM_062",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Docker? Question #62",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_MEDIUM_063",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Docker integrate with other technologies? Question #63",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 63",
-          "Option B for medium question 63",
-          "Option C for medium question 63",
-          "Option D for medium question 63"
-        ],
-        "correct_answer": "Option B for medium question 63",
-        "explanation": "This is the explanation for medium question 63."
-      },
-      {
-        "id": "DOCK_MEDIUM_064",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Docker integrate with other technologies? Question #64",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_MEDIUM_065",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Docker be avoided? Question #65",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 65",
-          "Option B for medium question 65",
-          "Option C for medium question 65",
-          "Option D for medium question 65"
-        ],
-        "correct_answer": "Option B for medium question 65",
-        "explanation": "This is the explanation for medium question 65."
-      },
-      {
-        "id": "DOCK_MEDIUM_066",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Docker in a real-world scenario? Question #66",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_MEDIUM_067",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Docker be avoided? Question #67",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 67",
-          "Option B for medium question 67",
-          "Option C for medium question 67",
-          "Option D for medium question 67"
-        ],
-        "correct_answer": "Option B for medium question 67",
-        "explanation": "This is the explanation for medium question 67."
-      },
-      {
-        "id": "DOCK_MEDIUM_068",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Docker? Question #68",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_MEDIUM_069",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Docker integrate with other technologies? Question #69",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 69",
-          "Option B for medium question 69",
-          "Option C for medium question 69",
-          "Option D for medium question 69"
-        ],
-        "correct_answer": "Option B for medium question 69",
-        "explanation": "This is the explanation for medium question 69."
-      },
-      {
-        "id": "DOCK_MEDIUM_070",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Docker integrate with other technologies? Question #70",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_MEDIUM_071",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Docker? Question #71",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 71",
-          "Option B for medium question 71",
-          "Option C for medium question 71",
-          "Option D for medium question 71"
-        ],
-        "correct_answer": "Option B for medium question 71",
-        "explanation": "This is the explanation for medium question 71."
-      },
-      {
-        "id": "DOCK_MEDIUM_072",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Docker for better results? Question #72",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_MEDIUM_073",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Docker? Question #73",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 73",
-          "Option B for medium question 73",
-          "Option C for medium question 73",
-          "Option D for medium question 73"
-        ],
-        "correct_answer": "Option B for medium question 73",
-        "explanation": "This is the explanation for medium question 73."
-      },
-      {
-        "id": "DOCK_MEDIUM_074",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Docker integrate with other technologies? Question #74",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_MEDIUM_075",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Docker compare to alternative approaches? Question #75",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 75",
-          "Option B for medium question 75",
-          "Option C for medium question 75",
-          "Option D for medium question 75"
-        ],
-        "correct_answer": "Option B for medium question 75",
-        "explanation": "This is the explanation for medium question 75."
-      },
-      {
-        "id": "DOCK_MEDIUM_076",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Docker in a real-world scenario? Question #76",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_MEDIUM_077",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Docker integrate with other technologies? Question #77",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 77",
-          "Option B for medium question 77",
-          "Option C for medium question 77",
-          "Option D for medium question 77"
-        ],
-        "correct_answer": "Option B for medium question 77",
-        "explanation": "This is the explanation for medium question 77."
-      },
-      {
-        "id": "DOCK_MEDIUM_078",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Docker integrate with other technologies? Question #78",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_MEDIUM_079",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Docker? Question #79",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 79",
-          "Option B for medium question 79",
-          "Option C for medium question 79",
-          "Option D for medium question 79"
-        ],
-        "correct_answer": "Option B for medium question 79",
-        "explanation": "This is the explanation for medium question 79."
-      },
-      {
-        "id": "DOCK_MEDIUM_080",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Docker for better results? Question #80",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_MEDIUM_081",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Docker in a project? Question #81",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 81",
-          "Option B for medium question 81",
-          "Option C for medium question 81",
-          "Option D for medium question 81"
-        ],
-        "correct_answer": "Option B for medium question 81",
-        "explanation": "This is the explanation for medium question 81."
-      },
-      {
-        "id": "DOCK_MEDIUM_082",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Docker be avoided? Question #82",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_MEDIUM_083",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Docker compare to alternative approaches? Question #83",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 83",
-          "Option B for medium question 83",
-          "Option C for medium question 83",
-          "Option D for medium question 83"
-        ],
-        "correct_answer": "Option B for medium question 83",
-        "explanation": "This is the explanation for medium question 83."
-      },
-      {
-        "id": "DOCK_MEDIUM_084",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Docker compare to alternative approaches? Question #84",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_MEDIUM_085",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Docker? Question #85",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 85",
-          "Option B for medium question 85",
-          "Option C for medium question 85",
-          "Option D for medium question 85"
-        ],
-        "correct_answer": "Option B for medium question 85",
-        "explanation": "This is the explanation for medium question 85."
-      },
-      {
-        "id": "DOCK_MEDIUM_086",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Docker in a real-world scenario? Question #86",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_MEDIUM_087",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Docker? Question #87",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 87",
-          "Option B for medium question 87",
-          "Option C for medium question 87",
-          "Option D for medium question 87"
-        ],
-        "correct_answer": "Option B for medium question 87",
-        "explanation": "This is the explanation for medium question 87."
-      },
-      {
-        "id": "DOCK_MEDIUM_088",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Docker? Question #88",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_MEDIUM_089",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Docker in a project? Question #89",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 89",
-          "Option B for medium question 89",
-          "Option C for medium question 89",
-          "Option D for medium question 89"
-        ],
-        "correct_answer": "Option B for medium question 89",
-        "explanation": "This is the explanation for medium question 89."
-      },
-      {
-        "id": "DOCK_MEDIUM_090",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Docker? Question #90",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_MEDIUM_091",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Docker in a real-world scenario? Question #91",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 91",
-          "Option B for medium question 91",
-          "Option C for medium question 91",
-          "Option D for medium question 91"
-        ],
-        "correct_answer": "Option B for medium question 91",
-        "explanation": "This is the explanation for medium question 91."
-      },
-      {
-        "id": "DOCK_MEDIUM_092",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Docker be avoided? Question #92",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_MEDIUM_093",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Docker? Question #93",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 93",
-          "Option B for medium question 93",
-          "Option C for medium question 93",
-          "Option D for medium question 93"
-        ],
-        "correct_answer": "Option B for medium question 93",
-        "explanation": "This is the explanation for medium question 93."
-      },
-      {
-        "id": "DOCK_MEDIUM_094",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Docker be avoided? Question #94",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_MEDIUM_095",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Docker be avoided? Question #95",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 95",
-          "Option B for medium question 95",
-          "Option C for medium question 95",
-          "Option D for medium question 95"
-        ],
-        "correct_answer": "Option B for medium question 95",
-        "explanation": "This is the explanation for medium question 95."
-      },
-      {
-        "id": "DOCK_MEDIUM_096",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Docker? Question #96",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_MEDIUM_097",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Docker in a real-world scenario? Question #97",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 97",
-          "Option B for medium question 97",
-          "Option C for medium question 97",
-          "Option D for medium question 97"
-        ],
-        "correct_answer": "Option B for medium question 97",
-        "explanation": "This is the explanation for medium question 97."
-      },
-      {
-        "id": "DOCK_MEDIUM_098",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Docker? Question #98",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_MEDIUM_099",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Docker? Question #99",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 99",
-          "Option B for medium question 99",
-          "Option C for medium question 99",
-          "Option D for medium question 99"
-        ],
-        "correct_answer": "Option B for medium question 99",
-        "explanation": "This is the explanation for medium question 99."
-      },
-      {
-        "id": "DOCK_MEDIUM_100",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Docker? Question #100",
-        "keywords": [
-          "docker",
-          "intermediate",
-          "application"
+          "proficiency"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -3409,1401 +414,202 @@
     ],
     "advanced": [
       {
-        "id": "DOCK_ADVANCED_001",
-        "type": "open",
+        "id": "TECH_DOCKER_ADV_01",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Docker in enterprise environments. Question #1",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_002",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Docker in production systems. Question #2",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_003",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Docker contributes to organizational success in complex scenarios. Question #3",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_004",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Docker in production systems. Question #4",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_005",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Docker technology. Question #5",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_006",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Docker in high-volume applications. Question #6",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_007",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Docker in high-volume applications. Question #7",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_008",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Docker and related technologies. Question #8",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_009",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Docker in an organization. Question #9",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_010",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Docker. Question #10",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_011",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Docker in an organization. Question #11",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_012",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Docker in enterprise environments. Question #12",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_013",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Docker and related technologies. Question #13",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_014",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Docker contributes to organizational success in complex scenarios. Question #14",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_015",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Docker and related technologies. Question #15",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_016",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Docker in enterprise environments. Question #16",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_017",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Docker technology. Question #17",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_018",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Docker contributes to organizational success in complex scenarios. Question #18",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_019",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Docker implementations. Question #19",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_020",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Docker in enterprise environments. Question #20",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_021",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Docker contributes to organizational success in complex scenarios. Question #21",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_022",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Docker in high-volume applications. Question #22",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_023",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Docker in production systems. Question #23",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_024",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Docker implementations. Question #24",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_025",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Docker in high-volume applications. Question #25",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_026",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Docker in high-volume applications. Question #26",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_027",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Docker contributes to organizational success in complex scenarios. Question #27",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_028",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Docker and related technologies. Question #28",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_029",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Docker in high-volume applications. Question #29",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_030",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Docker in an organization. Question #30",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_031",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Docker in high-volume applications. Question #31",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_032",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Docker contributes to organizational success in complex scenarios. Question #32",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_033",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Docker in high-volume applications. Question #33",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_034",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Docker technology. Question #34",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_035",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Docker technology. Question #35",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_036",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Docker contributes to organizational success in complex scenarios. Question #36",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_037",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Docker technology. Question #37",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_038",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Docker technology. Question #38",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_039",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Docker. Question #39",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_040",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Docker implementations. Question #40",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_041",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Docker contributes to organizational success in complex scenarios. Question #41",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_042",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Docker. Question #42",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_043",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Docker implementations. Question #43",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_044",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Docker and related technologies. Question #44",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_045",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Docker technology. Question #45",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_046",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Docker in an organization. Question #46",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_047",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Docker in an organization. Question #47",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_048",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Docker and their trade-offs. Question #48",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_049",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Docker in an organization. Question #49",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_050",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Docker technology. Question #50",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_051",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Docker technology. Question #51",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_052",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Docker implementations. Question #52",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_053",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Docker in an organization. Question #53",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_054",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Docker technology. Question #54",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_055",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Docker and their trade-offs. Question #55",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_056",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Docker in enterprise environments. Question #56",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_057",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Docker technology. Question #57",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_058",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Docker and related technologies. Question #58",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_059",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Docker contributes to organizational success in complex scenarios. Question #59",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_060",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Docker in enterprise environments. Question #60",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_061",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Docker in production systems. Question #61",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_062",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Docker. Question #62",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which complex challenge is characteristic of senior-level Docker?",
+        "options": [
+          "Analyzing explain execution plans to eliminate full table scans and lock contention",
+          "Avoiding hotspotting with sequential object names and configuring dual-region replication",
+          "Minimizing image attack surface, layer cache misses, and container escape risks",
+          "Auditing shadow/overly permissive rules and mitigating ddos/east-west lateral movement"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_063",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Docker and related technologies. Question #63",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_064",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Docker. Question #64",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_065",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Docker and related technologies. Question #65",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_066",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Docker and their trade-offs. Question #66",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_067",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Docker in enterprise environments. Question #67",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_068",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Docker and their trade-offs. Question #68",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_069",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Docker. Question #69",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_070",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Docker in enterprise environments. Question #70",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_071",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Docker contributes to organizational success in complex scenarios. Question #71",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_072",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Docker in production systems. Question #72",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_073",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Docker in high-volume applications. Question #73",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_074",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Docker in high-volume applications. Question #74",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_075",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Docker and related technologies. Question #75",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_076",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Docker in high-volume applications. Question #76",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_077",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Docker in high-volume applications. Question #77",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_078",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Docker in high-volume applications. Question #78",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_079",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Docker in an organization. Question #79",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_080",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Docker and related technologies. Question #80",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_081",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Docker technology. Question #81",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_082",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Docker and related technologies. Question #82",
+        "correct_answer": "Minimizing image attack surface, layer cache misses, and container escape risks",
+        "explanation": "At an advanced level, Docker involves resolving minimizing image attack surface, layer cache misses, and container escape risks.",
         "keywords": [
           "docker",
           "advanced",
-          "strategic",
-          "complex"
+          "challenge"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DOCK_ADVANCED_083",
-        "type": "open",
+        "id": "TECH_DOCKER_ADV_02",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Docker technology. Question #83",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When confronted with minimizing image attack surface, layer cache misses, and container escape risks in Docker, what is the strongest architectural or strategic response?",
+        "options": [
+          "Add unmonitored complexity without clear ownership",
+          "Address root causes systematically using using multi-stage builds with slim base images and non-root USER directives and verify via image size and container startup time",
+          "Ignore the warning signs until a major failure forces an emergency halt",
+          "Apply temporary surface patches without measuring downstream effects"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_084",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Docker in an organization. Question #84",
+        "correct_answer": "Address root causes systematically using using multi-stage builds with slim base images and non-root USER directives and verify via image size and container startup time",
+        "explanation": "Senior execution resolves minimizing image attack surface, layer cache misses, and container escape risks at the root while measuring image size and container startup time.",
         "keywords": [
           "docker",
-          "advanced",
-          "strategic",
-          "complex"
+          "strategy"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DOCK_ADVANCED_085",
-        "type": "open",
+        "id": "TECH_DOCKER_ADV_03",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Docker in enterprise environments. Question #85",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "How does minimizing image attack surface, layer cache misses, and container escape risks impact overall outcomes if left unaddressed in Docker?",
+        "options": [
+          "It automatically improves reliability over time",
+          "It simplifies maintenance by removing guardrails",
+          "It only affects cosmetic details with zero operational risk",
+          "It degrades image size and container startup time and undermines packaging applications and dependencies into portable lightweight containers"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_086",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Docker and their trade-offs. Question #86",
+        "correct_answer": "It degrades image size and container startup time and undermines packaging applications and dependencies into portable lightweight containers",
+        "explanation": "Unresolved minimizing image attack surface, layer cache misses, and container escape risks directly harms image size and container startup time and compromises packaging applications and dependencies into portable lightweight containers.",
         "keywords": [
           "docker",
-          "advanced",
-          "strategic",
-          "complex"
+          "risk"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DOCK_ADVANCED_087",
-        "type": "open",
+        "id": "TECH_DOCKER_ADV_04",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Docker and their trade-offs. Question #87",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "In high-stakes environments, how should a lead practitioner govern Docker?",
+        "options": [
+          "Mandate manual sign-offs for every minor change without automation",
+          "Optimize exclusively for short-term speed regardless of failure risk",
+          "Eliminate retrospectives to save meeting time",
+          "Establish measurable guardrails around image size and container startup time and audit using multi-stage builds with slim base images and non-root USER directives"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_088",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Docker in enterprise environments. Question #88",
+        "correct_answer": "Establish measurable guardrails around image size and container startup time and audit using multi-stage builds with slim base images and non-root USER directives",
+        "explanation": "Strong governance pairs using multi-stage builds with slim base images and non-root USER directives with continuous tracking of image size and container startup time.",
         "keywords": [
           "docker",
-          "advanced",
-          "strategic",
-          "complex"
+          "governance"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DOCK_ADVANCED_089",
-        "type": "open",
+        "id": "TECH_DOCKER_ADV_05",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Docker in an organization. Question #89",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which advanced integration pattern elevates Docker across an organization?",
+        "options": [
+          "Deferring all quality checks until after customer impact",
+          "Replacing structured standards with ad-hoc tribal knowledge",
+          "Combining multi-stage builds, .dockerignore, bridge networks, and non-root container users with automated feedback loops on image size and container startup time",
+          "Siloing {name} knowledge with a single individual"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_090",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Docker in high-volume applications. Question #90",
+        "correct_answer": "Combining multi-stage builds, .dockerignore, bridge networks, and non-root container users with automated feedback loops on image size and container startup time",
+        "explanation": "High-maturity organizations connect multi-stage builds, .dockerignore, bridge networks, and non-root container users to continuous image size and container startup time feedback.",
         "keywords": [
           "docker",
-          "advanced",
-          "strategic",
-          "complex"
+          "maturity"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DOCK_ADVANCED_091",
-        "type": "open",
+        "id": "TECH_DOCKER_ADV_06",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Docker. Question #91",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When mentoring a team on Docker, which principle should you emphasize most?",
+        "options": [
+          "Using multi-stage builds with slim base images and non-root user directives as the safeguard against minimizing image attack surface, layer cache misses, and container escape risks",
+          "Never questioning legacy conventions even when requirements change",
+          "Treating symptoms quickly instead of investigating root causes",
+          "Avoiding cross-functional reviews to move faster"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_092",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Docker in production systems. Question #92",
+        "correct_answer": "Using multi-stage builds with slim base images and non-root user directives as the safeguard against minimizing image attack surface, layer cache misses, and container escape risks",
+        "explanation": "Emphasizing using multi-stage builds with slim base images and non-root USER directives equips teams to prevent minimizing image attack surface, layer cache misses, and container escape risks.",
         "keywords": [
           "docker",
-          "advanced",
-          "strategic",
-          "complex"
+          "mentoring"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DOCK_ADVANCED_093",
-        "type": "open",
+        "id": "TECH_DOCKER_ADV_07",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Explain the complex interactions between Docker and related technologies. Question #93",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "If two senior proposals for Docker conflict, how should you decide between them?",
+        "options": [
+          "Avoid deciding and run both incompatible approaches simultaneously",
+          "Evaluate both objectively against image size and container startup time, risks of minimizing image attack surface, layer cache misses, and container escape risks, and packaging applications and dependencies into portable lightweight containers",
+          "Choose the newest trend without checking fit or risk",
+          "Select whichever proposal has the longest slide deck"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_094",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Docker in high-volume applications. Question #94",
+        "correct_answer": "Evaluate both objectively against image size and container startup time, risks of minimizing image attack surface, layer cache misses, and container escape risks, and packaging applications and dependencies into portable lightweight containers",
+        "explanation": "Objective evaluation weighs image size and container startup time, minimizing image attack surface, layer cache misses, and container escape risks risk, and alignment with packaging applications and dependencies into portable lightweight containers.",
         "keywords": [
           "docker",
-          "advanced",
-          "strategic",
-          "complex"
+          "decision-making"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DOCK_ADVANCED_095",
-        "type": "open",
+        "id": "TECH_DOCKER_ADV_08",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Docker. Question #95",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "What is the subtle risk of over-engineering Docker?",
+        "options": [
+          "Introducing unnecessary friction while failing to improve image size and container startup time or packaging applications and dependencies into portable lightweight containers",
+          "Achieving excessively clear documentation for new team members",
+          "Reducing error rates faster than planned",
+          "Making workflows too simple and easy to maintain"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_096",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Docker and related technologies. Question #96",
+        "correct_answer": "Introducing unnecessary friction while failing to improve image size and container startup time or packaging applications and dependencies into portable lightweight containers",
+        "explanation": "Over-engineering adds complexity without proportional gains in image size and container startup time or packaging applications and dependencies into portable lightweight containers.",
         "keywords": [
           "docker",
-          "advanced",
-          "strategic",
-          "complex"
+          "over-engineering"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DOCK_ADVANCED_097",
-        "type": "open",
+        "id": "TECH_DOCKER_ADV_09",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Docker technology. Question #97",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "After an incident involving minimizing image attack surface, layer cache misses, and container escape risks in Docker, what should happen next?",
+        "options": [
+          "Stop using {tools} altogether without a replacement plan",
+          "Conduct a blameless root-cause review and strengthen using multi-stage builds with slim base images and non-root USER directives",
+          "Blame a single contributor without improving the underlying workflow",
+          "Hide the incident metrics so dashboards look unchanged"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_098",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Docker in high-volume applications. Question #98",
+        "correct_answer": "Conduct a blameless root-cause review and strengthen using multi-stage builds with slim base images and non-root USER directives",
+        "explanation": "Blameless postmortems turn minimizing image attack surface, layer cache misses, and container escape risks incidents into durable improvements in using multi-stage builds with slim base images and non-root USER directives.",
         "keywords": [
           "docker",
-          "advanced",
-          "strategic",
-          "complex"
+          "postmortem"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DOCK_ADVANCED_099",
-        "type": "open",
+        "id": "TECH_DOCKER_ADV_10",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Assess the security implications of using Docker in production systems. Question #99",
-        "keywords": [
-          "docker",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which outcome best demonstrates senior mastery of Docker?",
+        "options": [
+          "Ignoring evolving requirements once initial setup is finished",
+          "Sustaining high image size and container startup time at scale while proactively preventing minimizing image attack surface, layer cache misses, and container escape risks",
+          "Requiring constant heroic firefighting to keep basic workflows alive",
+          "Delivering one-off results that cannot be repeated by the rest of the team"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DOCK_ADVANCED_100",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Docker in an organization. Question #100",
+        "correct_answer": "Sustaining high image size and container startup time at scale while proactively preventing minimizing image attack surface, layer cache misses, and container escape risks",
+        "explanation": "Senior mastery means repeatable excellence in image size and container startup time and resilience against minimizing image attack surface, layer cache misses, and container escape risks.",
         "keywords": [
           "docker",
-          "advanced",
-          "strategic",
-          "complex"
+          "senior-mastery"
         ],
         "track": "technical",
         "round_type": "mcq"

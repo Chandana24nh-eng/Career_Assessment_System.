@@ -1,1705 +1,209 @@
 {
-  "skill_name": "Diagnostics Extended",
-  "skill_id": "diagnostics_extended",
-  "description": "Comprehensive Diagnostics concepts and applications with extensive question coverage",
+  "skill_name": "System Diagnostics",
+  "skill_id": "diagnostics",
+  "track": "technical",
+  "description": "Technical assessment questions for System Diagnostics",
   "questions": {
     "easy": [
       {
-        "id": "DIAG_EASY_001",
+        "id": "TECH_DIAGNOSTICS_EASY_01",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the basic concept of Diagnostics? Question #1",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What is the primary purpose of System Diagnostics?",
         "options": [
-          "Option A for question 1",
-          "Option B for question 1",
-          "Option C for question 1",
-          "Option D for question 1"
+          "Modeling software around encapsulated objects, clear abstractions, and reusable hierarchies",
+          "Isolating root causes of hardware, network, or software failures systematically",
+          "Managing integrated enterprise finance, supply chain, and hr processes on sap",
+          "Running customizable virtual machines on google cloud infrastructure"
         ],
-        "correct_answer": "Option A for question 1",
-        "explanation": "This is the explanation for question 1."
-      },
-      {
-        "id": "DIAG_EASY_002",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Diagnostics? Question #2",
+        "correct_answer": "Isolating root causes of hardware, network, or software failures systematically",
+        "explanation": "System Diagnostics focuses on isolating root causes of hardware, network, or software failures systematically.",
         "keywords": [
           "diagnostics",
-          "basic",
-          "fundamental"
+          "fundamentals",
+          "purpose"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DIAG_EASY_003",
+        "id": "TECH_DIAGNOSTICS_EASY_02",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Diagnostics? Question #3",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which tools, elements, or concepts are most directly associated with System Diagnostics?",
         "options": [
-          "Option A for question 3",
-          "Option B for question 3",
-          "Option C for question 3",
-          "Option D for question 3"
+          "BPMN Diagrams, ERP Workflows, and Approval Rules",
+          "Logs, Ping/Traceroute, Profiling, and Divide-and-Conquer",
+          "MAC Tables, VLANs, Trunking (802.1Q), and STP",
+          ".NET CLI and NuGet"
         ],
-        "correct_answer": "Option A for question 3",
-        "explanation": "This is the explanation for question 3."
-      },
-      {
-        "id": "DIAG_EASY_004",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Diagnostics? Question #4",
+        "correct_answer": "Logs, Ping/Traceroute, Profiling, and Divide-and-Conquer",
+        "explanation": "System Diagnostics commonly relies on Logs, Ping/Traceroute, Profiling, and Divide-and-Conquer.",
         "keywords": [
           "diagnostics",
-          "basic",
-          "fundamental"
+          "tools",
+          "basics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DIAG_EASY_005",
+        "id": "TECH_DIAGNOSTICS_EASY_03",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of these is a common use case for Diagnostics? Question #5",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which foundational concept is central to understanding System Diagnostics?",
         "options": [
-          "Option A for question 5",
-          "Option B for question 5",
-          "Option C for question 5",
-          "Option D for question 5"
+          "Writing clear preconditions, inputs, and verifiable expected outputs",
+          "Lazy transformations vs eager actions on distributed dataframes",
+          "Reproducing the fault, checking recent changes, and isolating variables one by one",
+          "Stateless resource-oriented uris with standard http status codes"
         ],
-        "correct_answer": "Option A for question 5",
-        "explanation": "This is the explanation for question 5."
-      },
-      {
-        "id": "DIAG_EASY_006",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Diagnostics stand for? Question #6",
+        "correct_answer": "Reproducing the fault, checking recent changes, and isolating variables one by one",
+        "explanation": "A core foundation of System Diagnostics is reproducing the fault, checking recent changes, and isolating variables one by one.",
         "keywords": [
           "diagnostics",
-          "basic",
-          "fundamental"
+          "core",
+          "concept"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DIAG_EASY_007",
+        "id": "TECH_DIAGNOSTICS_EASY_04",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the basic concept of Diagnostics? Question #7",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which practice is recommended as a standard best practice in System Diagnostics?",
         "options": [
-          "Option A for question 7",
-          "Option B for question 7",
-          "Option C for question 7",
-          "Option D for question 7"
+          "Adding anti-windup clamping and derivative filtering to real-world pid loops",
+          "Keeping heavy work off the main ui thread using coroutines and workmanager",
+          "Minimizing motion-to-photon latency and avoiding forced camera movement",
+          "Changing only one variable at a time when verifying a diagnostic hypothesis"
         ],
-        "correct_answer": "Option A for question 7",
-        "explanation": "This is the explanation for question 7."
-      },
-      {
-        "id": "DIAG_EASY_008",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Diagnostics? Question #8",
+        "correct_answer": "Changing only one variable at a time when verifying a diagnostic hypothesis",
+        "explanation": "In System Diagnostics, changing only one variable at a time when verifying a diagnostic hypothesis helps ensure consistent, reliable outcomes.",
         "keywords": [
           "diagnostics",
-          "basic",
-          "fundamental"
+          "best-practice"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DIAG_EASY_009",
+        "id": "TECH_DIAGNOSTICS_EASY_05",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What does Diagnostics stand for? Question #9",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which metric or standard is commonly tracked to evaluate success in System Diagnostics?",
         "options": [
-          "Option A for question 9",
-          "Option B for question 9",
-          "Option C for question 9",
-          "Option D for question 9"
+          "Transaction confirmation ux",
+          "Durability (99.999999999%) and storage cost",
+          "Mean time to isolate root cause",
+          "Pep 8 style compliance and pytest coverage"
         ],
-        "correct_answer": "Option A for question 9",
-        "explanation": "This is the explanation for question 9."
-      },
-      {
-        "id": "DIAG_EASY_010",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Diagnostics benefit software development? Question #10",
+        "correct_answer": "Mean time to isolate root cause",
+        "explanation": "Mean time to isolate root cause is a standard indicator used to assess System Diagnostics.",
         "keywords": [
           "diagnostics",
-          "basic",
-          "fundamental"
+          "metrics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DIAG_EASY_011",
+        "id": "TECH_DIAGNOSTICS_EASY_06",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "How does Diagnostics benefit software development? Question #11",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When starting a task involving System Diagnostics, what should you prioritize first?",
         "options": [
-          "Option A for question 11",
-          "Option B for question 11",
-          "Option C for question 11",
-          "Option D for question 11"
+          "Replacing Logs, Ping/Traceroute, Profiling, and Divide-and-Conquer with unverified manual guesswork",
+          "Applying random changes without checking requirements or inputs",
+          "Understanding reproducing the fault, checking recent changes, and isolating variables one by one and applying changing only one variable at a time when verifying a diagnostic hypothesis",
+          "Skipping validation and ignoring mean time to isolate root cause"
         ],
-        "correct_answer": "Option A for question 11",
-        "explanation": "This is the explanation for question 11."
-      },
-      {
-        "id": "DIAG_EASY_012",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Diagnostics? Question #12",
+        "correct_answer": "Understanding reproducing the fault, checking recent changes, and isolating variables one by one and applying changing only one variable at a time when verifying a diagnostic hypothesis",
+        "explanation": "Effective work in System Diagnostics starts with understanding reproducing the fault, checking recent changes, and isolating variables one by one and following changing only one variable at a time when verifying a diagnostic hypothesis.",
         "keywords": [
           "diagnostics",
-          "basic",
-          "fundamental"
+          "getting-started"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DIAG_EASY_013",
+        "id": "TECH_DIAGNOSTICS_EASY_07",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the basic concept of Diagnostics? Question #13",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "In a team setting, why is System Diagnostics valuable?",
         "options": [
-          "Option A for question 13",
-          "Option B for question 13",
-          "Option C for question 13",
-          "Option D for question 13"
+          "It eliminates the need for any communication or documentation",
+          "It replaces all testing, verification, and peer review",
+          "It guarantees zero planning is ever required on a project",
+          "It directly supports isolating root causes of hardware, network, or software failures systematically"
         ],
-        "correct_answer": "Option A for question 13",
-        "explanation": "This is the explanation for question 13."
-      },
-      {
-        "id": "DIAG_EASY_014",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Diagnostics? Question #14",
+        "correct_answer": "It directly supports isolating root causes of hardware, network, or software failures systematically",
+        "explanation": "Teams rely on System Diagnostics specifically because it enables isolating root causes of hardware, network, or software failures systematically.",
         "keywords": [
           "diagnostics",
-          "basic",
-          "fundamental"
+          "team-value"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DIAG_EASY_015",
+        "id": "TECH_DIAGNOSTICS_EASY_08",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "In which scenario would you typically use Diagnostics? Question #15",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which statement accurately describes a basic building block of System Diagnostics?",
         "options": [
-          "Option A for question 15",
-          "Option B for question 15",
-          "Option C for question 15",
-          "Option D for question 15"
+          "It combines Logs, Ping/Traceroute, Profiling, and Divide-and-Conquer to achieve isolating root causes of hardware, network, or software failures systematically",
+          "It operates without any structured rules, inputs, or feedback",
+          "It avoids Logs, Ping/Traceroute, Profiling, and Divide-and-Conquer completely in favor of undocumented shortcuts",
+          "It is only useful when mean time to isolate root cause is completely ignored"
         ],
-        "correct_answer": "Option A for question 15",
-        "explanation": "This is the explanation for question 15."
-      },
-      {
-        "id": "DIAG_EASY_016",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Diagnostics? Question #16",
+        "correct_answer": "It combines Logs, Ping/Traceroute, Profiling, and Divide-and-Conquer to achieve isolating root causes of hardware, network, or software failures systematically",
+        "explanation": "System Diagnostics uses Logs, Ping/Traceroute, Profiling, and Divide-and-Conquer in a structured way to achieve isolating root causes of hardware, network, or software failures systematically.",
         "keywords": [
           "diagnostics",
-          "basic",
-          "fundamental"
+          "building-blocks"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DIAG_EASY_017",
+        "id": "TECH_DIAGNOSTICS_EASY_09",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What does Diagnostics stand for? Question #17",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What indicates a healthy baseline implementation of System Diagnostics?",
         "options": [
-          "Option A for question 17",
-          "Option B for question 17",
-          "Option C for question 17",
-          "Option D for question 17"
+          "Consistent use of changing only one variable at a time when verifying a diagnostic hypothesis with positive mean time to isolate root cause",
+          "Leaving configurations and expectations undocumented",
+          "Frequent ad-hoc fixes without tracking root causes",
+          "Bypassing quality checks to rush initial delivery"
         ],
-        "correct_answer": "Option A for question 17",
-        "explanation": "This is the explanation for question 17."
-      },
-      {
-        "id": "DIAG_EASY_018",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Diagnostics benefit software development? Question #18",
+        "correct_answer": "Consistent use of changing only one variable at a time when verifying a diagnostic hypothesis with positive mean time to isolate root cause",
+        "explanation": "A strong baseline in System Diagnostics demonstrates changing only one variable at a time when verifying a diagnostic hypothesis and healthy mean time to isolate root cause.",
         "keywords": [
           "diagnostics",
-          "basic",
-          "fundamental"
+          "baseline"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DIAG_EASY_019",
+        "id": "TECH_DIAGNOSTICS_EASY_10",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the basic concept of Diagnostics? Question #19",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which of the following would be considered a common beginner mistake in System Diagnostics?",
         "options": [
-          "Option A for question 19",
-          "Option B for question 19",
-          "Option C for question 19",
-          "Option D for question 19"
+          "Aligning deliverables with isolating root causes of hardware, network, or software failures systematically",
+          "Neglecting reproducing the fault, checking recent changes, and isolating variables one by one and failing to apply changing only one variable at a time when verifying a diagnostic hypothesis",
+          "Monitoring mean time to isolate root cause to confirm outcomes",
+          "Carefully utilizing Logs, Ping/Traceroute, Profiling, and Divide-and-Conquer according to established standards"
         ],
-        "correct_answer": "Option A for question 19",
-        "explanation": "This is the explanation for question 19."
-      },
-      {
-        "id": "DIAG_EASY_020",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Diagnostics? Question #20",
+        "correct_answer": "Neglecting reproducing the fault, checking recent changes, and isolating variables one by one and failing to apply changing only one variable at a time when verifying a diagnostic hypothesis",
+        "explanation": "Beginners often overlook reproducing the fault, checking recent changes, and isolating variables one by one or skip changing only one variable at a time when verifying a diagnostic hypothesis, causing preventable errors.",
         "keywords": [
           "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_EASY_021",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Diagnostics? Question #21",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 21",
-          "Option B for question 21",
-          "Option C for question 21",
-          "Option D for question 21"
-        ],
-        "correct_answer": "Option A for question 21",
-        "explanation": "This is the explanation for question 21."
-      },
-      {
-        "id": "DIAG_EASY_022",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Diagnostics? Question #22",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_EASY_023",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Diagnostics? Question #23",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 23",
-          "Option B for question 23",
-          "Option C for question 23",
-          "Option D for question 23"
-        ],
-        "correct_answer": "Option A for question 23",
-        "explanation": "This is the explanation for question 23."
-      },
-      {
-        "id": "DIAG_EASY_024",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Diagnostics? Question #24",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_EASY_025",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Diagnostics? Question #25",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 25",
-          "Option B for question 25",
-          "Option C for question 25",
-          "Option D for question 25"
-        ],
-        "correct_answer": "Option A for question 25",
-        "explanation": "This is the explanation for question 25."
-      },
-      {
-        "id": "DIAG_EASY_026",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Diagnostics? Question #26",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_EASY_027",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Diagnostics? Question #27",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 27",
-          "Option B for question 27",
-          "Option C for question 27",
-          "Option D for question 27"
-        ],
-        "correct_answer": "Option A for question 27",
-        "explanation": "This is the explanation for question 27."
-      },
-      {
-        "id": "DIAG_EASY_028",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Diagnostics? Question #28",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_EASY_029",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Diagnostics? Question #29",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 29",
-          "Option B for question 29",
-          "Option C for question 29",
-          "Option D for question 29"
-        ],
-        "correct_answer": "Option A for question 29",
-        "explanation": "This is the explanation for question 29."
-      },
-      {
-        "id": "DIAG_EASY_030",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Diagnostics? Question #30",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_EASY_031",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Diagnostics? Question #31",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 31",
-          "Option B for question 31",
-          "Option C for question 31",
-          "Option D for question 31"
-        ],
-        "correct_answer": "Option A for question 31",
-        "explanation": "This is the explanation for question 31."
-      },
-      {
-        "id": "DIAG_EASY_032",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Diagnostics? Question #32",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_EASY_033",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Diagnostics? Question #33",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 33",
-          "Option B for question 33",
-          "Option C for question 33",
-          "Option D for question 33"
-        ],
-        "correct_answer": "Option A for question 33",
-        "explanation": "This is the explanation for question 33."
-      },
-      {
-        "id": "DIAG_EASY_034",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Diagnostics? Question #34",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_EASY_035",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Diagnostics? Question #35",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 35",
-          "Option B for question 35",
-          "Option C for question 35",
-          "Option D for question 35"
-        ],
-        "correct_answer": "Option A for question 35",
-        "explanation": "This is the explanation for question 35."
-      },
-      {
-        "id": "DIAG_EASY_036",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Diagnostics benefit software development? Question #36",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_EASY_037",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Diagnostics? Question #37",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 37",
-          "Option B for question 37",
-          "Option C for question 37",
-          "Option D for question 37"
-        ],
-        "correct_answer": "Option A for question 37",
-        "explanation": "This is the explanation for question 37."
-      },
-      {
-        "id": "DIAG_EASY_038",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Diagnostics? Question #38",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_EASY_039",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Diagnostics? Question #39",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 39",
-          "Option B for question 39",
-          "Option C for question 39",
-          "Option D for question 39"
-        ],
-        "correct_answer": "Option A for question 39",
-        "explanation": "This is the explanation for question 39."
-      },
-      {
-        "id": "DIAG_EASY_040",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Diagnostics? Question #40",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_EASY_041",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Diagnostics? Question #41",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 41",
-          "Option B for question 41",
-          "Option C for question 41",
-          "Option D for question 41"
-        ],
-        "correct_answer": "Option A for question 41",
-        "explanation": "This is the explanation for question 41."
-      },
-      {
-        "id": "DIAG_EASY_042",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Diagnostics? Question #42",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_EASY_043",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Diagnostics? Question #43",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 43",
-          "Option B for question 43",
-          "Option C for question 43",
-          "Option D for question 43"
-        ],
-        "correct_answer": "Option A for question 43",
-        "explanation": "This is the explanation for question 43."
-      },
-      {
-        "id": "DIAG_EASY_044",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Diagnostics? Question #44",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_EASY_045",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Diagnostics? Question #45",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 45",
-          "Option B for question 45",
-          "Option C for question 45",
-          "Option D for question 45"
-        ],
-        "correct_answer": "Option A for question 45",
-        "explanation": "This is the explanation for question 45."
-      },
-      {
-        "id": "DIAG_EASY_046",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Diagnostics? Question #46",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_EASY_047",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Diagnostics? Question #47",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 47",
-          "Option B for question 47",
-          "Option C for question 47",
-          "Option D for question 47"
-        ],
-        "correct_answer": "Option A for question 47",
-        "explanation": "This is the explanation for question 47."
-      },
-      {
-        "id": "DIAG_EASY_048",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Diagnostics? Question #48",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_EASY_049",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Diagnostics? Question #49",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 49",
-          "Option B for question 49",
-          "Option C for question 49",
-          "Option D for question 49"
-        ],
-        "correct_answer": "Option A for question 49",
-        "explanation": "This is the explanation for question 49."
-      },
-      {
-        "id": "DIAG_EASY_050",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Diagnostics? Question #50",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_EASY_051",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Diagnostics? Question #51",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 51",
-          "Option B for question 51",
-          "Option C for question 51",
-          "Option D for question 51"
-        ],
-        "correct_answer": "Option A for question 51",
-        "explanation": "This is the explanation for question 51."
-      },
-      {
-        "id": "DIAG_EASY_052",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Diagnostics? Question #52",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_EASY_053",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Diagnostics benefit software development? Question #53",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 53",
-          "Option B for question 53",
-          "Option C for question 53",
-          "Option D for question 53"
-        ],
-        "correct_answer": "Option A for question 53",
-        "explanation": "This is the explanation for question 53."
-      },
-      {
-        "id": "DIAG_EASY_054",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Diagnostics? Question #54",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_EASY_055",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Diagnostics? Question #55",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 55",
-          "Option B for question 55",
-          "Option C for question 55",
-          "Option D for question 55"
-        ],
-        "correct_answer": "Option A for question 55",
-        "explanation": "This is the explanation for question 55."
-      },
-      {
-        "id": "DIAG_EASY_056",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Diagnostics stand for? Question #56",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_EASY_057",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Diagnostics? Question #57",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 57",
-          "Option B for question 57",
-          "Option C for question 57",
-          "Option D for question 57"
-        ],
-        "correct_answer": "Option A for question 57",
-        "explanation": "This is the explanation for question 57."
-      },
-      {
-        "id": "DIAG_EASY_058",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Diagnostics? Question #58",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_EASY_059",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Diagnostics? Question #59",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 59",
-          "Option B for question 59",
-          "Option C for question 59",
-          "Option D for question 59"
-        ],
-        "correct_answer": "Option A for question 59",
-        "explanation": "This is the explanation for question 59."
-      },
-      {
-        "id": "DIAG_EASY_060",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Diagnostics? Question #60",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_EASY_061",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Diagnostics? Question #61",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 61",
-          "Option B for question 61",
-          "Option C for question 61",
-          "Option D for question 61"
-        ],
-        "correct_answer": "Option A for question 61",
-        "explanation": "This is the explanation for question 61."
-      },
-      {
-        "id": "DIAG_EASY_062",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Diagnostics? Question #62",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_EASY_063",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Diagnostics? Question #63",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 63",
-          "Option B for question 63",
-          "Option C for question 63",
-          "Option D for question 63"
-        ],
-        "correct_answer": "Option A for question 63",
-        "explanation": "This is the explanation for question 63."
-      },
-      {
-        "id": "DIAG_EASY_064",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Diagnostics? Question #64",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_EASY_065",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Diagnostics? Question #65",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 65",
-          "Option B for question 65",
-          "Option C for question 65",
-          "Option D for question 65"
-        ],
-        "correct_answer": "Option A for question 65",
-        "explanation": "This is the explanation for question 65."
-      },
-      {
-        "id": "DIAG_EASY_066",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Diagnostics benefit software development? Question #66",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_EASY_067",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Diagnostics benefit software development? Question #67",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 67",
-          "Option B for question 67",
-          "Option C for question 67",
-          "Option D for question 67"
-        ],
-        "correct_answer": "Option A for question 67",
-        "explanation": "This is the explanation for question 67."
-      },
-      {
-        "id": "DIAG_EASY_068",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Diagnostics? Question #68",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_EASY_069",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Diagnostics benefit software development? Question #69",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 69",
-          "Option B for question 69",
-          "Option C for question 69",
-          "Option D for question 69"
-        ],
-        "correct_answer": "Option A for question 69",
-        "explanation": "This is the explanation for question 69."
-      },
-      {
-        "id": "DIAG_EASY_070",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Diagnostics? Question #70",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_EASY_071",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Diagnostics? Question #71",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 71",
-          "Option B for question 71",
-          "Option C for question 71",
-          "Option D for question 71"
-        ],
-        "correct_answer": "Option A for question 71",
-        "explanation": "This is the explanation for question 71."
-      },
-      {
-        "id": "DIAG_EASY_072",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Diagnostics? Question #72",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_EASY_073",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Diagnostics stand for? Question #73",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 73",
-          "Option B for question 73",
-          "Option C for question 73",
-          "Option D for question 73"
-        ],
-        "correct_answer": "Option A for question 73",
-        "explanation": "This is the explanation for question 73."
-      },
-      {
-        "id": "DIAG_EASY_074",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Diagnostics? Question #74",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_EASY_075",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Diagnostics? Question #75",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 75",
-          "Option B for question 75",
-          "Option C for question 75",
-          "Option D for question 75"
-        ],
-        "correct_answer": "Option A for question 75",
-        "explanation": "This is the explanation for question 75."
-      },
-      {
-        "id": "DIAG_EASY_076",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Diagnostics? Question #76",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_EASY_077",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Diagnostics stand for? Question #77",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 77",
-          "Option B for question 77",
-          "Option C for question 77",
-          "Option D for question 77"
-        ],
-        "correct_answer": "Option A for question 77",
-        "explanation": "This is the explanation for question 77."
-      },
-      {
-        "id": "DIAG_EASY_078",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Diagnostics? Question #78",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_EASY_079",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Diagnostics stand for? Question #79",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 79",
-          "Option B for question 79",
-          "Option C for question 79",
-          "Option D for question 79"
-        ],
-        "correct_answer": "Option A for question 79",
-        "explanation": "This is the explanation for question 79."
-      },
-      {
-        "id": "DIAG_EASY_080",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Diagnostics? Question #80",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_EASY_081",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Diagnostics? Question #81",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 81",
-          "Option B for question 81",
-          "Option C for question 81",
-          "Option D for question 81"
-        ],
-        "correct_answer": "Option A for question 81",
-        "explanation": "This is the explanation for question 81."
-      },
-      {
-        "id": "DIAG_EASY_082",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Diagnostics? Question #82",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_EASY_083",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Diagnostics? Question #83",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 83",
-          "Option B for question 83",
-          "Option C for question 83",
-          "Option D for question 83"
-        ],
-        "correct_answer": "Option A for question 83",
-        "explanation": "This is the explanation for question 83."
-      },
-      {
-        "id": "DIAG_EASY_084",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Diagnostics? Question #84",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_EASY_085",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Diagnostics stand for? Question #85",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 85",
-          "Option B for question 85",
-          "Option C for question 85",
-          "Option D for question 85"
-        ],
-        "correct_answer": "Option A for question 85",
-        "explanation": "This is the explanation for question 85."
-      },
-      {
-        "id": "DIAG_EASY_086",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Diagnostics benefit software development? Question #86",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_EASY_087",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Diagnostics? Question #87",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 87",
-          "Option B for question 87",
-          "Option C for question 87",
-          "Option D for question 87"
-        ],
-        "correct_answer": "Option A for question 87",
-        "explanation": "This is the explanation for question 87."
-      },
-      {
-        "id": "DIAG_EASY_088",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Diagnostics? Question #88",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_EASY_089",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Diagnostics? Question #89",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 89",
-          "Option B for question 89",
-          "Option C for question 89",
-          "Option D for question 89"
-        ],
-        "correct_answer": "Option A for question 89",
-        "explanation": "This is the explanation for question 89."
-      },
-      {
-        "id": "DIAG_EASY_090",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Diagnostics? Question #90",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_EASY_091",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Diagnostics? Question #91",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 91",
-          "Option B for question 91",
-          "Option C for question 91",
-          "Option D for question 91"
-        ],
-        "correct_answer": "Option A for question 91",
-        "explanation": "This is the explanation for question 91."
-      },
-      {
-        "id": "DIAG_EASY_092",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Diagnostics? Question #92",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_EASY_093",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Diagnostics? Question #93",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 93",
-          "Option B for question 93",
-          "Option C for question 93",
-          "Option D for question 93"
-        ],
-        "correct_answer": "Option A for question 93",
-        "explanation": "This is the explanation for question 93."
-      },
-      {
-        "id": "DIAG_EASY_094",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Diagnostics? Question #94",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_EASY_095",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Diagnostics benefit software development? Question #95",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 95",
-          "Option B for question 95",
-          "Option C for question 95",
-          "Option D for question 95"
-        ],
-        "correct_answer": "Option A for question 95",
-        "explanation": "This is the explanation for question 95."
-      },
-      {
-        "id": "DIAG_EASY_096",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Diagnostics? Question #96",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_EASY_097",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Diagnostics benefit software development? Question #97",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 97",
-          "Option B for question 97",
-          "Option C for question 97",
-          "Option D for question 97"
-        ],
-        "correct_answer": "Option A for question 97",
-        "explanation": "This is the explanation for question 97."
-      },
-      {
-        "id": "DIAG_EASY_098",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Diagnostics? Question #98",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_EASY_099",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Diagnostics? Question #99",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 99",
-          "Option B for question 99",
-          "Option C for question 99",
-          "Option D for question 99"
-        ],
-        "correct_answer": "Option A for question 99",
-        "explanation": "This is the explanation for question 99."
-      },
-      {
-        "id": "DIAG_EASY_100",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Diagnostics? Question #100",
-        "keywords": [
-          "diagnostics",
-          "basic",
-          "fundamental"
+          "mistakes"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -1707,1701 +211,202 @@
     ],
     "medium": [
       {
-        "id": "DIAG_MEDIUM_001",
+        "id": "TECH_DIAGNOSTICS_MED_01",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "When should you use Diagnostics in a project? Question #1",
+        "question": "Which intermediate technique or mechanism is essential for effective System Diagnostics?",
+        "options": [
+          "Artifact caching, environment promotion (dev/staging/prod), and rollback automation",
+          "Correlating system metrics, stack traces, and network captures during intermittent faults",
+          "Where-object, select-object, error handling (try/catch), and remote sessions (winrm)",
+          "Schema transformation, idempotent webhook consumers, and retry with exponential backoff"
+        ],
+        "correct_answer": "Correlating system metrics, stack traces, and network captures during intermittent faults",
+        "explanation": "At an intermediate level, System Diagnostics requires mastering correlating system metrics, stack traces, and network captures during intermittent faults.",
         "keywords": [
           "diagnostics",
           "intermediate",
-          "application"
+          "technique"
         ],
         "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 1",
-          "Option B for medium question 1",
-          "Option C for medium question 1",
-          "Option D for medium question 1"
-        ],
-        "correct_answer": "Option B for medium question 1",
-        "explanation": "This is the explanation for medium question 1."
+        "round_type": "mcq"
       },
       {
-        "id": "DIAG_MEDIUM_002",
-        "type": "open",
+        "id": "TECH_DIAGNOSTICS_MED_02",
+        "type": "mcq",
         "difficulty": "medium",
-        "question": "How would you implement Diagnostics in a real-world scenario? Question #2",
+        "question": "When applying System Diagnostics to a real project, how does correlating system metrics help?",
+        "options": [
+          "It intentionally increases complexity with no measurable benefit",
+          "It improves reliability and supports isolating root causes of hardware, network, or software failures systematically",
+          "It prevents other team members from reviewing your work",
+          "It removes the need to measure mean time to isolate root cause"
+        ],
+        "correct_answer": "It improves reliability and supports isolating root causes of hardware, network, or software failures systematically",
+        "explanation": "Using correlating system metrics strengthens execution and directly supports isolating root causes of hardware, network, or software failures systematically.",
         "keywords": [
           "diagnostics",
-          "intermediate",
           "application"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DIAG_MEDIUM_003",
+        "id": "TECH_DIAGNOSTICS_MED_03",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What best practices should be followed for Diagnostics? Question #3",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "If quality drops during a System Diagnostics workflow, what is the most effective diagnostic step?",
         "options": [
-          "Option A for medium question 3",
-          "Option B for medium question 3",
-          "Option C for medium question 3",
-          "Option D for medium question 3"
+          "Review how Logs, Ping/Traceroute, Profiling, and Divide-and-Conquer are applied and verify mean time to isolate root cause",
+          "Disable logging and metrics to speed up execution",
+          "Proceed to final delivery without investigating the cause",
+          "Ignore edge cases since they rarely occur in testing"
         ],
-        "correct_answer": "Option B for medium question 3",
-        "explanation": "This is the explanation for medium question 3."
-      },
-      {
-        "id": "DIAG_MEDIUM_004",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Diagnostics? Question #4",
+        "correct_answer": "Review how Logs, Ping/Traceroute, Profiling, and Divide-and-Conquer are applied and verify mean time to isolate root cause",
+        "explanation": "Checking Logs, Ping/Traceroute, Profiling, and Divide-and-Conquer usage and mean time to isolate root cause quickly isolates where System Diagnostics is failing.",
         "keywords": [
           "diagnostics",
-          "intermediate",
-          "application"
+          "diagnostics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DIAG_MEDIUM_005",
+        "id": "TECH_DIAGNOSTICS_MED_04",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "In what situations should Diagnostics be avoided? Question #5",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "How do Logs, Ping/Traceroute, Profiling, and Divide-and-Conquer relate to correlating system metrics in System Diagnostics?",
         "options": [
-          "Option A for medium question 5",
-          "Option B for medium question 5",
-          "Option C for medium question 5",
-          "Option D for medium question 5"
+          "They are mutually exclusive and cannot be used together",
+          "Neither has any impact on project outcomes",
+          "Logs, Ping/Traceroute, Profiling, and Divide-and-Conquer provide the concrete foundation for executing correlating system metrics",
+          "Logs, Ping/Traceroute, Profiling, and Divide-and-Conquer only apply after correlating system metrics is removed"
         ],
-        "correct_answer": "Option B for medium question 5",
-        "explanation": "This is the explanation for medium question 5."
-      },
-      {
-        "id": "DIAG_MEDIUM_006",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Diagnostics? Question #6",
+        "correct_answer": "Logs, Ping/Traceroute, Profiling, and Divide-and-Conquer provide the concrete foundation for executing correlating system metrics",
+        "explanation": "Practitioners use Logs, Ping/Traceroute, Profiling, and Divide-and-Conquer to implement correlating system metrics effectively.",
         "keywords": [
           "diagnostics",
-          "intermediate",
-          "application"
+          "integration"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DIAG_MEDIUM_007",
+        "id": "TECH_DIAGNOSTICS_MED_05",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "When should you use Diagnostics in a project? Question #7",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which approach best prevents recurring mistakes in System Diagnostics?",
         "options": [
-          "Option A for medium question 7",
-          "Option B for medium question 7",
-          "Option C for medium question 7",
-          "Option D for medium question 7"
+          "Making undocumented changes directly in final deliverables",
+          "Relying solely on memory during high-pressure deadlines",
+          "Standardizing changing only one variable at a time when verifying a diagnostic hypothesis and tracking mean time to isolate root cause consistently",
+          "Skipping peer review whenever timelines are tight"
         ],
-        "correct_answer": "Option B for medium question 7",
-        "explanation": "This is the explanation for medium question 7."
-      },
-      {
-        "id": "DIAG_MEDIUM_008",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Diagnostics compare to alternative approaches? Question #8",
+        "correct_answer": "Standardizing changing only one variable at a time when verifying a diagnostic hypothesis and tracking mean time to isolate root cause consistently",
+        "explanation": "Consistent changing only one variable at a time when verifying a diagnostic hypothesis paired with mean time to isolate root cause tracking prevents repeat defects.",
         "keywords": [
           "diagnostics",
-          "intermediate",
-          "application"
+          "quality"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DIAG_MEDIUM_009",
+        "id": "TECH_DIAGNOSTICS_MED_06",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Diagnostics integrate with other technologies? Question #9",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which scenario shows proper intermediate mastery of System Diagnostics?",
         "options": [
-          "Option A for medium question 9",
-          "Option B for medium question 9",
-          "Option C for medium question 9",
-          "Option D for medium question 9"
+          "Optimizing vanity outputs while ignoring core stakeholder needs",
+          "Applying correlating system metrics, stack traces, and network captures during intermittent faults while upholding changing only one variable at a time when verifying a diagnostic hypothesis",
+          "Copying unverified templates without adapting them to requirements",
+          "Working in isolation without validating assumptions"
         ],
-        "correct_answer": "Option B for medium question 9",
-        "explanation": "This is the explanation for medium question 9."
-      },
-      {
-        "id": "DIAG_MEDIUM_010",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Diagnostics in a real-world scenario? Question #10",
+        "correct_answer": "Applying correlating system metrics, stack traces, and network captures during intermittent faults while upholding changing only one variable at a time when verifying a diagnostic hypothesis",
+        "explanation": "Intermediate proficiency combines correlating system metrics, stack traces, and network captures during intermittent faults with changing only one variable at a time when verifying a diagnostic hypothesis.",
         "keywords": [
           "diagnostics",
-          "intermediate",
-          "application"
+          "mastery"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DIAG_MEDIUM_011",
+        "id": "TECH_DIAGNOSTICS_MED_07",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the performance considerations for Diagnostics? Question #11",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When scaling System Diagnostics across a growing team, what becomes most critical?",
         "options": [
-          "Option A for medium question 11",
-          "Option B for medium question 11",
-          "Option C for medium question 11",
-          "Option D for medium question 11"
+          "Allowing every team member to invent incompatible conventions",
+          "Removing all automated or peer verification steps",
+          "Clear standards around reproducing the fault, checking recent changes, and isolating variables one by one and changing only one variable at a time when verifying a diagnostic hypothesis",
+          "Hiding {metric} results from contributors"
         ],
-        "correct_answer": "Option B for medium question 11",
-        "explanation": "This is the explanation for medium question 11."
-      },
-      {
-        "id": "DIAG_MEDIUM_012",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Diagnostics in a real-world scenario? Question #12",
+        "correct_answer": "Clear standards around reproducing the fault, checking recent changes, and isolating variables one by one and changing only one variable at a time when verifying a diagnostic hypothesis",
+        "explanation": "Scaling System Diagnostics depends on shared standards for reproducing the fault, checking recent changes, and isolating variables one by one and changing only one variable at a time when verifying a diagnostic hypothesis.",
         "keywords": [
           "diagnostics",
-          "intermediate",
-          "application"
+          "scaling"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DIAG_MEDIUM_013",
+        "id": "TECH_DIAGNOSTICS_MED_08",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are common pitfalls when using Diagnostics? Question #13",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "During a review of System Diagnostics deliverables, which question is most important to ask?",
         "options": [
-          "Option A for medium question 13",
-          "Option B for medium question 13",
-          "Option C for medium question 13",
-          "Option D for medium question 13"
+          "Which verification steps can be skipped permanently?",
+          "How can we avoid documenting the rationale behind key choices?",
+          "Does this satisfy changing only one variable at a time when verifying a diagnostic hypothesis and measurably improve mean time to isolate root cause?",
+          "Can we ship this without checking edge cases or requirements?"
         ],
-        "correct_answer": "Option B for medium question 13",
-        "explanation": "This is the explanation for medium question 13."
-      },
-      {
-        "id": "DIAG_MEDIUM_014",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Diagnostics compare to alternative approaches? Question #14",
+        "correct_answer": "Does this satisfy changing only one variable at a time when verifying a diagnostic hypothesis and measurably improve mean time to isolate root cause?",
+        "explanation": "Effective reviews verify adherence to changing only one variable at a time when verifying a diagnostic hypothesis and impact on mean time to isolate root cause.",
         "keywords": [
           "diagnostics",
-          "intermediate",
-          "application"
+          "review"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DIAG_MEDIUM_015",
+        "id": "TECH_DIAGNOSTICS_MED_09",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the key challenges when working with Diagnostics? Question #15",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which trade-off must practitioners manage regularly in System Diagnostics?",
         "options": [
-          "Option A for medium question 15",
-          "Option B for medium question 15",
-          "Option C for medium question 15",
-          "Option D for medium question 15"
+          "Choosing between accurate results and complete guesswork",
+          "Deciding whether to track any requirements at all",
+          "Avoiding all collaboration with adjacent roles",
+          "Balancing delivery speed against changing only one variable at a time when verifying a diagnostic hypothesis and mean time to isolate root cause"
         ],
-        "correct_answer": "Option B for medium question 15",
-        "explanation": "This is the explanation for medium question 15."
-      },
-      {
-        "id": "DIAG_MEDIUM_016",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Diagnostics? Question #16",
+        "correct_answer": "Balancing delivery speed against changing only one variable at a time when verifying a diagnostic hypothesis and mean time to isolate root cause",
+        "explanation": "Real-world System Diagnostics requires balancing speed with changing only one variable at a time when verifying a diagnostic hypothesis and strong mean time to isolate root cause.",
         "keywords": [
           "diagnostics",
-          "intermediate",
-          "application"
+          "tradeoffs"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DIAG_MEDIUM_017",
+        "id": "TECH_DIAGNOSTICS_MED_10",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How would you implement Diagnostics in a real-world scenario? Question #17",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What distinguishes an intermediate System Diagnostics practitioner from a beginner?",
         "options": [
-          "Option A for medium question 17",
-          "Option B for medium question 17",
-          "Option C for medium question 17",
-          "Option D for medium question 17"
+          "Fluency with correlating system metrics, stack traces, and network captures during intermittent faults and proactive handling of edge cases",
+          "Applying one rigid template regardless of context",
+          "Memorizing buzzwords without applying them to real workflows",
+          "Avoiding feedback so work appears complete faster"
         ],
-        "correct_answer": "Option B for medium question 17",
-        "explanation": "This is the explanation for medium question 17."
-      },
-      {
-        "id": "DIAG_MEDIUM_018",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Diagnostics? Question #18",
+        "correct_answer": "Fluency with correlating system metrics, stack traces, and network captures during intermittent faults and proactive handling of edge cases",
+        "explanation": "Intermediate practitioners apply correlating system metrics, stack traces, and network captures during intermittent faults thoughtfully to handle real-world edge cases.",
         "keywords": [
           "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_MEDIUM_019",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Diagnostics? Question #19",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 19",
-          "Option B for medium question 19",
-          "Option C for medium question 19",
-          "Option D for medium question 19"
-        ],
-        "correct_answer": "Option B for medium question 19",
-        "explanation": "This is the explanation for medium question 19."
-      },
-      {
-        "id": "DIAG_MEDIUM_020",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Diagnostics in a real-world scenario? Question #20",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_MEDIUM_021",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Diagnostics in a project? Question #21",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 21",
-          "Option B for medium question 21",
-          "Option C for medium question 21",
-          "Option D for medium question 21"
-        ],
-        "correct_answer": "Option B for medium question 21",
-        "explanation": "This is the explanation for medium question 21."
-      },
-      {
-        "id": "DIAG_MEDIUM_022",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Diagnostics? Question #22",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_MEDIUM_023",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Diagnostics compare to alternative approaches? Question #23",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 23",
-          "Option B for medium question 23",
-          "Option C for medium question 23",
-          "Option D for medium question 23"
-        ],
-        "correct_answer": "Option B for medium question 23",
-        "explanation": "This is the explanation for medium question 23."
-      },
-      {
-        "id": "DIAG_MEDIUM_024",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Diagnostics for better results? Question #24",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_MEDIUM_025",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Diagnostics in a project? Question #25",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 25",
-          "Option B for medium question 25",
-          "Option C for medium question 25",
-          "Option D for medium question 25"
-        ],
-        "correct_answer": "Option B for medium question 25",
-        "explanation": "This is the explanation for medium question 25."
-      },
-      {
-        "id": "DIAG_MEDIUM_026",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Diagnostics for better results? Question #26",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_MEDIUM_027",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Diagnostics? Question #27",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 27",
-          "Option B for medium question 27",
-          "Option C for medium question 27",
-          "Option D for medium question 27"
-        ],
-        "correct_answer": "Option B for medium question 27",
-        "explanation": "This is the explanation for medium question 27."
-      },
-      {
-        "id": "DIAG_MEDIUM_028",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Diagnostics integrate with other technologies? Question #28",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_MEDIUM_029",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Diagnostics compare to alternative approaches? Question #29",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 29",
-          "Option B for medium question 29",
-          "Option C for medium question 29",
-          "Option D for medium question 29"
-        ],
-        "correct_answer": "Option B for medium question 29",
-        "explanation": "This is the explanation for medium question 29."
-      },
-      {
-        "id": "DIAG_MEDIUM_030",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Diagnostics? Question #30",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_MEDIUM_031",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Diagnostics? Question #31",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 31",
-          "Option B for medium question 31",
-          "Option C for medium question 31",
-          "Option D for medium question 31"
-        ],
-        "correct_answer": "Option B for medium question 31",
-        "explanation": "This is the explanation for medium question 31."
-      },
-      {
-        "id": "DIAG_MEDIUM_032",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Diagnostics? Question #32",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_MEDIUM_033",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Diagnostics? Question #33",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 33",
-          "Option B for medium question 33",
-          "Option C for medium question 33",
-          "Option D for medium question 33"
-        ],
-        "correct_answer": "Option B for medium question 33",
-        "explanation": "This is the explanation for medium question 33."
-      },
-      {
-        "id": "DIAG_MEDIUM_034",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Diagnostics? Question #34",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_MEDIUM_035",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Diagnostics? Question #35",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 35",
-          "Option B for medium question 35",
-          "Option C for medium question 35",
-          "Option D for medium question 35"
-        ],
-        "correct_answer": "Option B for medium question 35",
-        "explanation": "This is the explanation for medium question 35."
-      },
-      {
-        "id": "DIAG_MEDIUM_036",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Diagnostics? Question #36",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_MEDIUM_037",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Diagnostics for better results? Question #37",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 37",
-          "Option B for medium question 37",
-          "Option C for medium question 37",
-          "Option D for medium question 37"
-        ],
-        "correct_answer": "Option B for medium question 37",
-        "explanation": "This is the explanation for medium question 37."
-      },
-      {
-        "id": "DIAG_MEDIUM_038",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Diagnostics in a project? Question #38",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_MEDIUM_039",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Diagnostics compare to alternative approaches? Question #39",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 39",
-          "Option B for medium question 39",
-          "Option C for medium question 39",
-          "Option D for medium question 39"
-        ],
-        "correct_answer": "Option B for medium question 39",
-        "explanation": "This is the explanation for medium question 39."
-      },
-      {
-        "id": "DIAG_MEDIUM_040",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Diagnostics in a project? Question #40",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_MEDIUM_041",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Diagnostics compare to alternative approaches? Question #41",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 41",
-          "Option B for medium question 41",
-          "Option C for medium question 41",
-          "Option D for medium question 41"
-        ],
-        "correct_answer": "Option B for medium question 41",
-        "explanation": "This is the explanation for medium question 41."
-      },
-      {
-        "id": "DIAG_MEDIUM_042",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Diagnostics? Question #42",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_MEDIUM_043",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Diagnostics in a real-world scenario? Question #43",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 43",
-          "Option B for medium question 43",
-          "Option C for medium question 43",
-          "Option D for medium question 43"
-        ],
-        "correct_answer": "Option B for medium question 43",
-        "explanation": "This is the explanation for medium question 43."
-      },
-      {
-        "id": "DIAG_MEDIUM_044",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Diagnostics? Question #44",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_MEDIUM_045",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Diagnostics? Question #45",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 45",
-          "Option B for medium question 45",
-          "Option C for medium question 45",
-          "Option D for medium question 45"
-        ],
-        "correct_answer": "Option B for medium question 45",
-        "explanation": "This is the explanation for medium question 45."
-      },
-      {
-        "id": "DIAG_MEDIUM_046",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Diagnostics? Question #46",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_MEDIUM_047",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Diagnostics in a project? Question #47",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 47",
-          "Option B for medium question 47",
-          "Option C for medium question 47",
-          "Option D for medium question 47"
-        ],
-        "correct_answer": "Option B for medium question 47",
-        "explanation": "This is the explanation for medium question 47."
-      },
-      {
-        "id": "DIAG_MEDIUM_048",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Diagnostics? Question #48",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_MEDIUM_049",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Diagnostics? Question #49",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 49",
-          "Option B for medium question 49",
-          "Option C for medium question 49",
-          "Option D for medium question 49"
-        ],
-        "correct_answer": "Option B for medium question 49",
-        "explanation": "This is the explanation for medium question 49."
-      },
-      {
-        "id": "DIAG_MEDIUM_050",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Diagnostics in a real-world scenario? Question #50",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_MEDIUM_051",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Diagnostics compare to alternative approaches? Question #51",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 51",
-          "Option B for medium question 51",
-          "Option C for medium question 51",
-          "Option D for medium question 51"
-        ],
-        "correct_answer": "Option B for medium question 51",
-        "explanation": "This is the explanation for medium question 51."
-      },
-      {
-        "id": "DIAG_MEDIUM_052",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Diagnostics be avoided? Question #52",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_MEDIUM_053",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Diagnostics in a real-world scenario? Question #53",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 53",
-          "Option B for medium question 53",
-          "Option C for medium question 53",
-          "Option D for medium question 53"
-        ],
-        "correct_answer": "Option B for medium question 53",
-        "explanation": "This is the explanation for medium question 53."
-      },
-      {
-        "id": "DIAG_MEDIUM_054",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Diagnostics integrate with other technologies? Question #54",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_MEDIUM_055",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Diagnostics in a real-world scenario? Question #55",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 55",
-          "Option B for medium question 55",
-          "Option C for medium question 55",
-          "Option D for medium question 55"
-        ],
-        "correct_answer": "Option B for medium question 55",
-        "explanation": "This is the explanation for medium question 55."
-      },
-      {
-        "id": "DIAG_MEDIUM_056",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Diagnostics? Question #56",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_MEDIUM_057",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Diagnostics for better results? Question #57",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 57",
-          "Option B for medium question 57",
-          "Option C for medium question 57",
-          "Option D for medium question 57"
-        ],
-        "correct_answer": "Option B for medium question 57",
-        "explanation": "This is the explanation for medium question 57."
-      },
-      {
-        "id": "DIAG_MEDIUM_058",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Diagnostics be avoided? Question #58",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_MEDIUM_059",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Diagnostics? Question #59",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 59",
-          "Option B for medium question 59",
-          "Option C for medium question 59",
-          "Option D for medium question 59"
-        ],
-        "correct_answer": "Option B for medium question 59",
-        "explanation": "This is the explanation for medium question 59."
-      },
-      {
-        "id": "DIAG_MEDIUM_060",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Diagnostics in a real-world scenario? Question #60",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_MEDIUM_061",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Diagnostics compare to alternative approaches? Question #61",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 61",
-          "Option B for medium question 61",
-          "Option C for medium question 61",
-          "Option D for medium question 61"
-        ],
-        "correct_answer": "Option B for medium question 61",
-        "explanation": "This is the explanation for medium question 61."
-      },
-      {
-        "id": "DIAG_MEDIUM_062",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Diagnostics be avoided? Question #62",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_MEDIUM_063",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Diagnostics compare to alternative approaches? Question #63",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 63",
-          "Option B for medium question 63",
-          "Option C for medium question 63",
-          "Option D for medium question 63"
-        ],
-        "correct_answer": "Option B for medium question 63",
-        "explanation": "This is the explanation for medium question 63."
-      },
-      {
-        "id": "DIAG_MEDIUM_064",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Diagnostics? Question #64",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_MEDIUM_065",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Diagnostics? Question #65",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 65",
-          "Option B for medium question 65",
-          "Option C for medium question 65",
-          "Option D for medium question 65"
-        ],
-        "correct_answer": "Option B for medium question 65",
-        "explanation": "This is the explanation for medium question 65."
-      },
-      {
-        "id": "DIAG_MEDIUM_066",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Diagnostics in a real-world scenario? Question #66",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_MEDIUM_067",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Diagnostics in a real-world scenario? Question #67",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 67",
-          "Option B for medium question 67",
-          "Option C for medium question 67",
-          "Option D for medium question 67"
-        ],
-        "correct_answer": "Option B for medium question 67",
-        "explanation": "This is the explanation for medium question 67."
-      },
-      {
-        "id": "DIAG_MEDIUM_068",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Diagnostics be avoided? Question #68",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_MEDIUM_069",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Diagnostics compare to alternative approaches? Question #69",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 69",
-          "Option B for medium question 69",
-          "Option C for medium question 69",
-          "Option D for medium question 69"
-        ],
-        "correct_answer": "Option B for medium question 69",
-        "explanation": "This is the explanation for medium question 69."
-      },
-      {
-        "id": "DIAG_MEDIUM_070",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Diagnostics integrate with other technologies? Question #70",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_MEDIUM_071",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Diagnostics? Question #71",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 71",
-          "Option B for medium question 71",
-          "Option C for medium question 71",
-          "Option D for medium question 71"
-        ],
-        "correct_answer": "Option B for medium question 71",
-        "explanation": "This is the explanation for medium question 71."
-      },
-      {
-        "id": "DIAG_MEDIUM_072",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Diagnostics? Question #72",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_MEDIUM_073",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Diagnostics? Question #73",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 73",
-          "Option B for medium question 73",
-          "Option C for medium question 73",
-          "Option D for medium question 73"
-        ],
-        "correct_answer": "Option B for medium question 73",
-        "explanation": "This is the explanation for medium question 73."
-      },
-      {
-        "id": "DIAG_MEDIUM_074",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Diagnostics? Question #74",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_MEDIUM_075",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Diagnostics? Question #75",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 75",
-          "Option B for medium question 75",
-          "Option C for medium question 75",
-          "Option D for medium question 75"
-        ],
-        "correct_answer": "Option B for medium question 75",
-        "explanation": "This is the explanation for medium question 75."
-      },
-      {
-        "id": "DIAG_MEDIUM_076",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Diagnostics? Question #76",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_MEDIUM_077",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Diagnostics? Question #77",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 77",
-          "Option B for medium question 77",
-          "Option C for medium question 77",
-          "Option D for medium question 77"
-        ],
-        "correct_answer": "Option B for medium question 77",
-        "explanation": "This is the explanation for medium question 77."
-      },
-      {
-        "id": "DIAG_MEDIUM_078",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Diagnostics be avoided? Question #78",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_MEDIUM_079",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Diagnostics? Question #79",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 79",
-          "Option B for medium question 79",
-          "Option C for medium question 79",
-          "Option D for medium question 79"
-        ],
-        "correct_answer": "Option B for medium question 79",
-        "explanation": "This is the explanation for medium question 79."
-      },
-      {
-        "id": "DIAG_MEDIUM_080",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Diagnostics? Question #80",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_MEDIUM_081",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Diagnostics? Question #81",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 81",
-          "Option B for medium question 81",
-          "Option C for medium question 81",
-          "Option D for medium question 81"
-        ],
-        "correct_answer": "Option B for medium question 81",
-        "explanation": "This is the explanation for medium question 81."
-      },
-      {
-        "id": "DIAG_MEDIUM_082",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Diagnostics? Question #82",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_MEDIUM_083",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Diagnostics for better results? Question #83",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 83",
-          "Option B for medium question 83",
-          "Option C for medium question 83",
-          "Option D for medium question 83"
-        ],
-        "correct_answer": "Option B for medium question 83",
-        "explanation": "This is the explanation for medium question 83."
-      },
-      {
-        "id": "DIAG_MEDIUM_084",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Diagnostics integrate with other technologies? Question #84",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_MEDIUM_085",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Diagnostics? Question #85",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 85",
-          "Option B for medium question 85",
-          "Option C for medium question 85",
-          "Option D for medium question 85"
-        ],
-        "correct_answer": "Option B for medium question 85",
-        "explanation": "This is the explanation for medium question 85."
-      },
-      {
-        "id": "DIAG_MEDIUM_086",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Diagnostics for better results? Question #86",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_MEDIUM_087",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Diagnostics be avoided? Question #87",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 87",
-          "Option B for medium question 87",
-          "Option C for medium question 87",
-          "Option D for medium question 87"
-        ],
-        "correct_answer": "Option B for medium question 87",
-        "explanation": "This is the explanation for medium question 87."
-      },
-      {
-        "id": "DIAG_MEDIUM_088",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Diagnostics in a real-world scenario? Question #88",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_MEDIUM_089",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Diagnostics? Question #89",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 89",
-          "Option B for medium question 89",
-          "Option C for medium question 89",
-          "Option D for medium question 89"
-        ],
-        "correct_answer": "Option B for medium question 89",
-        "explanation": "This is the explanation for medium question 89."
-      },
-      {
-        "id": "DIAG_MEDIUM_090",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Diagnostics in a real-world scenario? Question #90",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_MEDIUM_091",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Diagnostics for better results? Question #91",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 91",
-          "Option B for medium question 91",
-          "Option C for medium question 91",
-          "Option D for medium question 91"
-        ],
-        "correct_answer": "Option B for medium question 91",
-        "explanation": "This is the explanation for medium question 91."
-      },
-      {
-        "id": "DIAG_MEDIUM_092",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Diagnostics in a real-world scenario? Question #92",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_MEDIUM_093",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Diagnostics? Question #93",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 93",
-          "Option B for medium question 93",
-          "Option C for medium question 93",
-          "Option D for medium question 93"
-        ],
-        "correct_answer": "Option B for medium question 93",
-        "explanation": "This is the explanation for medium question 93."
-      },
-      {
-        "id": "DIAG_MEDIUM_094",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Diagnostics in a real-world scenario? Question #94",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_MEDIUM_095",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Diagnostics in a real-world scenario? Question #95",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 95",
-          "Option B for medium question 95",
-          "Option C for medium question 95",
-          "Option D for medium question 95"
-        ],
-        "correct_answer": "Option B for medium question 95",
-        "explanation": "This is the explanation for medium question 95."
-      },
-      {
-        "id": "DIAG_MEDIUM_096",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Diagnostics? Question #96",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_MEDIUM_097",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Diagnostics? Question #97",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 97",
-          "Option B for medium question 97",
-          "Option C for medium question 97",
-          "Option D for medium question 97"
-        ],
-        "correct_answer": "Option B for medium question 97",
-        "explanation": "This is the explanation for medium question 97."
-      },
-      {
-        "id": "DIAG_MEDIUM_098",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Diagnostics integrate with other technologies? Question #98",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_MEDIUM_099",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Diagnostics integrate with other technologies? Question #99",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 99",
-          "Option B for medium question 99",
-          "Option C for medium question 99",
-          "Option D for medium question 99"
-        ],
-        "correct_answer": "Option B for medium question 99",
-        "explanation": "This is the explanation for medium question 99."
-      },
-      {
-        "id": "DIAG_MEDIUM_100",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Diagnostics? Question #100",
-        "keywords": [
-          "diagnostics",
-          "intermediate",
-          "application"
+          "proficiency"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -3409,1401 +414,202 @@
     ],
     "advanced": [
       {
-        "id": "DIAG_ADVANCED_001",
-        "type": "open",
+        "id": "TECH_DIAGNOSTICS_ADV_01",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Diagnostics and their trade-offs. Question #1",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_002",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Diagnostics in production systems. Question #2",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_003",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Diagnostics and related technologies. Question #3",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_004",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Diagnostics in an organization. Question #4",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_005",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Diagnostics in enterprise environments. Question #5",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_006",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Diagnostics technology. Question #6",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_007",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Diagnostics in high-volume applications. Question #7",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_008",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Diagnostics and related technologies. Question #8",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_009",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Diagnostics implementations. Question #9",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_010",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Diagnostics in an organization. Question #10",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_011",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Diagnostics in enterprise environments. Question #11",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_012",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Diagnostics implementations. Question #12",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_013",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Diagnostics in an organization. Question #13",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_014",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Diagnostics in an organization. Question #14",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_015",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Diagnostics and related technologies. Question #15",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_016",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Diagnostics in an organization. Question #16",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_017",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Diagnostics implementations. Question #17",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_018",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Diagnostics and their trade-offs. Question #18",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_019",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Diagnostics technology. Question #19",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_020",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Diagnostics implementations. Question #20",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_021",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Diagnostics technology. Question #21",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_022",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Diagnostics in high-volume applications. Question #22",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_023",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Diagnostics and their trade-offs. Question #23",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_024",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Diagnostics technology. Question #24",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_025",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Diagnostics. Question #25",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_026",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Diagnostics in production systems. Question #26",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_027",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Diagnostics in enterprise environments. Question #27",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_028",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Diagnostics contributes to organizational success in complex scenarios. Question #28",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_029",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Diagnostics in high-volume applications. Question #29",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_030",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Diagnostics technology. Question #30",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_031",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Diagnostics technology. Question #31",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_032",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Diagnostics technology. Question #32",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_033",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Diagnostics contributes to organizational success in complex scenarios. Question #33",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_034",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Diagnostics in production systems. Question #34",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_035",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Diagnostics in an organization. Question #35",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_036",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Diagnostics in an organization. Question #36",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_037",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Diagnostics. Question #37",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_038",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Diagnostics in an organization. Question #38",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_039",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Diagnostics technology. Question #39",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_040",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Diagnostics and their trade-offs. Question #40",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_041",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Diagnostics and related technologies. Question #41",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_042",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Diagnostics and their trade-offs. Question #42",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_043",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Diagnostics. Question #43",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_044",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Diagnostics and their trade-offs. Question #44",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_045",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Diagnostics in production systems. Question #45",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_046",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Diagnostics implementations. Question #46",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_047",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Diagnostics in production systems. Question #47",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_048",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Diagnostics technology. Question #48",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_049",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Diagnostics and their trade-offs. Question #49",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_050",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Diagnostics in high-volume applications. Question #50",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_051",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Diagnostics in enterprise environments. Question #51",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_052",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Diagnostics and related technologies. Question #52",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_053",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Diagnostics contributes to organizational success in complex scenarios. Question #53",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_054",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Diagnostics contributes to organizational success in complex scenarios. Question #54",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_055",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Diagnostics. Question #55",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_056",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Diagnostics in enterprise environments. Question #56",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_057",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Diagnostics in enterprise environments. Question #57",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_058",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Diagnostics and their trade-offs. Question #58",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_059",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Diagnostics contributes to organizational success in complex scenarios. Question #59",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_060",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Diagnostics in production systems. Question #60",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_061",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Diagnostics in an organization. Question #61",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_062",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Diagnostics. Question #62",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which complex challenge is characteristic of senior-level System Diagnostics?",
+        "options": [
+          "Distinguishing cascading secondary symptoms from the primary failing component",
+          "Maintaining 60fps animations without blocking the js thread or bridge",
+          "Optimizing perceived performance with skeleton screens and smooth 60fps gestures",
+          "Resolving intermittent race conditions and distributed microservice cascading failures"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_063",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Diagnostics in production systems. Question #63",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_064",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Diagnostics in production systems. Question #64",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_065",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Diagnostics and their trade-offs. Question #65",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_066",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Diagnostics and related technologies. Question #66",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_067",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Diagnostics in high-volume applications. Question #67",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_068",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Diagnostics contributes to organizational success in complex scenarios. Question #68",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_069",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Diagnostics in an organization. Question #69",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_070",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Diagnostics contributes to organizational success in complex scenarios. Question #70",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_071",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Diagnostics. Question #71",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_072",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Diagnostics in high-volume applications. Question #72",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_073",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Diagnostics in an organization. Question #73",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_074",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Diagnostics. Question #74",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_075",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Diagnostics. Question #75",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_076",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Diagnostics. Question #76",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_077",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Diagnostics technology. Question #77",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_078",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Diagnostics and related technologies. Question #78",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_079",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Diagnostics in enterprise environments. Question #79",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_080",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Diagnostics in an organization. Question #80",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_081",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Diagnostics and their trade-offs. Question #81",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_082",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Diagnostics in an organization. Question #82",
+        "correct_answer": "Distinguishing cascading secondary symptoms from the primary failing component",
+        "explanation": "At an advanced level, System Diagnostics involves resolving distinguishing cascading secondary symptoms from the primary failing component.",
         "keywords": [
           "diagnostics",
           "advanced",
-          "strategic",
-          "complex"
+          "challenge"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DIAG_ADVANCED_083",
-        "type": "open",
+        "id": "TECH_DIAGNOSTICS_ADV_02",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Diagnostics in enterprise environments. Question #83",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When confronted with distinguishing cascading secondary symptoms from the primary failing component in System Diagnostics, what is the strongest architectural or strategic response?",
+        "options": [
+          "Apply temporary surface patches without measuring downstream effects",
+          "Ignore the warning signs until a major failure forces an emergency halt",
+          "Add unmonitored complexity without clear ownership",
+          "Address root causes systematically using changing only one variable at a time when verifying a diagnostic hypothesis and verify via mean time to isolate root cause"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_084",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Diagnostics contributes to organizational success in complex scenarios. Question #84",
+        "correct_answer": "Address root causes systematically using changing only one variable at a time when verifying a diagnostic hypothesis and verify via mean time to isolate root cause",
+        "explanation": "Senior execution resolves distinguishing cascading secondary symptoms from the primary failing component at the root while measuring mean time to isolate root cause.",
         "keywords": [
           "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
+          "strategy"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DIAG_ADVANCED_085",
-        "type": "open",
+        "id": "TECH_DIAGNOSTICS_ADV_03",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Diagnostics. Question #85",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "How does distinguishing cascading secondary symptoms from the primary failing component impact overall outcomes if left unaddressed in System Diagnostics?",
+        "options": [
+          "It only affects cosmetic details with zero operational risk",
+          "It degrades mean time to isolate root cause and undermines isolating root causes of hardware, network, or software failures systematically",
+          "It simplifies maintenance by removing guardrails",
+          "It automatically improves reliability over time"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_086",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Diagnostics in an organization. Question #86",
+        "correct_answer": "It degrades mean time to isolate root cause and undermines isolating root causes of hardware, network, or software failures systematically",
+        "explanation": "Unresolved distinguishing cascading secondary symptoms from the primary failing component directly harms mean time to isolate root cause and compromises isolating root causes of hardware, network, or software failures systematically.",
         "keywords": [
           "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
+          "risk"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DIAG_ADVANCED_087",
-        "type": "open",
+        "id": "TECH_DIAGNOSTICS_ADV_04",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Diagnostics technology. Question #87",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "In high-stakes environments, how should a lead practitioner govern System Diagnostics?",
+        "options": [
+          "Mandate manual sign-offs for every minor change without automation",
+          "Optimize exclusively for short-term speed regardless of failure risk",
+          "Establish measurable guardrails around mean time to isolate root cause and audit changing only one variable at a time when verifying a diagnostic hypothesis",
+          "Eliminate retrospectives to save meeting time"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_088",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Diagnostics technology. Question #88",
+        "correct_answer": "Establish measurable guardrails around mean time to isolate root cause and audit changing only one variable at a time when verifying a diagnostic hypothesis",
+        "explanation": "Strong governance pairs changing only one variable at a time when verifying a diagnostic hypothesis with continuous tracking of mean time to isolate root cause.",
         "keywords": [
           "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
+          "governance"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DIAG_ADVANCED_089",
-        "type": "open",
+        "id": "TECH_DIAGNOSTICS_ADV_05",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Describe how Diagnostics contributes to organizational success in complex scenarios. Question #89",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which advanced integration pattern elevates System Diagnostics across an organization?",
+        "options": [
+          "Replacing structured standards with ad-hoc tribal knowledge",
+          "Combining correlating system metrics, stack traces, and network captures during intermittent faults with automated feedback loops on mean time to isolate root cause",
+          "Siloing {name} knowledge with a single individual",
+          "Deferring all quality checks until after customer impact"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_090",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Diagnostics in an organization. Question #90",
+        "correct_answer": "Combining correlating system metrics, stack traces, and network captures during intermittent faults with automated feedback loops on mean time to isolate root cause",
+        "explanation": "High-maturity organizations connect correlating system metrics, stack traces, and network captures during intermittent faults to continuous mean time to isolate root cause feedback.",
         "keywords": [
           "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
+          "maturity"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DIAG_ADVANCED_091",
-        "type": "open",
+        "id": "TECH_DIAGNOSTICS_ADV_06",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Diagnostics implementations. Question #91",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When mentoring a team on System Diagnostics, which principle should you emphasize most?",
+        "options": [
+          "Changing only one variable at a time when verifying a diagnostic hypothesis as the safeguard against distinguishing cascading secondary symptoms from the primary failing component",
+          "Treating symptoms quickly instead of investigating root causes",
+          "Avoiding cross-functional reviews to move faster",
+          "Never questioning legacy conventions even when requirements change"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_092",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Diagnostics in production systems. Question #92",
+        "correct_answer": "Changing only one variable at a time when verifying a diagnostic hypothesis as the safeguard against distinguishing cascading secondary symptoms from the primary failing component",
+        "explanation": "Emphasizing changing only one variable at a time when verifying a diagnostic hypothesis equips teams to prevent distinguishing cascading secondary symptoms from the primary failing component.",
         "keywords": [
           "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
+          "mentoring"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DIAG_ADVANCED_093",
-        "type": "open",
+        "id": "TECH_DIAGNOSTICS_ADV_07",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Diagnostics in an organization. Question #93",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "If two senior proposals for System Diagnostics conflict, how should you decide between them?",
+        "options": [
+          "Choose the newest trend without checking fit or risk",
+          "Select whichever proposal has the longest slide deck",
+          "Avoid deciding and run both incompatible approaches simultaneously",
+          "Evaluate both objectively against mean time to isolate root cause, risks of distinguishing cascading secondary symptoms from the primary failing component, and isolating root causes of hardware, network, or software failures systematically"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_094",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Diagnostics in enterprise environments. Question #94",
+        "correct_answer": "Evaluate both objectively against mean time to isolate root cause, risks of distinguishing cascading secondary symptoms from the primary failing component, and isolating root causes of hardware, network, or software failures systematically",
+        "explanation": "Objective evaluation weighs mean time to isolate root cause, distinguishing cascading secondary symptoms from the primary failing component risk, and alignment with isolating root causes of hardware, network, or software failures systematically.",
         "keywords": [
           "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
+          "decision-making"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DIAG_ADVANCED_095",
-        "type": "open",
+        "id": "TECH_DIAGNOSTICS_ADV_08",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Diagnostics and their trade-offs. Question #95",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "What is the subtle risk of over-engineering System Diagnostics?",
+        "options": [
+          "Making workflows too simple and easy to maintain",
+          "Introducing unnecessary friction while failing to improve mean time to isolate root cause or isolating root causes of hardware, network, or software failures systematically",
+          "Achieving excessively clear documentation for new team members",
+          "Reducing error rates faster than planned"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_096",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Diagnostics implementations. Question #96",
+        "correct_answer": "Introducing unnecessary friction while failing to improve mean time to isolate root cause or isolating root causes of hardware, network, or software failures systematically",
+        "explanation": "Over-engineering adds complexity without proportional gains in mean time to isolate root cause or isolating root causes of hardware, network, or software failures systematically.",
         "keywords": [
           "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
+          "over-engineering"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DIAG_ADVANCED_097",
-        "type": "open",
+        "id": "TECH_DIAGNOSTICS_ADV_09",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Diagnostics implementations. Question #97",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "After an incident involving distinguishing cascading secondary symptoms from the primary failing component in System Diagnostics, what should happen next?",
+        "options": [
+          "Hide the incident metrics so dashboards look unchanged",
+          "Stop using {tools} altogether without a replacement plan",
+          "Blame a single contributor without improving the underlying workflow",
+          "Conduct a blameless root-cause review and strengthen changing only one variable at a time when verifying a diagnostic hypothesis"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_098",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Diagnostics in high-volume applications. Question #98",
+        "correct_answer": "Conduct a blameless root-cause review and strengthen changing only one variable at a time when verifying a diagnostic hypothesis",
+        "explanation": "Blameless postmortems turn distinguishing cascading secondary symptoms from the primary failing component incidents into durable improvements in changing only one variable at a time when verifying a diagnostic hypothesis.",
         "keywords": [
           "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
+          "postmortem"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DIAG_ADVANCED_099",
-        "type": "open",
+        "id": "TECH_DIAGNOSTICS_ADV_10",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Explain the complex interactions between Diagnostics and related technologies. Question #99",
-        "keywords": [
-          "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which outcome best demonstrates senior mastery of System Diagnostics?",
+        "options": [
+          "Ignoring evolving requirements once initial setup is finished",
+          "Delivering one-off results that cannot be repeated by the rest of the team",
+          "Requiring constant heroic firefighting to keep basic workflows alive",
+          "Sustaining high mean time to isolate root cause at scale while proactively preventing distinguishing cascading secondary symptoms from the primary failing component"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DIAG_ADVANCED_100",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Diagnostics and their trade-offs. Question #100",
+        "correct_answer": "Sustaining high mean time to isolate root cause at scale while proactively preventing distinguishing cascading secondary symptoms from the primary failing component",
+        "explanation": "Senior mastery means repeatable excellence in mean time to isolate root cause and resilience against distinguishing cascading secondary symptoms from the primary failing component.",
         "keywords": [
           "diagnostics",
-          "advanced",
-          "strategic",
-          "complex"
+          "senior-mastery"
         ],
         "track": "technical",
         "round_type": "mcq"

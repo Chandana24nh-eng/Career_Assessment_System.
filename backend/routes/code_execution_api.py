@@ -17,7 +17,7 @@ def run_code():
             return jsonify({'error': 'No code provided'}), 400
 
         # Execute code using the code runner service
-        result = code_runner_service.run_code(code, language, test_cases if test_cases else None)
+        result = code_runner_service.run_code(code, language, test_cases if test_cases else None, stdin_input=test_input)
 
         return jsonify(result)
     except Exception as e:

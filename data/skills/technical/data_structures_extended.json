@@ -1,1705 +1,209 @@
 {
-  "skill_name": "Data Structures Extended",
-  "skill_id": "data_structures_extended",
-  "description": "Comprehensive Data Structures concepts and applications with extensive question coverage",
+  "skill_name": "Data Structures",
+  "skill_id": "data_structures",
+  "track": "technical",
+  "description": "Technical assessment questions for Data Structures",
   "questions": {
     "easy": [
       {
-        "id": "DATA_EASY_001",
+        "id": "TECH_DATA_STRUCTURES_EASY_01",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What are the basic components of Data Structures? Question #1",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What is the primary purpose of Data Structures?",
         "options": [
-          "Option A for question 1",
-          "Option B for question 1",
-          "Option C for question 1",
-          "Option D for question 1"
+          "Building interactive business intelligence reports using power query and dax",
+          "Organizing data in memory for efficient lookup, insertion, traversal, and updates",
+          "Simulating realistic concurrent user traffic to verify capacity and slas",
+          "Organizing logistics, vendors, budgets, and timelines for seamless events"
         ],
-        "correct_answer": "Option A for question 1",
-        "explanation": "This is the explanation for question 1."
-      },
-      {
-        "id": "DATA_EASY_002",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Data Structures? Question #2",
+        "correct_answer": "Organizing data in memory for efficient lookup, insertion, traversal, and updates",
+        "explanation": "Data Structures focuses on organizing data in memory for efficient lookup, insertion, traversal, and updates.",
         "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
+          "data_structures",
+          "fundamentals",
+          "purpose"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_EASY_003",
+        "id": "TECH_DATA_STRUCTURES_EASY_02",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What does Data Structures stand for? Question #3",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which tools, elements, or concepts are most directly associated with Data Structures?",
         "options": [
-          "Option A for question 3",
-          "Option B for question 3",
-          "Option C for question 3",
-          "Option D for question 3"
+          "Reorder Point, Safety Stock, FIFO/LIFO, and ABC Analysis",
+          "Sorting, Searching, Recursion, and Dynamic Programming",
+          "Arrays, Linked Lists, Hash Maps, Trees, and Graphs",
+          "Projects, IAM, Compute Engine, Cloud Storage, and BigQuery"
         ],
-        "correct_answer": "Option A for question 3",
-        "explanation": "This is the explanation for question 3."
-      },
-      {
-        "id": "DATA_EASY_004",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Data Structures? Question #4",
+        "correct_answer": "Arrays, Linked Lists, Hash Maps, Trees, and Graphs",
+        "explanation": "Data Structures commonly relies on Arrays, Linked Lists, Hash Maps, Trees, and Graphs.",
         "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
+          "data_structures",
+          "tools",
+          "basics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_EASY_005",
+        "id": "TECH_DATA_STRUCTURES_EASY_03",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the basic concept of Data Structures? Question #5",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which foundational concept is central to understanding Data Structures?",
         "options": [
-          "Option A for question 5",
-          "Option B for question 5",
-          "Option C for question 5",
-          "Option D for question 5"
+          "Layers, activation functions (relu/gelu), loss functions, and gradient descent",
+          "Time/space trade-offs of linear vs hierarchical vs hash-based structures",
+          "Append-only partitioned logs enabling pub-sub and replayable event streams",
+          "Scanning assets for known cves and outdated dependencies"
         ],
-        "correct_answer": "Option A for question 5",
-        "explanation": "This is the explanation for question 5."
-      },
-      {
-        "id": "DATA_EASY_006",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Data Structures? Question #6",
+        "correct_answer": "Time/space trade-offs of linear vs hierarchical vs hash-based structures",
+        "explanation": "A core foundation of Data Structures is time/space trade-offs of linear vs hierarchical vs hash-based structures.",
         "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
+          "data_structures",
+          "core",
+          "concept"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_EASY_007",
+        "id": "TECH_DATA_STRUCTURES_EASY_04",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What does Data Structures stand for? Question #7",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which practice is recommended as a standard best practice in Data Structures?",
         "options": [
-          "Option A for question 7",
-          "Option B for question 7",
-          "Option C for question 7",
-          "Option D for question 7"
+          "Validating behavior against explicit acceptance criteria rather than assumptions",
+          "Preallocating arrays before loops and using vectorized matrix operations",
+          "Prioritizing mitigations where high likelihood meets severe business impact",
+          "Matching the data structure to the dominant access pattern (lookup, range query, fifo)"
         ],
-        "correct_answer": "Option A for question 7",
-        "explanation": "This is the explanation for question 7."
-      },
-      {
-        "id": "DATA_EASY_008",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Data Structures stand for? Question #8",
+        "correct_answer": "Matching the data structure to the dominant access pattern (lookup, range query, fifo)",
+        "explanation": "In Data Structures, matching the data structure to the dominant access pattern (lookup, range query, FIFO) helps ensure consistent, reliable outcomes.",
         "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
+          "data_structures",
+          "best-practice"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_EASY_009",
+        "id": "TECH_DATA_STRUCTURES_EASY_05",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the primary purpose of Data Structures? Question #9",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which metric or standard is commonly tracked to evaluate success in Data Structures?",
         "options": [
-          "Option A for question 9",
-          "Option B for question 9",
-          "Option C for question 9",
-          "Option D for question 9"
+          "Resolver latency and query depth",
+          "First contentful paint and event loop lag",
+          "Big-o time and space complexity",
+          "Statistical power (1-beta) and confidence intervals"
         ],
-        "correct_answer": "Option A for question 9",
-        "explanation": "This is the explanation for question 9."
-      },
-      {
-        "id": "DATA_EASY_010",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Data Structures stand for? Question #10",
+        "correct_answer": "Big-o time and space complexity",
+        "explanation": "Big-o time and space complexity is a standard indicator used to assess Data Structures.",
         "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
+          "data_structures",
+          "metrics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_EASY_011",
+        "id": "TECH_DATA_STRUCTURES_EASY_06",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What are the basic components of Data Structures? Question #11",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When starting a task involving Data Structures, what should you prioritize first?",
         "options": [
-          "Option A for question 11",
-          "Option B for question 11",
-          "Option C for question 11",
-          "Option D for question 11"
+          "Applying random changes without checking requirements or inputs",
+          "Replacing Arrays, Linked Lists, Hash Maps, Trees, and Graphs with unverified manual guesswork",
+          "Understanding time/space trade-offs of linear vs hierarchical vs hash-based structures and applying matching the data structure to the dominant access pattern (lookup, range query, FIFO)",
+          "Skipping validation and ignoring Big-O time and space complexity"
         ],
-        "correct_answer": "Option A for question 11",
-        "explanation": "This is the explanation for question 11."
-      },
-      {
-        "id": "DATA_EASY_012",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Data Structures? Question #12",
+        "correct_answer": "Understanding time/space trade-offs of linear vs hierarchical vs hash-based structures and applying matching the data structure to the dominant access pattern (lookup, range query, FIFO)",
+        "explanation": "Effective work in Data Structures starts with understanding time/space trade-offs of linear vs hierarchical vs hash-based structures and following matching the data structure to the dominant access pattern (lookup, range query, FIFO).",
         "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
+          "data_structures",
+          "getting-started"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_EASY_013",
+        "id": "TECH_DATA_STRUCTURES_EASY_07",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the basic concept of Data Structures? Question #13",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "In a team setting, why is Data Structures valuable?",
         "options": [
-          "Option A for question 13",
-          "Option B for question 13",
-          "Option C for question 13",
-          "Option D for question 13"
+          "It guarantees zero planning is ever required on a project",
+          "It directly supports organizing data in memory for efficient lookup, insertion, traversal, and updates",
+          "It replaces all testing, verification, and peer review",
+          "It eliminates the need for any communication or documentation"
         ],
-        "correct_answer": "Option A for question 13",
-        "explanation": "This is the explanation for question 13."
-      },
-      {
-        "id": "DATA_EASY_014",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Data Structures? Question #14",
+        "correct_answer": "It directly supports organizing data in memory for efficient lookup, insertion, traversal, and updates",
+        "explanation": "Teams rely on Data Structures specifically because it enables organizing data in memory for efficient lookup, insertion, traversal, and updates.",
         "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
+          "data_structures",
+          "team-value"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_EASY_015",
+        "id": "TECH_DATA_STRUCTURES_EASY_08",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What are the basic components of Data Structures? Question #15",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which statement accurately describes a basic building block of Data Structures?",
         "options": [
-          "Option A for question 15",
-          "Option B for question 15",
-          "Option C for question 15",
-          "Option D for question 15"
+          "It is only useful when Big-O time and space complexity is completely ignored",
+          "It combines Arrays, Linked Lists, Hash Maps, Trees, and Graphs to achieve organizing data in memory for efficient lookup, insertion, traversal, and updates",
+          "It avoids Arrays, Linked Lists, Hash Maps, Trees, and Graphs completely in favor of undocumented shortcuts",
+          "It operates without any structured rules, inputs, or feedback"
         ],
-        "correct_answer": "Option A for question 15",
-        "explanation": "This is the explanation for question 15."
-      },
-      {
-        "id": "DATA_EASY_016",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Data Structures? Question #16",
+        "correct_answer": "It combines Arrays, Linked Lists, Hash Maps, Trees, and Graphs to achieve organizing data in memory for efficient lookup, insertion, traversal, and updates",
+        "explanation": "Data Structures uses Arrays, Linked Lists, Hash Maps, Trees, and Graphs in a structured way to achieve organizing data in memory for efficient lookup, insertion, traversal, and updates.",
         "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
+          "data_structures",
+          "building-blocks"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_EASY_017",
+        "id": "TECH_DATA_STRUCTURES_EASY_09",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the basic concept of Data Structures? Question #17",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What indicates a healthy baseline implementation of Data Structures?",
         "options": [
-          "Option A for question 17",
-          "Option B for question 17",
-          "Option C for question 17",
-          "Option D for question 17"
+          "Leaving configurations and expectations undocumented",
+          "Frequent ad-hoc fixes without tracking root causes",
+          "Consistent use of matching the data structure to the dominant access pattern (lookup, range query, FIFO) with positive Big-O time and space complexity",
+          "Bypassing quality checks to rush initial delivery"
         ],
-        "correct_answer": "Option A for question 17",
-        "explanation": "This is the explanation for question 17."
-      },
-      {
-        "id": "DATA_EASY_018",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Data Structures? Question #18",
+        "correct_answer": "Consistent use of matching the data structure to the dominant access pattern (lookup, range query, FIFO) with positive Big-O time and space complexity",
+        "explanation": "A strong baseline in Data Structures demonstrates matching the data structure to the dominant access pattern (lookup, range query, FIFO) and healthy Big-O time and space complexity.",
         "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
+          "data_structures",
+          "baseline"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_EASY_019",
+        "id": "TECH_DATA_STRUCTURES_EASY_10",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "In which scenario would you typically use Data Structures? Question #19",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which of the following would be considered a common beginner mistake in Data Structures?",
         "options": [
-          "Option A for question 19",
-          "Option B for question 19",
-          "Option C for question 19",
-          "Option D for question 19"
-        ],
-        "correct_answer": "Option A for question 19",
-        "explanation": "This is the explanation for question 19."
-      },
-      {
-        "id": "DATA_EASY_020",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Data Structures? Question #20",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_021",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Data Structures? Question #21",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 21",
-          "Option B for question 21",
-          "Option C for question 21",
-          "Option D for question 21"
-        ],
-        "correct_answer": "Option A for question 21",
-        "explanation": "This is the explanation for question 21."
-      },
-      {
-        "id": "DATA_EASY_022",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Data Structures? Question #22",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_023",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Data Structures? Question #23",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 23",
-          "Option B for question 23",
-          "Option C for question 23",
-          "Option D for question 23"
-        ],
-        "correct_answer": "Option A for question 23",
-        "explanation": "This is the explanation for question 23."
-      },
-      {
-        "id": "DATA_EASY_024",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Data Structures? Question #24",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_025",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Data Structures? Question #25",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 25",
-          "Option B for question 25",
-          "Option C for question 25",
-          "Option D for question 25"
-        ],
-        "correct_answer": "Option A for question 25",
-        "explanation": "This is the explanation for question 25."
-      },
-      {
-        "id": "DATA_EASY_026",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Data Structures? Question #26",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_027",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Data Structures? Question #27",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 27",
-          "Option B for question 27",
-          "Option C for question 27",
-          "Option D for question 27"
-        ],
-        "correct_answer": "Option A for question 27",
-        "explanation": "This is the explanation for question 27."
-      },
-      {
-        "id": "DATA_EASY_028",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Data Structures? Question #28",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_029",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Data Structures? Question #29",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 29",
-          "Option B for question 29",
-          "Option C for question 29",
-          "Option D for question 29"
-        ],
-        "correct_answer": "Option A for question 29",
-        "explanation": "This is the explanation for question 29."
-      },
-      {
-        "id": "DATA_EASY_030",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Data Structures? Question #30",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_031",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Data Structures? Question #31",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 31",
-          "Option B for question 31",
-          "Option C for question 31",
-          "Option D for question 31"
-        ],
-        "correct_answer": "Option A for question 31",
-        "explanation": "This is the explanation for question 31."
-      },
-      {
-        "id": "DATA_EASY_032",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Data Structures? Question #32",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_033",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Data Structures? Question #33",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 33",
-          "Option B for question 33",
-          "Option C for question 33",
-          "Option D for question 33"
-        ],
-        "correct_answer": "Option A for question 33",
-        "explanation": "This is the explanation for question 33."
-      },
-      {
-        "id": "DATA_EASY_034",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Data Structures benefit software development? Question #34",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_035",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Data Structures? Question #35",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 35",
-          "Option B for question 35",
-          "Option C for question 35",
-          "Option D for question 35"
-        ],
-        "correct_answer": "Option A for question 35",
-        "explanation": "This is the explanation for question 35."
-      },
-      {
-        "id": "DATA_EASY_036",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Data Structures? Question #36",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_037",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Data Structures? Question #37",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 37",
-          "Option B for question 37",
-          "Option C for question 37",
-          "Option D for question 37"
-        ],
-        "correct_answer": "Option A for question 37",
-        "explanation": "This is the explanation for question 37."
-      },
-      {
-        "id": "DATA_EASY_038",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Data Structures stand for? Question #38",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_039",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Data Structures? Question #39",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 39",
-          "Option B for question 39",
-          "Option C for question 39",
-          "Option D for question 39"
-        ],
-        "correct_answer": "Option A for question 39",
-        "explanation": "This is the explanation for question 39."
-      },
-      {
-        "id": "DATA_EASY_040",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Data Structures? Question #40",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_041",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Data Structures? Question #41",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 41",
-          "Option B for question 41",
-          "Option C for question 41",
-          "Option D for question 41"
-        ],
-        "correct_answer": "Option A for question 41",
-        "explanation": "This is the explanation for question 41."
-      },
-      {
-        "id": "DATA_EASY_042",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Data Structures? Question #42",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_043",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Data Structures? Question #43",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 43",
-          "Option B for question 43",
-          "Option C for question 43",
-          "Option D for question 43"
-        ],
-        "correct_answer": "Option A for question 43",
-        "explanation": "This is the explanation for question 43."
-      },
-      {
-        "id": "DATA_EASY_044",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Data Structures? Question #44",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_045",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Data Structures? Question #45",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 45",
-          "Option B for question 45",
-          "Option C for question 45",
-          "Option D for question 45"
-        ],
-        "correct_answer": "Option A for question 45",
-        "explanation": "This is the explanation for question 45."
-      },
-      {
-        "id": "DATA_EASY_046",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Data Structures? Question #46",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_047",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Data Structures? Question #47",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 47",
-          "Option B for question 47",
-          "Option C for question 47",
-          "Option D for question 47"
-        ],
-        "correct_answer": "Option A for question 47",
-        "explanation": "This is the explanation for question 47."
-      },
-      {
-        "id": "DATA_EASY_048",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Data Structures? Question #48",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_049",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Data Structures stand for? Question #49",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 49",
-          "Option B for question 49",
-          "Option C for question 49",
-          "Option D for question 49"
-        ],
-        "correct_answer": "Option A for question 49",
-        "explanation": "This is the explanation for question 49."
-      },
-      {
-        "id": "DATA_EASY_050",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Data Structures? Question #50",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_051",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Data Structures? Question #51",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 51",
-          "Option B for question 51",
-          "Option C for question 51",
-          "Option D for question 51"
-        ],
-        "correct_answer": "Option A for question 51",
-        "explanation": "This is the explanation for question 51."
-      },
-      {
-        "id": "DATA_EASY_052",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Data Structures benefit software development? Question #52",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_053",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Data Structures? Question #53",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 53",
-          "Option B for question 53",
-          "Option C for question 53",
-          "Option D for question 53"
-        ],
-        "correct_answer": "Option A for question 53",
-        "explanation": "This is the explanation for question 53."
-      },
-      {
-        "id": "DATA_EASY_054",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Data Structures? Question #54",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_055",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Data Structures stand for? Question #55",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 55",
-          "Option B for question 55",
-          "Option C for question 55",
-          "Option D for question 55"
-        ],
-        "correct_answer": "Option A for question 55",
-        "explanation": "This is the explanation for question 55."
-      },
-      {
-        "id": "DATA_EASY_056",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Data Structures? Question #56",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_057",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Data Structures stand for? Question #57",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 57",
-          "Option B for question 57",
-          "Option C for question 57",
-          "Option D for question 57"
-        ],
-        "correct_answer": "Option A for question 57",
-        "explanation": "This is the explanation for question 57."
-      },
-      {
-        "id": "DATA_EASY_058",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Data Structures? Question #58",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_059",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Data Structures? Question #59",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 59",
-          "Option B for question 59",
-          "Option C for question 59",
-          "Option D for question 59"
-        ],
-        "correct_answer": "Option A for question 59",
-        "explanation": "This is the explanation for question 59."
-      },
-      {
-        "id": "DATA_EASY_060",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Data Structures? Question #60",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_061",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Data Structures? Question #61",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 61",
-          "Option B for question 61",
-          "Option C for question 61",
-          "Option D for question 61"
-        ],
-        "correct_answer": "Option A for question 61",
-        "explanation": "This is the explanation for question 61."
-      },
-      {
-        "id": "DATA_EASY_062",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Data Structures? Question #62",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_063",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Data Structures? Question #63",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 63",
-          "Option B for question 63",
-          "Option C for question 63",
-          "Option D for question 63"
-        ],
-        "correct_answer": "Option A for question 63",
-        "explanation": "This is the explanation for question 63."
-      },
-      {
-        "id": "DATA_EASY_064",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Data Structures? Question #64",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_065",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Data Structures stand for? Question #65",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 65",
-          "Option B for question 65",
-          "Option C for question 65",
-          "Option D for question 65"
-        ],
-        "correct_answer": "Option A for question 65",
-        "explanation": "This is the explanation for question 65."
-      },
-      {
-        "id": "DATA_EASY_066",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Data Structures? Question #66",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_067",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Data Structures stand for? Question #67",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 67",
-          "Option B for question 67",
-          "Option C for question 67",
-          "Option D for question 67"
-        ],
-        "correct_answer": "Option A for question 67",
-        "explanation": "This is the explanation for question 67."
-      },
-      {
-        "id": "DATA_EASY_068",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Data Structures? Question #68",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_069",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Data Structures? Question #69",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 69",
-          "Option B for question 69",
-          "Option C for question 69",
-          "Option D for question 69"
-        ],
-        "correct_answer": "Option A for question 69",
-        "explanation": "This is the explanation for question 69."
-      },
-      {
-        "id": "DATA_EASY_070",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Data Structures stand for? Question #70",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_071",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Data Structures? Question #71",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 71",
-          "Option B for question 71",
-          "Option C for question 71",
-          "Option D for question 71"
-        ],
-        "correct_answer": "Option A for question 71",
-        "explanation": "This is the explanation for question 71."
-      },
-      {
-        "id": "DATA_EASY_072",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Data Structures? Question #72",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_073",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Data Structures? Question #73",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 73",
-          "Option B for question 73",
-          "Option C for question 73",
-          "Option D for question 73"
-        ],
-        "correct_answer": "Option A for question 73",
-        "explanation": "This is the explanation for question 73."
-      },
-      {
-        "id": "DATA_EASY_074",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Data Structures? Question #74",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_075",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Data Structures? Question #75",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 75",
-          "Option B for question 75",
-          "Option C for question 75",
-          "Option D for question 75"
-        ],
-        "correct_answer": "Option A for question 75",
-        "explanation": "This is the explanation for question 75."
-      },
-      {
-        "id": "DATA_EASY_076",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Data Structures? Question #76",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_077",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Data Structures? Question #77",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 77",
-          "Option B for question 77",
-          "Option C for question 77",
-          "Option D for question 77"
-        ],
-        "correct_answer": "Option A for question 77",
-        "explanation": "This is the explanation for question 77."
-      },
-      {
-        "id": "DATA_EASY_078",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Data Structures? Question #78",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_079",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Data Structures? Question #79",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 79",
-          "Option B for question 79",
-          "Option C for question 79",
-          "Option D for question 79"
-        ],
-        "correct_answer": "Option A for question 79",
-        "explanation": "This is the explanation for question 79."
-      },
-      {
-        "id": "DATA_EASY_080",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Data Structures stand for? Question #80",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_081",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Data Structures? Question #81",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 81",
-          "Option B for question 81",
-          "Option C for question 81",
-          "Option D for question 81"
-        ],
-        "correct_answer": "Option A for question 81",
-        "explanation": "This is the explanation for question 81."
-      },
-      {
-        "id": "DATA_EASY_082",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Data Structures benefit software development? Question #82",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_083",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Data Structures? Question #83",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 83",
-          "Option B for question 83",
-          "Option C for question 83",
-          "Option D for question 83"
-        ],
-        "correct_answer": "Option A for question 83",
-        "explanation": "This is the explanation for question 83."
-      },
-      {
-        "id": "DATA_EASY_084",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Data Structures? Question #84",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_085",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Data Structures? Question #85",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 85",
-          "Option B for question 85",
-          "Option C for question 85",
-          "Option D for question 85"
-        ],
-        "correct_answer": "Option A for question 85",
-        "explanation": "This is the explanation for question 85."
-      },
-      {
-        "id": "DATA_EASY_086",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Data Structures benefit software development? Question #86",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_087",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Data Structures? Question #87",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 87",
-          "Option B for question 87",
-          "Option C for question 87",
-          "Option D for question 87"
-        ],
-        "correct_answer": "Option A for question 87",
-        "explanation": "This is the explanation for question 87."
-      },
-      {
-        "id": "DATA_EASY_088",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Data Structures stand for? Question #88",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_089",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Data Structures? Question #89",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 89",
-          "Option B for question 89",
-          "Option C for question 89",
-          "Option D for question 89"
-        ],
-        "correct_answer": "Option A for question 89",
-        "explanation": "This is the explanation for question 89."
-      },
-      {
-        "id": "DATA_EASY_090",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Data Structures? Question #90",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_091",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Data Structures? Question #91",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 91",
-          "Option B for question 91",
-          "Option C for question 91",
-          "Option D for question 91"
-        ],
-        "correct_answer": "Option A for question 91",
-        "explanation": "This is the explanation for question 91."
-      },
-      {
-        "id": "DATA_EASY_092",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Data Structures? Question #92",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_093",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Data Structures? Question #93",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 93",
-          "Option B for question 93",
-          "Option C for question 93",
-          "Option D for question 93"
-        ],
-        "correct_answer": "Option A for question 93",
-        "explanation": "This is the explanation for question 93."
-      },
-      {
-        "id": "DATA_EASY_094",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Data Structures? Question #94",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_095",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Data Structures benefit software development? Question #95",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 95",
-          "Option B for question 95",
-          "Option C for question 95",
-          "Option D for question 95"
-        ],
-        "correct_answer": "Option A for question 95",
-        "explanation": "This is the explanation for question 95."
-      },
-      {
-        "id": "DATA_EASY_096",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Data Structures? Question #96",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_097",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Data Structures? Question #97",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 97",
-          "Option B for question 97",
-          "Option C for question 97",
-          "Option D for question 97"
-        ],
-        "correct_answer": "Option A for question 97",
-        "explanation": "This is the explanation for question 97."
-      },
-      {
-        "id": "DATA_EASY_098",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Data Structures? Question #98",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_099",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Data Structures? Question #99",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 99",
-          "Option B for question 99",
-          "Option C for question 99",
-          "Option D for question 99"
-        ],
-        "correct_answer": "Option A for question 99",
-        "explanation": "This is the explanation for question 99."
-      },
-      {
-        "id": "DATA_EASY_100",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Data Structures? Question #100",
-        "keywords": [
-          "data structures",
-          "basic",
-          "fundamental"
+          "Monitoring Big-O time and space complexity to confirm outcomes",
+          "Aligning deliverables with organizing data in memory for efficient lookup, insertion, traversal, and updates",
+          "Carefully utilizing Arrays, Linked Lists, Hash Maps, Trees, and Graphs according to established standards",
+          "Neglecting time/space trade-offs of linear vs hierarchical vs hash-based structures and failing to apply matching the data structure to the dominant access pattern (lookup, range query, FIFO)"
+        ],
+        "correct_answer": "Neglecting time/space trade-offs of linear vs hierarchical vs hash-based structures and failing to apply matching the data structure to the dominant access pattern (lookup, range query, FIFO)",
+        "explanation": "Beginners often overlook time/space trade-offs of linear vs hierarchical vs hash-based structures or skip matching the data structure to the dominant access pattern (lookup, range query, FIFO), causing preventable errors.",
+        "keywords": [
+          "data_structures",
+          "mistakes"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -1707,1701 +211,202 @@
     ],
     "medium": [
       {
-        "id": "DATA_MEDIUM_001",
+        "id": "TECH_DATA_STRUCTURES_MED_01",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are common pitfalls when using Data Structures? Question #1",
+        "question": "Which intermediate technique or mechanism is essential for effective Data Structures?",
+        "options": [
+          "Writing sigma/yara detection rules and tuning false positives",
+          "Imputation strategies, outlier treatment, and automated data quality assertions",
+          "Rc filtering, mosfet switching, voltage regulation, and signal integrity",
+          "Balanced binary search trees, heaps/priority queues, tries, and adjacency lists"
+        ],
+        "correct_answer": "Balanced binary search trees, heaps/priority queues, tries, and adjacency lists",
+        "explanation": "At an intermediate level, Data Structures requires mastering balanced binary search trees, heaps/priority queues, tries, and adjacency lists.",
         "keywords": [
-          "data structures",
+          "data_structures",
           "intermediate",
-          "application"
+          "technique"
         ],
         "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 1",
-          "Option B for medium question 1",
-          "Option C for medium question 1",
-          "Option D for medium question 1"
-        ],
-        "correct_answer": "Option B for medium question 1",
-        "explanation": "This is the explanation for medium question 1."
+        "round_type": "mcq"
       },
       {
-        "id": "DATA_MEDIUM_002",
-        "type": "open",
+        "id": "TECH_DATA_STRUCTURES_MED_02",
+        "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Data Structures compare to alternative approaches? Question #2",
+        "question": "When applying Data Structures to a real project, how does balanced binary search trees help?",
+        "options": [
+          "It improves reliability and supports organizing data in memory for efficient lookup, insertion, traversal, and updates",
+          "It removes the need to measure Big-O time and space complexity",
+          "It prevents other team members from reviewing your work",
+          "It intentionally increases complexity with no measurable benefit"
+        ],
+        "correct_answer": "It improves reliability and supports organizing data in memory for efficient lookup, insertion, traversal, and updates",
+        "explanation": "Using balanced binary search trees strengthens execution and directly supports organizing data in memory for efficient lookup, insertion, traversal, and updates.",
         "keywords": [
-          "data structures",
-          "intermediate",
+          "data_structures",
           "application"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_MEDIUM_003",
+        "id": "TECH_DATA_STRUCTURES_MED_03",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Data Structures compare to alternative approaches? Question #3",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "If quality drops during a Data Structures workflow, what is the most effective diagnostic step?",
         "options": [
-          "Option A for medium question 3",
-          "Option B for medium question 3",
-          "Option C for medium question 3",
-          "Option D for medium question 3"
+          "Disable logging and metrics to speed up execution",
+          "Review how Arrays, Linked Lists, Hash Maps, Trees, and Graphs are applied and verify Big-O time and space complexity",
+          "Proceed to final delivery without investigating the cause",
+          "Ignore edge cases since they rarely occur in testing"
         ],
-        "correct_answer": "Option B for medium question 3",
-        "explanation": "This is the explanation for medium question 3."
-      },
-      {
-        "id": "DATA_MEDIUM_004",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Data Structures in a project? Question #4",
+        "correct_answer": "Review how Arrays, Linked Lists, Hash Maps, Trees, and Graphs are applied and verify Big-O time and space complexity",
+        "explanation": "Checking Arrays, Linked Lists, Hash Maps, Trees, and Graphs usage and Big-O time and space complexity quickly isolates where Data Structures is failing.",
         "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
+          "data_structures",
+          "diagnostics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_MEDIUM_005",
+        "id": "TECH_DATA_STRUCTURES_MED_04",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Data Structures integrate with other technologies? Question #5",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "How do Arrays, Linked Lists, Hash Maps, Trees, and Graphs relate to balanced binary search trees in Data Structures?",
         "options": [
-          "Option A for medium question 5",
-          "Option B for medium question 5",
-          "Option C for medium question 5",
-          "Option D for medium question 5"
+          "Neither has any impact on project outcomes",
+          "They are mutually exclusive and cannot be used together",
+          "Arrays, Linked Lists, Hash Maps, Trees, and Graphs provide the concrete foundation for executing balanced binary search trees",
+          "Arrays, Linked Lists, Hash Maps, Trees, and Graphs only apply after balanced binary search trees is removed"
         ],
-        "correct_answer": "Option B for medium question 5",
-        "explanation": "This is the explanation for medium question 5."
-      },
-      {
-        "id": "DATA_MEDIUM_006",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Data Structures in a real-world scenario? Question #6",
+        "correct_answer": "Arrays, Linked Lists, Hash Maps, Trees, and Graphs provide the concrete foundation for executing balanced binary search trees",
+        "explanation": "Practitioners use Arrays, Linked Lists, Hash Maps, Trees, and Graphs to implement balanced binary search trees effectively.",
         "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
+          "data_structures",
+          "integration"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_MEDIUM_007",
+        "id": "TECH_DATA_STRUCTURES_MED_05",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How can you optimize Data Structures for better results? Question #7",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which approach best prevents recurring mistakes in Data Structures?",
         "options": [
-          "Option A for medium question 7",
-          "Option B for medium question 7",
-          "Option C for medium question 7",
-          "Option D for medium question 7"
+          "Relying solely on memory during high-pressure deadlines",
+          "Making undocumented changes directly in final deliverables",
+          "Skipping peer review whenever timelines are tight",
+          "Standardizing matching the data structure to the dominant access pattern (lookup, range query, FIFO) and tracking Big-O time and space complexity consistently"
         ],
-        "correct_answer": "Option B for medium question 7",
-        "explanation": "This is the explanation for medium question 7."
-      },
-      {
-        "id": "DATA_MEDIUM_008",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Data Structures integrate with other technologies? Question #8",
+        "correct_answer": "Standardizing matching the data structure to the dominant access pattern (lookup, range query, FIFO) and tracking Big-O time and space complexity consistently",
+        "explanation": "Consistent matching the data structure to the dominant access pattern (lookup, range query, FIFO) paired with Big-O time and space complexity tracking prevents repeat defects.",
         "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
+          "data_structures",
+          "quality"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_MEDIUM_009",
+        "id": "TECH_DATA_STRUCTURES_MED_06",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Data Structures integrate with other technologies? Question #9",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which scenario shows proper intermediate mastery of Data Structures?",
         "options": [
-          "Option A for medium question 9",
-          "Option B for medium question 9",
-          "Option C for medium question 9",
-          "Option D for medium question 9"
+          "Copying unverified templates without adapting them to requirements",
+          "Optimizing vanity outputs while ignoring core stakeholder needs",
+          "Working in isolation without validating assumptions",
+          "Applying balanced binary search trees, heaps/priority queues, tries, and adjacency lists while upholding matching the data structure to the dominant access pattern (lookup, range query, FIFO)"
         ],
-        "correct_answer": "Option B for medium question 9",
-        "explanation": "This is the explanation for medium question 9."
-      },
-      {
-        "id": "DATA_MEDIUM_010",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Data Structures? Question #10",
+        "correct_answer": "Applying balanced binary search trees, heaps/priority queues, tries, and adjacency lists while upholding matching the data structure to the dominant access pattern (lookup, range query, FIFO)",
+        "explanation": "Intermediate proficiency combines balanced binary search trees, heaps/priority queues, tries, and adjacency lists with matching the data structure to the dominant access pattern (lookup, range query, FIFO).",
         "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
+          "data_structures",
+          "mastery"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_MEDIUM_011",
+        "id": "TECH_DATA_STRUCTURES_MED_07",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How would you implement Data Structures in a real-world scenario? Question #11",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When scaling Data Structures across a growing team, what becomes most critical?",
         "options": [
-          "Option A for medium question 11",
-          "Option B for medium question 11",
-          "Option C for medium question 11",
-          "Option D for medium question 11"
+          "Clear standards around time/space trade-offs of linear vs hierarchical vs hash-based structures and matching the data structure to the dominant access pattern (lookup, range query, FIFO)",
+          "Hiding {metric} results from contributors",
+          "Removing all automated or peer verification steps",
+          "Allowing every team member to invent incompatible conventions"
         ],
-        "correct_answer": "Option B for medium question 11",
-        "explanation": "This is the explanation for medium question 11."
-      },
-      {
-        "id": "DATA_MEDIUM_012",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Data Structures? Question #12",
+        "correct_answer": "Clear standards around time/space trade-offs of linear vs hierarchical vs hash-based structures and matching the data structure to the dominant access pattern (lookup, range query, FIFO)",
+        "explanation": "Scaling Data Structures depends on shared standards for time/space trade-offs of linear vs hierarchical vs hash-based structures and matching the data structure to the dominant access pattern (lookup, range query, FIFO).",
         "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
+          "data_structures",
+          "scaling"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_MEDIUM_013",
+        "id": "TECH_DATA_STRUCTURES_MED_08",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the performance considerations for Data Structures? Question #13",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "During a review of Data Structures deliverables, which question is most important to ask?",
         "options": [
-          "Option A for medium question 13",
-          "Option B for medium question 13",
-          "Option C for medium question 13",
-          "Option D for medium question 13"
+          "Can we ship this without checking edge cases or requirements?",
+          "Does this satisfy matching the data structure to the dominant access pattern (lookup, range query, FIFO) and measurably improve Big-O time and space complexity?",
+          "How can we avoid documenting the rationale behind key choices?",
+          "Which verification steps can be skipped permanently?"
         ],
-        "correct_answer": "Option B for medium question 13",
-        "explanation": "This is the explanation for medium question 13."
-      },
-      {
-        "id": "DATA_MEDIUM_014",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Data Structures in a real-world scenario? Question #14",
+        "correct_answer": "Does this satisfy matching the data structure to the dominant access pattern (lookup, range query, FIFO) and measurably improve Big-O time and space complexity?",
+        "explanation": "Effective reviews verify adherence to matching the data structure to the dominant access pattern (lookup, range query, FIFO) and impact on Big-O time and space complexity.",
         "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
+          "data_structures",
+          "review"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_MEDIUM_015",
+        "id": "TECH_DATA_STRUCTURES_MED_09",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the performance considerations for Data Structures? Question #15",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which trade-off must practitioners manage regularly in Data Structures?",
         "options": [
-          "Option A for medium question 15",
-          "Option B for medium question 15",
-          "Option C for medium question 15",
-          "Option D for medium question 15"
+          "Balancing delivery speed against matching the data structure to the dominant access pattern (lookup, range query, FIFO) and Big-O time and space complexity",
+          "Avoiding all collaboration with adjacent roles",
+          "Deciding whether to track any requirements at all",
+          "Choosing between accurate results and complete guesswork"
         ],
-        "correct_answer": "Option B for medium question 15",
-        "explanation": "This is the explanation for medium question 15."
-      },
-      {
-        "id": "DATA_MEDIUM_016",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Data Structures for better results? Question #16",
+        "correct_answer": "Balancing delivery speed against matching the data structure to the dominant access pattern (lookup, range query, FIFO) and Big-O time and space complexity",
+        "explanation": "Real-world Data Structures requires balancing speed with matching the data structure to the dominant access pattern (lookup, range query, FIFO) and strong Big-O time and space complexity.",
         "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
+          "data_structures",
+          "tradeoffs"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_MEDIUM_017",
+        "id": "TECH_DATA_STRUCTURES_MED_10",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "When should you use Data Structures in a project? Question #17",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What distinguishes an intermediate Data Structures practitioner from a beginner?",
         "options": [
-          "Option A for medium question 17",
-          "Option B for medium question 17",
-          "Option C for medium question 17",
-          "Option D for medium question 17"
-        ],
-        "correct_answer": "Option B for medium question 17",
-        "explanation": "This is the explanation for medium question 17."
-      },
-      {
-        "id": "DATA_MEDIUM_018",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Data Structures in a real-world scenario? Question #18",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_019",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Data Structures? Question #19",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 19",
-          "Option B for medium question 19",
-          "Option C for medium question 19",
-          "Option D for medium question 19"
-        ],
-        "correct_answer": "Option B for medium question 19",
-        "explanation": "This is the explanation for medium question 19."
-      },
-      {
-        "id": "DATA_MEDIUM_020",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Data Structures? Question #20",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_021",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Data Structures in a project? Question #21",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 21",
-          "Option B for medium question 21",
-          "Option C for medium question 21",
-          "Option D for medium question 21"
-        ],
-        "correct_answer": "Option B for medium question 21",
-        "explanation": "This is the explanation for medium question 21."
-      },
-      {
-        "id": "DATA_MEDIUM_022",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Data Structures? Question #22",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_023",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Data Structures in a project? Question #23",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 23",
-          "Option B for medium question 23",
-          "Option C for medium question 23",
-          "Option D for medium question 23"
-        ],
-        "correct_answer": "Option B for medium question 23",
-        "explanation": "This is the explanation for medium question 23."
-      },
-      {
-        "id": "DATA_MEDIUM_024",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Data Structures? Question #24",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_025",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Data Structures in a project? Question #25",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 25",
-          "Option B for medium question 25",
-          "Option C for medium question 25",
-          "Option D for medium question 25"
-        ],
-        "correct_answer": "Option B for medium question 25",
-        "explanation": "This is the explanation for medium question 25."
-      },
-      {
-        "id": "DATA_MEDIUM_026",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Data Structures? Question #26",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_027",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Data Structures compare to alternative approaches? Question #27",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 27",
-          "Option B for medium question 27",
-          "Option C for medium question 27",
-          "Option D for medium question 27"
-        ],
-        "correct_answer": "Option B for medium question 27",
-        "explanation": "This is the explanation for medium question 27."
-      },
-      {
-        "id": "DATA_MEDIUM_028",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Data Structures in a real-world scenario? Question #28",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_029",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Data Structures? Question #29",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 29",
-          "Option B for medium question 29",
-          "Option C for medium question 29",
-          "Option D for medium question 29"
-        ],
-        "correct_answer": "Option B for medium question 29",
-        "explanation": "This is the explanation for medium question 29."
-      },
-      {
-        "id": "DATA_MEDIUM_030",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Data Structures in a real-world scenario? Question #30",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_031",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Data Structures compare to alternative approaches? Question #31",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 31",
-          "Option B for medium question 31",
-          "Option C for medium question 31",
-          "Option D for medium question 31"
-        ],
-        "correct_answer": "Option B for medium question 31",
-        "explanation": "This is the explanation for medium question 31."
-      },
-      {
-        "id": "DATA_MEDIUM_032",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Data Structures? Question #32",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_033",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Data Structures integrate with other technologies? Question #33",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 33",
-          "Option B for medium question 33",
-          "Option C for medium question 33",
-          "Option D for medium question 33"
-        ],
-        "correct_answer": "Option B for medium question 33",
-        "explanation": "This is the explanation for medium question 33."
-      },
-      {
-        "id": "DATA_MEDIUM_034",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Data Structures? Question #34",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_035",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Data Structures compare to alternative approaches? Question #35",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 35",
-          "Option B for medium question 35",
-          "Option C for medium question 35",
-          "Option D for medium question 35"
-        ],
-        "correct_answer": "Option B for medium question 35",
-        "explanation": "This is the explanation for medium question 35."
-      },
-      {
-        "id": "DATA_MEDIUM_036",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Data Structures? Question #36",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_037",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Data Structures? Question #37",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 37",
-          "Option B for medium question 37",
-          "Option C for medium question 37",
-          "Option D for medium question 37"
-        ],
-        "correct_answer": "Option B for medium question 37",
-        "explanation": "This is the explanation for medium question 37."
-      },
-      {
-        "id": "DATA_MEDIUM_038",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Data Structures in a project? Question #38",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_039",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Data Structures in a project? Question #39",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 39",
-          "Option B for medium question 39",
-          "Option C for medium question 39",
-          "Option D for medium question 39"
-        ],
-        "correct_answer": "Option B for medium question 39",
-        "explanation": "This is the explanation for medium question 39."
-      },
-      {
-        "id": "DATA_MEDIUM_040",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Data Structures compare to alternative approaches? Question #40",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_041",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Data Structures in a real-world scenario? Question #41",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 41",
-          "Option B for medium question 41",
-          "Option C for medium question 41",
-          "Option D for medium question 41"
-        ],
-        "correct_answer": "Option B for medium question 41",
-        "explanation": "This is the explanation for medium question 41."
-      },
-      {
-        "id": "DATA_MEDIUM_042",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Data Structures compare to alternative approaches? Question #42",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_043",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Data Structures be avoided? Question #43",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 43",
-          "Option B for medium question 43",
-          "Option C for medium question 43",
-          "Option D for medium question 43"
-        ],
-        "correct_answer": "Option B for medium question 43",
-        "explanation": "This is the explanation for medium question 43."
-      },
-      {
-        "id": "DATA_MEDIUM_044",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Data Structures integrate with other technologies? Question #44",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_045",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Data Structures? Question #45",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 45",
-          "Option B for medium question 45",
-          "Option C for medium question 45",
-          "Option D for medium question 45"
-        ],
-        "correct_answer": "Option B for medium question 45",
-        "explanation": "This is the explanation for medium question 45."
-      },
-      {
-        "id": "DATA_MEDIUM_046",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Data Structures integrate with other technologies? Question #46",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_047",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Data Structures in a project? Question #47",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 47",
-          "Option B for medium question 47",
-          "Option C for medium question 47",
-          "Option D for medium question 47"
-        ],
-        "correct_answer": "Option B for medium question 47",
-        "explanation": "This is the explanation for medium question 47."
-      },
-      {
-        "id": "DATA_MEDIUM_048",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Data Structures? Question #48",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_049",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Data Structures for better results? Question #49",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 49",
-          "Option B for medium question 49",
-          "Option C for medium question 49",
-          "Option D for medium question 49"
-        ],
-        "correct_answer": "Option B for medium question 49",
-        "explanation": "This is the explanation for medium question 49."
-      },
-      {
-        "id": "DATA_MEDIUM_050",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Data Structures in a real-world scenario? Question #50",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_051",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Data Structures be avoided? Question #51",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 51",
-          "Option B for medium question 51",
-          "Option C for medium question 51",
-          "Option D for medium question 51"
-        ],
-        "correct_answer": "Option B for medium question 51",
-        "explanation": "This is the explanation for medium question 51."
-      },
-      {
-        "id": "DATA_MEDIUM_052",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Data Structures integrate with other technologies? Question #52",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_053",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Data Structures? Question #53",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 53",
-          "Option B for medium question 53",
-          "Option C for medium question 53",
-          "Option D for medium question 53"
-        ],
-        "correct_answer": "Option B for medium question 53",
-        "explanation": "This is the explanation for medium question 53."
-      },
-      {
-        "id": "DATA_MEDIUM_054",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Data Structures in a project? Question #54",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_055",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Data Structures? Question #55",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 55",
-          "Option B for medium question 55",
-          "Option C for medium question 55",
-          "Option D for medium question 55"
-        ],
-        "correct_answer": "Option B for medium question 55",
-        "explanation": "This is the explanation for medium question 55."
-      },
-      {
-        "id": "DATA_MEDIUM_056",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Data Structures? Question #56",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_057",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Data Structures compare to alternative approaches? Question #57",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 57",
-          "Option B for medium question 57",
-          "Option C for medium question 57",
-          "Option D for medium question 57"
-        ],
-        "correct_answer": "Option B for medium question 57",
-        "explanation": "This is the explanation for medium question 57."
-      },
-      {
-        "id": "DATA_MEDIUM_058",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Data Structures be avoided? Question #58",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_059",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Data Structures compare to alternative approaches? Question #59",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 59",
-          "Option B for medium question 59",
-          "Option C for medium question 59",
-          "Option D for medium question 59"
-        ],
-        "correct_answer": "Option B for medium question 59",
-        "explanation": "This is the explanation for medium question 59."
-      },
-      {
-        "id": "DATA_MEDIUM_060",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Data Structures? Question #60",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_061",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Data Structures? Question #61",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 61",
-          "Option B for medium question 61",
-          "Option C for medium question 61",
-          "Option D for medium question 61"
-        ],
-        "correct_answer": "Option B for medium question 61",
-        "explanation": "This is the explanation for medium question 61."
-      },
-      {
-        "id": "DATA_MEDIUM_062",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Data Structures for better results? Question #62",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_063",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Data Structures in a real-world scenario? Question #63",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 63",
-          "Option B for medium question 63",
-          "Option C for medium question 63",
-          "Option D for medium question 63"
-        ],
-        "correct_answer": "Option B for medium question 63",
-        "explanation": "This is the explanation for medium question 63."
-      },
-      {
-        "id": "DATA_MEDIUM_064",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Data Structures? Question #64",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_065",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Data Structures be avoided? Question #65",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 65",
-          "Option B for medium question 65",
-          "Option C for medium question 65",
-          "Option D for medium question 65"
-        ],
-        "correct_answer": "Option B for medium question 65",
-        "explanation": "This is the explanation for medium question 65."
-      },
-      {
-        "id": "DATA_MEDIUM_066",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Data Structures? Question #66",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_067",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Data Structures? Question #67",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 67",
-          "Option B for medium question 67",
-          "Option C for medium question 67",
-          "Option D for medium question 67"
-        ],
-        "correct_answer": "Option B for medium question 67",
-        "explanation": "This is the explanation for medium question 67."
-      },
-      {
-        "id": "DATA_MEDIUM_068",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Data Structures integrate with other technologies? Question #68",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_069",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Data Structures in a real-world scenario? Question #69",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 69",
-          "Option B for medium question 69",
-          "Option C for medium question 69",
-          "Option D for medium question 69"
-        ],
-        "correct_answer": "Option B for medium question 69",
-        "explanation": "This is the explanation for medium question 69."
-      },
-      {
-        "id": "DATA_MEDIUM_070",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Data Structures? Question #70",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_071",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Data Structures? Question #71",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 71",
-          "Option B for medium question 71",
-          "Option C for medium question 71",
-          "Option D for medium question 71"
-        ],
-        "correct_answer": "Option B for medium question 71",
-        "explanation": "This is the explanation for medium question 71."
-      },
-      {
-        "id": "DATA_MEDIUM_072",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Data Structures? Question #72",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_073",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Data Structures? Question #73",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 73",
-          "Option B for medium question 73",
-          "Option C for medium question 73",
-          "Option D for medium question 73"
-        ],
-        "correct_answer": "Option B for medium question 73",
-        "explanation": "This is the explanation for medium question 73."
-      },
-      {
-        "id": "DATA_MEDIUM_074",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Data Structures integrate with other technologies? Question #74",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_075",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Data Structures? Question #75",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 75",
-          "Option B for medium question 75",
-          "Option C for medium question 75",
-          "Option D for medium question 75"
-        ],
-        "correct_answer": "Option B for medium question 75",
-        "explanation": "This is the explanation for medium question 75."
-      },
-      {
-        "id": "DATA_MEDIUM_076",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Data Structures? Question #76",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_077",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Data Structures? Question #77",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 77",
-          "Option B for medium question 77",
-          "Option C for medium question 77",
-          "Option D for medium question 77"
-        ],
-        "correct_answer": "Option B for medium question 77",
-        "explanation": "This is the explanation for medium question 77."
-      },
-      {
-        "id": "DATA_MEDIUM_078",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Data Structures in a real-world scenario? Question #78",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_079",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Data Structures compare to alternative approaches? Question #79",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 79",
-          "Option B for medium question 79",
-          "Option C for medium question 79",
-          "Option D for medium question 79"
-        ],
-        "correct_answer": "Option B for medium question 79",
-        "explanation": "This is the explanation for medium question 79."
-      },
-      {
-        "id": "DATA_MEDIUM_080",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Data Structures? Question #80",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_081",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Data Structures? Question #81",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 81",
-          "Option B for medium question 81",
-          "Option C for medium question 81",
-          "Option D for medium question 81"
-        ],
-        "correct_answer": "Option B for medium question 81",
-        "explanation": "This is the explanation for medium question 81."
-      },
-      {
-        "id": "DATA_MEDIUM_082",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Data Structures in a project? Question #82",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_083",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Data Structures? Question #83",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 83",
-          "Option B for medium question 83",
-          "Option C for medium question 83",
-          "Option D for medium question 83"
-        ],
-        "correct_answer": "Option B for medium question 83",
-        "explanation": "This is the explanation for medium question 83."
-      },
-      {
-        "id": "DATA_MEDIUM_084",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Data Structures be avoided? Question #84",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_085",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Data Structures be avoided? Question #85",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 85",
-          "Option B for medium question 85",
-          "Option C for medium question 85",
-          "Option D for medium question 85"
-        ],
-        "correct_answer": "Option B for medium question 85",
-        "explanation": "This is the explanation for medium question 85."
-      },
-      {
-        "id": "DATA_MEDIUM_086",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Data Structures in a project? Question #86",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_087",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Data Structures in a real-world scenario? Question #87",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 87",
-          "Option B for medium question 87",
-          "Option C for medium question 87",
-          "Option D for medium question 87"
-        ],
-        "correct_answer": "Option B for medium question 87",
-        "explanation": "This is the explanation for medium question 87."
-      },
-      {
-        "id": "DATA_MEDIUM_088",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Data Structures? Question #88",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_089",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Data Structures in a real-world scenario? Question #89",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 89",
-          "Option B for medium question 89",
-          "Option C for medium question 89",
-          "Option D for medium question 89"
-        ],
-        "correct_answer": "Option B for medium question 89",
-        "explanation": "This is the explanation for medium question 89."
-      },
-      {
-        "id": "DATA_MEDIUM_090",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Data Structures be avoided? Question #90",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_091",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Data Structures be avoided? Question #91",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 91",
-          "Option B for medium question 91",
-          "Option C for medium question 91",
-          "Option D for medium question 91"
-        ],
-        "correct_answer": "Option B for medium question 91",
-        "explanation": "This is the explanation for medium question 91."
-      },
-      {
-        "id": "DATA_MEDIUM_092",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Data Structures in a real-world scenario? Question #92",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_093",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Data Structures? Question #93",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 93",
-          "Option B for medium question 93",
-          "Option C for medium question 93",
-          "Option D for medium question 93"
-        ],
-        "correct_answer": "Option B for medium question 93",
-        "explanation": "This is the explanation for medium question 93."
-      },
-      {
-        "id": "DATA_MEDIUM_094",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Data Structures? Question #94",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_095",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Data Structures in a real-world scenario? Question #95",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 95",
-          "Option B for medium question 95",
-          "Option C for medium question 95",
-          "Option D for medium question 95"
-        ],
-        "correct_answer": "Option B for medium question 95",
-        "explanation": "This is the explanation for medium question 95."
-      },
-      {
-        "id": "DATA_MEDIUM_096",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Data Structures? Question #96",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_097",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Data Structures in a project? Question #97",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 97",
-          "Option B for medium question 97",
-          "Option C for medium question 97",
-          "Option D for medium question 97"
-        ],
-        "correct_answer": "Option B for medium question 97",
-        "explanation": "This is the explanation for medium question 97."
-      },
-      {
-        "id": "DATA_MEDIUM_098",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Data Structures in a real-world scenario? Question #98",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_099",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Data Structures in a real-world scenario? Question #99",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 99",
-          "Option B for medium question 99",
-          "Option C for medium question 99",
-          "Option D for medium question 99"
-        ],
-        "correct_answer": "Option B for medium question 99",
-        "explanation": "This is the explanation for medium question 99."
-      },
-      {
-        "id": "DATA_MEDIUM_100",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Data Structures be avoided? Question #100",
-        "keywords": [
-          "data structures",
-          "intermediate",
-          "application"
+          "Memorizing buzzwords without applying them to real workflows",
+          "Avoiding feedback so work appears complete faster",
+          "Applying one rigid template regardless of context",
+          "Fluency with balanced binary search trees, heaps/priority queues, tries, and adjacency lists and proactive handling of edge cases"
+        ],
+        "correct_answer": "Fluency with balanced binary search trees, heaps/priority queues, tries, and adjacency lists and proactive handling of edge cases",
+        "explanation": "Intermediate practitioners apply balanced binary search trees, heaps/priority queues, tries, and adjacency lists thoughtfully to handle real-world edge cases.",
+        "keywords": [
+          "data_structures",
+          "proficiency"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -3409,1401 +414,202 @@
     ],
     "advanced": [
       {
-        "id": "DATA_ADVANCED_001",
-        "type": "open",
+        "id": "TECH_DATA_STRUCTURES_ADV_01",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Data Structures in high-volume applications. Question #1",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_002",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Data Structures in high-volume applications. Question #2",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_003",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Data Structures in enterprise environments. Question #3",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_004",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Data Structures contributes to organizational success in complex scenarios. Question #4",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_005",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Data Structures contributes to organizational success in complex scenarios. Question #5",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_006",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Data Structures technology. Question #6",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_007",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Data Structures and their trade-offs. Question #7",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_008",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Data Structures and their trade-offs. Question #8",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_009",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Data Structures implementations. Question #9",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_010",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Data Structures in high-volume applications. Question #10",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_011",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Data Structures implementations. Question #11",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_012",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Data Structures and related technologies. Question #12",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_013",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Data Structures in high-volume applications. Question #13",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_014",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Data Structures in high-volume applications. Question #14",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_015",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Data Structures and their trade-offs. Question #15",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_016",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Data Structures in production systems. Question #16",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_017",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Data Structures in an organization. Question #17",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_018",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Data Structures in high-volume applications. Question #18",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_019",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Data Structures and related technologies. Question #19",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_020",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Data Structures contributes to organizational success in complex scenarios. Question #20",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_021",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Data Structures and related technologies. Question #21",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_022",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Data Structures contributes to organizational success in complex scenarios. Question #22",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_023",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Data Structures in an organization. Question #23",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_024",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Data Structures in enterprise environments. Question #24",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_025",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Data Structures in enterprise environments. Question #25",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_026",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Data Structures implementations. Question #26",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_027",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Data Structures in an organization. Question #27",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_028",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Data Structures in production systems. Question #28",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_029",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Data Structures in enterprise environments. Question #29",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_030",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Data Structures implementations. Question #30",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_031",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Data Structures and related technologies. Question #31",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_032",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Data Structures in enterprise environments. Question #32",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_033",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Data Structures in enterprise environments. Question #33",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_034",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Data Structures implementations. Question #34",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_035",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Data Structures. Question #35",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_036",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Data Structures implementations. Question #36",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_037",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Data Structures in high-volume applications. Question #37",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_038",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Data Structures in high-volume applications. Question #38",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_039",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Data Structures in enterprise environments. Question #39",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_040",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Data Structures and their trade-offs. Question #40",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_041",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Data Structures in an organization. Question #41",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_042",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Data Structures technology. Question #42",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_043",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Data Structures technology. Question #43",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_044",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Data Structures contributes to organizational success in complex scenarios. Question #44",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_045",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Data Structures implementations. Question #45",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_046",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Data Structures implementations. Question #46",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_047",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Data Structures contributes to organizational success in complex scenarios. Question #47",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_048",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Data Structures technology. Question #48",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_049",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Data Structures. Question #49",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_050",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Data Structures and related technologies. Question #50",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_051",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Data Structures implementations. Question #51",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_052",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Data Structures implementations. Question #52",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_053",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Data Structures in enterprise environments. Question #53",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_054",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Data Structures and their trade-offs. Question #54",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_055",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Data Structures in production systems. Question #55",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_056",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Data Structures technology. Question #56",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_057",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Data Structures in production systems. Question #57",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_058",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Data Structures and their trade-offs. Question #58",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_059",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Data Structures in high-volume applications. Question #59",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_060",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Data Structures implementations. Question #60",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_061",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Data Structures implementations. Question #61",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_062",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Data Structures in production systems. Question #62",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_063",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Data Structures in an organization. Question #63",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_064",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Data Structures in production systems. Question #64",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_065",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Data Structures in high-volume applications. Question #65",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_066",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Data Structures technology. Question #66",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_067",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Data Structures in production systems. Question #67",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_068",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Data Structures in an organization. Question #68",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_069",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Data Structures in high-volume applications. Question #69",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_070",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Data Structures in high-volume applications. Question #70",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_071",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Data Structures technology. Question #71",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_072",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Data Structures in an organization. Question #72",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_073",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Data Structures in high-volume applications. Question #73",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_074",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Data Structures contributes to organizational success in complex scenarios. Question #74",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_075",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Data Structures in an organization. Question #75",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_076",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Data Structures in high-volume applications. Question #76",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_077",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Data Structures contributes to organizational success in complex scenarios. Question #77",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_078",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Data Structures and related technologies. Question #78",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_079",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Data Structures in enterprise environments. Question #79",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_080",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Data Structures in high-volume applications. Question #80",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_081",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Data Structures contributes to organizational success in complex scenarios. Question #81",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which complex challenge is characteristic of senior-level Data Structures?",
+        "options": [
+          "Bridging objective-c runtime selectors safely with swift modules",
+          "Choosing cache-friendly structures and amortized o(1) designs for high-throughput systems",
+          "Managing implicit resolution and variance",
+          "Troubleshooting noise, transient spikes, and component derating under load"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_082",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Data Structures in enterprise environments. Question #82",
+        "correct_answer": "Choosing cache-friendly structures and amortized o(1) designs for high-throughput systems",
+        "explanation": "At an advanced level, Data Structures involves resolving choosing cache-friendly structures and amortized O(1) designs for high-throughput systems.",
         "keywords": [
-          "data structures",
+          "data_structures",
           "advanced",
-          "strategic",
-          "complex"
+          "challenge"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_ADVANCED_083",
-        "type": "open",
+        "id": "TECH_DATA_STRUCTURES_ADV_02",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Data Structures implementations. Question #83",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When confronted with choosing cache-friendly structures and amortized O(1) designs for high-throughput systems in Data Structures, what is the strongest architectural or strategic response?",
+        "options": [
+          "Apply temporary surface patches without measuring downstream effects",
+          "Ignore the warning signs until a major failure forces an emergency halt",
+          "Add unmonitored complexity without clear ownership",
+          "Address root causes systematically using matching the data structure to the dominant access pattern (lookup, range query, FIFO) and verify via Big-O time and space complexity"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_084",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Data Structures implementations. Question #84",
+        "correct_answer": "Address root causes systematically using matching the data structure to the dominant access pattern (lookup, range query, FIFO) and verify via Big-O time and space complexity",
+        "explanation": "Senior execution resolves choosing cache-friendly structures and amortized O(1) designs for high-throughput systems at the root while measuring Big-O time and space complexity.",
         "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
+          "data_structures",
+          "strategy"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_ADVANCED_085",
-        "type": "open",
+        "id": "TECH_DATA_STRUCTURES_ADV_03",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Assess the security implications of using Data Structures in production systems. Question #85",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "How does choosing cache-friendly structures and amortized O(1) designs for high-throughput systems impact overall outcomes if left unaddressed in Data Structures?",
+        "options": [
+          "It degrades Big-O time and space complexity and undermines organizing data in memory for efficient lookup, insertion, traversal, and updates",
+          "It only affects cosmetic details with zero operational risk",
+          "It simplifies maintenance by removing guardrails",
+          "It automatically improves reliability over time"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_086",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Data Structures in enterprise environments. Question #86",
+        "correct_answer": "It degrades Big-O time and space complexity and undermines organizing data in memory for efficient lookup, insertion, traversal, and updates",
+        "explanation": "Unresolved choosing cache-friendly structures and amortized O(1) designs for high-throughput systems directly harms Big-O time and space complexity and compromises organizing data in memory for efficient lookup, insertion, traversal, and updates.",
         "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
+          "data_structures",
+          "risk"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_ADVANCED_087",
-        "type": "open",
+        "id": "TECH_DATA_STRUCTURES_ADV_04",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Data Structures implementations. Question #87",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "In high-stakes environments, how should a lead practitioner govern Data Structures?",
+        "options": [
+          "Establish measurable guardrails around Big-O time and space complexity and audit matching the data structure to the dominant access pattern (lookup, range query, FIFO)",
+          "Mandate manual sign-offs for every minor change without automation",
+          "Optimize exclusively for short-term speed regardless of failure risk",
+          "Eliminate retrospectives to save meeting time"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_088",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Data Structures and their trade-offs. Question #88",
+        "correct_answer": "Establish measurable guardrails around Big-O time and space complexity and audit matching the data structure to the dominant access pattern (lookup, range query, FIFO)",
+        "explanation": "Strong governance pairs matching the data structure to the dominant access pattern (lookup, range query, FIFO) with continuous tracking of Big-O time and space complexity.",
         "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
+          "data_structures",
+          "governance"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_ADVANCED_089",
-        "type": "open",
+        "id": "TECH_DATA_STRUCTURES_ADV_05",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Data Structures in enterprise environments. Question #89",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which advanced integration pattern elevates Data Structures across an organization?",
+        "options": [
+          "Siloing {name} knowledge with a single individual",
+          "Deferring all quality checks until after customer impact",
+          "Combining balanced binary search trees, heaps/priority queues, tries, and adjacency lists with automated feedback loops on Big-O time and space complexity",
+          "Replacing structured standards with ad-hoc tribal knowledge"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_090",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Data Structures in an organization. Question #90",
+        "correct_answer": "Combining balanced binary search trees, heaps/priority queues, tries, and adjacency lists with automated feedback loops on Big-O time and space complexity",
+        "explanation": "High-maturity organizations connect balanced binary search trees, heaps/priority queues, tries, and adjacency lists to continuous Big-O time and space complexity feedback.",
         "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
+          "data_structures",
+          "maturity"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_ADVANCED_091",
-        "type": "open",
+        "id": "TECH_DATA_STRUCTURES_ADV_06",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Data Structures and their trade-offs. Question #91",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When mentoring a team on Data Structures, which principle should you emphasize most?",
+        "options": [
+          "Treating symptoms quickly instead of investigating root causes",
+          "Never questioning legacy conventions even when requirements change",
+          "Matching the data structure to the dominant access pattern (lookup, range query, fifo) as the safeguard against choosing cache-friendly structures and amortized O(1) designs for high-throughput systems",
+          "Avoiding cross-functional reviews to move faster"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_092",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Data Structures and related technologies. Question #92",
+        "correct_answer": "Matching the data structure to the dominant access pattern (lookup, range query, fifo) as the safeguard against choosing cache-friendly structures and amortized O(1) designs for high-throughput systems",
+        "explanation": "Emphasizing matching the data structure to the dominant access pattern (lookup, range query, FIFO) equips teams to prevent choosing cache-friendly structures and amortized O(1) designs for high-throughput systems.",
         "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
+          "data_structures",
+          "mentoring"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_ADVANCED_093",
-        "type": "open",
+        "id": "TECH_DATA_STRUCTURES_ADV_07",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Data Structures in an organization. Question #93",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "If two senior proposals for Data Structures conflict, how should you decide between them?",
+        "options": [
+          "Choose the newest trend without checking fit or risk",
+          "Evaluate both objectively against Big-O time and space complexity, risks of choosing cache-friendly structures and amortized O(1) designs for high-throughput systems, and organizing data in memory for efficient lookup, insertion, traversal, and updates",
+          "Avoid deciding and run both incompatible approaches simultaneously",
+          "Select whichever proposal has the longest slide deck"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_094",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Data Structures implementations. Question #94",
+        "correct_answer": "Evaluate both objectively against Big-O time and space complexity, risks of choosing cache-friendly structures and amortized O(1) designs for high-throughput systems, and organizing data in memory for efficient lookup, insertion, traversal, and updates",
+        "explanation": "Objective evaluation weighs Big-O time and space complexity, choosing cache-friendly structures and amortized O(1) designs for high-throughput systems risk, and alignment with organizing data in memory for efficient lookup, insertion, traversal, and updates.",
         "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
+          "data_structures",
+          "decision-making"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_ADVANCED_095",
-        "type": "open",
+        "id": "TECH_DATA_STRUCTURES_ADV_08",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Describe how Data Structures contributes to organizational success in complex scenarios. Question #95",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "What is the subtle risk of over-engineering Data Structures?",
+        "options": [
+          "Reducing error rates faster than planned",
+          "Achieving excessively clear documentation for new team members",
+          "Making workflows too simple and easy to maintain",
+          "Introducing unnecessary friction while failing to improve Big-O time and space complexity or organizing data in memory for efficient lookup, insertion, traversal, and updates"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_096",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Data Structures implementations. Question #96",
+        "correct_answer": "Introducing unnecessary friction while failing to improve Big-O time and space complexity or organizing data in memory for efficient lookup, insertion, traversal, and updates",
+        "explanation": "Over-engineering adds complexity without proportional gains in Big-O time and space complexity or organizing data in memory for efficient lookup, insertion, traversal, and updates.",
         "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
+          "data_structures",
+          "over-engineering"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_ADVANCED_097",
-        "type": "open",
+        "id": "TECH_DATA_STRUCTURES_ADV_09",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Data Structures technology. Question #97",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "After an incident involving choosing cache-friendly structures and amortized O(1) designs for high-throughput systems in Data Structures, what should happen next?",
+        "options": [
+          "Stop using {tools} altogether without a replacement plan",
+          "Hide the incident metrics so dashboards look unchanged",
+          "Conduct a blameless root-cause review and strengthen matching the data structure to the dominant access pattern (lookup, range query, FIFO)",
+          "Blame a single contributor without improving the underlying workflow"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_098",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Data Structures. Question #98",
+        "correct_answer": "Conduct a blameless root-cause review and strengthen matching the data structure to the dominant access pattern (lookup, range query, FIFO)",
+        "explanation": "Blameless postmortems turn choosing cache-friendly structures and amortized O(1) designs for high-throughput systems incidents into durable improvements in matching the data structure to the dominant access pattern (lookup, range query, FIFO).",
         "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
+          "data_structures",
+          "postmortem"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_ADVANCED_099",
-        "type": "open",
+        "id": "TECH_DATA_STRUCTURES_ADV_10",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Data Structures implementations. Question #99",
-        "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which outcome best demonstrates senior mastery of Data Structures?",
+        "options": [
+          "Delivering one-off results that cannot be repeated by the rest of the team",
+          "Requiring constant heroic firefighting to keep basic workflows alive",
+          "Sustaining high Big-O time and space complexity at scale while proactively preventing choosing cache-friendly structures and amortized O(1) designs for high-throughput systems",
+          "Ignoring evolving requirements once initial setup is finished"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_100",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Data Structures in an organization. Question #100",
+        "correct_answer": "Sustaining high Big-O time and space complexity at scale while proactively preventing choosing cache-friendly structures and amortized O(1) designs for high-throughput systems",
+        "explanation": "Senior mastery means repeatable excellence in Big-O time and space complexity and resilience against choosing cache-friendly structures and amortized O(1) designs for high-throughput systems.",
         "keywords": [
-          "data structures",
-          "advanced",
-          "strategic",
-          "complex"
+          "data_structures",
+          "senior-mastery"
         ],
         "track": "technical",
         "round_type": "mcq"

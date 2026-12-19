@@ -69,14 +69,34 @@ const Chatbot = () => {
     }
   };
 
+  const getParsedContext = () => {
+    let jobRole = localStorage.getItem('selectedJobRole') || '';
+    try {
+      const parsed = JSON.parse(jobRole);
+      if (parsed && typeof parsed === 'object') {
+        jobRole = parsed.job_role_name || parsed.name || '';
+      }
+    } catch (e) {
+      // plain string
+    }
+    return {
+      jobRole,
+      category: localStorage.getItem('selectedCategory') || '',
+      skills: JSON.parse(localStorage.getItem('selectedSkills') || '[]'),
+      assessmentId: localStorage.getItem('assessmentId') || '',
+      resumeData: resumeData || null
+    };
+  };
+
   const handleSendMessage = async (e) => {
     e.preventDefault();
     if (!inputValue.trim() || isLoading) return;
 
+    const currentInput = inputValue.trim();
     // Add user message to chat
     const userMessage = {
       id: Date.now(),
-      text: inputValue,
+      text: currentInput,
       sender: 'user',
       timestamp: new Date()
     };
@@ -86,21 +106,14 @@ const Chatbot = () => {
     setIsLoading(true);
 
     try {
-      // Get context from localStorage
-      const context = {
-        jobRole: localStorage.getItem('selectedJobRole') || '',
-        category: localStorage.getItem('selectedCategory') || '',
-        skills: JSON.parse(localStorage.getItem('selectedSkills') || '[]'),
-        assessmentId: localStorage.getItem('assessmentId') || '',
-        resumeData: resumeData || null
-      };
+      const context = getParsedContext();
 
       // Send message to backend
       const response = await apiService.request('/chatbot/interact', {
         method: 'POST',
         body: JSON.stringify({
           userId: localStorage.getItem('userId') || 'anonymous',
-          message: inputValue,
+          message: currentInput,
           context
         })
       });
@@ -146,14 +159,7 @@ const Chatbot = () => {
 
       setMessages(prev => [...prev, userMessage]);
 
-      // Get context from localStorage
-      const context = {
-        jobRole: localStorage.getItem('selectedJobRole') || '',
-        category: localStorage.getItem('selectedCategory') || '',
-        skills: JSON.parse(localStorage.getItem('selectedSkills') || '[]'),
-        assessmentId: localStorage.getItem('assessmentId') || '',
-        resumeData: resumeData || null
-      };
+      const context = getParsedContext();
 
       // Send message to backend
       const response = await apiService.request('/chatbot/interact', {
@@ -244,6 +250,13 @@ const Chatbot = () => {
               disabled={isLoading}
             >
               {resumeData ? 'Update Resume' : 'Upload Resume'}
+            </button>
+            <button
+              onClick={handleSkillGapAnalysis}
+              className="bg-purple-100 hover:bg-purple-200 text-purple-700 rounded-lg px-3 py-2 transition-colors duration-300 text-sm border border-purple-300"
+              disabled={isLoading}
+            >
+              Analyze Skill Gaps
             </button>
             {resumeData && (
               <span className="text-sm text-green-600 font-medium">Resume uploaded!</span>

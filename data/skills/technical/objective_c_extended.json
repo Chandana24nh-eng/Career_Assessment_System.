@@ -1,1705 +1,209 @@
 {
-  "skill_name": "Objective C Extended",
-  "skill_id": "objective_c_extended",
-  "description": "Comprehensive Objective C concepts and applications with extensive question coverage",
+  "skill_name": "Objective-C",
+  "skill_id": "objective_c",
+  "track": "technical",
+  "description": "Technical assessment questions for Objective-C",
   "questions": {
     "easy": [
       {
-        "id": "OBJE_EASY_001",
+        "id": "TECH_OBJECTIVE_C_EASY_01",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What does Objective C stand for? Question #1",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What is the primary purpose of Objective-C?",
         "options": [
-          "Option A for question 1",
-          "Option B for question 1",
-          "Option C for question 1",
-          "Option D for question 1"
+          "Leveraging ides, debuggers, linters, and browser devtools to ship quality software faster",
+          "Maintaining and extending legacy ios and macos cocoa frameworks",
+          "Storing and serving immutable objects globally with unified apis",
+          "Helping users resolve product bugs and technical questions with clarity and empathy"
         ],
-        "correct_answer": "Option A for question 1",
-        "explanation": "This is the explanation for question 1."
-      },
-      {
-        "id": "OBJE_EASY_002",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Objective C? Question #2",
+        "correct_answer": "Maintaining and extending legacy ios and macos cocoa frameworks",
+        "explanation": "Objective-C focuses on maintaining and extending legacy iOS and macOS Cocoa frameworks.",
         "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
+          "objective_c",
+          "fundamentals",
+          "purpose"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "OBJE_EASY_003",
+        "id": "TECH_OBJECTIVE_C_EASY_02",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What are the basic components of Objective C? Question #3",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which tools, elements, or concepts are most directly associated with Objective-C?",
         "options": [
-          "Option A for question 3",
-          "Option B for question 3",
-          "Option C for question 3",
-          "Option D for question 3"
+          "Xcode and CocoaPods",
+          "Run-of-Show, Vendor Contracts, Budgets, and Contingencies",
+          "XLOOKUP/VLOOKUP, SUMIFS, PivotTables, and Conditional Formatting",
+          "Arrays, Linked Lists, Hash Maps, Trees, and Graphs"
         ],
-        "correct_answer": "Option A for question 3",
-        "explanation": "This is the explanation for question 3."
-      },
-      {
-        "id": "OBJE_EASY_004",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Objective C? Question #4",
+        "correct_answer": "Xcode and CocoaPods",
+        "explanation": "Objective-C commonly relies on Xcode and CocoaPods.",
         "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
+          "objective_c",
+          "tools",
+          "basics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "OBJE_EASY_005",
+        "id": "TECH_OBJECTIVE_C_EASY_03",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which statement best describes Objective C? Question #5",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which foundational concept is central to understanding Objective-C?",
         "options": [
-          "Option A for question 5",
-          "Option B for question 5",
-          "Option C for question 5",
-          "Option D for question 5"
+          "Lazy transformations vs eager actions on distributed dataframes",
+          "Measuring latency, throughput, cpu, and memory before optimizing",
+          "Asynchronous non-blocking i/o over an event-driven architecture",
+          "Dynamic message passing at runtime on top of c"
         ],
-        "correct_answer": "Option A for question 5",
-        "explanation": "This is the explanation for question 5."
-      },
-      {
-        "id": "OBJE_EASY_006",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Objective C? Question #6",
+        "correct_answer": "Dynamic message passing at runtime on top of c",
+        "explanation": "A core foundation of Objective-C is dynamic message passing at runtime on top of C.",
         "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
+          "objective_c",
+          "core",
+          "concept"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "OBJE_EASY_007",
+        "id": "TECH_OBJECTIVE_C_EASY_04",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the primary purpose of Objective C? Question #7",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which practice is recommended as a standard best practice in Objective-C?",
         "options": [
-          "Option A for question 7",
-          "Option B for question 7",
-          "Option C for question 7",
-          "Option D for question 7"
+          "Implementing redundant paths with proper route filtering and health checks",
+          "Using tf.data caching and prefetch(autotune) to keep gpus fed",
+          "Testing prototypes with target users before committing full engineering effort",
+          "Checking nil receivers safely and managing weak delegate properties"
         ],
-        "correct_answer": "Option A for question 7",
-        "explanation": "This is the explanation for question 7."
-      },
-      {
-        "id": "OBJE_EASY_008",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Objective C? Question #8",
+        "correct_answer": "Checking nil receivers safely and managing weak delegate properties",
+        "explanation": "In Objective-C, checking nil receivers safely and managing weak delegate properties helps ensure consistent, reliable outcomes.",
         "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
+          "objective_c",
+          "best-practice"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "OBJE_EASY_009",
+        "id": "TECH_OBJECTIVE_C_EASY_05",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "How does Objective C benefit software development? Question #9",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which metric or standard is commonly tracked to evaluate success in Objective-C?",
         "options": [
-          "Option A for question 9",
-          "Option B for question 9",
-          "Option C for question 9",
-          "Option D for question 9"
+          "Inventory turnover and stockout rate",
+          "Runtime selector dispatch overhead",
+          "Bug reopen rate",
+          "Configuration drift incidents"
         ],
-        "correct_answer": "Option A for question 9",
-        "explanation": "This is the explanation for question 9."
-      },
-      {
-        "id": "OBJE_EASY_010",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Objective C? Question #10",
+        "correct_answer": "Runtime selector dispatch overhead",
+        "explanation": "Runtime selector dispatch overhead is a standard indicator used to assess Objective-C.",
         "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
+          "objective_c",
+          "metrics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "OBJE_EASY_011",
+        "id": "TECH_OBJECTIVE_C_EASY_06",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of these is a common use case for Objective C? Question #11",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When starting a task involving Objective-C, what should you prioritize first?",
         "options": [
-          "Option A for question 11",
-          "Option B for question 11",
-          "Option C for question 11",
-          "Option D for question 11"
+          "Skipping validation and ignoring runtime selector dispatch overhead",
+          "Applying random changes without checking requirements or inputs",
+          "Replacing Xcode and CocoaPods with unverified manual guesswork",
+          "Understanding dynamic message passing at runtime on top of C and applying checking nil receivers safely and managing weak delegate properties"
         ],
-        "correct_answer": "Option A for question 11",
-        "explanation": "This is the explanation for question 11."
-      },
-      {
-        "id": "OBJE_EASY_012",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Objective C? Question #12",
+        "correct_answer": "Understanding dynamic message passing at runtime on top of C and applying checking nil receivers safely and managing weak delegate properties",
+        "explanation": "Effective work in Objective-C starts with understanding dynamic message passing at runtime on top of C and following checking nil receivers safely and managing weak delegate properties.",
         "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
+          "objective_c",
+          "getting-started"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "OBJE_EASY_013",
+        "id": "TECH_OBJECTIVE_C_EASY_07",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which statement best describes Objective C? Question #13",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "In a team setting, why is Objective-C valuable?",
         "options": [
-          "Option A for question 13",
-          "Option B for question 13",
-          "Option C for question 13",
-          "Option D for question 13"
+          "It directly supports maintaining and extending legacy iOS and macOS Cocoa frameworks",
+          "It guarantees zero planning is ever required on a project",
+          "It replaces all testing, verification, and peer review",
+          "It eliminates the need for any communication or documentation"
         ],
-        "correct_answer": "Option A for question 13",
-        "explanation": "This is the explanation for question 13."
-      },
-      {
-        "id": "OBJE_EASY_014",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Objective C? Question #14",
+        "correct_answer": "It directly supports maintaining and extending legacy iOS and macOS Cocoa frameworks",
+        "explanation": "Teams rely on Objective-C specifically because it enables maintaining and extending legacy iOS and macOS Cocoa frameworks.",
         "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
+          "objective_c",
+          "team-value"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "OBJE_EASY_015",
+        "id": "TECH_OBJECTIVE_C_EASY_08",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the main advantage of using Objective C? Question #15",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which statement accurately describes a basic building block of Objective-C?",
         "options": [
-          "Option A for question 15",
-          "Option B for question 15",
-          "Option C for question 15",
-          "Option D for question 15"
+          "It is only useful when runtime selector dispatch overhead is completely ignored",
+          "It combines Xcode and CocoaPods to achieve maintaining and extending legacy iOS and macOS Cocoa frameworks",
+          "It avoids Xcode and CocoaPods completely in favor of undocumented shortcuts",
+          "It operates without any structured rules, inputs, or feedback"
         ],
-        "correct_answer": "Option A for question 15",
-        "explanation": "This is the explanation for question 15."
-      },
-      {
-        "id": "OBJE_EASY_016",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Objective C? Question #16",
+        "correct_answer": "It combines Xcode and CocoaPods to achieve maintaining and extending legacy iOS and macOS Cocoa frameworks",
+        "explanation": "Objective-C uses Xcode and CocoaPods in a structured way to achieve maintaining and extending legacy iOS and macOS Cocoa frameworks.",
         "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
+          "objective_c",
+          "building-blocks"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "OBJE_EASY_017",
+        "id": "TECH_OBJECTIVE_C_EASY_09",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of these is a common use case for Objective C? Question #17",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What indicates a healthy baseline implementation of Objective-C?",
         "options": [
-          "Option A for question 17",
-          "Option B for question 17",
-          "Option C for question 17",
-          "Option D for question 17"
+          "Consistent use of checking nil receivers safely and managing weak delegate properties with positive runtime selector dispatch overhead",
+          "Frequent ad-hoc fixes without tracking root causes",
+          "Bypassing quality checks to rush initial delivery",
+          "Leaving configurations and expectations undocumented"
         ],
-        "correct_answer": "Option A for question 17",
-        "explanation": "This is the explanation for question 17."
-      },
-      {
-        "id": "OBJE_EASY_018",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Objective C? Question #18",
+        "correct_answer": "Consistent use of checking nil receivers safely and managing weak delegate properties with positive runtime selector dispatch overhead",
+        "explanation": "A strong baseline in Objective-C demonstrates checking nil receivers safely and managing weak delegate properties and healthy runtime selector dispatch overhead.",
         "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
+          "objective_c",
+          "baseline"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "OBJE_EASY_019",
+        "id": "TECH_OBJECTIVE_C_EASY_10",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What are the basic components of Objective C? Question #19",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which of the following would be considered a common beginner mistake in Objective-C?",
         "options": [
-          "Option A for question 19",
-          "Option B for question 19",
-          "Option C for question 19",
-          "Option D for question 19"
-        ],
-        "correct_answer": "Option A for question 19",
-        "explanation": "This is the explanation for question 19."
-      },
-      {
-        "id": "OBJE_EASY_020",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Objective C? Question #20",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_EASY_021",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Objective C? Question #21",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 21",
-          "Option B for question 21",
-          "Option C for question 21",
-          "Option D for question 21"
-        ],
-        "correct_answer": "Option A for question 21",
-        "explanation": "This is the explanation for question 21."
-      },
-      {
-        "id": "OBJE_EASY_022",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Objective C? Question #22",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_EASY_023",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Objective C? Question #23",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 23",
-          "Option B for question 23",
-          "Option C for question 23",
-          "Option D for question 23"
-        ],
-        "correct_answer": "Option A for question 23",
-        "explanation": "This is the explanation for question 23."
-      },
-      {
-        "id": "OBJE_EASY_024",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Objective C? Question #24",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_EASY_025",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Objective C? Question #25",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 25",
-          "Option B for question 25",
-          "Option C for question 25",
-          "Option D for question 25"
-        ],
-        "correct_answer": "Option A for question 25",
-        "explanation": "This is the explanation for question 25."
-      },
-      {
-        "id": "OBJE_EASY_026",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Objective C benefit software development? Question #26",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_EASY_027",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Objective C? Question #27",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 27",
-          "Option B for question 27",
-          "Option C for question 27",
-          "Option D for question 27"
-        ],
-        "correct_answer": "Option A for question 27",
-        "explanation": "This is the explanation for question 27."
-      },
-      {
-        "id": "OBJE_EASY_028",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Objective C stand for? Question #28",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_EASY_029",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Objective C? Question #29",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 29",
-          "Option B for question 29",
-          "Option C for question 29",
-          "Option D for question 29"
-        ],
-        "correct_answer": "Option A for question 29",
-        "explanation": "This is the explanation for question 29."
-      },
-      {
-        "id": "OBJE_EASY_030",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Objective C? Question #30",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_EASY_031",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Objective C? Question #31",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 31",
-          "Option B for question 31",
-          "Option C for question 31",
-          "Option D for question 31"
-        ],
-        "correct_answer": "Option A for question 31",
-        "explanation": "This is the explanation for question 31."
-      },
-      {
-        "id": "OBJE_EASY_032",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Objective C? Question #32",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_EASY_033",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Objective C benefit software development? Question #33",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 33",
-          "Option B for question 33",
-          "Option C for question 33",
-          "Option D for question 33"
-        ],
-        "correct_answer": "Option A for question 33",
-        "explanation": "This is the explanation for question 33."
-      },
-      {
-        "id": "OBJE_EASY_034",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Objective C? Question #34",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_EASY_035",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Objective C? Question #35",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 35",
-          "Option B for question 35",
-          "Option C for question 35",
-          "Option D for question 35"
-        ],
-        "correct_answer": "Option A for question 35",
-        "explanation": "This is the explanation for question 35."
-      },
-      {
-        "id": "OBJE_EASY_036",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Objective C? Question #36",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_EASY_037",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Objective C? Question #37",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 37",
-          "Option B for question 37",
-          "Option C for question 37",
-          "Option D for question 37"
-        ],
-        "correct_answer": "Option A for question 37",
-        "explanation": "This is the explanation for question 37."
-      },
-      {
-        "id": "OBJE_EASY_038",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Objective C? Question #38",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_EASY_039",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Objective C? Question #39",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 39",
-          "Option B for question 39",
-          "Option C for question 39",
-          "Option D for question 39"
-        ],
-        "correct_answer": "Option A for question 39",
-        "explanation": "This is the explanation for question 39."
-      },
-      {
-        "id": "OBJE_EASY_040",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Objective C? Question #40",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_EASY_041",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Objective C? Question #41",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 41",
-          "Option B for question 41",
-          "Option C for question 41",
-          "Option D for question 41"
-        ],
-        "correct_answer": "Option A for question 41",
-        "explanation": "This is the explanation for question 41."
-      },
-      {
-        "id": "OBJE_EASY_042",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Objective C stand for? Question #42",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_EASY_043",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Objective C benefit software development? Question #43",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 43",
-          "Option B for question 43",
-          "Option C for question 43",
-          "Option D for question 43"
-        ],
-        "correct_answer": "Option A for question 43",
-        "explanation": "This is the explanation for question 43."
-      },
-      {
-        "id": "OBJE_EASY_044",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Objective C? Question #44",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_EASY_045",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Objective C? Question #45",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 45",
-          "Option B for question 45",
-          "Option C for question 45",
-          "Option D for question 45"
-        ],
-        "correct_answer": "Option A for question 45",
-        "explanation": "This is the explanation for question 45."
-      },
-      {
-        "id": "OBJE_EASY_046",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Objective C? Question #46",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_EASY_047",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Objective C stand for? Question #47",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 47",
-          "Option B for question 47",
-          "Option C for question 47",
-          "Option D for question 47"
-        ],
-        "correct_answer": "Option A for question 47",
-        "explanation": "This is the explanation for question 47."
-      },
-      {
-        "id": "OBJE_EASY_048",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Objective C? Question #48",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_EASY_049",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Objective C benefit software development? Question #49",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 49",
-          "Option B for question 49",
-          "Option C for question 49",
-          "Option D for question 49"
-        ],
-        "correct_answer": "Option A for question 49",
-        "explanation": "This is the explanation for question 49."
-      },
-      {
-        "id": "OBJE_EASY_050",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Objective C? Question #50",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_EASY_051",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Objective C? Question #51",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 51",
-          "Option B for question 51",
-          "Option C for question 51",
-          "Option D for question 51"
-        ],
-        "correct_answer": "Option A for question 51",
-        "explanation": "This is the explanation for question 51."
-      },
-      {
-        "id": "OBJE_EASY_052",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Objective C stand for? Question #52",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_EASY_053",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Objective C? Question #53",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 53",
-          "Option B for question 53",
-          "Option C for question 53",
-          "Option D for question 53"
-        ],
-        "correct_answer": "Option A for question 53",
-        "explanation": "This is the explanation for question 53."
-      },
-      {
-        "id": "OBJE_EASY_054",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Objective C? Question #54",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_EASY_055",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Objective C? Question #55",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 55",
-          "Option B for question 55",
-          "Option C for question 55",
-          "Option D for question 55"
-        ],
-        "correct_answer": "Option A for question 55",
-        "explanation": "This is the explanation for question 55."
-      },
-      {
-        "id": "OBJE_EASY_056",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Objective C benefit software development? Question #56",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_EASY_057",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Objective C? Question #57",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 57",
-          "Option B for question 57",
-          "Option C for question 57",
-          "Option D for question 57"
-        ],
-        "correct_answer": "Option A for question 57",
-        "explanation": "This is the explanation for question 57."
-      },
-      {
-        "id": "OBJE_EASY_058",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Objective C? Question #58",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_EASY_059",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Objective C? Question #59",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 59",
-          "Option B for question 59",
-          "Option C for question 59",
-          "Option D for question 59"
-        ],
-        "correct_answer": "Option A for question 59",
-        "explanation": "This is the explanation for question 59."
-      },
-      {
-        "id": "OBJE_EASY_060",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Objective C? Question #60",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_EASY_061",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Objective C? Question #61",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 61",
-          "Option B for question 61",
-          "Option C for question 61",
-          "Option D for question 61"
-        ],
-        "correct_answer": "Option A for question 61",
-        "explanation": "This is the explanation for question 61."
-      },
-      {
-        "id": "OBJE_EASY_062",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Objective C? Question #62",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_EASY_063",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Objective C? Question #63",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 63",
-          "Option B for question 63",
-          "Option C for question 63",
-          "Option D for question 63"
-        ],
-        "correct_answer": "Option A for question 63",
-        "explanation": "This is the explanation for question 63."
-      },
-      {
-        "id": "OBJE_EASY_064",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Objective C? Question #64",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_EASY_065",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Objective C stand for? Question #65",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 65",
-          "Option B for question 65",
-          "Option C for question 65",
-          "Option D for question 65"
-        ],
-        "correct_answer": "Option A for question 65",
-        "explanation": "This is the explanation for question 65."
-      },
-      {
-        "id": "OBJE_EASY_066",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Objective C? Question #66",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_EASY_067",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Objective C? Question #67",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 67",
-          "Option B for question 67",
-          "Option C for question 67",
-          "Option D for question 67"
-        ],
-        "correct_answer": "Option A for question 67",
-        "explanation": "This is the explanation for question 67."
-      },
-      {
-        "id": "OBJE_EASY_068",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Objective C? Question #68",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_EASY_069",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Objective C? Question #69",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 69",
-          "Option B for question 69",
-          "Option C for question 69",
-          "Option D for question 69"
-        ],
-        "correct_answer": "Option A for question 69",
-        "explanation": "This is the explanation for question 69."
-      },
-      {
-        "id": "OBJE_EASY_070",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Objective C? Question #70",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_EASY_071",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Objective C? Question #71",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 71",
-          "Option B for question 71",
-          "Option C for question 71",
-          "Option D for question 71"
-        ],
-        "correct_answer": "Option A for question 71",
-        "explanation": "This is the explanation for question 71."
-      },
-      {
-        "id": "OBJE_EASY_072",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Objective C stand for? Question #72",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_EASY_073",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Objective C? Question #73",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 73",
-          "Option B for question 73",
-          "Option C for question 73",
-          "Option D for question 73"
-        ],
-        "correct_answer": "Option A for question 73",
-        "explanation": "This is the explanation for question 73."
-      },
-      {
-        "id": "OBJE_EASY_074",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Objective C? Question #74",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_EASY_075",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Objective C? Question #75",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 75",
-          "Option B for question 75",
-          "Option C for question 75",
-          "Option D for question 75"
-        ],
-        "correct_answer": "Option A for question 75",
-        "explanation": "This is the explanation for question 75."
-      },
-      {
-        "id": "OBJE_EASY_076",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Objective C? Question #76",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_EASY_077",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Objective C? Question #77",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 77",
-          "Option B for question 77",
-          "Option C for question 77",
-          "Option D for question 77"
-        ],
-        "correct_answer": "Option A for question 77",
-        "explanation": "This is the explanation for question 77."
-      },
-      {
-        "id": "OBJE_EASY_078",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Objective C? Question #78",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_EASY_079",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Objective C? Question #79",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 79",
-          "Option B for question 79",
-          "Option C for question 79",
-          "Option D for question 79"
-        ],
-        "correct_answer": "Option A for question 79",
-        "explanation": "This is the explanation for question 79."
-      },
-      {
-        "id": "OBJE_EASY_080",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Objective C? Question #80",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_EASY_081",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Objective C benefit software development? Question #81",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 81",
-          "Option B for question 81",
-          "Option C for question 81",
-          "Option D for question 81"
-        ],
-        "correct_answer": "Option A for question 81",
-        "explanation": "This is the explanation for question 81."
-      },
-      {
-        "id": "OBJE_EASY_082",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Objective C benefit software development? Question #82",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_EASY_083",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Objective C? Question #83",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 83",
-          "Option B for question 83",
-          "Option C for question 83",
-          "Option D for question 83"
-        ],
-        "correct_answer": "Option A for question 83",
-        "explanation": "This is the explanation for question 83."
-      },
-      {
-        "id": "OBJE_EASY_084",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Objective C? Question #84",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_EASY_085",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Objective C? Question #85",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 85",
-          "Option B for question 85",
-          "Option C for question 85",
-          "Option D for question 85"
-        ],
-        "correct_answer": "Option A for question 85",
-        "explanation": "This is the explanation for question 85."
-      },
-      {
-        "id": "OBJE_EASY_086",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Objective C? Question #86",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_EASY_087",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Objective C? Question #87",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 87",
-          "Option B for question 87",
-          "Option C for question 87",
-          "Option D for question 87"
-        ],
-        "correct_answer": "Option A for question 87",
-        "explanation": "This is the explanation for question 87."
-      },
-      {
-        "id": "OBJE_EASY_088",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Objective C? Question #88",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_EASY_089",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Objective C stand for? Question #89",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 89",
-          "Option B for question 89",
-          "Option C for question 89",
-          "Option D for question 89"
-        ],
-        "correct_answer": "Option A for question 89",
-        "explanation": "This is the explanation for question 89."
-      },
-      {
-        "id": "OBJE_EASY_090",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Objective C? Question #90",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_EASY_091",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Objective C? Question #91",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 91",
-          "Option B for question 91",
-          "Option C for question 91",
-          "Option D for question 91"
-        ],
-        "correct_answer": "Option A for question 91",
-        "explanation": "This is the explanation for question 91."
-      },
-      {
-        "id": "OBJE_EASY_092",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Objective C? Question #92",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_EASY_093",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Objective C? Question #93",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 93",
-          "Option B for question 93",
-          "Option C for question 93",
-          "Option D for question 93"
-        ],
-        "correct_answer": "Option A for question 93",
-        "explanation": "This is the explanation for question 93."
-      },
-      {
-        "id": "OBJE_EASY_094",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Objective C? Question #94",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_EASY_095",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Objective C? Question #95",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 95",
-          "Option B for question 95",
-          "Option C for question 95",
-          "Option D for question 95"
-        ],
-        "correct_answer": "Option A for question 95",
-        "explanation": "This is the explanation for question 95."
-      },
-      {
-        "id": "OBJE_EASY_096",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Objective C? Question #96",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_EASY_097",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Objective C? Question #97",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 97",
-          "Option B for question 97",
-          "Option C for question 97",
-          "Option D for question 97"
-        ],
-        "correct_answer": "Option A for question 97",
-        "explanation": "This is the explanation for question 97."
-      },
-      {
-        "id": "OBJE_EASY_098",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Objective C? Question #98",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_EASY_099",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Objective C? Question #99",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 99",
-          "Option B for question 99",
-          "Option C for question 99",
-          "Option D for question 99"
-        ],
-        "correct_answer": "Option A for question 99",
-        "explanation": "This is the explanation for question 99."
-      },
-      {
-        "id": "OBJE_EASY_100",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Objective C stand for? Question #100",
-        "keywords": [
-          "objective c",
-          "basic",
-          "fundamental"
+          "Aligning deliverables with maintaining and extending legacy iOS and macOS Cocoa frameworks",
+          "Carefully utilizing Xcode and CocoaPods according to established standards",
+          "Monitoring runtime selector dispatch overhead to confirm outcomes",
+          "Neglecting dynamic message passing at runtime on top of C and failing to apply checking nil receivers safely and managing weak delegate properties"
+        ],
+        "correct_answer": "Neglecting dynamic message passing at runtime on top of C and failing to apply checking nil receivers safely and managing weak delegate properties",
+        "explanation": "Beginners often overlook dynamic message passing at runtime on top of C or skip checking nil receivers safely and managing weak delegate properties, causing preventable errors.",
+        "keywords": [
+          "objective_c",
+          "mistakes"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -1707,1701 +211,202 @@
     ],
     "medium": [
       {
-        "id": "OBJE_MEDIUM_001",
+        "id": "TECH_OBJECTIVE_C_MED_01",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the performance considerations for Objective C? Question #1",
+        "question": "Which intermediate technique or mechanism is essential for effective Objective-C?",
+        "options": [
+          "Categories, protocols, and automatic reference counting (arc)",
+          "Readiness/liveness probes, horizontalpodautoscaler, rbac, and persistentvolumes",
+          "Semantic markup, forms validation, and aria landmark attributes",
+          "Role-based access control, upgradeable proxy patterns, and oracle inputs"
+        ],
+        "correct_answer": "Categories, protocols, and automatic reference counting (arc)",
+        "explanation": "At an intermediate level, Objective-C requires mastering categories, protocols, and Automatic Reference Counting (ARC).",
         "keywords": [
-          "objective c",
+          "objective_c",
           "intermediate",
-          "application"
+          "technique"
         ],
         "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 1",
-          "Option B for medium question 1",
-          "Option C for medium question 1",
-          "Option D for medium question 1"
-        ],
-        "correct_answer": "Option B for medium question 1",
-        "explanation": "This is the explanation for medium question 1."
+        "round_type": "mcq"
       },
       {
-        "id": "OBJE_MEDIUM_002",
-        "type": "open",
+        "id": "TECH_OBJECTIVE_C_MED_02",
+        "type": "mcq",
         "difficulty": "medium",
-        "question": "How would you implement Objective C in a real-world scenario? Question #2",
+        "question": "When applying Objective-C to a real project, how does categories help?",
+        "options": [
+          "It intentionally increases complexity with no measurable benefit",
+          "It removes the need to measure runtime selector dispatch overhead",
+          "It improves reliability and supports maintaining and extending legacy iOS and macOS Cocoa frameworks",
+          "It prevents other team members from reviewing your work"
+        ],
+        "correct_answer": "It improves reliability and supports maintaining and extending legacy iOS and macOS Cocoa frameworks",
+        "explanation": "Using categories strengthens execution and directly supports maintaining and extending legacy iOS and macOS Cocoa frameworks.",
         "keywords": [
-          "objective c",
-          "intermediate",
+          "objective_c",
           "application"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "OBJE_MEDIUM_003",
+        "id": "TECH_OBJECTIVE_C_MED_03",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How can you optimize Objective C for better results? Question #3",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "If quality drops during a Objective-C workflow, what is the most effective diagnostic step?",
         "options": [
-          "Option A for medium question 3",
-          "Option B for medium question 3",
-          "Option C for medium question 3",
-          "Option D for medium question 3"
+          "Disable logging and metrics to speed up execution",
+          "Ignore edge cases since they rarely occur in testing",
+          "Proceed to final delivery without investigating the cause",
+          "Review how Xcode and CocoaPods are applied and verify runtime selector dispatch overhead"
         ],
-        "correct_answer": "Option B for medium question 3",
-        "explanation": "This is the explanation for medium question 3."
-      },
-      {
-        "id": "OBJE_MEDIUM_004",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Objective C integrate with other technologies? Question #4",
+        "correct_answer": "Review how Xcode and CocoaPods are applied and verify runtime selector dispatch overhead",
+        "explanation": "Checking Xcode and CocoaPods usage and runtime selector dispatch overhead quickly isolates where Objective-C is failing.",
         "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
+          "objective_c",
+          "diagnostics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "OBJE_MEDIUM_005",
+        "id": "TECH_OBJECTIVE_C_MED_04",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How would you implement Objective C in a real-world scenario? Question #5",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "How do Xcode and CocoaPods relate to categories in Objective-C?",
         "options": [
-          "Option A for medium question 5",
-          "Option B for medium question 5",
-          "Option C for medium question 5",
-          "Option D for medium question 5"
+          "Xcode and CocoaPods provide the concrete foundation for executing categories",
+          "Xcode and CocoaPods only apply after categories is removed",
+          "Neither has any impact on project outcomes",
+          "They are mutually exclusive and cannot be used together"
         ],
-        "correct_answer": "Option B for medium question 5",
-        "explanation": "This is the explanation for medium question 5."
-      },
-      {
-        "id": "OBJE_MEDIUM_006",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Objective C in a project? Question #6",
+        "correct_answer": "Xcode and CocoaPods provide the concrete foundation for executing categories",
+        "explanation": "Practitioners use Xcode and CocoaPods to implement categories effectively.",
         "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
+          "objective_c",
+          "integration"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "OBJE_MEDIUM_007",
+        "id": "TECH_OBJECTIVE_C_MED_05",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How can you optimize Objective C for better results? Question #7",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which approach best prevents recurring mistakes in Objective-C?",
         "options": [
-          "Option A for medium question 7",
-          "Option B for medium question 7",
-          "Option C for medium question 7",
-          "Option D for medium question 7"
+          "Making undocumented changes directly in final deliverables",
+          "Standardizing checking nil receivers safely and managing weak delegate properties and tracking runtime selector dispatch overhead consistently",
+          "Relying solely on memory during high-pressure deadlines",
+          "Skipping peer review whenever timelines are tight"
         ],
-        "correct_answer": "Option B for medium question 7",
-        "explanation": "This is the explanation for medium question 7."
-      },
-      {
-        "id": "OBJE_MEDIUM_008",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Objective C integrate with other technologies? Question #8",
+        "correct_answer": "Standardizing checking nil receivers safely and managing weak delegate properties and tracking runtime selector dispatch overhead consistently",
+        "explanation": "Consistent checking nil receivers safely and managing weak delegate properties paired with runtime selector dispatch overhead tracking prevents repeat defects.",
         "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
+          "objective_c",
+          "quality"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "OBJE_MEDIUM_009",
+        "id": "TECH_OBJECTIVE_C_MED_06",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Objective C integrate with other technologies? Question #9",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which scenario shows proper intermediate mastery of Objective-C?",
         "options": [
-          "Option A for medium question 9",
-          "Option B for medium question 9",
-          "Option C for medium question 9",
-          "Option D for medium question 9"
+          "Optimizing vanity outputs while ignoring core stakeholder needs",
+          "Applying categories, protocols, and Automatic Reference Counting (ARC) while upholding checking nil receivers safely and managing weak delegate properties",
+          "Working in isolation without validating assumptions",
+          "Copying unverified templates without adapting them to requirements"
         ],
-        "correct_answer": "Option B for medium question 9",
-        "explanation": "This is the explanation for medium question 9."
-      },
-      {
-        "id": "OBJE_MEDIUM_010",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Objective C for better results? Question #10",
+        "correct_answer": "Applying categories, protocols, and Automatic Reference Counting (ARC) while upholding checking nil receivers safely and managing weak delegate properties",
+        "explanation": "Intermediate proficiency combines categories, protocols, and Automatic Reference Counting (ARC) with checking nil receivers safely and managing weak delegate properties.",
         "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
+          "objective_c",
+          "mastery"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "OBJE_MEDIUM_011",
+        "id": "TECH_OBJECTIVE_C_MED_07",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Objective C compare to alternative approaches? Question #11",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When scaling Objective-C across a growing team, what becomes most critical?",
         "options": [
-          "Option A for medium question 11",
-          "Option B for medium question 11",
-          "Option C for medium question 11",
-          "Option D for medium question 11"
+          "Clear standards around dynamic message passing at runtime on top of C and checking nil receivers safely and managing weak delegate properties",
+          "Hiding {metric} results from contributors",
+          "Allowing every team member to invent incompatible conventions",
+          "Removing all automated or peer verification steps"
         ],
-        "correct_answer": "Option B for medium question 11",
-        "explanation": "This is the explanation for medium question 11."
-      },
-      {
-        "id": "OBJE_MEDIUM_012",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Objective C? Question #12",
+        "correct_answer": "Clear standards around dynamic message passing at runtime on top of C and checking nil receivers safely and managing weak delegate properties",
+        "explanation": "Scaling Objective-C depends on shared standards for dynamic message passing at runtime on top of C and checking nil receivers safely and managing weak delegate properties.",
         "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
+          "objective_c",
+          "scaling"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "OBJE_MEDIUM_013",
+        "id": "TECH_OBJECTIVE_C_MED_08",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the key challenges when working with Objective C? Question #13",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "During a review of Objective-C deliverables, which question is most important to ask?",
         "options": [
-          "Option A for medium question 13",
-          "Option B for medium question 13",
-          "Option C for medium question 13",
-          "Option D for medium question 13"
+          "Can we ship this without checking edge cases or requirements?",
+          "How can we avoid documenting the rationale behind key choices?",
+          "Does this satisfy checking nil receivers safely and managing weak delegate properties and measurably improve runtime selector dispatch overhead?",
+          "Which verification steps can be skipped permanently?"
         ],
-        "correct_answer": "Option B for medium question 13",
-        "explanation": "This is the explanation for medium question 13."
-      },
-      {
-        "id": "OBJE_MEDIUM_014",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Objective C? Question #14",
+        "correct_answer": "Does this satisfy checking nil receivers safely and managing weak delegate properties and measurably improve runtime selector dispatch overhead?",
+        "explanation": "Effective reviews verify adherence to checking nil receivers safely and managing weak delegate properties and impact on runtime selector dispatch overhead.",
         "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
+          "objective_c",
+          "review"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "OBJE_MEDIUM_015",
+        "id": "TECH_OBJECTIVE_C_MED_09",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "When should you use Objective C in a project? Question #15",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which trade-off must practitioners manage regularly in Objective-C?",
         "options": [
-          "Option A for medium question 15",
-          "Option B for medium question 15",
-          "Option C for medium question 15",
-          "Option D for medium question 15"
+          "Avoiding all collaboration with adjacent roles",
+          "Deciding whether to track any requirements at all",
+          "Choosing between accurate results and complete guesswork",
+          "Balancing delivery speed against checking nil receivers safely and managing weak delegate properties and runtime selector dispatch overhead"
         ],
-        "correct_answer": "Option B for medium question 15",
-        "explanation": "This is the explanation for medium question 15."
-      },
-      {
-        "id": "OBJE_MEDIUM_016",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Objective C? Question #16",
+        "correct_answer": "Balancing delivery speed against checking nil receivers safely and managing weak delegate properties and runtime selector dispatch overhead",
+        "explanation": "Real-world Objective-C requires balancing speed with checking nil receivers safely and managing weak delegate properties and strong runtime selector dispatch overhead.",
         "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
+          "objective_c",
+          "tradeoffs"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "OBJE_MEDIUM_017",
+        "id": "TECH_OBJECTIVE_C_MED_10",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are common pitfalls when using Objective C? Question #17",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What distinguishes an intermediate Objective-C practitioner from a beginner?",
         "options": [
-          "Option A for medium question 17",
-          "Option B for medium question 17",
-          "Option C for medium question 17",
-          "Option D for medium question 17"
-        ],
-        "correct_answer": "Option B for medium question 17",
-        "explanation": "This is the explanation for medium question 17."
-      },
-      {
-        "id": "OBJE_MEDIUM_018",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Objective C be avoided? Question #18",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_MEDIUM_019",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Objective C be avoided? Question #19",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 19",
-          "Option B for medium question 19",
-          "Option C for medium question 19",
-          "Option D for medium question 19"
-        ],
-        "correct_answer": "Option B for medium question 19",
-        "explanation": "This is the explanation for medium question 19."
-      },
-      {
-        "id": "OBJE_MEDIUM_020",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Objective C in a project? Question #20",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_MEDIUM_021",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Objective C? Question #21",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 21",
-          "Option B for medium question 21",
-          "Option C for medium question 21",
-          "Option D for medium question 21"
-        ],
-        "correct_answer": "Option B for medium question 21",
-        "explanation": "This is the explanation for medium question 21."
-      },
-      {
-        "id": "OBJE_MEDIUM_022",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Objective C for better results? Question #22",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_MEDIUM_023",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Objective C? Question #23",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 23",
-          "Option B for medium question 23",
-          "Option C for medium question 23",
-          "Option D for medium question 23"
-        ],
-        "correct_answer": "Option B for medium question 23",
-        "explanation": "This is the explanation for medium question 23."
-      },
-      {
-        "id": "OBJE_MEDIUM_024",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Objective C for better results? Question #24",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_MEDIUM_025",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Objective C? Question #25",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 25",
-          "Option B for medium question 25",
-          "Option C for medium question 25",
-          "Option D for medium question 25"
-        ],
-        "correct_answer": "Option B for medium question 25",
-        "explanation": "This is the explanation for medium question 25."
-      },
-      {
-        "id": "OBJE_MEDIUM_026",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Objective C in a project? Question #26",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_MEDIUM_027",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Objective C in a real-world scenario? Question #27",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 27",
-          "Option B for medium question 27",
-          "Option C for medium question 27",
-          "Option D for medium question 27"
-        ],
-        "correct_answer": "Option B for medium question 27",
-        "explanation": "This is the explanation for medium question 27."
-      },
-      {
-        "id": "OBJE_MEDIUM_028",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Objective C? Question #28",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_MEDIUM_029",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Objective C in a real-world scenario? Question #29",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 29",
-          "Option B for medium question 29",
-          "Option C for medium question 29",
-          "Option D for medium question 29"
-        ],
-        "correct_answer": "Option B for medium question 29",
-        "explanation": "This is the explanation for medium question 29."
-      },
-      {
-        "id": "OBJE_MEDIUM_030",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Objective C? Question #30",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_MEDIUM_031",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Objective C? Question #31",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 31",
-          "Option B for medium question 31",
-          "Option C for medium question 31",
-          "Option D for medium question 31"
-        ],
-        "correct_answer": "Option B for medium question 31",
-        "explanation": "This is the explanation for medium question 31."
-      },
-      {
-        "id": "OBJE_MEDIUM_032",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Objective C in a project? Question #32",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_MEDIUM_033",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Objective C? Question #33",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 33",
-          "Option B for medium question 33",
-          "Option C for medium question 33",
-          "Option D for medium question 33"
-        ],
-        "correct_answer": "Option B for medium question 33",
-        "explanation": "This is the explanation for medium question 33."
-      },
-      {
-        "id": "OBJE_MEDIUM_034",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Objective C integrate with other technologies? Question #34",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_MEDIUM_035",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Objective C be avoided? Question #35",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 35",
-          "Option B for medium question 35",
-          "Option C for medium question 35",
-          "Option D for medium question 35"
-        ],
-        "correct_answer": "Option B for medium question 35",
-        "explanation": "This is the explanation for medium question 35."
-      },
-      {
-        "id": "OBJE_MEDIUM_036",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Objective C in a project? Question #36",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_MEDIUM_037",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Objective C? Question #37",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 37",
-          "Option B for medium question 37",
-          "Option C for medium question 37",
-          "Option D for medium question 37"
-        ],
-        "correct_answer": "Option B for medium question 37",
-        "explanation": "This is the explanation for medium question 37."
-      },
-      {
-        "id": "OBJE_MEDIUM_038",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Objective C? Question #38",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_MEDIUM_039",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Objective C? Question #39",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 39",
-          "Option B for medium question 39",
-          "Option C for medium question 39",
-          "Option D for medium question 39"
-        ],
-        "correct_answer": "Option B for medium question 39",
-        "explanation": "This is the explanation for medium question 39."
-      },
-      {
-        "id": "OBJE_MEDIUM_040",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Objective C integrate with other technologies? Question #40",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_MEDIUM_041",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Objective C for better results? Question #41",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 41",
-          "Option B for medium question 41",
-          "Option C for medium question 41",
-          "Option D for medium question 41"
-        ],
-        "correct_answer": "Option B for medium question 41",
-        "explanation": "This is the explanation for medium question 41."
-      },
-      {
-        "id": "OBJE_MEDIUM_042",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Objective C for better results? Question #42",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_MEDIUM_043",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Objective C for better results? Question #43",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 43",
-          "Option B for medium question 43",
-          "Option C for medium question 43",
-          "Option D for medium question 43"
-        ],
-        "correct_answer": "Option B for medium question 43",
-        "explanation": "This is the explanation for medium question 43."
-      },
-      {
-        "id": "OBJE_MEDIUM_044",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Objective C in a real-world scenario? Question #44",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_MEDIUM_045",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Objective C in a project? Question #45",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 45",
-          "Option B for medium question 45",
-          "Option C for medium question 45",
-          "Option D for medium question 45"
-        ],
-        "correct_answer": "Option B for medium question 45",
-        "explanation": "This is the explanation for medium question 45."
-      },
-      {
-        "id": "OBJE_MEDIUM_046",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Objective C? Question #46",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_MEDIUM_047",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Objective C? Question #47",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 47",
-          "Option B for medium question 47",
-          "Option C for medium question 47",
-          "Option D for medium question 47"
-        ],
-        "correct_answer": "Option B for medium question 47",
-        "explanation": "This is the explanation for medium question 47."
-      },
-      {
-        "id": "OBJE_MEDIUM_048",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Objective C? Question #48",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_MEDIUM_049",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Objective C? Question #49",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 49",
-          "Option B for medium question 49",
-          "Option C for medium question 49",
-          "Option D for medium question 49"
-        ],
-        "correct_answer": "Option B for medium question 49",
-        "explanation": "This is the explanation for medium question 49."
-      },
-      {
-        "id": "OBJE_MEDIUM_050",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Objective C compare to alternative approaches? Question #50",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_MEDIUM_051",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Objective C be avoided? Question #51",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 51",
-          "Option B for medium question 51",
-          "Option C for medium question 51",
-          "Option D for medium question 51"
-        ],
-        "correct_answer": "Option B for medium question 51",
-        "explanation": "This is the explanation for medium question 51."
-      },
-      {
-        "id": "OBJE_MEDIUM_052",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Objective C in a project? Question #52",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_MEDIUM_053",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Objective C? Question #53",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 53",
-          "Option B for medium question 53",
-          "Option C for medium question 53",
-          "Option D for medium question 53"
-        ],
-        "correct_answer": "Option B for medium question 53",
-        "explanation": "This is the explanation for medium question 53."
-      },
-      {
-        "id": "OBJE_MEDIUM_054",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Objective C compare to alternative approaches? Question #54",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_MEDIUM_055",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Objective C? Question #55",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 55",
-          "Option B for medium question 55",
-          "Option C for medium question 55",
-          "Option D for medium question 55"
-        ],
-        "correct_answer": "Option B for medium question 55",
-        "explanation": "This is the explanation for medium question 55."
-      },
-      {
-        "id": "OBJE_MEDIUM_056",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Objective C for better results? Question #56",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_MEDIUM_057",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Objective C in a project? Question #57",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 57",
-          "Option B for medium question 57",
-          "Option C for medium question 57",
-          "Option D for medium question 57"
-        ],
-        "correct_answer": "Option B for medium question 57",
-        "explanation": "This is the explanation for medium question 57."
-      },
-      {
-        "id": "OBJE_MEDIUM_058",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Objective C for better results? Question #58",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_MEDIUM_059",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Objective C? Question #59",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 59",
-          "Option B for medium question 59",
-          "Option C for medium question 59",
-          "Option D for medium question 59"
-        ],
-        "correct_answer": "Option B for medium question 59",
-        "explanation": "This is the explanation for medium question 59."
-      },
-      {
-        "id": "OBJE_MEDIUM_060",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Objective C be avoided? Question #60",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_MEDIUM_061",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Objective C integrate with other technologies? Question #61",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 61",
-          "Option B for medium question 61",
-          "Option C for medium question 61",
-          "Option D for medium question 61"
-        ],
-        "correct_answer": "Option B for medium question 61",
-        "explanation": "This is the explanation for medium question 61."
-      },
-      {
-        "id": "OBJE_MEDIUM_062",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Objective C compare to alternative approaches? Question #62",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_MEDIUM_063",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Objective C? Question #63",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 63",
-          "Option B for medium question 63",
-          "Option C for medium question 63",
-          "Option D for medium question 63"
-        ],
-        "correct_answer": "Option B for medium question 63",
-        "explanation": "This is the explanation for medium question 63."
-      },
-      {
-        "id": "OBJE_MEDIUM_064",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Objective C? Question #64",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_MEDIUM_065",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Objective C in a project? Question #65",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 65",
-          "Option B for medium question 65",
-          "Option C for medium question 65",
-          "Option D for medium question 65"
-        ],
-        "correct_answer": "Option B for medium question 65",
-        "explanation": "This is the explanation for medium question 65."
-      },
-      {
-        "id": "OBJE_MEDIUM_066",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Objective C in a real-world scenario? Question #66",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_MEDIUM_067",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Objective C? Question #67",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 67",
-          "Option B for medium question 67",
-          "Option C for medium question 67",
-          "Option D for medium question 67"
-        ],
-        "correct_answer": "Option B for medium question 67",
-        "explanation": "This is the explanation for medium question 67."
-      },
-      {
-        "id": "OBJE_MEDIUM_068",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Objective C be avoided? Question #68",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_MEDIUM_069",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Objective C in a real-world scenario? Question #69",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 69",
-          "Option B for medium question 69",
-          "Option C for medium question 69",
-          "Option D for medium question 69"
-        ],
-        "correct_answer": "Option B for medium question 69",
-        "explanation": "This is the explanation for medium question 69."
-      },
-      {
-        "id": "OBJE_MEDIUM_070",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Objective C? Question #70",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_MEDIUM_071",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Objective C for better results? Question #71",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 71",
-          "Option B for medium question 71",
-          "Option C for medium question 71",
-          "Option D for medium question 71"
-        ],
-        "correct_answer": "Option B for medium question 71",
-        "explanation": "This is the explanation for medium question 71."
-      },
-      {
-        "id": "OBJE_MEDIUM_072",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Objective C? Question #72",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_MEDIUM_073",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Objective C in a real-world scenario? Question #73",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 73",
-          "Option B for medium question 73",
-          "Option C for medium question 73",
-          "Option D for medium question 73"
-        ],
-        "correct_answer": "Option B for medium question 73",
-        "explanation": "This is the explanation for medium question 73."
-      },
-      {
-        "id": "OBJE_MEDIUM_074",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Objective C? Question #74",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_MEDIUM_075",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Objective C in a project? Question #75",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 75",
-          "Option B for medium question 75",
-          "Option C for medium question 75",
-          "Option D for medium question 75"
-        ],
-        "correct_answer": "Option B for medium question 75",
-        "explanation": "This is the explanation for medium question 75."
-      },
-      {
-        "id": "OBJE_MEDIUM_076",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Objective C be avoided? Question #76",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_MEDIUM_077",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Objective C for better results? Question #77",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 77",
-          "Option B for medium question 77",
-          "Option C for medium question 77",
-          "Option D for medium question 77"
-        ],
-        "correct_answer": "Option B for medium question 77",
-        "explanation": "This is the explanation for medium question 77."
-      },
-      {
-        "id": "OBJE_MEDIUM_078",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Objective C in a project? Question #78",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_MEDIUM_079",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Objective C in a real-world scenario? Question #79",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 79",
-          "Option B for medium question 79",
-          "Option C for medium question 79",
-          "Option D for medium question 79"
-        ],
-        "correct_answer": "Option B for medium question 79",
-        "explanation": "This is the explanation for medium question 79."
-      },
-      {
-        "id": "OBJE_MEDIUM_080",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Objective C in a real-world scenario? Question #80",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_MEDIUM_081",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Objective C? Question #81",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 81",
-          "Option B for medium question 81",
-          "Option C for medium question 81",
-          "Option D for medium question 81"
-        ],
-        "correct_answer": "Option B for medium question 81",
-        "explanation": "This is the explanation for medium question 81."
-      },
-      {
-        "id": "OBJE_MEDIUM_082",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Objective C be avoided? Question #82",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_MEDIUM_083",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Objective C be avoided? Question #83",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 83",
-          "Option B for medium question 83",
-          "Option C for medium question 83",
-          "Option D for medium question 83"
-        ],
-        "correct_answer": "Option B for medium question 83",
-        "explanation": "This is the explanation for medium question 83."
-      },
-      {
-        "id": "OBJE_MEDIUM_084",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Objective C compare to alternative approaches? Question #84",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_MEDIUM_085",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Objective C be avoided? Question #85",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 85",
-          "Option B for medium question 85",
-          "Option C for medium question 85",
-          "Option D for medium question 85"
-        ],
-        "correct_answer": "Option B for medium question 85",
-        "explanation": "This is the explanation for medium question 85."
-      },
-      {
-        "id": "OBJE_MEDIUM_086",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Objective C? Question #86",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_MEDIUM_087",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Objective C in a real-world scenario? Question #87",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 87",
-          "Option B for medium question 87",
-          "Option C for medium question 87",
-          "Option D for medium question 87"
-        ],
-        "correct_answer": "Option B for medium question 87",
-        "explanation": "This is the explanation for medium question 87."
-      },
-      {
-        "id": "OBJE_MEDIUM_088",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Objective C in a real-world scenario? Question #88",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_MEDIUM_089",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Objective C compare to alternative approaches? Question #89",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 89",
-          "Option B for medium question 89",
-          "Option C for medium question 89",
-          "Option D for medium question 89"
-        ],
-        "correct_answer": "Option B for medium question 89",
-        "explanation": "This is the explanation for medium question 89."
-      },
-      {
-        "id": "OBJE_MEDIUM_090",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Objective C be avoided? Question #90",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_MEDIUM_091",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Objective C? Question #91",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 91",
-          "Option B for medium question 91",
-          "Option C for medium question 91",
-          "Option D for medium question 91"
-        ],
-        "correct_answer": "Option B for medium question 91",
-        "explanation": "This is the explanation for medium question 91."
-      },
-      {
-        "id": "OBJE_MEDIUM_092",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Objective C be avoided? Question #92",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_MEDIUM_093",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Objective C? Question #93",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 93",
-          "Option B for medium question 93",
-          "Option C for medium question 93",
-          "Option D for medium question 93"
-        ],
-        "correct_answer": "Option B for medium question 93",
-        "explanation": "This is the explanation for medium question 93."
-      },
-      {
-        "id": "OBJE_MEDIUM_094",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Objective C? Question #94",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_MEDIUM_095",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Objective C be avoided? Question #95",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 95",
-          "Option B for medium question 95",
-          "Option C for medium question 95",
-          "Option D for medium question 95"
-        ],
-        "correct_answer": "Option B for medium question 95",
-        "explanation": "This is the explanation for medium question 95."
-      },
-      {
-        "id": "OBJE_MEDIUM_096",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Objective C integrate with other technologies? Question #96",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_MEDIUM_097",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Objective C integrate with other technologies? Question #97",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 97",
-          "Option B for medium question 97",
-          "Option C for medium question 97",
-          "Option D for medium question 97"
-        ],
-        "correct_answer": "Option B for medium question 97",
-        "explanation": "This is the explanation for medium question 97."
-      },
-      {
-        "id": "OBJE_MEDIUM_098",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Objective C for better results? Question #98",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_MEDIUM_099",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Objective C? Question #99",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 99",
-          "Option B for medium question 99",
-          "Option C for medium question 99",
-          "Option D for medium question 99"
-        ],
-        "correct_answer": "Option B for medium question 99",
-        "explanation": "This is the explanation for medium question 99."
-      },
-      {
-        "id": "OBJE_MEDIUM_100",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Objective C in a real-world scenario? Question #100",
-        "keywords": [
-          "objective c",
-          "intermediate",
-          "application"
+          "Applying one rigid template regardless of context",
+          "Memorizing buzzwords without applying them to real workflows",
+          "Fluency with categories, protocols, and Automatic Reference Counting (ARC) and proactive handling of edge cases",
+          "Avoiding feedback so work appears complete faster"
+        ],
+        "correct_answer": "Fluency with categories, protocols, and Automatic Reference Counting (ARC) and proactive handling of edge cases",
+        "explanation": "Intermediate practitioners apply categories, protocols, and Automatic Reference Counting (ARC) thoughtfully to handle real-world edge cases.",
+        "keywords": [
+          "objective_c",
+          "proficiency"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -3409,1401 +414,202 @@
     ],
     "advanced": [
       {
-        "id": "OBJE_ADVANCED_001",
-        "type": "open",
+        "id": "TECH_OBJECTIVE_C_ADV_01",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Explain the complex interactions between Objective C and related technologies. Question #1",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_002",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Objective C in production systems. Question #2",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_003",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Objective C and related technologies. Question #3",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_004",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Objective C in production systems. Question #4",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_005",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Objective C in high-volume applications. Question #5",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_006",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Objective C in an organization. Question #6",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_007",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Objective C contributes to organizational success in complex scenarios. Question #7",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_008",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Objective C implementations. Question #8",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_009",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Objective C in production systems. Question #9",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_010",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Objective C in an organization. Question #10",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_011",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Objective C in high-volume applications. Question #11",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_012",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Objective C in enterprise environments. Question #12",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_013",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Objective C and related technologies. Question #13",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_014",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Objective C. Question #14",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_015",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Objective C. Question #15",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_016",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Objective C in production systems. Question #16",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_017",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Objective C in enterprise environments. Question #17",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_018",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Objective C in enterprise environments. Question #18",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_019",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Objective C contributes to organizational success in complex scenarios. Question #19",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_020",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Objective C and related technologies. Question #20",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_021",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Objective C in production systems. Question #21",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_022",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Objective C contributes to organizational success in complex scenarios. Question #22",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_023",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Objective C. Question #23",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_024",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Objective C implementations. Question #24",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_025",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Objective C in enterprise environments. Question #25",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_026",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Objective C contributes to organizational success in complex scenarios. Question #26",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_027",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Objective C contributes to organizational success in complex scenarios. Question #27",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_028",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Objective C and related technologies. Question #28",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_029",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Objective C in high-volume applications. Question #29",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_030",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Objective C in high-volume applications. Question #30",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_031",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Objective C implementations. Question #31",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_032",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Objective C implementations. Question #32",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_033",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Objective C technology. Question #33",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_034",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Objective C and related technologies. Question #34",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_035",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Objective C and their trade-offs. Question #35",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_036",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Objective C implementations. Question #36",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_037",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Objective C contributes to organizational success in complex scenarios. Question #37",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_038",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Objective C. Question #38",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_039",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Objective C and related technologies. Question #39",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_040",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Objective C in high-volume applications. Question #40",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_041",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Objective C in enterprise environments. Question #41",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_042",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Objective C in high-volume applications. Question #42",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_043",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Objective C. Question #43",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_044",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Objective C in high-volume applications. Question #44",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_045",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Objective C. Question #45",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_046",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Objective C technology. Question #46",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_047",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Objective C contributes to organizational success in complex scenarios. Question #47",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_048",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Objective C in enterprise environments. Question #48",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_049",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Objective C and related technologies. Question #49",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_050",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Objective C in high-volume applications. Question #50",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_051",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Objective C. Question #51",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_052",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Objective C in high-volume applications. Question #52",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_053",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Objective C technology. Question #53",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_054",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Objective C and related technologies. Question #54",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_055",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Objective C in high-volume applications. Question #55",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_056",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Objective C in an organization. Question #56",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_057",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Objective C contributes to organizational success in complex scenarios. Question #57",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_058",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Objective C contributes to organizational success in complex scenarios. Question #58",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_059",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Objective C contributes to organizational success in complex scenarios. Question #59",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_060",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Objective C and related technologies. Question #60",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_061",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Objective C and their trade-offs. Question #61",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_062",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Objective C in production systems. Question #62",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_063",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Objective C in high-volume applications. Question #63",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_064",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Objective C in production systems. Question #64",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_065",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Objective C contributes to organizational success in complex scenarios. Question #65",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_066",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Objective C in production systems. Question #66",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_067",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Objective C in production systems. Question #67",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_068",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Objective C in enterprise environments. Question #68",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_069",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Objective C and their trade-offs. Question #69",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_070",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Objective C in enterprise environments. Question #70",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_071",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Objective C contributes to organizational success in complex scenarios. Question #71",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_072",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Objective C contributes to organizational success in complex scenarios. Question #72",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_073",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Objective C in production systems. Question #73",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_074",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Objective C. Question #74",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_075",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Objective C implementations. Question #75",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_076",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Objective C technology. Question #76",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_077",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Objective C contributes to organizational success in complex scenarios. Question #77",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_078",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Objective C and their trade-offs. Question #78",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_079",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Objective C implementations. Question #79",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_080",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Objective C implementations. Question #80",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_081",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Objective C and their trade-offs. Question #81",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which complex challenge is characteristic of senior-level Objective-C?",
+        "options": [
+          "Minimizing image attack surface, layer cache misses, and container escape risks",
+          "Scaling tests with selenium grid and handling shadow dom/iframes reliably",
+          "Bridging objective-c runtime selectors safely with swift modules",
+          "Optimizing select queries inside loops (for all entries) and avoiding s/4hana deprecation issues"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_082",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Objective C implementations. Question #82",
+        "correct_answer": "Bridging objective-c runtime selectors safely with swift modules",
+        "explanation": "At an advanced level, Objective-C involves resolving bridging Objective-C runtime selectors safely with Swift modules.",
         "keywords": [
-          "objective c",
+          "objective_c",
           "advanced",
-          "strategic",
-          "complex"
+          "challenge"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "OBJE_ADVANCED_083",
-        "type": "open",
+        "id": "TECH_OBJECTIVE_C_ADV_02",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Objective C in an organization. Question #83",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When confronted with bridging Objective-C runtime selectors safely with Swift modules in Objective-C, what is the strongest architectural or strategic response?",
+        "options": [
+          "Address root causes systematically using checking nil receivers safely and managing weak delegate properties and verify via runtime selector dispatch overhead",
+          "Apply temporary surface patches without measuring downstream effects",
+          "Ignore the warning signs until a major failure forces an emergency halt",
+          "Add unmonitored complexity without clear ownership"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_084",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Objective C implementations. Question #84",
+        "correct_answer": "Address root causes systematically using checking nil receivers safely and managing weak delegate properties and verify via runtime selector dispatch overhead",
+        "explanation": "Senior execution resolves bridging Objective-C runtime selectors safely with Swift modules at the root while measuring runtime selector dispatch overhead.",
         "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
+          "objective_c",
+          "strategy"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "OBJE_ADVANCED_085",
-        "type": "open",
+        "id": "TECH_OBJECTIVE_C_ADV_03",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Objective C in an organization. Question #85",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "How does bridging Objective-C runtime selectors safely with Swift modules impact overall outcomes if left unaddressed in Objective-C?",
+        "options": [
+          "It degrades runtime selector dispatch overhead and undermines maintaining and extending legacy iOS and macOS Cocoa frameworks",
+          "It only affects cosmetic details with zero operational risk",
+          "It automatically improves reliability over time",
+          "It simplifies maintenance by removing guardrails"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_086",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Objective C and their trade-offs. Question #86",
+        "correct_answer": "It degrades runtime selector dispatch overhead and undermines maintaining and extending legacy iOS and macOS Cocoa frameworks",
+        "explanation": "Unresolved bridging Objective-C runtime selectors safely with Swift modules directly harms runtime selector dispatch overhead and compromises maintaining and extending legacy iOS and macOS Cocoa frameworks.",
         "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
+          "objective_c",
+          "risk"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "OBJE_ADVANCED_087",
-        "type": "open",
+        "id": "TECH_OBJECTIVE_C_ADV_04",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Objective C in high-volume applications. Question #87",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "In high-stakes environments, how should a lead practitioner govern Objective-C?",
+        "options": [
+          "Establish measurable guardrails around runtime selector dispatch overhead and audit checking nil receivers safely and managing weak delegate properties",
+          "Eliminate retrospectives to save meeting time",
+          "Mandate manual sign-offs for every minor change without automation",
+          "Optimize exclusively for short-term speed regardless of failure risk"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_088",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Objective C in high-volume applications. Question #88",
+        "correct_answer": "Establish measurable guardrails around runtime selector dispatch overhead and audit checking nil receivers safely and managing weak delegate properties",
+        "explanation": "Strong governance pairs checking nil receivers safely and managing weak delegate properties with continuous tracking of runtime selector dispatch overhead.",
         "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
+          "objective_c",
+          "governance"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "OBJE_ADVANCED_089",
-        "type": "open",
+        "id": "TECH_OBJECTIVE_C_ADV_05",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Objective C in enterprise environments. Question #89",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which advanced integration pattern elevates Objective-C across an organization?",
+        "options": [
+          "Siloing {name} knowledge with a single individual",
+          "Replacing structured standards with ad-hoc tribal knowledge",
+          "Deferring all quality checks until after customer impact",
+          "Combining categories, protocols, and Automatic Reference Counting (ARC) with automated feedback loops on runtime selector dispatch overhead"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_090",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Objective C and related technologies. Question #90",
+        "correct_answer": "Combining categories, protocols, and Automatic Reference Counting (ARC) with automated feedback loops on runtime selector dispatch overhead",
+        "explanation": "High-maturity organizations connect categories, protocols, and Automatic Reference Counting (ARC) to continuous runtime selector dispatch overhead feedback.",
         "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
+          "objective_c",
+          "maturity"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "OBJE_ADVANCED_091",
-        "type": "open",
+        "id": "TECH_OBJECTIVE_C_ADV_06",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Describe how Objective C contributes to organizational success in complex scenarios. Question #91",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When mentoring a team on Objective-C, which principle should you emphasize most?",
+        "options": [
+          "Avoiding cross-functional reviews to move faster",
+          "Never questioning legacy conventions even when requirements change",
+          "Treating symptoms quickly instead of investigating root causes",
+          "Checking nil receivers safely and managing weak delegate properties as the safeguard against bridging Objective-C runtime selectors safely with Swift modules"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_092",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Objective C in enterprise environments. Question #92",
+        "correct_answer": "Checking nil receivers safely and managing weak delegate properties as the safeguard against bridging Objective-C runtime selectors safely with Swift modules",
+        "explanation": "Emphasizing checking nil receivers safely and managing weak delegate properties equips teams to prevent bridging Objective-C runtime selectors safely with Swift modules.",
         "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
+          "objective_c",
+          "mentoring"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "OBJE_ADVANCED_093",
-        "type": "open",
+        "id": "TECH_OBJECTIVE_C_ADV_07",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Objective C in enterprise environments. Question #93",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "If two senior proposals for Objective-C conflict, how should you decide between them?",
+        "options": [
+          "Evaluate both objectively against runtime selector dispatch overhead, risks of bridging Objective-C runtime selectors safely with Swift modules, and maintaining and extending legacy iOS and macOS Cocoa frameworks",
+          "Avoid deciding and run both incompatible approaches simultaneously",
+          "Choose the newest trend without checking fit or risk",
+          "Select whichever proposal has the longest slide deck"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_094",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Objective C in enterprise environments. Question #94",
+        "correct_answer": "Evaluate both objectively against runtime selector dispatch overhead, risks of bridging Objective-C runtime selectors safely with Swift modules, and maintaining and extending legacy iOS and macOS Cocoa frameworks",
+        "explanation": "Objective evaluation weighs runtime selector dispatch overhead, bridging Objective-C runtime selectors safely with Swift modules risk, and alignment with maintaining and extending legacy iOS and macOS Cocoa frameworks.",
         "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
+          "objective_c",
+          "decision-making"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "OBJE_ADVANCED_095",
-        "type": "open",
+        "id": "TECH_OBJECTIVE_C_ADV_08",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Objective C implementations. Question #95",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "What is the subtle risk of over-engineering Objective-C?",
+        "options": [
+          "Making workflows too simple and easy to maintain",
+          "Reducing error rates faster than planned",
+          "Introducing unnecessary friction while failing to improve runtime selector dispatch overhead or maintaining and extending legacy iOS and macOS Cocoa frameworks",
+          "Achieving excessively clear documentation for new team members"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_096",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Objective C in production systems. Question #96",
+        "correct_answer": "Introducing unnecessary friction while failing to improve runtime selector dispatch overhead or maintaining and extending legacy iOS and macOS Cocoa frameworks",
+        "explanation": "Over-engineering adds complexity without proportional gains in runtime selector dispatch overhead or maintaining and extending legacy iOS and macOS Cocoa frameworks.",
         "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
+          "objective_c",
+          "over-engineering"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "OBJE_ADVANCED_097",
-        "type": "open",
+        "id": "TECH_OBJECTIVE_C_ADV_09",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Objective C in high-volume applications. Question #97",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "After an incident involving bridging Objective-C runtime selectors safely with Swift modules in Objective-C, what should happen next?",
+        "options": [
+          "Hide the incident metrics so dashboards look unchanged",
+          "Stop using {tools} altogether without a replacement plan",
+          "Conduct a blameless root-cause review and strengthen checking nil receivers safely and managing weak delegate properties",
+          "Blame a single contributor without improving the underlying workflow"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_098",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Objective C in enterprise environments. Question #98",
+        "correct_answer": "Conduct a blameless root-cause review and strengthen checking nil receivers safely and managing weak delegate properties",
+        "explanation": "Blameless postmortems turn bridging Objective-C runtime selectors safely with Swift modules incidents into durable improvements in checking nil receivers safely and managing weak delegate properties.",
         "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
+          "objective_c",
+          "postmortem"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "OBJE_ADVANCED_099",
-        "type": "open",
+        "id": "TECH_OBJECTIVE_C_ADV_10",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Objective C in an organization. Question #99",
-        "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which outcome best demonstrates senior mastery of Objective-C?",
+        "options": [
+          "Delivering one-off results that cannot be repeated by the rest of the team",
+          "Ignoring evolving requirements once initial setup is finished",
+          "Requiring constant heroic firefighting to keep basic workflows alive",
+          "Sustaining high runtime selector dispatch overhead at scale while proactively preventing bridging Objective-C runtime selectors safely with Swift modules"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "OBJE_ADVANCED_100",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Objective C in production systems. Question #100",
+        "correct_answer": "Sustaining high runtime selector dispatch overhead at scale while proactively preventing bridging Objective-C runtime selectors safely with Swift modules",
+        "explanation": "Senior mastery means repeatable excellence in runtime selector dispatch overhead and resilience against bridging Objective-C runtime selectors safely with Swift modules.",
         "keywords": [
-          "objective c",
-          "advanced",
-          "strategic",
-          "complex"
+          "objective_c",
+          "senior-mastery"
         ],
         "track": "technical",
         "round_type": "mcq"

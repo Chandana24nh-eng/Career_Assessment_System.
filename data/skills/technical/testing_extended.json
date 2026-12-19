@@ -1,0 +1,619 @@
+{
+  "skill_name": "Software Testing",
+  "skill_id": "testing",
+  "track": "technical",
+  "description": "Technical assessment questions for Software Testing",
+  "questions": {
+    "easy": [
+      {
+        "id": "TECH_TESTING_EASY_01",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the primary purpose of Software Testing?",
+        "options": [
+          "Verifying software meets requirements and catching defects before users see them",
+          "Adding interactive behavior to web browsers and building node.js servers",
+          "Supporting, securing, and automating apple macos devices in enterprise fleets",
+          "Querying apis where clients request the exact fields they need"
+        ],
+        "correct_answer": "Verifying software meets requirements and catching defects before users see them",
+        "explanation": "Software Testing focuses on verifying software meets requirements and catching defects before users see them.",
+        "keywords": [
+          "testing",
+          "fundamentals",
+          "purpose"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TESTING_EASY_02",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which tools, elements, or concepts are most directly associated with Software Testing?",
+        "options": [
+          "Logs, Ping/Traceroute, Profiling, and Divide-and-Conquer",
+          "Unity Editor, C# MonoBehaviour, and URP/HDRP",
+          "Unit, Integration, E2E tests, and Assertions",
+          "Maven, Gradle, Vite, Webpack, and Make"
+        ],
+        "correct_answer": "Unit, Integration, E2E tests, and Assertions",
+        "explanation": "Software Testing commonly relies on Unit, Integration, E2E tests, and Assertions.",
+        "keywords": [
+          "testing",
+          "tools",
+          "basics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TESTING_EASY_03",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which foundational concept is central to understanding Software Testing?",
+        "options": [
+          "Asynchronous non-blocking i/o over an event-driven architecture",
+          "Testing pyramid (unit, integration, end-to-end) and positive/negative cases",
+          "Distinguishing iaas, paas, and saas responsibility boundaries",
+          "Coordinating mechanical linkages, motors, sensors, and closed-loop firmware"
+        ],
+        "correct_answer": "Testing pyramid (unit, integration, end-to-end) and positive/negative cases",
+        "explanation": "A core foundation of Software Testing is testing pyramid (unit, integration, end-to-end) and positive/negative cases.",
+        "keywords": [
+          "testing",
+          "core",
+          "concept"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TESTING_EASY_04",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which practice is recommended as a standard best practice in Software Testing?",
+        "options": [
+          "Leveraging immutable data classes and sealed classes for state modeling",
+          "Making automation scripts idempotent so re-running them produces the same safe state",
+          "Validating behavior against explicit acceptance criteria rather than assumptions",
+          "Writing independent tests following arrange-act-assert with meaningful assertions"
+        ],
+        "correct_answer": "Writing independent tests following arrange-act-assert with meaningful assertions",
+        "explanation": "In Software Testing, writing independent tests following Arrange-Act-Assert with meaningful assertions helps ensure consistent, reliable outcomes.",
+        "keywords": [
+          "testing",
+          "best-practice"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TESTING_EASY_05",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which metric or standard is commonly tracked to evaluate success in Software Testing?",
+        "options": [
+          "Defect escape rate and test reliability",
+          "Pipeline sla compliance and data freshness",
+          "Voltage ripple and thermal margin",
+          "Data accuracy and actionable insight clarity"
+        ],
+        "correct_answer": "Defect escape rate and test reliability",
+        "explanation": "Defect escape rate and test reliability is a standard indicator used to assess Software Testing.",
+        "keywords": [
+          "testing",
+          "metrics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TESTING_EASY_06",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "When starting a task involving Software Testing, what should you prioritize first?",
+        "options": [
+          "Replacing Unit, Integration, E2E tests, and Assertions with unverified manual guesswork",
+          "Applying random changes without checking requirements or inputs",
+          "Understanding testing pyramid (unit, integration, end-to-end) and positive/negative cases and applying writing independent tests following Arrange-Act-Assert with meaningful assertions",
+          "Skipping validation and ignoring defect escape rate and test reliability"
+        ],
+        "correct_answer": "Understanding testing pyramid (unit, integration, end-to-end) and positive/negative cases and applying writing independent tests following Arrange-Act-Assert with meaningful assertions",
+        "explanation": "Effective work in Software Testing starts with understanding testing pyramid (unit, integration, end-to-end) and positive/negative cases and following writing independent tests following Arrange-Act-Assert with meaningful assertions.",
+        "keywords": [
+          "testing",
+          "getting-started"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TESTING_EASY_07",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "In a team setting, why is Software Testing valuable?",
+        "options": [
+          "It eliminates the need for any communication or documentation",
+          "It guarantees zero planning is ever required on a project",
+          "It replaces all testing, verification, and peer review",
+          "It directly supports verifying software meets requirements and catching defects before users see them"
+        ],
+        "correct_answer": "It directly supports verifying software meets requirements and catching defects before users see them",
+        "explanation": "Teams rely on Software Testing specifically because it enables verifying software meets requirements and catching defects before users see them.",
+        "keywords": [
+          "testing",
+          "team-value"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TESTING_EASY_08",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which statement accurately describes a basic building block of Software Testing?",
+        "options": [
+          "It is only useful when defect escape rate and test reliability is completely ignored",
+          "It avoids Unit, Integration, E2E tests, and Assertions completely in favor of undocumented shortcuts",
+          "It combines Unit, Integration, E2E tests, and Assertions to achieve verifying software meets requirements and catching defects before users see them",
+          "It operates without any structured rules, inputs, or feedback"
+        ],
+        "correct_answer": "It combines Unit, Integration, E2E tests, and Assertions to achieve verifying software meets requirements and catching defects before users see them",
+        "explanation": "Software Testing uses Unit, Integration, E2E tests, and Assertions in a structured way to achieve verifying software meets requirements and catching defects before users see them.",
+        "keywords": [
+          "testing",
+          "building-blocks"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TESTING_EASY_09",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What indicates a healthy baseline implementation of Software Testing?",
+        "options": [
+          "Leaving configurations and expectations undocumented",
+          "Bypassing quality checks to rush initial delivery",
+          "Consistent use of writing independent tests following Arrange-Act-Assert with meaningful assertions with positive defect escape rate and test reliability",
+          "Frequent ad-hoc fixes without tracking root causes"
+        ],
+        "correct_answer": "Consistent use of writing independent tests following Arrange-Act-Assert with meaningful assertions with positive defect escape rate and test reliability",
+        "explanation": "A strong baseline in Software Testing demonstrates writing independent tests following Arrange-Act-Assert with meaningful assertions and healthy defect escape rate and test reliability.",
+        "keywords": [
+          "testing",
+          "baseline"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TESTING_EASY_10",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which of the following would be considered a common beginner mistake in Software Testing?",
+        "options": [
+          "Neglecting testing pyramid (unit, integration, end-to-end) and positive/negative cases and failing to apply writing independent tests following Arrange-Act-Assert with meaningful assertions",
+          "Carefully utilizing Unit, Integration, E2E tests, and Assertions according to established standards",
+          "Aligning deliverables with verifying software meets requirements and catching defects before users see them",
+          "Monitoring defect escape rate and test reliability to confirm outcomes"
+        ],
+        "correct_answer": "Neglecting testing pyramid (unit, integration, end-to-end) and positive/negative cases and failing to apply writing independent tests following Arrange-Act-Assert with meaningful assertions",
+        "explanation": "Beginners often overlook testing pyramid (unit, integration, end-to-end) and positive/negative cases or skip writing independent tests following Arrange-Act-Assert with meaningful assertions, causing preventable errors.",
+        "keywords": [
+          "testing",
+          "mistakes"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ],
+    "medium": [
+      {
+        "id": "TECH_TESTING_MED_01",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which intermediate technique or mechanism is essential for effective Software Testing?",
+        "options": [
+          "Boundary value analysis, equivalence partitioning, and test mocking/stubbing",
+          "Jvm garbage collection and multithreading with executorservice",
+          "Distinguishing root cause from surface symptoms using 5 whys",
+          "Handling pending/reverted transaction states, network switching, and event indexing"
+        ],
+        "correct_answer": "Boundary value analysis, equivalence partitioning, and test mocking/stubbing",
+        "explanation": "At an intermediate level, Software Testing requires mastering boundary value analysis, equivalence partitioning, and test mocking/stubbing.",
+        "keywords": [
+          "testing",
+          "intermediate",
+          "technique"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TESTING_MED_02",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "When applying Software Testing to a real project, how does boundary value analysis help?",
+        "options": [
+          "It intentionally increases complexity with no measurable benefit",
+          "It improves reliability and supports verifying software meets requirements and catching defects before users see them",
+          "It removes the need to measure defect escape rate and test reliability",
+          "It prevents other team members from reviewing your work"
+        ],
+        "correct_answer": "It improves reliability and supports verifying software meets requirements and catching defects before users see them",
+        "explanation": "Using boundary value analysis strengthens execution and directly supports verifying software meets requirements and catching defects before users see them.",
+        "keywords": [
+          "testing",
+          "application"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TESTING_MED_03",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "If quality drops during a Software Testing workflow, what is the most effective diagnostic step?",
+        "options": [
+          "Ignore edge cases since they rarely occur in testing",
+          "Review how Unit, Integration, E2E tests, and Assertions are applied and verify defect escape rate and test reliability",
+          "Proceed to final delivery without investigating the cause",
+          "Disable logging and metrics to speed up execution"
+        ],
+        "correct_answer": "Review how Unit, Integration, E2E tests, and Assertions are applied and verify defect escape rate and test reliability",
+        "explanation": "Checking Unit, Integration, E2E tests, and Assertions usage and defect escape rate and test reliability quickly isolates where Software Testing is failing.",
+        "keywords": [
+          "testing",
+          "diagnostics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TESTING_MED_04",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "How do Unit, Integration, E2E tests, and Assertions relate to boundary value analysis in Software Testing?",
+        "options": [
+          "They are mutually exclusive and cannot be used together",
+          "Unit, Integration, E2E tests, and Assertions provide the concrete foundation for executing boundary value analysis",
+          "Unit, Integration, E2E tests, and Assertions only apply after boundary value analysis is removed",
+          "Neither has any impact on project outcomes"
+        ],
+        "correct_answer": "Unit, Integration, E2E tests, and Assertions provide the concrete foundation for executing boundary value analysis",
+        "explanation": "Practitioners use Unit, Integration, E2E tests, and Assertions to implement boundary value analysis effectively.",
+        "keywords": [
+          "testing",
+          "integration"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TESTING_MED_05",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which approach best prevents recurring mistakes in Software Testing?",
+        "options": [
+          "Standardizing writing independent tests following Arrange-Act-Assert with meaningful assertions and tracking defect escape rate and test reliability consistently",
+          "Relying solely on memory during high-pressure deadlines",
+          "Making undocumented changes directly in final deliverables",
+          "Skipping peer review whenever timelines are tight"
+        ],
+        "correct_answer": "Standardizing writing independent tests following Arrange-Act-Assert with meaningful assertions and tracking defect escape rate and test reliability consistently",
+        "explanation": "Consistent writing independent tests following Arrange-Act-Assert with meaningful assertions paired with defect escape rate and test reliability tracking prevents repeat defects.",
+        "keywords": [
+          "testing",
+          "quality"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TESTING_MED_06",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which scenario shows proper intermediate mastery of Software Testing?",
+        "options": [
+          "Working in isolation without validating assumptions",
+          "Copying unverified templates without adapting them to requirements",
+          "Applying boundary value analysis, equivalence partitioning, and test mocking/stubbing while upholding writing independent tests following Arrange-Act-Assert with meaningful assertions",
+          "Optimizing vanity outputs while ignoring core stakeholder needs"
+        ],
+        "correct_answer": "Applying boundary value analysis, equivalence partitioning, and test mocking/stubbing while upholding writing independent tests following Arrange-Act-Assert with meaningful assertions",
+        "explanation": "Intermediate proficiency combines boundary value analysis, equivalence partitioning, and test mocking/stubbing with writing independent tests following Arrange-Act-Assert with meaningful assertions.",
+        "keywords": [
+          "testing",
+          "mastery"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TESTING_MED_07",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "When scaling Software Testing across a growing team, what becomes most critical?",
+        "options": [
+          "Clear standards around testing pyramid (unit, integration, end-to-end) and positive/negative cases and writing independent tests following Arrange-Act-Assert with meaningful assertions",
+          "Removing all automated or peer verification steps",
+          "Hiding {metric} results from contributors",
+          "Allowing every team member to invent incompatible conventions"
+        ],
+        "correct_answer": "Clear standards around testing pyramid (unit, integration, end-to-end) and positive/negative cases and writing independent tests following Arrange-Act-Assert with meaningful assertions",
+        "explanation": "Scaling Software Testing depends on shared standards for testing pyramid (unit, integration, end-to-end) and positive/negative cases and writing independent tests following Arrange-Act-Assert with meaningful assertions.",
+        "keywords": [
+          "testing",
+          "scaling"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TESTING_MED_08",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "During a review of Software Testing deliverables, which question is most important to ask?",
+        "options": [
+          "How can we avoid documenting the rationale behind key choices?",
+          "Which verification steps can be skipped permanently?",
+          "Does this satisfy writing independent tests following Arrange-Act-Assert with meaningful assertions and measurably improve defect escape rate and test reliability?",
+          "Can we ship this without checking edge cases or requirements?"
+        ],
+        "correct_answer": "Does this satisfy writing independent tests following Arrange-Act-Assert with meaningful assertions and measurably improve defect escape rate and test reliability?",
+        "explanation": "Effective reviews verify adherence to writing independent tests following Arrange-Act-Assert with meaningful assertions and impact on defect escape rate and test reliability.",
+        "keywords": [
+          "testing",
+          "review"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TESTING_MED_09",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which trade-off must practitioners manage regularly in Software Testing?",
+        "options": [
+          "Choosing between accurate results and complete guesswork",
+          "Avoiding all collaboration with adjacent roles",
+          "Balancing delivery speed against writing independent tests following Arrange-Act-Assert with meaningful assertions and defect escape rate and test reliability",
+          "Deciding whether to track any requirements at all"
+        ],
+        "correct_answer": "Balancing delivery speed against writing independent tests following Arrange-Act-Assert with meaningful assertions and defect escape rate and test reliability",
+        "explanation": "Real-world Software Testing requires balancing speed with writing independent tests following Arrange-Act-Assert with meaningful assertions and strong defect escape rate and test reliability.",
+        "keywords": [
+          "testing",
+          "tradeoffs"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TESTING_MED_10",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What distinguishes an intermediate Software Testing practitioner from a beginner?",
+        "options": [
+          "Memorizing buzzwords without applying them to real workflows",
+          "Avoiding feedback so work appears complete faster",
+          "Fluency with boundary value analysis, equivalence partitioning, and test mocking/stubbing and proactive handling of edge cases",
+          "Applying one rigid template regardless of context"
+        ],
+        "correct_answer": "Fluency with boundary value analysis, equivalence partitioning, and test mocking/stubbing and proactive handling of edge cases",
+        "explanation": "Intermediate practitioners apply boundary value analysis, equivalence partitioning, and test mocking/stubbing thoughtfully to handle real-world edge cases.",
+        "keywords": [
+          "testing",
+          "proficiency"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ],
+    "advanced": [
+      {
+        "id": "TECH_TESTING_ADV_01",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "Which complex challenge is characteristic of senior-level Software Testing?",
+        "options": [
+          "Identifying subtle friction points in multi-step onboarding or complex forms",
+          "Optimizing throughput vs durability/latency across multi-region replication",
+          "Eliminating flaky e2e tests and designing fast, deterministic ci test suites",
+          "Preventing 51% attacks, sybil attacks, and scaling throughput via layer 2 rollups"
+        ],
+        "correct_answer": "Eliminating flaky e2e tests and designing fast, deterministic ci test suites",
+        "explanation": "At an advanced level, Software Testing involves resolving eliminating flaky E2E tests and designing fast, deterministic CI test suites.",
+        "keywords": [
+          "testing",
+          "advanced",
+          "challenge"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TESTING_ADV_02",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "When confronted with eliminating flaky E2E tests and designing fast, deterministic CI test suites in Software Testing, what is the strongest architectural or strategic response?",
+        "options": [
+          "Apply temporary surface patches without measuring downstream effects",
+          "Ignore the warning signs until a major failure forces an emergency halt",
+          "Add unmonitored complexity without clear ownership",
+          "Address root causes systematically using writing independent tests following Arrange-Act-Assert with meaningful assertions and verify via defect escape rate and test reliability"
+        ],
+        "correct_answer": "Address root causes systematically using writing independent tests following Arrange-Act-Assert with meaningful assertions and verify via defect escape rate and test reliability",
+        "explanation": "Senior execution resolves eliminating flaky E2E tests and designing fast, deterministic CI test suites at the root while measuring defect escape rate and test reliability.",
+        "keywords": [
+          "testing",
+          "strategy"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TESTING_ADV_03",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "How does eliminating flaky E2E tests and designing fast, deterministic CI test suites impact overall outcomes if left unaddressed in Software Testing?",
+        "options": [
+          "It degrades defect escape rate and test reliability and undermines verifying software meets requirements and catching defects before users see them",
+          "It automatically improves reliability over time",
+          "It only affects cosmetic details with zero operational risk",
+          "It simplifies maintenance by removing guardrails"
+        ],
+        "correct_answer": "It degrades defect escape rate and test reliability and undermines verifying software meets requirements and catching defects before users see them",
+        "explanation": "Unresolved eliminating flaky E2E tests and designing fast, deterministic CI test suites directly harms defect escape rate and test reliability and compromises verifying software meets requirements and catching defects before users see them.",
+        "keywords": [
+          "testing",
+          "risk"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TESTING_ADV_04",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "In high-stakes environments, how should a lead practitioner govern Software Testing?",
+        "options": [
+          "Optimize exclusively for short-term speed regardless of failure risk",
+          "Establish measurable guardrails around defect escape rate and test reliability and audit writing independent tests following Arrange-Act-Assert with meaningful assertions",
+          "Eliminate retrospectives to save meeting time",
+          "Mandate manual sign-offs for every minor change without automation"
+        ],
+        "correct_answer": "Establish measurable guardrails around defect escape rate and test reliability and audit writing independent tests following Arrange-Act-Assert with meaningful assertions",
+        "explanation": "Strong governance pairs writing independent tests following Arrange-Act-Assert with meaningful assertions with continuous tracking of defect escape rate and test reliability.",
+        "keywords": [
+          "testing",
+          "governance"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TESTING_ADV_05",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "Which advanced integration pattern elevates Software Testing across an organization?",
+        "options": [
+          "Replacing structured standards with ad-hoc tribal knowledge",
+          "Siloing {name} knowledge with a single individual",
+          "Deferring all quality checks until after customer impact",
+          "Combining boundary value analysis, equivalence partitioning, and test mocking/stubbing with automated feedback loops on defect escape rate and test reliability"
+        ],
+        "correct_answer": "Combining boundary value analysis, equivalence partitioning, and test mocking/stubbing with automated feedback loops on defect escape rate and test reliability",
+        "explanation": "High-maturity organizations connect boundary value analysis, equivalence partitioning, and test mocking/stubbing to continuous defect escape rate and test reliability feedback.",
+        "keywords": [
+          "testing",
+          "maturity"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TESTING_ADV_06",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "When mentoring a team on Software Testing, which principle should you emphasize most?",
+        "options": [
+          "Writing independent tests following arrange-act-assert with meaningful assertions as the safeguard against eliminating flaky E2E tests and designing fast, deterministic CI test suites",
+          "Treating symptoms quickly instead of investigating root causes",
+          "Avoiding cross-functional reviews to move faster",
+          "Never questioning legacy conventions even when requirements change"
+        ],
+        "correct_answer": "Writing independent tests following arrange-act-assert with meaningful assertions as the safeguard against eliminating flaky E2E tests and designing fast, deterministic CI test suites",
+        "explanation": "Emphasizing writing independent tests following Arrange-Act-Assert with meaningful assertions equips teams to prevent eliminating flaky E2E tests and designing fast, deterministic CI test suites.",
+        "keywords": [
+          "testing",
+          "mentoring"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TESTING_ADV_07",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "If two senior proposals for Software Testing conflict, how should you decide between them?",
+        "options": [
+          "Avoid deciding and run both incompatible approaches simultaneously",
+          "Select whichever proposal has the longest slide deck",
+          "Choose the newest trend without checking fit or risk",
+          "Evaluate both objectively against defect escape rate and test reliability, risks of eliminating flaky E2E tests and designing fast, deterministic CI test suites, and verifying software meets requirements and catching defects before users see them"
+        ],
+        "correct_answer": "Evaluate both objectively against defect escape rate and test reliability, risks of eliminating flaky E2E tests and designing fast, deterministic CI test suites, and verifying software meets requirements and catching defects before users see them",
+        "explanation": "Objective evaluation weighs defect escape rate and test reliability, eliminating flaky E2E tests and designing fast, deterministic CI test suites risk, and alignment with verifying software meets requirements and catching defects before users see them.",
+        "keywords": [
+          "testing",
+          "decision-making"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TESTING_ADV_08",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "What is the subtle risk of over-engineering Software Testing?",
+        "options": [
+          "Achieving excessively clear documentation for new team members",
+          "Making workflows too simple and easy to maintain",
+          "Reducing error rates faster than planned",
+          "Introducing unnecessary friction while failing to improve defect escape rate and test reliability or verifying software meets requirements and catching defects before users see them"
+        ],
+        "correct_answer": "Introducing unnecessary friction while failing to improve defect escape rate and test reliability or verifying software meets requirements and catching defects before users see them",
+        "explanation": "Over-engineering adds complexity without proportional gains in defect escape rate and test reliability or verifying software meets requirements and catching defects before users see them.",
+        "keywords": [
+          "testing",
+          "over-engineering"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TESTING_ADV_09",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "After an incident involving eliminating flaky E2E tests and designing fast, deterministic CI test suites in Software Testing, what should happen next?",
+        "options": [
+          "Hide the incident metrics so dashboards look unchanged",
+          "Conduct a blameless root-cause review and strengthen writing independent tests following Arrange-Act-Assert with meaningful assertions",
+          "Stop using {tools} altogether without a replacement plan",
+          "Blame a single contributor without improving the underlying workflow"
+        ],
+        "correct_answer": "Conduct a blameless root-cause review and strengthen writing independent tests following Arrange-Act-Assert with meaningful assertions",
+        "explanation": "Blameless postmortems turn eliminating flaky E2E tests and designing fast, deterministic CI test suites incidents into durable improvements in writing independent tests following Arrange-Act-Assert with meaningful assertions.",
+        "keywords": [
+          "testing",
+          "postmortem"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_TESTING_ADV_10",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "Which outcome best demonstrates senior mastery of Software Testing?",
+        "options": [
+          "Sustaining high defect escape rate and test reliability at scale while proactively preventing eliminating flaky E2E tests and designing fast, deterministic CI test suites",
+          "Ignoring evolving requirements once initial setup is finished",
+          "Delivering one-off results that cannot be repeated by the rest of the team",
+          "Requiring constant heroic firefighting to keep basic workflows alive"
+        ],
+        "correct_answer": "Sustaining high defect escape rate and test reliability at scale while proactively preventing eliminating flaky E2E tests and designing fast, deterministic CI test suites",
+        "explanation": "Senior mastery means repeatable excellence in defect escape rate and test reliability and resilience against eliminating flaky E2E tests and designing fast, deterministic CI test suites.",
+        "keywords": [
+          "testing",
+          "senior-mastery"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ]
+  }
+}

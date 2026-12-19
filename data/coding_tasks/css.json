@@ -1,0 +1,148 @@
+{
+  "tasks": [
+    {
+      "id": "WEB_TASK_001",
+      "title": "Semantic Accessible Card Markup",
+      "question": "Semantic Accessible Card Markup",
+      "description": "Write semantic HTML5 markup for an article preview card with image alt text, heading, summary paragraph, and accessible Read More link.",
+      "difficulty": "easy",
+      "language": "javascript",
+      "template": "<article class=\"card\">\n  <img src=\"cover.jpg\" alt=\"Web Standards illustration\" />\n  <h2>Web Standards</h2>\n  <p>Learn semantic HTML5 structure.</p>\n  <a href=\"/article\">Read more</a>\n</article>",
+      "inputFormat": "Article title, image URL, summary",
+      "outputFormat": "Semantic <article> HTML",
+      "constraints": "Must use semantic tags and alt attribute",
+      "sampleInput": "Title: Web Standards",
+      "sampleOutput": "<article>...</article>",
+      "expectedInputOutput": "Clean semantic HTML5 card.",
+      "testCases": {
+        "visible": [
+          {
+            "input": "semantic card",
+            "output": "<article> with <h2>, <img>, <a>"
+          }
+        ],
+        "hidden": []
+      }
+    },
+    {
+      "id": "WEB_TASK_002",
+      "title": "Responsive Flexbox Navigation Bar",
+      "question": "Responsive Flexbox Navigation Bar",
+      "description": "Write CSS using Flexbox so a navbar aligns brand on the left, links on the right, and stacks vertically under 640px.",
+      "difficulty": "easy",
+      "language": "javascript",
+      "template": ".nav {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n}\n@media (max-width: 640px) {\n  .nav { flex-direction: column; align-items: flex-start; }\n}",
+      "inputFormat": "Navbar container .nav with .brand and .links",
+      "outputFormat": "CSS rules",
+      "constraints": "Use display: flex and @media (max-width: 640px)",
+      "sampleInput": "Desktop > 640px vs Mobile <= 640px",
+      "sampleOutput": "Responsive navbar layout",
+      "expectedInputOutput": "Flexbox with justify-content: space-between and mobile flex-direction: column.",
+      "testCases": {
+        "visible": [
+          {
+            "input": "responsive nav",
+            "output": "flex + media query"
+          }
+        ],
+        "hidden": []
+      }
+    },
+    {
+      "id": "WEB_TASK_003",
+      "title": "Responsive 3-Column Auto-Fit Grid",
+      "question": "Responsive 3-Column Auto-Fit Grid",
+      "description": "Write CSS Grid rules that automatically fit cards with minimum width 260px and equal flexible tracks without media queries.",
+      "difficulty": "medium",
+      "language": "javascript",
+      "template": ".grid {\n  display: grid;\n  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));\n  gap: 1.5rem;\n}",
+      "inputFormat": "Grid container .grid",
+      "outputFormat": "CSS Grid layout",
+      "constraints": "Use repeat(auto-fit, minmax(260px, 1fr))",
+      "sampleInput": "Container width 900px",
+      "sampleOutput": "3 equal columns",
+      "expectedInputOutput": "Auto-responsive grid layout.",
+      "testCases": {
+        "visible": [
+          {
+            "input": "auto-fit grid",
+            "output": "grid-template-columns: repeat(auto-fit, minmax(260px, 1fr))"
+          }
+        ],
+        "hidden": []
+      }
+    },
+    {
+      "id": "WEB_TASK_004",
+      "title": "Debounce Search Input Handler (JS)",
+      "question": "Debounce Search Input Handler (JS)",
+      "description": "Implement a JavaScript `debounce(fn, delay)` function that delays invoking `fn` until `delay` ms after the last call.",
+      "difficulty": "medium",
+      "language": "javascript",
+      "template": "function debounce(fn, delay) {\n  let timer;\n  return function (...args) {\n    clearTimeout(timer);\n    timer = setTimeout(() => fn.apply(this, args), delay);\n  };\n}",
+      "inputFormat": "Function fn and delay in ms",
+      "outputFormat": "Debounced wrapper function",
+      "constraints": "Must clear previous timer on repeated calls",
+      "sampleInput": "rapid typing within 300ms",
+      "sampleOutput": "fn runs once after 300ms pause",
+      "expectedInputOutput": "Prevents excessive API calls on every keystroke.",
+      "testCases": {
+        "visible": [
+          {
+            "input": "debounce",
+            "output": "clears timeout and schedules new timeout"
+          }
+        ],
+        "hidden": []
+      }
+    },
+    {
+      "id": "WEB_TASK_005",
+      "title": "Accessible Modal Focus Trap & Escape Key",
+      "question": "Accessible Modal Focus Trap & Escape Key",
+      "description": "Write JavaScript/React logic for an accessible modal dialog that closes on Escape key and returns focus to the trigger element.",
+      "difficulty": "advanced",
+      "language": "javascript",
+      "template": "// Add keydown listener for Escape and restore focus on close",
+      "inputFormat": "Modal open state and trigger ref",
+      "outputFormat": "Event handler + ARIA attributes",
+      "constraints": "role='dialog', aria-modal='true', Escape handler",
+      "sampleInput": "Press Escape while modal open",
+      "sampleOutput": "Modal closes and trigger button regains focus",
+      "expectedInputOutput": "Accessible modal lifecycle management.",
+      "testCases": {
+        "visible": [
+          {
+            "input": "Escape key",
+            "output": "close modal and restore focus"
+          }
+        ],
+        "hidden": []
+      }
+    },
+    {
+      "id": "WEB_TASK_006",
+      "title": "CSS Custom Properties Theme Switcher",
+      "question": "CSS Custom Properties Theme Switcher",
+      "description": "Implement light/dark theme tokens using CSS variables (`:root` and `[data-theme='dark']`) and a JS toggle that persists preference.",
+      "difficulty": "advanced",
+      "language": "javascript",
+      "template": ":root { --bg: #ffffff; --fg: #111827; }\n[data-theme='dark'] { --bg: #111827; --fg: #f9fafb; }\n",
+      "inputFormat": "Theme state 'light' | 'dark'",
+      "outputFormat": "CSS variables + JS toggle",
+      "constraints": "No flash of unstyled theme; update data-theme attribute",
+      "sampleInput": "Toggle to dark",
+      "sampleOutput": "document.documentElement.dataset.theme = 'dark'",
+      "expectedInputOutput": "Clean token-based theming.",
+      "testCases": {
+        "visible": [
+          {
+            "input": "theme toggle",
+            "output": "data-theme attribute updated"
+          }
+        ],
+        "hidden": []
+      }
+    }
+  ]
+}

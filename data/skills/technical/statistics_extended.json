@@ -1,1705 +1,209 @@
 {
-  "skill_name": "Statistics Extended",
-  "skill_id": "statistics_extended",
-  "description": "Comprehensive Statistics concepts and applications with extensive question coverage",
+  "skill_name": "Statistics",
+  "skill_id": "statistics",
+  "track": "technical",
+  "description": "Technical assessment questions for Statistics",
   "questions": {
     "easy": [
       {
-        "id": "STAT_EASY_001",
+        "id": "TECH_STATISTICS_EASY_01",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the main advantage of using Statistics? Question #1",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What is the primary purpose of Statistics?",
         "options": [
-          "Option A for question 1",
-          "Option B for question 1",
-          "Option C for question 1",
-          "Option D for question 1"
+          "Quantifying uncertainty, testing hypotheses, and drawing valid conclusions from data",
+          "Creating and running performance test plans for web, api, and database workloads",
+          "Forwarding ip packets across interconnected networks along optimal paths",
+          "Extracting structured meaning from images and video streams"
         ],
-        "correct_answer": "Option A for question 1",
-        "explanation": "This is the explanation for question 1."
-      },
-      {
-        "id": "STAT_EASY_002",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Statistics benefit software development? Question #2",
+        "correct_answer": "Quantifying uncertainty, testing hypotheses, and drawing valid conclusions from data",
+        "explanation": "Statistics focuses on quantifying uncertainty, testing hypotheses, and drawing valid conclusions from data.",
         "keywords": [
           "statistics",
-          "basic",
-          "fundamental"
+          "fundamentals",
+          "purpose"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "STAT_EASY_003",
+        "id": "TECH_STATISTICS_EASY_02",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the main advantage of using Statistics? Question #3",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which tools, elements, or concepts are most directly associated with Statistics?",
         "options": [
-          "Option A for question 3",
-          "Option B for question 3",
-          "Option C for question 3",
-          "Option D for question 3"
+          "Process Mapping, SLAs, Capacity Planning, and Bottlenecks",
+          "distributions, p-values, confidence intervals, and A/B testing",
+          "Pandas, regex, deduplication, and schema validation",
+          "User Stories, Acceptance Criteria, and NFRs"
         ],
-        "correct_answer": "Option A for question 3",
-        "explanation": "This is the explanation for question 3."
-      },
-      {
-        "id": "STAT_EASY_004",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Statistics? Question #4",
+        "correct_answer": "distributions, p-values, confidence intervals, and A/B testing",
+        "explanation": "Statistics commonly relies on distributions, p-values, confidence intervals, and A/B testing.",
         "keywords": [
           "statistics",
-          "basic",
-          "fundamental"
+          "tools",
+          "basics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "STAT_EASY_005",
+        "id": "TECH_STATISTICS_EASY_03",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the basic concept of Statistics? Question #5",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which foundational concept is central to understanding Statistics?",
         "options": [
-          "Option A for question 5",
-          "Option B for question 5",
-          "Option C for question 5",
-          "Option D for question 5"
+          "Batch vs incremental extraction, schema mapping, and target loading",
+          "Mean, median, standard deviation, and normal vs skewed distributions",
+          "Verifying item quantities, protective packaging, and accurate shipping labels",
+          "Listing potential failure points and rating their likelihood and business impact"
         ],
-        "correct_answer": "Option A for question 5",
-        "explanation": "This is the explanation for question 5."
-      },
-      {
-        "id": "STAT_EASY_006",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Statistics? Question #6",
+        "correct_answer": "Mean, median, standard deviation, and normal vs skewed distributions",
+        "explanation": "A core foundation of Statistics is mean, median, standard deviation, and normal vs skewed distributions.",
         "keywords": [
           "statistics",
-          "basic",
-          "fundamental"
+          "core",
+          "concept"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "STAT_EASY_007",
+        "id": "TECH_STATISTICS_EASY_04",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which statement best describes Statistics? Question #7",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which practice is recommended as a standard best practice in Statistics?",
         "options": [
-          "Option A for question 7",
-          "Option B for question 7",
-          "Option C for question 7",
-          "Option D for question 7"
+          "Providing clear feedback, forgiving undo actions, and consistent navigation",
+          "Calculating required sample size before running an a/b experiment",
+          "Maintaining immutable centralized audit logs for all privileged actions",
+          "Minimizing motion-to-photon latency and avoiding forced camera movement"
         ],
-        "correct_answer": "Option A for question 7",
-        "explanation": "This is the explanation for question 7."
-      },
-      {
-        "id": "STAT_EASY_008",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Statistics? Question #8",
+        "correct_answer": "Calculating required sample size before running an a/b experiment",
+        "explanation": "In Statistics, calculating required sample size before running an A/B experiment helps ensure consistent, reliable outcomes.",
         "keywords": [
           "statistics",
-          "basic",
-          "fundamental"
+          "best-practice"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "STAT_EASY_009",
+        "id": "TECH_STATISTICS_EASY_05",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "In which scenario would you typically use Statistics? Question #9",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which metric or standard is commonly tracked to evaluate success in Statistics?",
         "options": [
-          "Option A for question 9",
-          "Option B for question 9",
-          "Option C for question 9",
-          "Option D for question 9"
+          "Comprehension speed and visual clarity",
+          "Statistical power (1-beta) and confidence intervals",
+          "Rpo/rto recovery metrics and uptime",
+          "Sla adherence and mttr"
         ],
-        "correct_answer": "Option A for question 9",
-        "explanation": "This is the explanation for question 9."
-      },
-      {
-        "id": "STAT_EASY_010",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Statistics? Question #10",
+        "correct_answer": "Statistical power (1-beta) and confidence intervals",
+        "explanation": "Statistical power (1-beta) and confidence intervals is a standard indicator used to assess Statistics.",
         "keywords": [
           "statistics",
-          "basic",
-          "fundamental"
+          "metrics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "STAT_EASY_011",
+        "id": "TECH_STATISTICS_EASY_06",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the main advantage of using Statistics? Question #11",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When starting a task involving Statistics, what should you prioritize first?",
         "options": [
-          "Option A for question 11",
-          "Option B for question 11",
-          "Option C for question 11",
-          "Option D for question 11"
+          "Skipping validation and ignoring statistical power (1-beta) and confidence intervals",
+          "Applying random changes without checking requirements or inputs",
+          "Replacing distributions, p-values, confidence intervals, and A/B testing with unverified manual guesswork",
+          "Understanding mean, median, standard deviation, and normal vs skewed distributions and applying calculating required sample size before running an A/B experiment"
         ],
-        "correct_answer": "Option A for question 11",
-        "explanation": "This is the explanation for question 11."
-      },
-      {
-        "id": "STAT_EASY_012",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Statistics? Question #12",
+        "correct_answer": "Understanding mean, median, standard deviation, and normal vs skewed distributions and applying calculating required sample size before running an A/B experiment",
+        "explanation": "Effective work in Statistics starts with understanding mean, median, standard deviation, and normal vs skewed distributions and following calculating required sample size before running an A/B experiment.",
         "keywords": [
           "statistics",
-          "basic",
-          "fundamental"
+          "getting-started"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "STAT_EASY_013",
+        "id": "TECH_STATISTICS_EASY_07",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What are the basic components of Statistics? Question #13",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "In a team setting, why is Statistics valuable?",
         "options": [
-          "Option A for question 13",
-          "Option B for question 13",
-          "Option C for question 13",
-          "Option D for question 13"
+          "It replaces all testing, verification, and peer review",
+          "It directly supports quantifying uncertainty, testing hypotheses, and drawing valid conclusions from data",
+          "It eliminates the need for any communication or documentation",
+          "It guarantees zero planning is ever required on a project"
         ],
-        "correct_answer": "Option A for question 13",
-        "explanation": "This is the explanation for question 13."
-      },
-      {
-        "id": "STAT_EASY_014",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Statistics? Question #14",
+        "correct_answer": "It directly supports quantifying uncertainty, testing hypotheses, and drawing valid conclusions from data",
+        "explanation": "Teams rely on Statistics specifically because it enables quantifying uncertainty, testing hypotheses, and drawing valid conclusions from data.",
         "keywords": [
           "statistics",
-          "basic",
-          "fundamental"
+          "team-value"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "STAT_EASY_015",
+        "id": "TECH_STATISTICS_EASY_08",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the main advantage of using Statistics? Question #15",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which statement accurately describes a basic building block of Statistics?",
         "options": [
-          "Option A for question 15",
-          "Option B for question 15",
-          "Option C for question 15",
-          "Option D for question 15"
+          "It combines distributions, p-values, confidence intervals, and A/B testing to achieve quantifying uncertainty, testing hypotheses, and drawing valid conclusions from data",
+          "It operates without any structured rules, inputs, or feedback",
+          "It is only useful when statistical power (1-beta) and confidence intervals is completely ignored",
+          "It avoids distributions, p-values, confidence intervals, and A/B testing completely in favor of undocumented shortcuts"
         ],
-        "correct_answer": "Option A for question 15",
-        "explanation": "This is the explanation for question 15."
-      },
-      {
-        "id": "STAT_EASY_016",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Statistics? Question #16",
+        "correct_answer": "It combines distributions, p-values, confidence intervals, and A/B testing to achieve quantifying uncertainty, testing hypotheses, and drawing valid conclusions from data",
+        "explanation": "Statistics uses distributions, p-values, confidence intervals, and A/B testing in a structured way to achieve quantifying uncertainty, testing hypotheses, and drawing valid conclusions from data.",
         "keywords": [
           "statistics",
-          "basic",
-          "fundamental"
+          "building-blocks"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "STAT_EASY_017",
+        "id": "TECH_STATISTICS_EASY_09",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of these is a common use case for Statistics? Question #17",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What indicates a healthy baseline implementation of Statistics?",
         "options": [
-          "Option A for question 17",
-          "Option B for question 17",
-          "Option C for question 17",
-          "Option D for question 17"
+          "Frequent ad-hoc fixes without tracking root causes",
+          "Leaving configurations and expectations undocumented",
+          "Bypassing quality checks to rush initial delivery",
+          "Consistent use of calculating required sample size before running an A/B experiment with positive statistical power (1-beta) and confidence intervals"
         ],
-        "correct_answer": "Option A for question 17",
-        "explanation": "This is the explanation for question 17."
-      },
-      {
-        "id": "STAT_EASY_018",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Statistics benefit software development? Question #18",
+        "correct_answer": "Consistent use of calculating required sample size before running an A/B experiment with positive statistical power (1-beta) and confidence intervals",
+        "explanation": "A strong baseline in Statistics demonstrates calculating required sample size before running an A/B experiment and healthy statistical power (1-beta) and confidence intervals.",
         "keywords": [
           "statistics",
-          "basic",
-          "fundamental"
+          "baseline"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "STAT_EASY_019",
+        "id": "TECH_STATISTICS_EASY_10",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of these is a common use case for Statistics? Question #19",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which of the following would be considered a common beginner mistake in Statistics?",
         "options": [
-          "Option A for question 19",
-          "Option B for question 19",
-          "Option C for question 19",
-          "Option D for question 19"
+          "Aligning deliverables with quantifying uncertainty, testing hypotheses, and drawing valid conclusions from data",
+          "Carefully utilizing distributions, p-values, confidence intervals, and A/B testing according to established standards",
+          "Neglecting mean, median, standard deviation, and normal vs skewed distributions and failing to apply calculating required sample size before running an A/B experiment",
+          "Monitoring statistical power (1-beta) and confidence intervals to confirm outcomes"
         ],
-        "correct_answer": "Option A for question 19",
-        "explanation": "This is the explanation for question 19."
-      },
-      {
-        "id": "STAT_EASY_020",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Statistics? Question #20",
+        "correct_answer": "Neglecting mean, median, standard deviation, and normal vs skewed distributions and failing to apply calculating required sample size before running an A/B experiment",
+        "explanation": "Beginners often overlook mean, median, standard deviation, and normal vs skewed distributions or skip calculating required sample size before running an A/B experiment, causing preventable errors.",
         "keywords": [
           "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_EASY_021",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Statistics? Question #21",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 21",
-          "Option B for question 21",
-          "Option C for question 21",
-          "Option D for question 21"
-        ],
-        "correct_answer": "Option A for question 21",
-        "explanation": "This is the explanation for question 21."
-      },
-      {
-        "id": "STAT_EASY_022",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Statistics? Question #22",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_EASY_023",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Statistics benefit software development? Question #23",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 23",
-          "Option B for question 23",
-          "Option C for question 23",
-          "Option D for question 23"
-        ],
-        "correct_answer": "Option A for question 23",
-        "explanation": "This is the explanation for question 23."
-      },
-      {
-        "id": "STAT_EASY_024",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Statistics? Question #24",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_EASY_025",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Statistics? Question #25",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 25",
-          "Option B for question 25",
-          "Option C for question 25",
-          "Option D for question 25"
-        ],
-        "correct_answer": "Option A for question 25",
-        "explanation": "This is the explanation for question 25."
-      },
-      {
-        "id": "STAT_EASY_026",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Statistics stand for? Question #26",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_EASY_027",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Statistics? Question #27",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 27",
-          "Option B for question 27",
-          "Option C for question 27",
-          "Option D for question 27"
-        ],
-        "correct_answer": "Option A for question 27",
-        "explanation": "This is the explanation for question 27."
-      },
-      {
-        "id": "STAT_EASY_028",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Statistics stand for? Question #28",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_EASY_029",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Statistics benefit software development? Question #29",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 29",
-          "Option B for question 29",
-          "Option C for question 29",
-          "Option D for question 29"
-        ],
-        "correct_answer": "Option A for question 29",
-        "explanation": "This is the explanation for question 29."
-      },
-      {
-        "id": "STAT_EASY_030",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Statistics? Question #30",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_EASY_031",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Statistics benefit software development? Question #31",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 31",
-          "Option B for question 31",
-          "Option C for question 31",
-          "Option D for question 31"
-        ],
-        "correct_answer": "Option A for question 31",
-        "explanation": "This is the explanation for question 31."
-      },
-      {
-        "id": "STAT_EASY_032",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Statistics? Question #32",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_EASY_033",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Statistics? Question #33",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 33",
-          "Option B for question 33",
-          "Option C for question 33",
-          "Option D for question 33"
-        ],
-        "correct_answer": "Option A for question 33",
-        "explanation": "This is the explanation for question 33."
-      },
-      {
-        "id": "STAT_EASY_034",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Statistics? Question #34",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_EASY_035",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Statistics stand for? Question #35",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 35",
-          "Option B for question 35",
-          "Option C for question 35",
-          "Option D for question 35"
-        ],
-        "correct_answer": "Option A for question 35",
-        "explanation": "This is the explanation for question 35."
-      },
-      {
-        "id": "STAT_EASY_036",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Statistics? Question #36",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_EASY_037",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Statistics? Question #37",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 37",
-          "Option B for question 37",
-          "Option C for question 37",
-          "Option D for question 37"
-        ],
-        "correct_answer": "Option A for question 37",
-        "explanation": "This is the explanation for question 37."
-      },
-      {
-        "id": "STAT_EASY_038",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Statistics? Question #38",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_EASY_039",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Statistics? Question #39",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 39",
-          "Option B for question 39",
-          "Option C for question 39",
-          "Option D for question 39"
-        ],
-        "correct_answer": "Option A for question 39",
-        "explanation": "This is the explanation for question 39."
-      },
-      {
-        "id": "STAT_EASY_040",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Statistics stand for? Question #40",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_EASY_041",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Statistics? Question #41",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 41",
-          "Option B for question 41",
-          "Option C for question 41",
-          "Option D for question 41"
-        ],
-        "correct_answer": "Option A for question 41",
-        "explanation": "This is the explanation for question 41."
-      },
-      {
-        "id": "STAT_EASY_042",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Statistics? Question #42",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_EASY_043",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Statistics? Question #43",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 43",
-          "Option B for question 43",
-          "Option C for question 43",
-          "Option D for question 43"
-        ],
-        "correct_answer": "Option A for question 43",
-        "explanation": "This is the explanation for question 43."
-      },
-      {
-        "id": "STAT_EASY_044",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Statistics? Question #44",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_EASY_045",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Statistics? Question #45",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 45",
-          "Option B for question 45",
-          "Option C for question 45",
-          "Option D for question 45"
-        ],
-        "correct_answer": "Option A for question 45",
-        "explanation": "This is the explanation for question 45."
-      },
-      {
-        "id": "STAT_EASY_046",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Statistics? Question #46",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_EASY_047",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Statistics? Question #47",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 47",
-          "Option B for question 47",
-          "Option C for question 47",
-          "Option D for question 47"
-        ],
-        "correct_answer": "Option A for question 47",
-        "explanation": "This is the explanation for question 47."
-      },
-      {
-        "id": "STAT_EASY_048",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Statistics? Question #48",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_EASY_049",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Statistics benefit software development? Question #49",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 49",
-          "Option B for question 49",
-          "Option C for question 49",
-          "Option D for question 49"
-        ],
-        "correct_answer": "Option A for question 49",
-        "explanation": "This is the explanation for question 49."
-      },
-      {
-        "id": "STAT_EASY_050",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Statistics? Question #50",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_EASY_051",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Statistics? Question #51",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 51",
-          "Option B for question 51",
-          "Option C for question 51",
-          "Option D for question 51"
-        ],
-        "correct_answer": "Option A for question 51",
-        "explanation": "This is the explanation for question 51."
-      },
-      {
-        "id": "STAT_EASY_052",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Statistics? Question #52",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_EASY_053",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Statistics? Question #53",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 53",
-          "Option B for question 53",
-          "Option C for question 53",
-          "Option D for question 53"
-        ],
-        "correct_answer": "Option A for question 53",
-        "explanation": "This is the explanation for question 53."
-      },
-      {
-        "id": "STAT_EASY_054",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Statistics stand for? Question #54",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_EASY_055",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Statistics stand for? Question #55",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 55",
-          "Option B for question 55",
-          "Option C for question 55",
-          "Option D for question 55"
-        ],
-        "correct_answer": "Option A for question 55",
-        "explanation": "This is the explanation for question 55."
-      },
-      {
-        "id": "STAT_EASY_056",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Statistics? Question #56",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_EASY_057",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Statistics? Question #57",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 57",
-          "Option B for question 57",
-          "Option C for question 57",
-          "Option D for question 57"
-        ],
-        "correct_answer": "Option A for question 57",
-        "explanation": "This is the explanation for question 57."
-      },
-      {
-        "id": "STAT_EASY_058",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Statistics? Question #58",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_EASY_059",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Statistics? Question #59",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 59",
-          "Option B for question 59",
-          "Option C for question 59",
-          "Option D for question 59"
-        ],
-        "correct_answer": "Option A for question 59",
-        "explanation": "This is the explanation for question 59."
-      },
-      {
-        "id": "STAT_EASY_060",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Statistics stand for? Question #60",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_EASY_061",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Statistics? Question #61",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 61",
-          "Option B for question 61",
-          "Option C for question 61",
-          "Option D for question 61"
-        ],
-        "correct_answer": "Option A for question 61",
-        "explanation": "This is the explanation for question 61."
-      },
-      {
-        "id": "STAT_EASY_062",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Statistics benefit software development? Question #62",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_EASY_063",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Statistics? Question #63",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 63",
-          "Option B for question 63",
-          "Option C for question 63",
-          "Option D for question 63"
-        ],
-        "correct_answer": "Option A for question 63",
-        "explanation": "This is the explanation for question 63."
-      },
-      {
-        "id": "STAT_EASY_064",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Statistics? Question #64",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_EASY_065",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Statistics benefit software development? Question #65",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 65",
-          "Option B for question 65",
-          "Option C for question 65",
-          "Option D for question 65"
-        ],
-        "correct_answer": "Option A for question 65",
-        "explanation": "This is the explanation for question 65."
-      },
-      {
-        "id": "STAT_EASY_066",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Statistics? Question #66",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_EASY_067",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Statistics stand for? Question #67",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 67",
-          "Option B for question 67",
-          "Option C for question 67",
-          "Option D for question 67"
-        ],
-        "correct_answer": "Option A for question 67",
-        "explanation": "This is the explanation for question 67."
-      },
-      {
-        "id": "STAT_EASY_068",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Statistics? Question #68",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_EASY_069",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Statistics? Question #69",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 69",
-          "Option B for question 69",
-          "Option C for question 69",
-          "Option D for question 69"
-        ],
-        "correct_answer": "Option A for question 69",
-        "explanation": "This is the explanation for question 69."
-      },
-      {
-        "id": "STAT_EASY_070",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Statistics benefit software development? Question #70",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_EASY_071",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Statistics stand for? Question #71",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 71",
-          "Option B for question 71",
-          "Option C for question 71",
-          "Option D for question 71"
-        ],
-        "correct_answer": "Option A for question 71",
-        "explanation": "This is the explanation for question 71."
-      },
-      {
-        "id": "STAT_EASY_072",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Statistics benefit software development? Question #72",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_EASY_073",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Statistics? Question #73",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 73",
-          "Option B for question 73",
-          "Option C for question 73",
-          "Option D for question 73"
-        ],
-        "correct_answer": "Option A for question 73",
-        "explanation": "This is the explanation for question 73."
-      },
-      {
-        "id": "STAT_EASY_074",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Statistics? Question #74",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_EASY_075",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Statistics? Question #75",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 75",
-          "Option B for question 75",
-          "Option C for question 75",
-          "Option D for question 75"
-        ],
-        "correct_answer": "Option A for question 75",
-        "explanation": "This is the explanation for question 75."
-      },
-      {
-        "id": "STAT_EASY_076",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Statistics? Question #76",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_EASY_077",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Statistics? Question #77",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 77",
-          "Option B for question 77",
-          "Option C for question 77",
-          "Option D for question 77"
-        ],
-        "correct_answer": "Option A for question 77",
-        "explanation": "This is the explanation for question 77."
-      },
-      {
-        "id": "STAT_EASY_078",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Statistics? Question #78",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_EASY_079",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Statistics? Question #79",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 79",
-          "Option B for question 79",
-          "Option C for question 79",
-          "Option D for question 79"
-        ],
-        "correct_answer": "Option A for question 79",
-        "explanation": "This is the explanation for question 79."
-      },
-      {
-        "id": "STAT_EASY_080",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Statistics? Question #80",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_EASY_081",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Statistics? Question #81",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 81",
-          "Option B for question 81",
-          "Option C for question 81",
-          "Option D for question 81"
-        ],
-        "correct_answer": "Option A for question 81",
-        "explanation": "This is the explanation for question 81."
-      },
-      {
-        "id": "STAT_EASY_082",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Statistics benefit software development? Question #82",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_EASY_083",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Statistics? Question #83",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 83",
-          "Option B for question 83",
-          "Option C for question 83",
-          "Option D for question 83"
-        ],
-        "correct_answer": "Option A for question 83",
-        "explanation": "This is the explanation for question 83."
-      },
-      {
-        "id": "STAT_EASY_084",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Statistics stand for? Question #84",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_EASY_085",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Statistics? Question #85",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 85",
-          "Option B for question 85",
-          "Option C for question 85",
-          "Option D for question 85"
-        ],
-        "correct_answer": "Option A for question 85",
-        "explanation": "This is the explanation for question 85."
-      },
-      {
-        "id": "STAT_EASY_086",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Statistics? Question #86",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_EASY_087",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Statistics? Question #87",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 87",
-          "Option B for question 87",
-          "Option C for question 87",
-          "Option D for question 87"
-        ],
-        "correct_answer": "Option A for question 87",
-        "explanation": "This is the explanation for question 87."
-      },
-      {
-        "id": "STAT_EASY_088",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Statistics? Question #88",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_EASY_089",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Statistics? Question #89",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 89",
-          "Option B for question 89",
-          "Option C for question 89",
-          "Option D for question 89"
-        ],
-        "correct_answer": "Option A for question 89",
-        "explanation": "This is the explanation for question 89."
-      },
-      {
-        "id": "STAT_EASY_090",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Statistics benefit software development? Question #90",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_EASY_091",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Statistics? Question #91",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 91",
-          "Option B for question 91",
-          "Option C for question 91",
-          "Option D for question 91"
-        ],
-        "correct_answer": "Option A for question 91",
-        "explanation": "This is the explanation for question 91."
-      },
-      {
-        "id": "STAT_EASY_092",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Statistics? Question #92",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_EASY_093",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Statistics stand for? Question #93",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 93",
-          "Option B for question 93",
-          "Option C for question 93",
-          "Option D for question 93"
-        ],
-        "correct_answer": "Option A for question 93",
-        "explanation": "This is the explanation for question 93."
-      },
-      {
-        "id": "STAT_EASY_094",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Statistics? Question #94",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_EASY_095",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Statistics? Question #95",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 95",
-          "Option B for question 95",
-          "Option C for question 95",
-          "Option D for question 95"
-        ],
-        "correct_answer": "Option A for question 95",
-        "explanation": "This is the explanation for question 95."
-      },
-      {
-        "id": "STAT_EASY_096",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Statistics? Question #96",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_EASY_097",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Statistics? Question #97",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 97",
-          "Option B for question 97",
-          "Option C for question 97",
-          "Option D for question 97"
-        ],
-        "correct_answer": "Option A for question 97",
-        "explanation": "This is the explanation for question 97."
-      },
-      {
-        "id": "STAT_EASY_098",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Statistics? Question #98",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_EASY_099",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Statistics benefit software development? Question #99",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 99",
-          "Option B for question 99",
-          "Option C for question 99",
-          "Option D for question 99"
-        ],
-        "correct_answer": "Option A for question 99",
-        "explanation": "This is the explanation for question 99."
-      },
-      {
-        "id": "STAT_EASY_100",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Statistics benefit software development? Question #100",
-        "keywords": [
-          "statistics",
-          "basic",
-          "fundamental"
+          "mistakes"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -1707,1701 +211,202 @@
     ],
     "medium": [
       {
-        "id": "STAT_MEDIUM_001",
+        "id": "TECH_STATISTICS_MED_01",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Statistics integrate with other technologies? Question #1",
+        "question": "Which intermediate technique or mechanism is essential for effective Statistics?",
+        "options": [
+          "Dax measures vs calculated columns, calculate(), and time-intelligence functions",
+          "Central limit theorem, bayes' theorem, p-values, and statistical power",
+          "Streams, middleware pipelines, and cluster/worker threads",
+          "Code splitting, asset compression (brotli), cdn caching, and lazy loading"
+        ],
+        "correct_answer": "Central limit theorem, bayes' theorem, p-values, and statistical power",
+        "explanation": "At an intermediate level, Statistics requires mastering Central Limit Theorem, Bayes' theorem, p-values, and statistical power.",
         "keywords": [
           "statistics",
           "intermediate",
-          "application"
+          "technique"
         ],
         "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 1",
-          "Option B for medium question 1",
-          "Option C for medium question 1",
-          "Option D for medium question 1"
-        ],
-        "correct_answer": "Option B for medium question 1",
-        "explanation": "This is the explanation for medium question 1."
+        "round_type": "mcq"
       },
       {
-        "id": "STAT_MEDIUM_002",
-        "type": "open",
+        "id": "TECH_STATISTICS_MED_02",
+        "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the key challenges when working with Statistics? Question #2",
+        "question": "When applying Statistics to a real project, how does Central Limit Theorem help?",
+        "options": [
+          "It removes the need to measure statistical power (1-beta) and confidence intervals",
+          "It intentionally increases complexity with no measurable benefit",
+          "It prevents other team members from reviewing your work",
+          "It improves reliability and supports quantifying uncertainty, testing hypotheses, and drawing valid conclusions from data"
+        ],
+        "correct_answer": "It improves reliability and supports quantifying uncertainty, testing hypotheses, and drawing valid conclusions from data",
+        "explanation": "Using Central Limit Theorem strengthens execution and directly supports quantifying uncertainty, testing hypotheses, and drawing valid conclusions from data.",
         "keywords": [
           "statistics",
-          "intermediate",
           "application"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "STAT_MEDIUM_003",
+        "id": "TECH_STATISTICS_MED_03",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are common pitfalls when using Statistics? Question #3",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "If quality drops during a Statistics workflow, what is the most effective diagnostic step?",
         "options": [
-          "Option A for medium question 3",
-          "Option B for medium question 3",
-          "Option C for medium question 3",
-          "Option D for medium question 3"
+          "Proceed to final delivery without investigating the cause",
+          "Disable logging and metrics to speed up execution",
+          "Review how distributions, p-values, confidence intervals, and A/B testing are applied and verify statistical power (1-beta) and confidence intervals",
+          "Ignore edge cases since they rarely occur in testing"
         ],
-        "correct_answer": "Option B for medium question 3",
-        "explanation": "This is the explanation for medium question 3."
-      },
-      {
-        "id": "STAT_MEDIUM_004",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Statistics for better results? Question #4",
+        "correct_answer": "Review how distributions, p-values, confidence intervals, and A/B testing are applied and verify statistical power (1-beta) and confidence intervals",
+        "explanation": "Checking distributions, p-values, confidence intervals, and A/B testing usage and statistical power (1-beta) and confidence intervals quickly isolates where Statistics is failing.",
         "keywords": [
           "statistics",
-          "intermediate",
-          "application"
+          "diagnostics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "STAT_MEDIUM_005",
+        "id": "TECH_STATISTICS_MED_04",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What best practices should be followed for Statistics? Question #5",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "How do distributions, p-values, confidence intervals, and A/B testing relate to Central Limit Theorem in Statistics?",
         "options": [
-          "Option A for medium question 5",
-          "Option B for medium question 5",
-          "Option C for medium question 5",
-          "Option D for medium question 5"
+          "distributions, p-values, confidence intervals, and A/B testing provide the concrete foundation for executing Central Limit Theorem",
+          "They are mutually exclusive and cannot be used together",
+          "Neither has any impact on project outcomes",
+          "distributions, p-values, confidence intervals, and A/B testing only apply after Central Limit Theorem is removed"
         ],
-        "correct_answer": "Option B for medium question 5",
-        "explanation": "This is the explanation for medium question 5."
-      },
-      {
-        "id": "STAT_MEDIUM_006",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Statistics integrate with other technologies? Question #6",
+        "correct_answer": "distributions, p-values, confidence intervals, and A/B testing provide the concrete foundation for executing Central Limit Theorem",
+        "explanation": "Practitioners use distributions, p-values, confidence intervals, and A/B testing to implement Central Limit Theorem effectively.",
         "keywords": [
           "statistics",
-          "intermediate",
-          "application"
+          "integration"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "STAT_MEDIUM_007",
+        "id": "TECH_STATISTICS_MED_05",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What best practices should be followed for Statistics? Question #7",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which approach best prevents recurring mistakes in Statistics?",
         "options": [
-          "Option A for medium question 7",
-          "Option B for medium question 7",
-          "Option C for medium question 7",
-          "Option D for medium question 7"
+          "Skipping peer review whenever timelines are tight",
+          "Standardizing calculating required sample size before running an A/B experiment and tracking statistical power (1-beta) and confidence intervals consistently",
+          "Making undocumented changes directly in final deliverables",
+          "Relying solely on memory during high-pressure deadlines"
         ],
-        "correct_answer": "Option B for medium question 7",
-        "explanation": "This is the explanation for medium question 7."
-      },
-      {
-        "id": "STAT_MEDIUM_008",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Statistics? Question #8",
+        "correct_answer": "Standardizing calculating required sample size before running an A/B experiment and tracking statistical power (1-beta) and confidence intervals consistently",
+        "explanation": "Consistent calculating required sample size before running an A/B experiment paired with statistical power (1-beta) and confidence intervals tracking prevents repeat defects.",
         "keywords": [
           "statistics",
-          "intermediate",
-          "application"
+          "quality"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "STAT_MEDIUM_009",
+        "id": "TECH_STATISTICS_MED_06",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Statistics integrate with other technologies? Question #9",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which scenario shows proper intermediate mastery of Statistics?",
         "options": [
-          "Option A for medium question 9",
-          "Option B for medium question 9",
-          "Option C for medium question 9",
-          "Option D for medium question 9"
+          "Working in isolation without validating assumptions",
+          "Copying unverified templates without adapting them to requirements",
+          "Optimizing vanity outputs while ignoring core stakeholder needs",
+          "Applying Central Limit Theorem, Bayes' theorem, p-values, and statistical power while upholding calculating required sample size before running an A/B experiment"
         ],
-        "correct_answer": "Option B for medium question 9",
-        "explanation": "This is the explanation for medium question 9."
-      },
-      {
-        "id": "STAT_MEDIUM_010",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Statistics integrate with other technologies? Question #10",
+        "correct_answer": "Applying Central Limit Theorem, Bayes' theorem, p-values, and statistical power while upholding calculating required sample size before running an A/B experiment",
+        "explanation": "Intermediate proficiency combines Central Limit Theorem, Bayes' theorem, p-values, and statistical power with calculating required sample size before running an A/B experiment.",
         "keywords": [
           "statistics",
-          "intermediate",
-          "application"
+          "mastery"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "STAT_MEDIUM_011",
+        "id": "TECH_STATISTICS_MED_07",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How can you optimize Statistics for better results? Question #11",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When scaling Statistics across a growing team, what becomes most critical?",
         "options": [
-          "Option A for medium question 11",
-          "Option B for medium question 11",
-          "Option C for medium question 11",
-          "Option D for medium question 11"
+          "Hiding {metric} results from contributors",
+          "Allowing every team member to invent incompatible conventions",
+          "Removing all automated or peer verification steps",
+          "Clear standards around mean, median, standard deviation, and normal vs skewed distributions and calculating required sample size before running an A/B experiment"
         ],
-        "correct_answer": "Option B for medium question 11",
-        "explanation": "This is the explanation for medium question 11."
-      },
-      {
-        "id": "STAT_MEDIUM_012",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Statistics be avoided? Question #12",
+        "correct_answer": "Clear standards around mean, median, standard deviation, and normal vs skewed distributions and calculating required sample size before running an A/B experiment",
+        "explanation": "Scaling Statistics depends on shared standards for mean, median, standard deviation, and normal vs skewed distributions and calculating required sample size before running an A/B experiment.",
         "keywords": [
           "statistics",
-          "intermediate",
-          "application"
+          "scaling"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "STAT_MEDIUM_013",
+        "id": "TECH_STATISTICS_MED_08",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Statistics compare to alternative approaches? Question #13",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "During a review of Statistics deliverables, which question is most important to ask?",
         "options": [
-          "Option A for medium question 13",
-          "Option B for medium question 13",
-          "Option C for medium question 13",
-          "Option D for medium question 13"
+          "Does this satisfy calculating required sample size before running an A/B experiment and measurably improve statistical power (1-beta) and confidence intervals?",
+          "Which verification steps can be skipped permanently?",
+          "How can we avoid documenting the rationale behind key choices?",
+          "Can we ship this without checking edge cases or requirements?"
         ],
-        "correct_answer": "Option B for medium question 13",
-        "explanation": "This is the explanation for medium question 13."
-      },
-      {
-        "id": "STAT_MEDIUM_014",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Statistics in a real-world scenario? Question #14",
+        "correct_answer": "Does this satisfy calculating required sample size before running an A/B experiment and measurably improve statistical power (1-beta) and confidence intervals?",
+        "explanation": "Effective reviews verify adherence to calculating required sample size before running an A/B experiment and impact on statistical power (1-beta) and confidence intervals.",
         "keywords": [
           "statistics",
-          "intermediate",
-          "application"
+          "review"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "STAT_MEDIUM_015",
+        "id": "TECH_STATISTICS_MED_09",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the performance considerations for Statistics? Question #15",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which trade-off must practitioners manage regularly in Statistics?",
         "options": [
-          "Option A for medium question 15",
-          "Option B for medium question 15",
-          "Option C for medium question 15",
-          "Option D for medium question 15"
+          "Deciding whether to track any requirements at all",
+          "Avoiding all collaboration with adjacent roles",
+          "Balancing delivery speed against calculating required sample size before running an A/B experiment and statistical power (1-beta) and confidence intervals",
+          "Choosing between accurate results and complete guesswork"
         ],
-        "correct_answer": "Option B for medium question 15",
-        "explanation": "This is the explanation for medium question 15."
-      },
-      {
-        "id": "STAT_MEDIUM_016",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Statistics? Question #16",
+        "correct_answer": "Balancing delivery speed against calculating required sample size before running an A/B experiment and statistical power (1-beta) and confidence intervals",
+        "explanation": "Real-world Statistics requires balancing speed with calculating required sample size before running an A/B experiment and strong statistical power (1-beta) and confidence intervals.",
         "keywords": [
           "statistics",
-          "intermediate",
-          "application"
+          "tradeoffs"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "STAT_MEDIUM_017",
+        "id": "TECH_STATISTICS_MED_10",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "When should you use Statistics in a project? Question #17",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What distinguishes an intermediate Statistics practitioner from a beginner?",
         "options": [
-          "Option A for medium question 17",
-          "Option B for medium question 17",
-          "Option C for medium question 17",
-          "Option D for medium question 17"
+          "Memorizing buzzwords without applying them to real workflows",
+          "Avoiding feedback so work appears complete faster",
+          "Fluency with Central Limit Theorem, Bayes' theorem, p-values, and statistical power and proactive handling of edge cases",
+          "Applying one rigid template regardless of context"
         ],
-        "correct_answer": "Option B for medium question 17",
-        "explanation": "This is the explanation for medium question 17."
-      },
-      {
-        "id": "STAT_MEDIUM_018",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Statistics integrate with other technologies? Question #18",
+        "correct_answer": "Fluency with Central Limit Theorem, Bayes' theorem, p-values, and statistical power and proactive handling of edge cases",
+        "explanation": "Intermediate practitioners apply Central Limit Theorem, Bayes' theorem, p-values, and statistical power thoughtfully to handle real-world edge cases.",
         "keywords": [
           "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_MEDIUM_019",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Statistics? Question #19",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 19",
-          "Option B for medium question 19",
-          "Option C for medium question 19",
-          "Option D for medium question 19"
-        ],
-        "correct_answer": "Option B for medium question 19",
-        "explanation": "This is the explanation for medium question 19."
-      },
-      {
-        "id": "STAT_MEDIUM_020",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Statistics? Question #20",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_MEDIUM_021",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Statistics in a project? Question #21",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 21",
-          "Option B for medium question 21",
-          "Option C for medium question 21",
-          "Option D for medium question 21"
-        ],
-        "correct_answer": "Option B for medium question 21",
-        "explanation": "This is the explanation for medium question 21."
-      },
-      {
-        "id": "STAT_MEDIUM_022",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Statistics integrate with other technologies? Question #22",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_MEDIUM_023",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Statistics for better results? Question #23",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 23",
-          "Option B for medium question 23",
-          "Option C for medium question 23",
-          "Option D for medium question 23"
-        ],
-        "correct_answer": "Option B for medium question 23",
-        "explanation": "This is the explanation for medium question 23."
-      },
-      {
-        "id": "STAT_MEDIUM_024",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Statistics be avoided? Question #24",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_MEDIUM_025",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Statistics? Question #25",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 25",
-          "Option B for medium question 25",
-          "Option C for medium question 25",
-          "Option D for medium question 25"
-        ],
-        "correct_answer": "Option B for medium question 25",
-        "explanation": "This is the explanation for medium question 25."
-      },
-      {
-        "id": "STAT_MEDIUM_026",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Statistics? Question #26",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_MEDIUM_027",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Statistics integrate with other technologies? Question #27",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 27",
-          "Option B for medium question 27",
-          "Option C for medium question 27",
-          "Option D for medium question 27"
-        ],
-        "correct_answer": "Option B for medium question 27",
-        "explanation": "This is the explanation for medium question 27."
-      },
-      {
-        "id": "STAT_MEDIUM_028",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Statistics in a real-world scenario? Question #28",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_MEDIUM_029",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Statistics for better results? Question #29",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 29",
-          "Option B for medium question 29",
-          "Option C for medium question 29",
-          "Option D for medium question 29"
-        ],
-        "correct_answer": "Option B for medium question 29",
-        "explanation": "This is the explanation for medium question 29."
-      },
-      {
-        "id": "STAT_MEDIUM_030",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Statistics integrate with other technologies? Question #30",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_MEDIUM_031",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Statistics for better results? Question #31",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 31",
-          "Option B for medium question 31",
-          "Option C for medium question 31",
-          "Option D for medium question 31"
-        ],
-        "correct_answer": "Option B for medium question 31",
-        "explanation": "This is the explanation for medium question 31."
-      },
-      {
-        "id": "STAT_MEDIUM_032",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Statistics? Question #32",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_MEDIUM_033",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Statistics? Question #33",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 33",
-          "Option B for medium question 33",
-          "Option C for medium question 33",
-          "Option D for medium question 33"
-        ],
-        "correct_answer": "Option B for medium question 33",
-        "explanation": "This is the explanation for medium question 33."
-      },
-      {
-        "id": "STAT_MEDIUM_034",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Statistics be avoided? Question #34",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_MEDIUM_035",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Statistics? Question #35",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 35",
-          "Option B for medium question 35",
-          "Option C for medium question 35",
-          "Option D for medium question 35"
-        ],
-        "correct_answer": "Option B for medium question 35",
-        "explanation": "This is the explanation for medium question 35."
-      },
-      {
-        "id": "STAT_MEDIUM_036",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Statistics integrate with other technologies? Question #36",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_MEDIUM_037",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Statistics for better results? Question #37",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 37",
-          "Option B for medium question 37",
-          "Option C for medium question 37",
-          "Option D for medium question 37"
-        ],
-        "correct_answer": "Option B for medium question 37",
-        "explanation": "This is the explanation for medium question 37."
-      },
-      {
-        "id": "STAT_MEDIUM_038",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Statistics? Question #38",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_MEDIUM_039",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Statistics in a real-world scenario? Question #39",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 39",
-          "Option B for medium question 39",
-          "Option C for medium question 39",
-          "Option D for medium question 39"
-        ],
-        "correct_answer": "Option B for medium question 39",
-        "explanation": "This is the explanation for medium question 39."
-      },
-      {
-        "id": "STAT_MEDIUM_040",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Statistics in a real-world scenario? Question #40",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_MEDIUM_041",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Statistics be avoided? Question #41",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 41",
-          "Option B for medium question 41",
-          "Option C for medium question 41",
-          "Option D for medium question 41"
-        ],
-        "correct_answer": "Option B for medium question 41",
-        "explanation": "This is the explanation for medium question 41."
-      },
-      {
-        "id": "STAT_MEDIUM_042",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Statistics integrate with other technologies? Question #42",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_MEDIUM_043",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Statistics? Question #43",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 43",
-          "Option B for medium question 43",
-          "Option C for medium question 43",
-          "Option D for medium question 43"
-        ],
-        "correct_answer": "Option B for medium question 43",
-        "explanation": "This is the explanation for medium question 43."
-      },
-      {
-        "id": "STAT_MEDIUM_044",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Statistics compare to alternative approaches? Question #44",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_MEDIUM_045",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Statistics? Question #45",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 45",
-          "Option B for medium question 45",
-          "Option C for medium question 45",
-          "Option D for medium question 45"
-        ],
-        "correct_answer": "Option B for medium question 45",
-        "explanation": "This is the explanation for medium question 45."
-      },
-      {
-        "id": "STAT_MEDIUM_046",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Statistics in a real-world scenario? Question #46",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_MEDIUM_047",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Statistics? Question #47",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 47",
-          "Option B for medium question 47",
-          "Option C for medium question 47",
-          "Option D for medium question 47"
-        ],
-        "correct_answer": "Option B for medium question 47",
-        "explanation": "This is the explanation for medium question 47."
-      },
-      {
-        "id": "STAT_MEDIUM_048",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Statistics? Question #48",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_MEDIUM_049",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Statistics compare to alternative approaches? Question #49",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 49",
-          "Option B for medium question 49",
-          "Option C for medium question 49",
-          "Option D for medium question 49"
-        ],
-        "correct_answer": "Option B for medium question 49",
-        "explanation": "This is the explanation for medium question 49."
-      },
-      {
-        "id": "STAT_MEDIUM_050",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Statistics integrate with other technologies? Question #50",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_MEDIUM_051",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Statistics be avoided? Question #51",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 51",
-          "Option B for medium question 51",
-          "Option C for medium question 51",
-          "Option D for medium question 51"
-        ],
-        "correct_answer": "Option B for medium question 51",
-        "explanation": "This is the explanation for medium question 51."
-      },
-      {
-        "id": "STAT_MEDIUM_052",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Statistics compare to alternative approaches? Question #52",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_MEDIUM_053",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Statistics for better results? Question #53",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 53",
-          "Option B for medium question 53",
-          "Option C for medium question 53",
-          "Option D for medium question 53"
-        ],
-        "correct_answer": "Option B for medium question 53",
-        "explanation": "This is the explanation for medium question 53."
-      },
-      {
-        "id": "STAT_MEDIUM_054",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Statistics? Question #54",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_MEDIUM_055",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Statistics integrate with other technologies? Question #55",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 55",
-          "Option B for medium question 55",
-          "Option C for medium question 55",
-          "Option D for medium question 55"
-        ],
-        "correct_answer": "Option B for medium question 55",
-        "explanation": "This is the explanation for medium question 55."
-      },
-      {
-        "id": "STAT_MEDIUM_056",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Statistics in a real-world scenario? Question #56",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_MEDIUM_057",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Statistics integrate with other technologies? Question #57",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 57",
-          "Option B for medium question 57",
-          "Option C for medium question 57",
-          "Option D for medium question 57"
-        ],
-        "correct_answer": "Option B for medium question 57",
-        "explanation": "This is the explanation for medium question 57."
-      },
-      {
-        "id": "STAT_MEDIUM_058",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Statistics for better results? Question #58",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_MEDIUM_059",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Statistics? Question #59",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 59",
-          "Option B for medium question 59",
-          "Option C for medium question 59",
-          "Option D for medium question 59"
-        ],
-        "correct_answer": "Option B for medium question 59",
-        "explanation": "This is the explanation for medium question 59."
-      },
-      {
-        "id": "STAT_MEDIUM_060",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Statistics in a project? Question #60",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_MEDIUM_061",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Statistics in a project? Question #61",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 61",
-          "Option B for medium question 61",
-          "Option C for medium question 61",
-          "Option D for medium question 61"
-        ],
-        "correct_answer": "Option B for medium question 61",
-        "explanation": "This is the explanation for medium question 61."
-      },
-      {
-        "id": "STAT_MEDIUM_062",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Statistics for better results? Question #62",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_MEDIUM_063",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Statistics? Question #63",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 63",
-          "Option B for medium question 63",
-          "Option C for medium question 63",
-          "Option D for medium question 63"
-        ],
-        "correct_answer": "Option B for medium question 63",
-        "explanation": "This is the explanation for medium question 63."
-      },
-      {
-        "id": "STAT_MEDIUM_064",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Statistics? Question #64",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_MEDIUM_065",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Statistics in a project? Question #65",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 65",
-          "Option B for medium question 65",
-          "Option C for medium question 65",
-          "Option D for medium question 65"
-        ],
-        "correct_answer": "Option B for medium question 65",
-        "explanation": "This is the explanation for medium question 65."
-      },
-      {
-        "id": "STAT_MEDIUM_066",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Statistics integrate with other technologies? Question #66",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_MEDIUM_067",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Statistics for better results? Question #67",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 67",
-          "Option B for medium question 67",
-          "Option C for medium question 67",
-          "Option D for medium question 67"
-        ],
-        "correct_answer": "Option B for medium question 67",
-        "explanation": "This is the explanation for medium question 67."
-      },
-      {
-        "id": "STAT_MEDIUM_068",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Statistics in a project? Question #68",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_MEDIUM_069",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Statistics? Question #69",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 69",
-          "Option B for medium question 69",
-          "Option C for medium question 69",
-          "Option D for medium question 69"
-        ],
-        "correct_answer": "Option B for medium question 69",
-        "explanation": "This is the explanation for medium question 69."
-      },
-      {
-        "id": "STAT_MEDIUM_070",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Statistics for better results? Question #70",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_MEDIUM_071",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Statistics integrate with other technologies? Question #71",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 71",
-          "Option B for medium question 71",
-          "Option C for medium question 71",
-          "Option D for medium question 71"
-        ],
-        "correct_answer": "Option B for medium question 71",
-        "explanation": "This is the explanation for medium question 71."
-      },
-      {
-        "id": "STAT_MEDIUM_072",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Statistics? Question #72",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_MEDIUM_073",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Statistics for better results? Question #73",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 73",
-          "Option B for medium question 73",
-          "Option C for medium question 73",
-          "Option D for medium question 73"
-        ],
-        "correct_answer": "Option B for medium question 73",
-        "explanation": "This is the explanation for medium question 73."
-      },
-      {
-        "id": "STAT_MEDIUM_074",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Statistics compare to alternative approaches? Question #74",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_MEDIUM_075",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Statistics? Question #75",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 75",
-          "Option B for medium question 75",
-          "Option C for medium question 75",
-          "Option D for medium question 75"
-        ],
-        "correct_answer": "Option B for medium question 75",
-        "explanation": "This is the explanation for medium question 75."
-      },
-      {
-        "id": "STAT_MEDIUM_076",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Statistics? Question #76",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_MEDIUM_077",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Statistics? Question #77",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 77",
-          "Option B for medium question 77",
-          "Option C for medium question 77",
-          "Option D for medium question 77"
-        ],
-        "correct_answer": "Option B for medium question 77",
-        "explanation": "This is the explanation for medium question 77."
-      },
-      {
-        "id": "STAT_MEDIUM_078",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Statistics in a real-world scenario? Question #78",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_MEDIUM_079",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Statistics? Question #79",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 79",
-          "Option B for medium question 79",
-          "Option C for medium question 79",
-          "Option D for medium question 79"
-        ],
-        "correct_answer": "Option B for medium question 79",
-        "explanation": "This is the explanation for medium question 79."
-      },
-      {
-        "id": "STAT_MEDIUM_080",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Statistics for better results? Question #80",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_MEDIUM_081",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Statistics? Question #81",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 81",
-          "Option B for medium question 81",
-          "Option C for medium question 81",
-          "Option D for medium question 81"
-        ],
-        "correct_answer": "Option B for medium question 81",
-        "explanation": "This is the explanation for medium question 81."
-      },
-      {
-        "id": "STAT_MEDIUM_082",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Statistics integrate with other technologies? Question #82",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_MEDIUM_083",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Statistics in a real-world scenario? Question #83",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 83",
-          "Option B for medium question 83",
-          "Option C for medium question 83",
-          "Option D for medium question 83"
-        ],
-        "correct_answer": "Option B for medium question 83",
-        "explanation": "This is the explanation for medium question 83."
-      },
-      {
-        "id": "STAT_MEDIUM_084",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Statistics in a project? Question #84",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_MEDIUM_085",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Statistics in a project? Question #85",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 85",
-          "Option B for medium question 85",
-          "Option C for medium question 85",
-          "Option D for medium question 85"
-        ],
-        "correct_answer": "Option B for medium question 85",
-        "explanation": "This is the explanation for medium question 85."
-      },
-      {
-        "id": "STAT_MEDIUM_086",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Statistics in a real-world scenario? Question #86",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_MEDIUM_087",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Statistics? Question #87",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 87",
-          "Option B for medium question 87",
-          "Option C for medium question 87",
-          "Option D for medium question 87"
-        ],
-        "correct_answer": "Option B for medium question 87",
-        "explanation": "This is the explanation for medium question 87."
-      },
-      {
-        "id": "STAT_MEDIUM_088",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Statistics? Question #88",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_MEDIUM_089",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Statistics for better results? Question #89",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 89",
-          "Option B for medium question 89",
-          "Option C for medium question 89",
-          "Option D for medium question 89"
-        ],
-        "correct_answer": "Option B for medium question 89",
-        "explanation": "This is the explanation for medium question 89."
-      },
-      {
-        "id": "STAT_MEDIUM_090",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Statistics be avoided? Question #90",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_MEDIUM_091",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Statistics be avoided? Question #91",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 91",
-          "Option B for medium question 91",
-          "Option C for medium question 91",
-          "Option D for medium question 91"
-        ],
-        "correct_answer": "Option B for medium question 91",
-        "explanation": "This is the explanation for medium question 91."
-      },
-      {
-        "id": "STAT_MEDIUM_092",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Statistics? Question #92",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_MEDIUM_093",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Statistics? Question #93",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 93",
-          "Option B for medium question 93",
-          "Option C for medium question 93",
-          "Option D for medium question 93"
-        ],
-        "correct_answer": "Option B for medium question 93",
-        "explanation": "This is the explanation for medium question 93."
-      },
-      {
-        "id": "STAT_MEDIUM_094",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Statistics? Question #94",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_MEDIUM_095",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Statistics in a project? Question #95",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 95",
-          "Option B for medium question 95",
-          "Option C for medium question 95",
-          "Option D for medium question 95"
-        ],
-        "correct_answer": "Option B for medium question 95",
-        "explanation": "This is the explanation for medium question 95."
-      },
-      {
-        "id": "STAT_MEDIUM_096",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Statistics? Question #96",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_MEDIUM_097",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Statistics for better results? Question #97",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 97",
-          "Option B for medium question 97",
-          "Option C for medium question 97",
-          "Option D for medium question 97"
-        ],
-        "correct_answer": "Option B for medium question 97",
-        "explanation": "This is the explanation for medium question 97."
-      },
-      {
-        "id": "STAT_MEDIUM_098",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Statistics? Question #98",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_MEDIUM_099",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Statistics? Question #99",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 99",
-          "Option B for medium question 99",
-          "Option C for medium question 99",
-          "Option D for medium question 99"
-        ],
-        "correct_answer": "Option B for medium question 99",
-        "explanation": "This is the explanation for medium question 99."
-      },
-      {
-        "id": "STAT_MEDIUM_100",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Statistics be avoided? Question #100",
-        "keywords": [
-          "statistics",
-          "intermediate",
-          "application"
+          "proficiency"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -3409,1401 +414,202 @@
     ],
     "advanced": [
       {
-        "id": "STAT_ADVANCED_001",
-        "type": "open",
+        "id": "TECH_STATISTICS_ADV_01",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Describe how Statistics contributes to organizational success in complex scenarios. Question #1",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_002",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Statistics and their trade-offs. Question #2",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_003",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Statistics contributes to organizational success in complex scenarios. Question #3",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_004",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Statistics technology. Question #4",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_005",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Statistics. Question #5",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_006",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Statistics contributes to organizational success in complex scenarios. Question #6",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_007",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Statistics contributes to organizational success in complex scenarios. Question #7",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_008",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Statistics technology. Question #8",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_009",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Statistics in enterprise environments. Question #9",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_010",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Statistics contributes to organizational success in complex scenarios. Question #10",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_011",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Statistics in high-volume applications. Question #11",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_012",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Statistics implementations. Question #12",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_013",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Statistics. Question #13",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_014",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Statistics in high-volume applications. Question #14",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_015",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Statistics technology. Question #15",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_016",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Statistics in high-volume applications. Question #16",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_017",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Statistics contributes to organizational success in complex scenarios. Question #17",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_018",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Statistics implementations. Question #18",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_019",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Statistics in enterprise environments. Question #19",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_020",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Statistics in an organization. Question #20",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_021",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Statistics. Question #21",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_022",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Statistics in high-volume applications. Question #22",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_023",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Statistics and related technologies. Question #23",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_024",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Statistics and their trade-offs. Question #24",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_025",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Statistics implementations. Question #25",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_026",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Statistics in an organization. Question #26",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_027",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Statistics contributes to organizational success in complex scenarios. Question #27",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_028",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Statistics in an organization. Question #28",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_029",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Statistics and related technologies. Question #29",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_030",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Statistics and their trade-offs. Question #30",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_031",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Statistics and their trade-offs. Question #31",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_032",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Statistics in high-volume applications. Question #32",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_033",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Statistics implementations. Question #33",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_034",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Statistics in an organization. Question #34",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_035",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Statistics implementations. Question #35",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_036",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Statistics implementations. Question #36",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_037",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Statistics contributes to organizational success in complex scenarios. Question #37",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_038",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Statistics in high-volume applications. Question #38",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_039",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Statistics in an organization. Question #39",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_040",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Statistics contributes to organizational success in complex scenarios. Question #40",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_041",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Statistics implementations. Question #41",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_042",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Statistics and their trade-offs. Question #42",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_043",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Statistics contributes to organizational success in complex scenarios. Question #43",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_044",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Statistics technology. Question #44",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_045",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Statistics contributes to organizational success in complex scenarios. Question #45",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_046",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Statistics in high-volume applications. Question #46",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_047",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Statistics implementations. Question #47",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_048",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Statistics in production systems. Question #48",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_049",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Statistics contributes to organizational success in complex scenarios. Question #49",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_050",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Statistics in an organization. Question #50",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_051",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Statistics. Question #51",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_052",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Statistics technology. Question #52",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_053",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Statistics and related technologies. Question #53",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_054",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Statistics in high-volume applications. Question #54",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_055",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Statistics and their trade-offs. Question #55",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_056",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Statistics in production systems. Question #56",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_057",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Statistics and their trade-offs. Question #57",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_058",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Statistics technology. Question #58",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_059",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Statistics in enterprise environments. Question #59",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_060",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Statistics in high-volume applications. Question #60",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_061",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Statistics. Question #61",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_062",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Statistics. Question #62",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which complex challenge is characteristic of senior-level Statistics?",
+        "options": [
+          "Avoiding p-hacking, multiple-testing false positives, and simpson's paradox",
+          "Maintaining high words-per-minute speed and >99% accuracy on noisy multi-speaker audio",
+          "Optimizing slow build graphs and preventing supply-chain dependency tampering",
+          "Optimizing dom depth, lazy loading media, and preventing xss in markup"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_063",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Statistics technology. Question #63",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_064",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Statistics and their trade-offs. Question #64",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_065",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Statistics in high-volume applications. Question #65",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_066",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Statistics and their trade-offs. Question #66",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_067",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Statistics in an organization. Question #67",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_068",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Statistics contributes to organizational success in complex scenarios. Question #68",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_069",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Statistics contributes to organizational success in complex scenarios. Question #69",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_070",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Statistics and related technologies. Question #70",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_071",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Statistics technology. Question #71",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_072",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Statistics in high-volume applications. Question #72",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_073",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Statistics and related technologies. Question #73",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_074",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Statistics. Question #74",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_075",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Statistics and related technologies. Question #75",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_076",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Statistics in enterprise environments. Question #76",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_077",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Statistics in an organization. Question #77",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_078",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Statistics in an organization. Question #78",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_079",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Statistics technology. Question #79",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_080",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Statistics in production systems. Question #80",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_081",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Statistics. Question #81",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_082",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Statistics in production systems. Question #82",
+        "correct_answer": "Avoiding p-hacking, multiple-testing false positives, and simpson's paradox",
+        "explanation": "At an advanced level, Statistics involves resolving avoiding p-hacking, multiple-testing false positives, and Simpson's paradox.",
         "keywords": [
           "statistics",
           "advanced",
-          "strategic",
-          "complex"
+          "challenge"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "STAT_ADVANCED_083",
-        "type": "open",
+        "id": "TECH_STATISTICS_ADV_02",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Describe how Statistics contributes to organizational success in complex scenarios. Question #83",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When confronted with avoiding p-hacking, multiple-testing false positives, and Simpson's paradox in Statistics, what is the strongest architectural or strategic response?",
+        "options": [
+          "Apply temporary surface patches without measuring downstream effects",
+          "Add unmonitored complexity without clear ownership",
+          "Address root causes systematically using calculating required sample size before running an A/B experiment and verify via statistical power (1-beta) and confidence intervals",
+          "Ignore the warning signs until a major failure forces an emergency halt"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_084",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Statistics in an organization. Question #84",
+        "correct_answer": "Address root causes systematically using calculating required sample size before running an A/B experiment and verify via statistical power (1-beta) and confidence intervals",
+        "explanation": "Senior execution resolves avoiding p-hacking, multiple-testing false positives, and Simpson's paradox at the root while measuring statistical power (1-beta) and confidence intervals.",
         "keywords": [
           "statistics",
-          "advanced",
-          "strategic",
-          "complex"
+          "strategy"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "STAT_ADVANCED_085",
-        "type": "open",
+        "id": "TECH_STATISTICS_ADV_03",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Statistics in high-volume applications. Question #85",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "How does avoiding p-hacking, multiple-testing false positives, and Simpson's paradox impact overall outcomes if left unaddressed in Statistics?",
+        "options": [
+          "It simplifies maintenance by removing guardrails",
+          "It degrades statistical power (1-beta) and confidence intervals and undermines quantifying uncertainty, testing hypotheses, and drawing valid conclusions from data",
+          "It automatically improves reliability over time",
+          "It only affects cosmetic details with zero operational risk"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_086",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Statistics technology. Question #86",
+        "correct_answer": "It degrades statistical power (1-beta) and confidence intervals and undermines quantifying uncertainty, testing hypotheses, and drawing valid conclusions from data",
+        "explanation": "Unresolved avoiding p-hacking, multiple-testing false positives, and Simpson's paradox directly harms statistical power (1-beta) and confidence intervals and compromises quantifying uncertainty, testing hypotheses, and drawing valid conclusions from data.",
         "keywords": [
           "statistics",
-          "advanced",
-          "strategic",
-          "complex"
+          "risk"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "STAT_ADVANCED_087",
-        "type": "open",
+        "id": "TECH_STATISTICS_ADV_04",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Assess the security implications of using Statistics in production systems. Question #87",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "In high-stakes environments, how should a lead practitioner govern Statistics?",
+        "options": [
+          "Establish measurable guardrails around statistical power (1-beta) and confidence intervals and audit calculating required sample size before running an A/B experiment",
+          "Eliminate retrospectives to save meeting time",
+          "Optimize exclusively for short-term speed regardless of failure risk",
+          "Mandate manual sign-offs for every minor change without automation"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_088",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Statistics in production systems. Question #88",
+        "correct_answer": "Establish measurable guardrails around statistical power (1-beta) and confidence intervals and audit calculating required sample size before running an A/B experiment",
+        "explanation": "Strong governance pairs calculating required sample size before running an A/B experiment with continuous tracking of statistical power (1-beta) and confidence intervals.",
         "keywords": [
           "statistics",
-          "advanced",
-          "strategic",
-          "complex"
+          "governance"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "STAT_ADVANCED_089",
-        "type": "open",
+        "id": "TECH_STATISTICS_ADV_05",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Statistics in high-volume applications. Question #89",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which advanced integration pattern elevates Statistics across an organization?",
+        "options": [
+          "Deferring all quality checks until after customer impact",
+          "Siloing {name} knowledge with a single individual",
+          "Replacing structured standards with ad-hoc tribal knowledge",
+          "Combining Central Limit Theorem, Bayes' theorem, p-values, and statistical power with automated feedback loops on statistical power (1-beta) and confidence intervals"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_090",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Statistics implementations. Question #90",
+        "correct_answer": "Combining Central Limit Theorem, Bayes' theorem, p-values, and statistical power with automated feedback loops on statistical power (1-beta) and confidence intervals",
+        "explanation": "High-maturity organizations connect Central Limit Theorem, Bayes' theorem, p-values, and statistical power to continuous statistical power (1-beta) and confidence intervals feedback.",
         "keywords": [
           "statistics",
-          "advanced",
-          "strategic",
-          "complex"
+          "maturity"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "STAT_ADVANCED_091",
-        "type": "open",
+        "id": "TECH_STATISTICS_ADV_06",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Assess the security implications of using Statistics in production systems. Question #91",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When mentoring a team on Statistics, which principle should you emphasize most?",
+        "options": [
+          "Avoiding cross-functional reviews to move faster",
+          "Treating symptoms quickly instead of investigating root causes",
+          "Calculating required sample size before running an a/b experiment as the safeguard against avoiding p-hacking, multiple-testing false positives, and Simpson's paradox",
+          "Never questioning legacy conventions even when requirements change"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_092",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Statistics in enterprise environments. Question #92",
+        "correct_answer": "Calculating required sample size before running an a/b experiment as the safeguard against avoiding p-hacking, multiple-testing false positives, and Simpson's paradox",
+        "explanation": "Emphasizing calculating required sample size before running an A/B experiment equips teams to prevent avoiding p-hacking, multiple-testing false positives, and Simpson's paradox.",
         "keywords": [
           "statistics",
-          "advanced",
-          "strategic",
-          "complex"
+          "mentoring"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "STAT_ADVANCED_093",
-        "type": "open",
+        "id": "TECH_STATISTICS_ADV_07",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Statistics implementations. Question #93",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "If two senior proposals for Statistics conflict, how should you decide between them?",
+        "options": [
+          "Choose the newest trend without checking fit or risk",
+          "Avoid deciding and run both incompatible approaches simultaneously",
+          "Select whichever proposal has the longest slide deck",
+          "Evaluate both objectively against statistical power (1-beta) and confidence intervals, risks of avoiding p-hacking, multiple-testing false positives, and Simpson's paradox, and quantifying uncertainty, testing hypotheses, and drawing valid conclusions from data"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_094",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Statistics technology. Question #94",
+        "correct_answer": "Evaluate both objectively against statistical power (1-beta) and confidence intervals, risks of avoiding p-hacking, multiple-testing false positives, and Simpson's paradox, and quantifying uncertainty, testing hypotheses, and drawing valid conclusions from data",
+        "explanation": "Objective evaluation weighs statistical power (1-beta) and confidence intervals, avoiding p-hacking, multiple-testing false positives, and Simpson's paradox risk, and alignment with quantifying uncertainty, testing hypotheses, and drawing valid conclusions from data.",
         "keywords": [
           "statistics",
-          "advanced",
-          "strategic",
-          "complex"
+          "decision-making"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "STAT_ADVANCED_095",
-        "type": "open",
+        "id": "TECH_STATISTICS_ADV_08",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Statistics. Question #95",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "What is the subtle risk of over-engineering Statistics?",
+        "options": [
+          "Making workflows too simple and easy to maintain",
+          "Achieving excessively clear documentation for new team members",
+          "Introducing unnecessary friction while failing to improve statistical power (1-beta) and confidence intervals or quantifying uncertainty, testing hypotheses, and drawing valid conclusions from data",
+          "Reducing error rates faster than planned"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_096",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Statistics in production systems. Question #96",
+        "correct_answer": "Introducing unnecessary friction while failing to improve statistical power (1-beta) and confidence intervals or quantifying uncertainty, testing hypotheses, and drawing valid conclusions from data",
+        "explanation": "Over-engineering adds complexity without proportional gains in statistical power (1-beta) and confidence intervals or quantifying uncertainty, testing hypotheses, and drawing valid conclusions from data.",
         "keywords": [
           "statistics",
-          "advanced",
-          "strategic",
-          "complex"
+          "over-engineering"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "STAT_ADVANCED_097",
-        "type": "open",
+        "id": "TECH_STATISTICS_ADV_09",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Statistics in high-volume applications. Question #97",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "After an incident involving avoiding p-hacking, multiple-testing false positives, and Simpson's paradox in Statistics, what should happen next?",
+        "options": [
+          "Stop using {tools} altogether without a replacement plan",
+          "Hide the incident metrics so dashboards look unchanged",
+          "Conduct a blameless root-cause review and strengthen calculating required sample size before running an A/B experiment",
+          "Blame a single contributor without improving the underlying workflow"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_098",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Statistics contributes to organizational success in complex scenarios. Question #98",
+        "correct_answer": "Conduct a blameless root-cause review and strengthen calculating required sample size before running an A/B experiment",
+        "explanation": "Blameless postmortems turn avoiding p-hacking, multiple-testing false positives, and Simpson's paradox incidents into durable improvements in calculating required sample size before running an A/B experiment.",
         "keywords": [
           "statistics",
-          "advanced",
-          "strategic",
-          "complex"
+          "postmortem"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "STAT_ADVANCED_099",
-        "type": "open",
+        "id": "TECH_STATISTICS_ADV_10",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Explain the complex interactions between Statistics and related technologies. Question #99",
-        "keywords": [
-          "statistics",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which outcome best demonstrates senior mastery of Statistics?",
+        "options": [
+          "Delivering one-off results that cannot be repeated by the rest of the team",
+          "Requiring constant heroic firefighting to keep basic workflows alive",
+          "Sustaining high statistical power (1-beta) and confidence intervals at scale while proactively preventing avoiding p-hacking, multiple-testing false positives, and Simpson's paradox",
+          "Ignoring evolving requirements once initial setup is finished"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "STAT_ADVANCED_100",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Statistics in enterprise environments. Question #100",
+        "correct_answer": "Sustaining high statistical power (1-beta) and confidence intervals at scale while proactively preventing avoiding p-hacking, multiple-testing false positives, and Simpson's paradox",
+        "explanation": "Senior mastery means repeatable excellence in statistical power (1-beta) and confidence intervals and resilience against avoiding p-hacking, multiple-testing false positives, and Simpson's paradox.",
         "keywords": [
           "statistics",
-          "advanced",
-          "strategic",
-          "complex"
+          "senior-mastery"
         ],
         "track": "technical",
         "round_type": "mcq"

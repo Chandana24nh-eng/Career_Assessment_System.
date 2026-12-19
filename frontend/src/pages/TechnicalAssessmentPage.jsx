@@ -22,23 +22,30 @@ const TechnicalAssessmentPage = () => {
 
   // Update language when current question changes
   useEffect(() => {
+    setRunResult(null);
     const currentQuestions = getCurrentQuestions();
     const currentQuestion = currentQuestions[currentQuestionIndex];
 
-    if (currentQuestion && currentQuestion.skill && currentPhase === 'coding') {
-      // Map question skill to proper language
+    if (currentQuestion && (currentPhase === 'coding' || currentQuestion.type === 'coding')) {
+      const rawLang = (currentQuestion.language || currentQuestion.codingSkill || currentQuestion.skill || 'python').toLowerCase();
       const skillToLanguage = {
         'python': 'python',
         'java': 'java',
         'c': 'c',
         'cpp': 'cpp',
-        'javascript': 'javascript'
+        'c++': 'cpp',
+        'javascript': 'javascript',
+        'js': 'javascript',
+        'nodejs': 'javascript',
+        'react': 'javascript',
+        'typescript': 'javascript',
+        'html': 'javascript',
+        'css': 'javascript',
+        'sql': 'sql',
       };
-
-      const mappedLanguage = skillToLanguage[currentQuestion.skill.toLowerCase()] || 'python';
-      setSelectedLanguage(mappedLanguage);
+      setSelectedLanguage(skillToLanguage[rawLang] || 'python');
     }
-  }, [currentQuestionIndex, currentPhase]);
+  }, [currentQuestionIndex, currentPhase, codingQuestions]);
   const navigate = useNavigate();
   const location = useLocation();
 
@@ -155,7 +162,15 @@ const TechnicalAssessmentPage = () => {
       setHrQuestions(hr);
       setVoiceHrQuestions(voiceHr);
       setCurrentLevel(level);
-      setCurrentPhase('general'); // Start with general questions
+
+      const initialPhase =
+      general.length > 0 ? 'general' :
+      coding.length > 0 ? 'coding' :
+      hr.length > 0 ? 'hr' :
+      voiceHr.length > 0 ? 'voice_hr':
+      'general';
+
+      setCurrentPhase(initialPhase);
       setCurrentQuestionIndex(0);
       setLoading(false);
 
@@ -527,9 +542,11 @@ const TechnicalAssessmentPage = () => {
                   style={{ backgroundColor: '#FFFFFF', color: '#1A1A1E' }}
                 >
                   <option value="python">Python</option>
+                  <option value="javascript">JavaScript</option>
                   <option value="java">Java</option>
                   <option value="c">C</option>
                   <option value="cpp">C++</option>
+                  <option value="sql">SQL</option>
                 </select>
               </div>
 
@@ -622,7 +639,7 @@ const TechnicalAssessmentPage = () => {
                 </div>
               ))}
             </div>
-          ) : (
+          ) : currentQuestion ? (
             // HR/voice HR or open-ended Question
             <div>
               <div className="flex justify-between mb-2">
@@ -648,10 +665,13 @@ const TechnicalAssessmentPage = () => {
                   'Type your answer here...'
                 }
               />
-            </div>
+              </div>
+          ) : (
+            <p className="text-red-600">
+              No question is available in this phase. Please try loading the assessment again.
+            </p>
           )}
-        </div>
-
+                  </div>
         <div className="flex justify-between">
           <button
             onClick={handlePreviousQuestion}
@@ -680,9 +700,15 @@ const TechnicalAssessmentPage = () => {
               className="px-6 py-3 rounded-lg font-semibold transition shadow-lg transform hover:scale-105"
               style={{ background: 'linear-gradient(90deg, #6C63FF, #A8A2FF)', color: '#FFFFFF' }}
             >
-              {currentPhase === 'voice_hr' && currentQuestionIndex === voiceHrQuestions.length - 1 && currentLevel === 'advanced'
-                ? 'Submit Assessment →'
-                : 'Next Question →'}
+              {(() => {
+                const isLastQuestionInPhase = currentQuestionIndex === currentQuestions.length - 1;
+                const hasMorePhasesInLevel =
+                  (currentPhase === 'general' && (codingQuestions.length > 0 || hrQuestions.length > 0 || voiceHrQuestions.length > 0)) ||
+                  (currentPhase === 'coding' && (hrQuestions.length > 0 || voiceHrQuestions.length > 0)) ||
+                  (currentPhase === 'hr' && voiceHrQuestions.length > 0);
+                const isFinalQuestion = currentLevel === 'advanced' && isLastQuestionInPhase && !hasMorePhasesInLevel;
+                return isFinalQuestion ? 'Submit Assessment →' : 'Next Question →';
+              })()}
             </button>
           </div>
         </div>

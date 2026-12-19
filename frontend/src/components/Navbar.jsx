@@ -13,10 +13,6 @@ const Navbar = () => {
     navigate('/login');
   };
 
-  const handleChatbotClick = () => {
-    setIsChatbotOpen(true);
-  };
-
   return (
     <nav className="bg-gray-800 text-white p-4">
       <div className="container mx-auto flex justify-between items-center">
@@ -30,7 +26,8 @@ const Navbar = () => {
           <button onClick={() => navigate('/home')} className="hover:text-gray-300">Home</button>
           <button onClick={() => navigate('/about')} className="hover:text-gray-300">About</button>
           <button onClick={() => navigate('/contact')} className="hover:text-gray-300">Contact</button>
-          <button onClick={handleChatbotClick} className="hover:text-gray-300 bg-blue-600 px-4 py-2 rounded-lg">Career Chatbot</button>
+          <button onClick={() => navigate('/chatbot')} className="hover:text-gray-300">Chatbot</button>
+          <button onClick={() => setIsChatbotOpen(true)} className="hover:text-gray-300 bg-blue-600 px-3 py-1.5 rounded-lg text-sm">Quick Analyzer</button>
           <button onClick={handleLogout} className="hover:text-gray-300">Logout</button>
         </div>
       </div>

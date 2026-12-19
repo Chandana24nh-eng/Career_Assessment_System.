@@ -1,1705 +1,209 @@
 {
-  "skill_name": "Database Design Extended",
-  "skill_id": "database_design_extended",
-  "description": "Comprehensive Database Design concepts and applications with extensive question coverage",
+  "skill_name": "Database Design",
+  "skill_id": "database_design",
+  "track": "technical",
+  "description": "Technical assessment questions for Database Design",
   "questions": {
     "easy": [
       {
-        "id": "DATA_EASY_001",
+        "id": "TECH_DATABASE_DESIGN_EASY_01",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Database Design? Question #1",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What is the primary purpose of Database Design?",
         "options": [
-          "Option A for question 1",
-          "Option B for question 1",
-          "Option C for question 1",
-          "Option D for question 1"
+          "Structuring schemas for data integrity, low redundancy, and fast queries",
+          "Running cloud infrastructure, kubernetes, and data analytics on google's cloud",
+          "Continuously discovering, prioritizing, and remediating security weaknesses",
+          "Building user-owned decentralized web protocols and token-enabled applications"
         ],
-        "correct_answer": "Option A for question 1",
-        "explanation": "This is the explanation for question 1."
-      },
-      {
-        "id": "DATA_EASY_002",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Database Design benefit software development? Question #2",
+        "correct_answer": "Structuring schemas for data integrity, low redundancy, and fast queries",
+        "explanation": "Database Design focuses on structuring schemas for data integrity, low redundancy, and fast queries.",
         "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
+          "database_design",
+          "fundamentals",
+          "purpose"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_EASY_003",
+        "id": "TECH_DATABASE_DESIGN_EASY_02",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What does Database Design stand for? Question #3",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which tools, elements, or concepts are most directly associated with Database Design?",
         "options": [
-          "Option A for question 3",
-          "Option B for question 3",
-          "Option C for question 3",
-          "Option D for question 3"
+          "ER diagrams, normalization (1NF-3NF), and constraints",
+          "CAD, Stress/Strain, Tolerances, and Thermodynamics",
+          "Pods, Deployments, Services, Ingress, and ConfigMaps",
+          "Web3 wallets, ethers.js/viem, and IPFS"
         ],
-        "correct_answer": "Option A for question 3",
-        "explanation": "This is the explanation for question 3."
-      },
-      {
-        "id": "DATA_EASY_004",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Database Design? Question #4",
+        "correct_answer": "ER diagrams, normalization (1NF-3NF), and constraints",
+        "explanation": "Database Design commonly relies on ER diagrams, normalization (1NF-3NF), and constraints.",
         "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
+          "database_design",
+          "tools",
+          "basics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_EASY_005",
+        "id": "TECH_DATABASE_DESIGN_EASY_03",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Database Design? Question #5",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which foundational concept is central to understanding Database Design?",
         "options": [
-          "Option A for question 5",
-          "Option B for question 5",
-          "Option C for question 5",
-          "Option D for question 5"
+          "Distinguishing volatile ram from persistent storage and motherboard buses (pcie)",
+          "Tracking skus, lead times, safety stock, and inventory turnover",
+          "Entities, relationships (1:1, 1:n, m:n), and primary/foreign key constraints",
+          "Dynamic typing with indentation-based block structure"
         ],
-        "correct_answer": "Option A for question 5",
-        "explanation": "This is the explanation for question 5."
-      },
-      {
-        "id": "DATA_EASY_006",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Database Design? Question #6",
+        "correct_answer": "Entities, relationships (1:1, 1:n, m:n), and primary/foreign key constraints",
+        "explanation": "A core foundation of Database Design is entities, relationships (1:1, 1:N, M:N), and primary/foreign key constraints.",
         "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
+          "database_design",
+          "core",
+          "concept"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_EASY_007",
+        "id": "TECH_DATABASE_DESIGN_EASY_04",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "How does Database Design benefit software development? Question #7",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which practice is recommended as a standard best practice in Database Design?",
         "options": [
-          "Option A for question 7",
-          "Option B for question 7",
-          "Option C for question 7",
-          "Option D for question 7"
+          "Storing state remotely with locking enabled and running terraform plan before apply",
+          "Confirming every action item has a single clear owner and due date",
+          "Analyzing worst-case time and space complexity before choosing an implementation",
+          "Normalizing core transactional tables to 3nf before selective denormalization"
         ],
-        "correct_answer": "Option A for question 7",
-        "explanation": "This is the explanation for question 7."
-      },
-      {
-        "id": "DATA_EASY_008",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Database Design? Question #8",
+        "correct_answer": "Normalizing core transactional tables to 3nf before selective denormalization",
+        "explanation": "In Database Design, normalizing core transactional tables to 3NF before selective denormalization helps ensure consistent, reliable outcomes.",
         "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
+          "database_design",
+          "best-practice"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_EASY_009",
+        "id": "TECH_DATABASE_DESIGN_EASY_05",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "In which scenario would you typically use Database Design? Question #9",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which metric or standard is commonly tracked to evaluate success in Database Design?",
         "options": [
-          "Option A for question 9",
-          "Option B for question 9",
-          "Option C for question 9",
-          "Option D for question 9"
+          "Zero critical/high vulnerabilities",
+          "Component render time and core web vitals",
+          "Failed auth detection and token security",
+          "Query latency and storage efficiency"
         ],
-        "correct_answer": "Option A for question 9",
-        "explanation": "This is the explanation for question 9."
-      },
-      {
-        "id": "DATA_EASY_010",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Database Design? Question #10",
+        "correct_answer": "Query latency and storage efficiency",
+        "explanation": "Query latency and storage efficiency is a standard indicator used to assess Database Design.",
         "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
+          "database_design",
+          "metrics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_EASY_011",
+        "id": "TECH_DATABASE_DESIGN_EASY_06",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the basic concept of Database Design? Question #11",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When starting a task involving Database Design, what should you prioritize first?",
         "options": [
-          "Option A for question 11",
-          "Option B for question 11",
-          "Option C for question 11",
-          "Option D for question 11"
+          "Understanding entities, relationships (1:1, 1:N, M:N), and primary/foreign key constraints and applying normalizing core transactional tables to 3NF before selective denormalization",
+          "Applying random changes without checking requirements or inputs",
+          "Skipping validation and ignoring query latency and storage efficiency",
+          "Replacing ER diagrams, normalization (1NF-3NF), and constraints with unverified manual guesswork"
         ],
-        "correct_answer": "Option A for question 11",
-        "explanation": "This is the explanation for question 11."
-      },
-      {
-        "id": "DATA_EASY_012",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Database Design stand for? Question #12",
+        "correct_answer": "Understanding entities, relationships (1:1, 1:N, M:N), and primary/foreign key constraints and applying normalizing core transactional tables to 3NF before selective denormalization",
+        "explanation": "Effective work in Database Design starts with understanding entities, relationships (1:1, 1:N, M:N), and primary/foreign key constraints and following normalizing core transactional tables to 3NF before selective denormalization.",
         "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
+          "database_design",
+          "getting-started"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_EASY_013",
+        "id": "TECH_DATABASE_DESIGN_EASY_07",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of these is a common use case for Database Design? Question #13",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "In a team setting, why is Database Design valuable?",
         "options": [
-          "Option A for question 13",
-          "Option B for question 13",
-          "Option C for question 13",
-          "Option D for question 13"
+          "It directly supports structuring schemas for data integrity, low redundancy, and fast queries",
+          "It replaces all testing, verification, and peer review",
+          "It eliminates the need for any communication or documentation",
+          "It guarantees zero planning is ever required on a project"
         ],
-        "correct_answer": "Option A for question 13",
-        "explanation": "This is the explanation for question 13."
-      },
-      {
-        "id": "DATA_EASY_014",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Database Design? Question #14",
+        "correct_answer": "It directly supports structuring schemas for data integrity, low redundancy, and fast queries",
+        "explanation": "Teams rely on Database Design specifically because it enables structuring schemas for data integrity, low redundancy, and fast queries.",
         "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
+          "database_design",
+          "team-value"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_EASY_015",
+        "id": "TECH_DATABASE_DESIGN_EASY_08",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of these is a common use case for Database Design? Question #15",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which statement accurately describes a basic building block of Database Design?",
         "options": [
-          "Option A for question 15",
-          "Option B for question 15",
-          "Option C for question 15",
-          "Option D for question 15"
+          "It avoids ER diagrams, normalization (1NF-3NF), and constraints completely in favor of undocumented shortcuts",
+          "It is only useful when query latency and storage efficiency is completely ignored",
+          "It combines ER diagrams, normalization (1NF-3NF), and constraints to achieve structuring schemas for data integrity, low redundancy, and fast queries",
+          "It operates without any structured rules, inputs, or feedback"
         ],
-        "correct_answer": "Option A for question 15",
-        "explanation": "This is the explanation for question 15."
-      },
-      {
-        "id": "DATA_EASY_016",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Database Design? Question #16",
+        "correct_answer": "It combines ER diagrams, normalization (1NF-3NF), and constraints to achieve structuring schemas for data integrity, low redundancy, and fast queries",
+        "explanation": "Database Design uses ER diagrams, normalization (1NF-3NF), and constraints in a structured way to achieve structuring schemas for data integrity, low redundancy, and fast queries.",
         "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
+          "database_design",
+          "building-blocks"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_EASY_017",
+        "id": "TECH_DATABASE_DESIGN_EASY_09",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What does Database Design stand for? Question #17",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What indicates a healthy baseline implementation of Database Design?",
         "options": [
-          "Option A for question 17",
-          "Option B for question 17",
-          "Option C for question 17",
-          "Option D for question 17"
+          "Consistent use of normalizing core transactional tables to 3NF before selective denormalization with positive query latency and storage efficiency",
+          "Frequent ad-hoc fixes without tracking root causes",
+          "Leaving configurations and expectations undocumented",
+          "Bypassing quality checks to rush initial delivery"
         ],
-        "correct_answer": "Option A for question 17",
-        "explanation": "This is the explanation for question 17."
-      },
-      {
-        "id": "DATA_EASY_018",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Database Design? Question #18",
+        "correct_answer": "Consistent use of normalizing core transactional tables to 3NF before selective denormalization with positive query latency and storage efficiency",
+        "explanation": "A strong baseline in Database Design demonstrates normalizing core transactional tables to 3NF before selective denormalization and healthy query latency and storage efficiency.",
         "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
+          "database_design",
+          "baseline"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_EASY_019",
+        "id": "TECH_DATABASE_DESIGN_EASY_10",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the main advantage of using Database Design? Question #19",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which of the following would be considered a common beginner mistake in Database Design?",
         "options": [
-          "Option A for question 19",
-          "Option B for question 19",
-          "Option C for question 19",
-          "Option D for question 19"
-        ],
-        "correct_answer": "Option A for question 19",
-        "explanation": "This is the explanation for question 19."
-      },
-      {
-        "id": "DATA_EASY_020",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Database Design? Question #20",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_021",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Database Design? Question #21",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 21",
-          "Option B for question 21",
-          "Option C for question 21",
-          "Option D for question 21"
-        ],
-        "correct_answer": "Option A for question 21",
-        "explanation": "This is the explanation for question 21."
-      },
-      {
-        "id": "DATA_EASY_022",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Database Design? Question #22",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_023",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Database Design stand for? Question #23",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 23",
-          "Option B for question 23",
-          "Option C for question 23",
-          "Option D for question 23"
-        ],
-        "correct_answer": "Option A for question 23",
-        "explanation": "This is the explanation for question 23."
-      },
-      {
-        "id": "DATA_EASY_024",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Database Design stand for? Question #24",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_025",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Database Design benefit software development? Question #25",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 25",
-          "Option B for question 25",
-          "Option C for question 25",
-          "Option D for question 25"
-        ],
-        "correct_answer": "Option A for question 25",
-        "explanation": "This is the explanation for question 25."
-      },
-      {
-        "id": "DATA_EASY_026",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Database Design? Question #26",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_027",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Database Design? Question #27",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 27",
-          "Option B for question 27",
-          "Option C for question 27",
-          "Option D for question 27"
-        ],
-        "correct_answer": "Option A for question 27",
-        "explanation": "This is the explanation for question 27."
-      },
-      {
-        "id": "DATA_EASY_028",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Database Design? Question #28",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_029",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Database Design? Question #29",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 29",
-          "Option B for question 29",
-          "Option C for question 29",
-          "Option D for question 29"
-        ],
-        "correct_answer": "Option A for question 29",
-        "explanation": "This is the explanation for question 29."
-      },
-      {
-        "id": "DATA_EASY_030",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Database Design? Question #30",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_031",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Database Design? Question #31",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 31",
-          "Option B for question 31",
-          "Option C for question 31",
-          "Option D for question 31"
-        ],
-        "correct_answer": "Option A for question 31",
-        "explanation": "This is the explanation for question 31."
-      },
-      {
-        "id": "DATA_EASY_032",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Database Design? Question #32",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_033",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Database Design benefit software development? Question #33",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 33",
-          "Option B for question 33",
-          "Option C for question 33",
-          "Option D for question 33"
-        ],
-        "correct_answer": "Option A for question 33",
-        "explanation": "This is the explanation for question 33."
-      },
-      {
-        "id": "DATA_EASY_034",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Database Design? Question #34",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_035",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Database Design? Question #35",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 35",
-          "Option B for question 35",
-          "Option C for question 35",
-          "Option D for question 35"
-        ],
-        "correct_answer": "Option A for question 35",
-        "explanation": "This is the explanation for question 35."
-      },
-      {
-        "id": "DATA_EASY_036",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Database Design? Question #36",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_037",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Database Design? Question #37",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 37",
-          "Option B for question 37",
-          "Option C for question 37",
-          "Option D for question 37"
-        ],
-        "correct_answer": "Option A for question 37",
-        "explanation": "This is the explanation for question 37."
-      },
-      {
-        "id": "DATA_EASY_038",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Database Design? Question #38",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_039",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Database Design? Question #39",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 39",
-          "Option B for question 39",
-          "Option C for question 39",
-          "Option D for question 39"
-        ],
-        "correct_answer": "Option A for question 39",
-        "explanation": "This is the explanation for question 39."
-      },
-      {
-        "id": "DATA_EASY_040",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Database Design? Question #40",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_041",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Database Design? Question #41",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 41",
-          "Option B for question 41",
-          "Option C for question 41",
-          "Option D for question 41"
-        ],
-        "correct_answer": "Option A for question 41",
-        "explanation": "This is the explanation for question 41."
-      },
-      {
-        "id": "DATA_EASY_042",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Database Design? Question #42",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_043",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Database Design stand for? Question #43",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 43",
-          "Option B for question 43",
-          "Option C for question 43",
-          "Option D for question 43"
-        ],
-        "correct_answer": "Option A for question 43",
-        "explanation": "This is the explanation for question 43."
-      },
-      {
-        "id": "DATA_EASY_044",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Database Design? Question #44",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_045",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Database Design? Question #45",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 45",
-          "Option B for question 45",
-          "Option C for question 45",
-          "Option D for question 45"
-        ],
-        "correct_answer": "Option A for question 45",
-        "explanation": "This is the explanation for question 45."
-      },
-      {
-        "id": "DATA_EASY_046",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Database Design? Question #46",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_047",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Database Design stand for? Question #47",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 47",
-          "Option B for question 47",
-          "Option C for question 47",
-          "Option D for question 47"
-        ],
-        "correct_answer": "Option A for question 47",
-        "explanation": "This is the explanation for question 47."
-      },
-      {
-        "id": "DATA_EASY_048",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Database Design stand for? Question #48",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_049",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Database Design? Question #49",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 49",
-          "Option B for question 49",
-          "Option C for question 49",
-          "Option D for question 49"
-        ],
-        "correct_answer": "Option A for question 49",
-        "explanation": "This is the explanation for question 49."
-      },
-      {
-        "id": "DATA_EASY_050",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Database Design? Question #50",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_051",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Database Design stand for? Question #51",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 51",
-          "Option B for question 51",
-          "Option C for question 51",
-          "Option D for question 51"
-        ],
-        "correct_answer": "Option A for question 51",
-        "explanation": "This is the explanation for question 51."
-      },
-      {
-        "id": "DATA_EASY_052",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Database Design? Question #52",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_053",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Database Design? Question #53",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 53",
-          "Option B for question 53",
-          "Option C for question 53",
-          "Option D for question 53"
-        ],
-        "correct_answer": "Option A for question 53",
-        "explanation": "This is the explanation for question 53."
-      },
-      {
-        "id": "DATA_EASY_054",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Database Design? Question #54",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_055",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Database Design benefit software development? Question #55",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 55",
-          "Option B for question 55",
-          "Option C for question 55",
-          "Option D for question 55"
-        ],
-        "correct_answer": "Option A for question 55",
-        "explanation": "This is the explanation for question 55."
-      },
-      {
-        "id": "DATA_EASY_056",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Database Design? Question #56",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_057",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Database Design? Question #57",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 57",
-          "Option B for question 57",
-          "Option C for question 57",
-          "Option D for question 57"
-        ],
-        "correct_answer": "Option A for question 57",
-        "explanation": "This is the explanation for question 57."
-      },
-      {
-        "id": "DATA_EASY_058",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Database Design? Question #58",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_059",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Database Design benefit software development? Question #59",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 59",
-          "Option B for question 59",
-          "Option C for question 59",
-          "Option D for question 59"
-        ],
-        "correct_answer": "Option A for question 59",
-        "explanation": "This is the explanation for question 59."
-      },
-      {
-        "id": "DATA_EASY_060",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Database Design? Question #60",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_061",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Database Design? Question #61",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 61",
-          "Option B for question 61",
-          "Option C for question 61",
-          "Option D for question 61"
-        ],
-        "correct_answer": "Option A for question 61",
-        "explanation": "This is the explanation for question 61."
-      },
-      {
-        "id": "DATA_EASY_062",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Database Design benefit software development? Question #62",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_063",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Database Design? Question #63",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 63",
-          "Option B for question 63",
-          "Option C for question 63",
-          "Option D for question 63"
-        ],
-        "correct_answer": "Option A for question 63",
-        "explanation": "This is the explanation for question 63."
-      },
-      {
-        "id": "DATA_EASY_064",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Database Design? Question #64",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_065",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Database Design? Question #65",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 65",
-          "Option B for question 65",
-          "Option C for question 65",
-          "Option D for question 65"
-        ],
-        "correct_answer": "Option A for question 65",
-        "explanation": "This is the explanation for question 65."
-      },
-      {
-        "id": "DATA_EASY_066",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Database Design? Question #66",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_067",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Database Design? Question #67",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 67",
-          "Option B for question 67",
-          "Option C for question 67",
-          "Option D for question 67"
-        ],
-        "correct_answer": "Option A for question 67",
-        "explanation": "This is the explanation for question 67."
-      },
-      {
-        "id": "DATA_EASY_068",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Database Design stand for? Question #68",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_069",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Database Design stand for? Question #69",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 69",
-          "Option B for question 69",
-          "Option C for question 69",
-          "Option D for question 69"
-        ],
-        "correct_answer": "Option A for question 69",
-        "explanation": "This is the explanation for question 69."
-      },
-      {
-        "id": "DATA_EASY_070",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Database Design? Question #70",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_071",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Database Design stand for? Question #71",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 71",
-          "Option B for question 71",
-          "Option C for question 71",
-          "Option D for question 71"
-        ],
-        "correct_answer": "Option A for question 71",
-        "explanation": "This is the explanation for question 71."
-      },
-      {
-        "id": "DATA_EASY_072",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Database Design benefit software development? Question #72",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_073",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Database Design? Question #73",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 73",
-          "Option B for question 73",
-          "Option C for question 73",
-          "Option D for question 73"
-        ],
-        "correct_answer": "Option A for question 73",
-        "explanation": "This is the explanation for question 73."
-      },
-      {
-        "id": "DATA_EASY_074",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Database Design? Question #74",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_075",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Database Design stand for? Question #75",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 75",
-          "Option B for question 75",
-          "Option C for question 75",
-          "Option D for question 75"
-        ],
-        "correct_answer": "Option A for question 75",
-        "explanation": "This is the explanation for question 75."
-      },
-      {
-        "id": "DATA_EASY_076",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Database Design? Question #76",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_077",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Database Design? Question #77",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 77",
-          "Option B for question 77",
-          "Option C for question 77",
-          "Option D for question 77"
-        ],
-        "correct_answer": "Option A for question 77",
-        "explanation": "This is the explanation for question 77."
-      },
-      {
-        "id": "DATA_EASY_078",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Database Design? Question #78",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_079",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Database Design? Question #79",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 79",
-          "Option B for question 79",
-          "Option C for question 79",
-          "Option D for question 79"
-        ],
-        "correct_answer": "Option A for question 79",
-        "explanation": "This is the explanation for question 79."
-      },
-      {
-        "id": "DATA_EASY_080",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Database Design? Question #80",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_081",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Database Design? Question #81",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 81",
-          "Option B for question 81",
-          "Option C for question 81",
-          "Option D for question 81"
-        ],
-        "correct_answer": "Option A for question 81",
-        "explanation": "This is the explanation for question 81."
-      },
-      {
-        "id": "DATA_EASY_082",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Database Design? Question #82",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_083",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Database Design? Question #83",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 83",
-          "Option B for question 83",
-          "Option C for question 83",
-          "Option D for question 83"
-        ],
-        "correct_answer": "Option A for question 83",
-        "explanation": "This is the explanation for question 83."
-      },
-      {
-        "id": "DATA_EASY_084",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Database Design? Question #84",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_085",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Database Design? Question #85",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 85",
-          "Option B for question 85",
-          "Option C for question 85",
-          "Option D for question 85"
-        ],
-        "correct_answer": "Option A for question 85",
-        "explanation": "This is the explanation for question 85."
-      },
-      {
-        "id": "DATA_EASY_086",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Database Design? Question #86",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_087",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Database Design stand for? Question #87",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 87",
-          "Option B for question 87",
-          "Option C for question 87",
-          "Option D for question 87"
-        ],
-        "correct_answer": "Option A for question 87",
-        "explanation": "This is the explanation for question 87."
-      },
-      {
-        "id": "DATA_EASY_088",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Database Design benefit software development? Question #88",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_089",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Database Design? Question #89",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 89",
-          "Option B for question 89",
-          "Option C for question 89",
-          "Option D for question 89"
-        ],
-        "correct_answer": "Option A for question 89",
-        "explanation": "This is the explanation for question 89."
-      },
-      {
-        "id": "DATA_EASY_090",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Database Design benefit software development? Question #90",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_091",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Database Design benefit software development? Question #91",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 91",
-          "Option B for question 91",
-          "Option C for question 91",
-          "Option D for question 91"
-        ],
-        "correct_answer": "Option A for question 91",
-        "explanation": "This is the explanation for question 91."
-      },
-      {
-        "id": "DATA_EASY_092",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Database Design? Question #92",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_093",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Database Design stand for? Question #93",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 93",
-          "Option B for question 93",
-          "Option C for question 93",
-          "Option D for question 93"
-        ],
-        "correct_answer": "Option A for question 93",
-        "explanation": "This is the explanation for question 93."
-      },
-      {
-        "id": "DATA_EASY_094",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Database Design stand for? Question #94",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_095",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Database Design? Question #95",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 95",
-          "Option B for question 95",
-          "Option C for question 95",
-          "Option D for question 95"
-        ],
-        "correct_answer": "Option A for question 95",
-        "explanation": "This is the explanation for question 95."
-      },
-      {
-        "id": "DATA_EASY_096",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Database Design? Question #96",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_097",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Database Design? Question #97",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 97",
-          "Option B for question 97",
-          "Option C for question 97",
-          "Option D for question 97"
-        ],
-        "correct_answer": "Option A for question 97",
-        "explanation": "This is the explanation for question 97."
-      },
-      {
-        "id": "DATA_EASY_098",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Database Design stand for? Question #98",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_EASY_099",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Database Design? Question #99",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 99",
-          "Option B for question 99",
-          "Option C for question 99",
-          "Option D for question 99"
-        ],
-        "correct_answer": "Option A for question 99",
-        "explanation": "This is the explanation for question 99."
-      },
-      {
-        "id": "DATA_EASY_100",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Database Design? Question #100",
-        "keywords": [
-          "database design",
-          "basic",
-          "fundamental"
+          "Monitoring query latency and storage efficiency to confirm outcomes",
+          "Aligning deliverables with structuring schemas for data integrity, low redundancy, and fast queries",
+          "Neglecting entities, relationships (1:1, 1:N, M:N), and primary/foreign key constraints and failing to apply normalizing core transactional tables to 3NF before selective denormalization",
+          "Carefully utilizing ER diagrams, normalization (1NF-3NF), and constraints according to established standards"
+        ],
+        "correct_answer": "Neglecting entities, relationships (1:1, 1:N, M:N), and primary/foreign key constraints and failing to apply normalizing core transactional tables to 3NF before selective denormalization",
+        "explanation": "Beginners often overlook entities, relationships (1:1, 1:N, M:N), and primary/foreign key constraints or skip normalizing core transactional tables to 3NF before selective denormalization, causing preventable errors.",
+        "keywords": [
+          "database_design",
+          "mistakes"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -1707,1701 +211,202 @@
     ],
     "medium": [
       {
-        "id": "DATA_MEDIUM_001",
+        "id": "TECH_DATABASE_DESIGN_MED_01",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the key challenges when working with Database Design? Question #1",
+        "question": "Which intermediate technique or mechanism is essential for effective Database Design?",
+        "options": [
+          "Normalization vs intentional denormalization, indexing strategies, and partitioning",
+          "Configuring timers, adc sampling, watchdog timers, and dma transfers",
+          "Imputation",
+          "Lighting models (phong/pbr), normal mapping, and frustum culling"
+        ],
+        "correct_answer": "Normalization vs intentional denormalization, indexing strategies, and partitioning",
+        "explanation": "At an intermediate level, Database Design requires mastering normalization vs intentional denormalization, indexing strategies, and partitioning.",
         "keywords": [
-          "database design",
+          "database_design",
           "intermediate",
-          "application"
+          "technique"
         ],
         "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 1",
-          "Option B for medium question 1",
-          "Option C for medium question 1",
-          "Option D for medium question 1"
-        ],
-        "correct_answer": "Option B for medium question 1",
-        "explanation": "This is the explanation for medium question 1."
+        "round_type": "mcq"
       },
       {
-        "id": "DATA_MEDIUM_002",
-        "type": "open",
+        "id": "TECH_DATABASE_DESIGN_MED_02",
+        "type": "mcq",
         "difficulty": "medium",
-        "question": "What best practices should be followed for Database Design? Question #2",
+        "question": "When applying Database Design to a real project, how does normalization vs intentional denormalization help?",
+        "options": [
+          "It improves reliability and supports structuring schemas for data integrity, low redundancy, and fast queries",
+          "It removes the need to measure query latency and storage efficiency",
+          "It prevents other team members from reviewing your work",
+          "It intentionally increases complexity with no measurable benefit"
+        ],
+        "correct_answer": "It improves reliability and supports structuring schemas for data integrity, low redundancy, and fast queries",
+        "explanation": "Using normalization vs intentional denormalization strengthens execution and directly supports structuring schemas for data integrity, low redundancy, and fast queries.",
         "keywords": [
-          "database design",
-          "intermediate",
+          "database_design",
           "application"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_MEDIUM_003",
+        "id": "TECH_DATABASE_DESIGN_MED_03",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Database Design integrate with other technologies? Question #3",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "If quality drops during a Database Design workflow, what is the most effective diagnostic step?",
         "options": [
-          "Option A for medium question 3",
-          "Option B for medium question 3",
-          "Option C for medium question 3",
-          "Option D for medium question 3"
+          "Review how ER diagrams, normalization (1NF-3NF), and constraints are applied and verify query latency and storage efficiency",
+          "Disable logging and metrics to speed up execution",
+          "Proceed to final delivery without investigating the cause",
+          "Ignore edge cases since they rarely occur in testing"
         ],
-        "correct_answer": "Option B for medium question 3",
-        "explanation": "This is the explanation for medium question 3."
-      },
-      {
-        "id": "DATA_MEDIUM_004",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Database Design integrate with other technologies? Question #4",
+        "correct_answer": "Review how ER diagrams, normalization (1NF-3NF), and constraints are applied and verify query latency and storage efficiency",
+        "explanation": "Checking ER diagrams, normalization (1NF-3NF), and constraints usage and query latency and storage efficiency quickly isolates where Database Design is failing.",
         "keywords": [
-          "database design",
-          "intermediate",
-          "application"
+          "database_design",
+          "diagnostics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_MEDIUM_005",
+        "id": "TECH_DATABASE_DESIGN_MED_04",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the key challenges when working with Database Design? Question #5",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "How do ER diagrams, normalization (1NF-3NF), and constraints relate to normalization vs intentional denormalization in Database Design?",
         "options": [
-          "Option A for medium question 5",
-          "Option B for medium question 5",
-          "Option C for medium question 5",
-          "Option D for medium question 5"
+          "ER diagrams, normalization (1NF-3NF), and constraints only apply after normalization vs intentional denormalization is removed",
+          "Neither has any impact on project outcomes",
+          "ER diagrams, normalization (1NF-3NF), and constraints provide the concrete foundation for executing normalization vs intentional denormalization",
+          "They are mutually exclusive and cannot be used together"
         ],
-        "correct_answer": "Option B for medium question 5",
-        "explanation": "This is the explanation for medium question 5."
-      },
-      {
-        "id": "DATA_MEDIUM_006",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Database Design? Question #6",
+        "correct_answer": "ER diagrams, normalization (1NF-3NF), and constraints provide the concrete foundation for executing normalization vs intentional denormalization",
+        "explanation": "Practitioners use ER diagrams, normalization (1NF-3NF), and constraints to implement normalization vs intentional denormalization effectively.",
         "keywords": [
-          "database design",
-          "intermediate",
-          "application"
+          "database_design",
+          "integration"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_MEDIUM_007",
+        "id": "TECH_DATABASE_DESIGN_MED_05",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are common pitfalls when using Database Design? Question #7",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which approach best prevents recurring mistakes in Database Design?",
         "options": [
-          "Option A for medium question 7",
-          "Option B for medium question 7",
-          "Option C for medium question 7",
-          "Option D for medium question 7"
+          "Making undocumented changes directly in final deliverables",
+          "Relying solely on memory during high-pressure deadlines",
+          "Standardizing normalizing core transactional tables to 3NF before selective denormalization and tracking query latency and storage efficiency consistently",
+          "Skipping peer review whenever timelines are tight"
         ],
-        "correct_answer": "Option B for medium question 7",
-        "explanation": "This is the explanation for medium question 7."
-      },
-      {
-        "id": "DATA_MEDIUM_008",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Database Design in a real-world scenario? Question #8",
+        "correct_answer": "Standardizing normalizing core transactional tables to 3NF before selective denormalization and tracking query latency and storage efficiency consistently",
+        "explanation": "Consistent normalizing core transactional tables to 3NF before selective denormalization paired with query latency and storage efficiency tracking prevents repeat defects.",
         "keywords": [
-          "database design",
-          "intermediate",
-          "application"
+          "database_design",
+          "quality"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_MEDIUM_009",
+        "id": "TECH_DATABASE_DESIGN_MED_06",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What best practices should be followed for Database Design? Question #9",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which scenario shows proper intermediate mastery of Database Design?",
         "options": [
-          "Option A for medium question 9",
-          "Option B for medium question 9",
-          "Option C for medium question 9",
-          "Option D for medium question 9"
+          "Optimizing vanity outputs while ignoring core stakeholder needs",
+          "Applying normalization vs intentional denormalization, indexing strategies, and partitioning while upholding normalizing core transactional tables to 3NF before selective denormalization",
+          "Copying unverified templates without adapting them to requirements",
+          "Working in isolation without validating assumptions"
         ],
-        "correct_answer": "Option B for medium question 9",
-        "explanation": "This is the explanation for medium question 9."
-      },
-      {
-        "id": "DATA_MEDIUM_010",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Database Design? Question #10",
+        "correct_answer": "Applying normalization vs intentional denormalization, indexing strategies, and partitioning while upholding normalizing core transactional tables to 3NF before selective denormalization",
+        "explanation": "Intermediate proficiency combines normalization vs intentional denormalization, indexing strategies, and partitioning with normalizing core transactional tables to 3NF before selective denormalization.",
         "keywords": [
-          "database design",
-          "intermediate",
-          "application"
+          "database_design",
+          "mastery"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_MEDIUM_011",
+        "id": "TECH_DATABASE_DESIGN_MED_07",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "When should you use Database Design in a project? Question #11",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When scaling Database Design across a growing team, what becomes most critical?",
         "options": [
-          "Option A for medium question 11",
-          "Option B for medium question 11",
-          "Option C for medium question 11",
-          "Option D for medium question 11"
+          "Clear standards around entities, relationships (1:1, 1:N, M:N), and primary/foreign key constraints and normalizing core transactional tables to 3NF before selective denormalization",
+          "Allowing every team member to invent incompatible conventions",
+          "Removing all automated or peer verification steps",
+          "Hiding {metric} results from contributors"
         ],
-        "correct_answer": "Option B for medium question 11",
-        "explanation": "This is the explanation for medium question 11."
-      },
-      {
-        "id": "DATA_MEDIUM_012",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Database Design? Question #12",
+        "correct_answer": "Clear standards around entities, relationships (1:1, 1:N, M:N), and primary/foreign key constraints and normalizing core transactional tables to 3NF before selective denormalization",
+        "explanation": "Scaling Database Design depends on shared standards for entities, relationships (1:1, 1:N, M:N), and primary/foreign key constraints and normalizing core transactional tables to 3NF before selective denormalization.",
         "keywords": [
-          "database design",
-          "intermediate",
-          "application"
+          "database_design",
+          "scaling"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_MEDIUM_013",
+        "id": "TECH_DATABASE_DESIGN_MED_08",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the performance considerations for Database Design? Question #13",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "During a review of Database Design deliverables, which question is most important to ask?",
         "options": [
-          "Option A for medium question 13",
-          "Option B for medium question 13",
-          "Option C for medium question 13",
-          "Option D for medium question 13"
+          "Which verification steps can be skipped permanently?",
+          "Does this satisfy normalizing core transactional tables to 3NF before selective denormalization and measurably improve query latency and storage efficiency?",
+          "How can we avoid documenting the rationale behind key choices?",
+          "Can we ship this without checking edge cases or requirements?"
         ],
-        "correct_answer": "Option B for medium question 13",
-        "explanation": "This is the explanation for medium question 13."
-      },
-      {
-        "id": "DATA_MEDIUM_014",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Database Design in a real-world scenario? Question #14",
+        "correct_answer": "Does this satisfy normalizing core transactional tables to 3NF before selective denormalization and measurably improve query latency and storage efficiency?",
+        "explanation": "Effective reviews verify adherence to normalizing core transactional tables to 3NF before selective denormalization and impact on query latency and storage efficiency.",
         "keywords": [
-          "database design",
-          "intermediate",
-          "application"
+          "database_design",
+          "review"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_MEDIUM_015",
+        "id": "TECH_DATABASE_DESIGN_MED_09",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What best practices should be followed for Database Design? Question #15",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which trade-off must practitioners manage regularly in Database Design?",
         "options": [
-          "Option A for medium question 15",
-          "Option B for medium question 15",
-          "Option C for medium question 15",
-          "Option D for medium question 15"
+          "Choosing between accurate results and complete guesswork",
+          "Avoiding all collaboration with adjacent roles",
+          "Deciding whether to track any requirements at all",
+          "Balancing delivery speed against normalizing core transactional tables to 3NF before selective denormalization and query latency and storage efficiency"
         ],
-        "correct_answer": "Option B for medium question 15",
-        "explanation": "This is the explanation for medium question 15."
-      },
-      {
-        "id": "DATA_MEDIUM_016",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Database Design? Question #16",
+        "correct_answer": "Balancing delivery speed against normalizing core transactional tables to 3NF before selective denormalization and query latency and storage efficiency",
+        "explanation": "Real-world Database Design requires balancing speed with normalizing core transactional tables to 3NF before selective denormalization and strong query latency and storage efficiency.",
         "keywords": [
-          "database design",
-          "intermediate",
-          "application"
+          "database_design",
+          "tradeoffs"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_MEDIUM_017",
+        "id": "TECH_DATABASE_DESIGN_MED_10",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "In what situations should Database Design be avoided? Question #17",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What distinguishes an intermediate Database Design practitioner from a beginner?",
         "options": [
-          "Option A for medium question 17",
-          "Option B for medium question 17",
-          "Option C for medium question 17",
-          "Option D for medium question 17"
-        ],
-        "correct_answer": "Option B for medium question 17",
-        "explanation": "This is the explanation for medium question 17."
-      },
-      {
-        "id": "DATA_MEDIUM_018",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Database Design? Question #18",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_019",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Database Design be avoided? Question #19",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 19",
-          "Option B for medium question 19",
-          "Option C for medium question 19",
-          "Option D for medium question 19"
-        ],
-        "correct_answer": "Option B for medium question 19",
-        "explanation": "This is the explanation for medium question 19."
-      },
-      {
-        "id": "DATA_MEDIUM_020",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Database Design in a real-world scenario? Question #20",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_021",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Database Design? Question #21",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 21",
-          "Option B for medium question 21",
-          "Option C for medium question 21",
-          "Option D for medium question 21"
-        ],
-        "correct_answer": "Option B for medium question 21",
-        "explanation": "This is the explanation for medium question 21."
-      },
-      {
-        "id": "DATA_MEDIUM_022",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Database Design for better results? Question #22",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_023",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Database Design in a real-world scenario? Question #23",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 23",
-          "Option B for medium question 23",
-          "Option C for medium question 23",
-          "Option D for medium question 23"
-        ],
-        "correct_answer": "Option B for medium question 23",
-        "explanation": "This is the explanation for medium question 23."
-      },
-      {
-        "id": "DATA_MEDIUM_024",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Database Design? Question #24",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_025",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Database Design in a real-world scenario? Question #25",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 25",
-          "Option B for medium question 25",
-          "Option C for medium question 25",
-          "Option D for medium question 25"
-        ],
-        "correct_answer": "Option B for medium question 25",
-        "explanation": "This is the explanation for medium question 25."
-      },
-      {
-        "id": "DATA_MEDIUM_026",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Database Design in a project? Question #26",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_027",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Database Design for better results? Question #27",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 27",
-          "Option B for medium question 27",
-          "Option C for medium question 27",
-          "Option D for medium question 27"
-        ],
-        "correct_answer": "Option B for medium question 27",
-        "explanation": "This is the explanation for medium question 27."
-      },
-      {
-        "id": "DATA_MEDIUM_028",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Database Design in a real-world scenario? Question #28",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_029",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Database Design? Question #29",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 29",
-          "Option B for medium question 29",
-          "Option C for medium question 29",
-          "Option D for medium question 29"
-        ],
-        "correct_answer": "Option B for medium question 29",
-        "explanation": "This is the explanation for medium question 29."
-      },
-      {
-        "id": "DATA_MEDIUM_030",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Database Design? Question #30",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_031",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Database Design integrate with other technologies? Question #31",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 31",
-          "Option B for medium question 31",
-          "Option C for medium question 31",
-          "Option D for medium question 31"
-        ],
-        "correct_answer": "Option B for medium question 31",
-        "explanation": "This is the explanation for medium question 31."
-      },
-      {
-        "id": "DATA_MEDIUM_032",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Database Design in a real-world scenario? Question #32",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_033",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Database Design in a real-world scenario? Question #33",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 33",
-          "Option B for medium question 33",
-          "Option C for medium question 33",
-          "Option D for medium question 33"
-        ],
-        "correct_answer": "Option B for medium question 33",
-        "explanation": "This is the explanation for medium question 33."
-      },
-      {
-        "id": "DATA_MEDIUM_034",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Database Design compare to alternative approaches? Question #34",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_035",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Database Design? Question #35",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 35",
-          "Option B for medium question 35",
-          "Option C for medium question 35",
-          "Option D for medium question 35"
-        ],
-        "correct_answer": "Option B for medium question 35",
-        "explanation": "This is the explanation for medium question 35."
-      },
-      {
-        "id": "DATA_MEDIUM_036",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Database Design? Question #36",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_037",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Database Design integrate with other technologies? Question #37",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 37",
-          "Option B for medium question 37",
-          "Option C for medium question 37",
-          "Option D for medium question 37"
-        ],
-        "correct_answer": "Option B for medium question 37",
-        "explanation": "This is the explanation for medium question 37."
-      },
-      {
-        "id": "DATA_MEDIUM_038",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Database Design for better results? Question #38",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_039",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Database Design compare to alternative approaches? Question #39",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 39",
-          "Option B for medium question 39",
-          "Option C for medium question 39",
-          "Option D for medium question 39"
-        ],
-        "correct_answer": "Option B for medium question 39",
-        "explanation": "This is the explanation for medium question 39."
-      },
-      {
-        "id": "DATA_MEDIUM_040",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Database Design for better results? Question #40",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_041",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Database Design in a real-world scenario? Question #41",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 41",
-          "Option B for medium question 41",
-          "Option C for medium question 41",
-          "Option D for medium question 41"
-        ],
-        "correct_answer": "Option B for medium question 41",
-        "explanation": "This is the explanation for medium question 41."
-      },
-      {
-        "id": "DATA_MEDIUM_042",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Database Design? Question #42",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_043",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Database Design integrate with other technologies? Question #43",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 43",
-          "Option B for medium question 43",
-          "Option C for medium question 43",
-          "Option D for medium question 43"
-        ],
-        "correct_answer": "Option B for medium question 43",
-        "explanation": "This is the explanation for medium question 43."
-      },
-      {
-        "id": "DATA_MEDIUM_044",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Database Design integrate with other technologies? Question #44",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_045",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Database Design integrate with other technologies? Question #45",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 45",
-          "Option B for medium question 45",
-          "Option C for medium question 45",
-          "Option D for medium question 45"
-        ],
-        "correct_answer": "Option B for medium question 45",
-        "explanation": "This is the explanation for medium question 45."
-      },
-      {
-        "id": "DATA_MEDIUM_046",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Database Design be avoided? Question #46",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_047",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Database Design? Question #47",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 47",
-          "Option B for medium question 47",
-          "Option C for medium question 47",
-          "Option D for medium question 47"
-        ],
-        "correct_answer": "Option B for medium question 47",
-        "explanation": "This is the explanation for medium question 47."
-      },
-      {
-        "id": "DATA_MEDIUM_048",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Database Design? Question #48",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_049",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Database Design for better results? Question #49",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 49",
-          "Option B for medium question 49",
-          "Option C for medium question 49",
-          "Option D for medium question 49"
-        ],
-        "correct_answer": "Option B for medium question 49",
-        "explanation": "This is the explanation for medium question 49."
-      },
-      {
-        "id": "DATA_MEDIUM_050",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Database Design integrate with other technologies? Question #50",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_051",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Database Design? Question #51",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 51",
-          "Option B for medium question 51",
-          "Option C for medium question 51",
-          "Option D for medium question 51"
-        ],
-        "correct_answer": "Option B for medium question 51",
-        "explanation": "This is the explanation for medium question 51."
-      },
-      {
-        "id": "DATA_MEDIUM_052",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Database Design? Question #52",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_053",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Database Design be avoided? Question #53",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 53",
-          "Option B for medium question 53",
-          "Option C for medium question 53",
-          "Option D for medium question 53"
-        ],
-        "correct_answer": "Option B for medium question 53",
-        "explanation": "This is the explanation for medium question 53."
-      },
-      {
-        "id": "DATA_MEDIUM_054",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Database Design in a real-world scenario? Question #54",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_055",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Database Design in a real-world scenario? Question #55",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 55",
-          "Option B for medium question 55",
-          "Option C for medium question 55",
-          "Option D for medium question 55"
-        ],
-        "correct_answer": "Option B for medium question 55",
-        "explanation": "This is the explanation for medium question 55."
-      },
-      {
-        "id": "DATA_MEDIUM_056",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Database Design? Question #56",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_057",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Database Design? Question #57",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 57",
-          "Option B for medium question 57",
-          "Option C for medium question 57",
-          "Option D for medium question 57"
-        ],
-        "correct_answer": "Option B for medium question 57",
-        "explanation": "This is the explanation for medium question 57."
-      },
-      {
-        "id": "DATA_MEDIUM_058",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Database Design? Question #58",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_059",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Database Design be avoided? Question #59",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 59",
-          "Option B for medium question 59",
-          "Option C for medium question 59",
-          "Option D for medium question 59"
-        ],
-        "correct_answer": "Option B for medium question 59",
-        "explanation": "This is the explanation for medium question 59."
-      },
-      {
-        "id": "DATA_MEDIUM_060",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Database Design? Question #60",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_061",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Database Design? Question #61",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 61",
-          "Option B for medium question 61",
-          "Option C for medium question 61",
-          "Option D for medium question 61"
-        ],
-        "correct_answer": "Option B for medium question 61",
-        "explanation": "This is the explanation for medium question 61."
-      },
-      {
-        "id": "DATA_MEDIUM_062",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Database Design for better results? Question #62",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_063",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Database Design compare to alternative approaches? Question #63",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 63",
-          "Option B for medium question 63",
-          "Option C for medium question 63",
-          "Option D for medium question 63"
-        ],
-        "correct_answer": "Option B for medium question 63",
-        "explanation": "This is the explanation for medium question 63."
-      },
-      {
-        "id": "DATA_MEDIUM_064",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Database Design for better results? Question #64",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_065",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Database Design? Question #65",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 65",
-          "Option B for medium question 65",
-          "Option C for medium question 65",
-          "Option D for medium question 65"
-        ],
-        "correct_answer": "Option B for medium question 65",
-        "explanation": "This is the explanation for medium question 65."
-      },
-      {
-        "id": "DATA_MEDIUM_066",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Database Design in a real-world scenario? Question #66",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_067",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Database Design be avoided? Question #67",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 67",
-          "Option B for medium question 67",
-          "Option C for medium question 67",
-          "Option D for medium question 67"
-        ],
-        "correct_answer": "Option B for medium question 67",
-        "explanation": "This is the explanation for medium question 67."
-      },
-      {
-        "id": "DATA_MEDIUM_068",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Database Design? Question #68",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_069",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Database Design in a real-world scenario? Question #69",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 69",
-          "Option B for medium question 69",
-          "Option C for medium question 69",
-          "Option D for medium question 69"
-        ],
-        "correct_answer": "Option B for medium question 69",
-        "explanation": "This is the explanation for medium question 69."
-      },
-      {
-        "id": "DATA_MEDIUM_070",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Database Design? Question #70",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_071",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Database Design? Question #71",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 71",
-          "Option B for medium question 71",
-          "Option C for medium question 71",
-          "Option D for medium question 71"
-        ],
-        "correct_answer": "Option B for medium question 71",
-        "explanation": "This is the explanation for medium question 71."
-      },
-      {
-        "id": "DATA_MEDIUM_072",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Database Design be avoided? Question #72",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_073",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Database Design in a project? Question #73",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 73",
-          "Option B for medium question 73",
-          "Option C for medium question 73",
-          "Option D for medium question 73"
-        ],
-        "correct_answer": "Option B for medium question 73",
-        "explanation": "This is the explanation for medium question 73."
-      },
-      {
-        "id": "DATA_MEDIUM_074",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Database Design? Question #74",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_075",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Database Design compare to alternative approaches? Question #75",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 75",
-          "Option B for medium question 75",
-          "Option C for medium question 75",
-          "Option D for medium question 75"
-        ],
-        "correct_answer": "Option B for medium question 75",
-        "explanation": "This is the explanation for medium question 75."
-      },
-      {
-        "id": "DATA_MEDIUM_076",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Database Design? Question #76",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_077",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Database Design integrate with other technologies? Question #77",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 77",
-          "Option B for medium question 77",
-          "Option C for medium question 77",
-          "Option D for medium question 77"
-        ],
-        "correct_answer": "Option B for medium question 77",
-        "explanation": "This is the explanation for medium question 77."
-      },
-      {
-        "id": "DATA_MEDIUM_078",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Database Design? Question #78",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_079",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Database Design? Question #79",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 79",
-          "Option B for medium question 79",
-          "Option C for medium question 79",
-          "Option D for medium question 79"
-        ],
-        "correct_answer": "Option B for medium question 79",
-        "explanation": "This is the explanation for medium question 79."
-      },
-      {
-        "id": "DATA_MEDIUM_080",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Database Design compare to alternative approaches? Question #80",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_081",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Database Design compare to alternative approaches? Question #81",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 81",
-          "Option B for medium question 81",
-          "Option C for medium question 81",
-          "Option D for medium question 81"
-        ],
-        "correct_answer": "Option B for medium question 81",
-        "explanation": "This is the explanation for medium question 81."
-      },
-      {
-        "id": "DATA_MEDIUM_082",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Database Design? Question #82",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_083",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Database Design in a real-world scenario? Question #83",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 83",
-          "Option B for medium question 83",
-          "Option C for medium question 83",
-          "Option D for medium question 83"
-        ],
-        "correct_answer": "Option B for medium question 83",
-        "explanation": "This is the explanation for medium question 83."
-      },
-      {
-        "id": "DATA_MEDIUM_084",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Database Design? Question #84",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_085",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Database Design? Question #85",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 85",
-          "Option B for medium question 85",
-          "Option C for medium question 85",
-          "Option D for medium question 85"
-        ],
-        "correct_answer": "Option B for medium question 85",
-        "explanation": "This is the explanation for medium question 85."
-      },
-      {
-        "id": "DATA_MEDIUM_086",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Database Design? Question #86",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_087",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Database Design in a project? Question #87",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 87",
-          "Option B for medium question 87",
-          "Option C for medium question 87",
-          "Option D for medium question 87"
-        ],
-        "correct_answer": "Option B for medium question 87",
-        "explanation": "This is the explanation for medium question 87."
-      },
-      {
-        "id": "DATA_MEDIUM_088",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Database Design? Question #88",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_089",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Database Design for better results? Question #89",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 89",
-          "Option B for medium question 89",
-          "Option C for medium question 89",
-          "Option D for medium question 89"
-        ],
-        "correct_answer": "Option B for medium question 89",
-        "explanation": "This is the explanation for medium question 89."
-      },
-      {
-        "id": "DATA_MEDIUM_090",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Database Design in a real-world scenario? Question #90",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_091",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Database Design? Question #91",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 91",
-          "Option B for medium question 91",
-          "Option C for medium question 91",
-          "Option D for medium question 91"
-        ],
-        "correct_answer": "Option B for medium question 91",
-        "explanation": "This is the explanation for medium question 91."
-      },
-      {
-        "id": "DATA_MEDIUM_092",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Database Design in a project? Question #92",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_093",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Database Design for better results? Question #93",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 93",
-          "Option B for medium question 93",
-          "Option C for medium question 93",
-          "Option D for medium question 93"
-        ],
-        "correct_answer": "Option B for medium question 93",
-        "explanation": "This is the explanation for medium question 93."
-      },
-      {
-        "id": "DATA_MEDIUM_094",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Database Design? Question #94",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_095",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Database Design? Question #95",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 95",
-          "Option B for medium question 95",
-          "Option C for medium question 95",
-          "Option D for medium question 95"
-        ],
-        "correct_answer": "Option B for medium question 95",
-        "explanation": "This is the explanation for medium question 95."
-      },
-      {
-        "id": "DATA_MEDIUM_096",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Database Design for better results? Question #96",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_097",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Database Design compare to alternative approaches? Question #97",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 97",
-          "Option B for medium question 97",
-          "Option C for medium question 97",
-          "Option D for medium question 97"
-        ],
-        "correct_answer": "Option B for medium question 97",
-        "explanation": "This is the explanation for medium question 97."
-      },
-      {
-        "id": "DATA_MEDIUM_098",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Database Design? Question #98",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_MEDIUM_099",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Database Design for better results? Question #99",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 99",
-          "Option B for medium question 99",
-          "Option C for medium question 99",
-          "Option D for medium question 99"
-        ],
-        "correct_answer": "Option B for medium question 99",
-        "explanation": "This is the explanation for medium question 99."
-      },
-      {
-        "id": "DATA_MEDIUM_100",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Database Design in a real-world scenario? Question #100",
-        "keywords": [
-          "database design",
-          "intermediate",
-          "application"
+          "Applying one rigid template regardless of context",
+          "Memorizing buzzwords without applying them to real workflows",
+          "Avoiding feedback so work appears complete faster",
+          "Fluency with normalization vs intentional denormalization, indexing strategies, and partitioning and proactive handling of edge cases"
+        ],
+        "correct_answer": "Fluency with normalization vs intentional denormalization, indexing strategies, and partitioning and proactive handling of edge cases",
+        "explanation": "Intermediate practitioners apply normalization vs intentional denormalization, indexing strategies, and partitioning thoughtfully to handle real-world edge cases.",
+        "keywords": [
+          "database_design",
+          "proficiency"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -3409,1401 +414,202 @@
     ],
     "advanced": [
       {
-        "id": "DATA_ADVANCED_001",
-        "type": "open",
+        "id": "TECH_DATABASE_DESIGN_ADV_01",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Database Design and their trade-offs. Question #1",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_002",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Database Design technology. Question #2",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_003",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Database Design implementations. Question #3",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_004",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Database Design in an organization. Question #4",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_005",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Database Design in high-volume applications. Question #5",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_006",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Database Design implementations. Question #6",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_007",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Database Design implementations. Question #7",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_008",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Database Design implementations. Question #8",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_009",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Database Design implementations. Question #9",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_010",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Database Design and their trade-offs. Question #10",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_011",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Database Design in an organization. Question #11",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_012",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Database Design implementations. Question #12",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_013",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Database Design in enterprise environments. Question #13",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_014",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Database Design contributes to organizational success in complex scenarios. Question #14",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_015",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Database Design in enterprise environments. Question #15",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_016",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Database Design in high-volume applications. Question #16",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_017",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Database Design in an organization. Question #17",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_018",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Database Design in high-volume applications. Question #18",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_019",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Database Design in production systems. Question #19",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_020",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Database Design and their trade-offs. Question #20",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_021",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Database Design in an organization. Question #21",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_022",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Database Design in high-volume applications. Question #22",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_023",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Database Design implementations. Question #23",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_024",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Database Design technology. Question #24",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_025",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Database Design and their trade-offs. Question #25",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_026",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Database Design. Question #26",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_027",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Database Design in an organization. Question #27",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_028",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Database Design in enterprise environments. Question #28",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_029",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Database Design in production systems. Question #29",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_030",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Database Design and related technologies. Question #30",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_031",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Database Design contributes to organizational success in complex scenarios. Question #31",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_032",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Database Design technology. Question #32",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_033",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Database Design in enterprise environments. Question #33",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_034",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Database Design and related technologies. Question #34",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_035",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Database Design in high-volume applications. Question #35",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_036",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Database Design in high-volume applications. Question #36",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_037",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Database Design technology. Question #37",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_038",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Database Design and related technologies. Question #38",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_039",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Database Design in production systems. Question #39",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_040",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Database Design technology. Question #40",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_041",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Database Design and related technologies. Question #41",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_042",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Database Design technology. Question #42",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_043",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Database Design contributes to organizational success in complex scenarios. Question #43",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_044",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Database Design in high-volume applications. Question #44",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_045",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Database Design in an organization. Question #45",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_046",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Database Design. Question #46",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_047",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Database Design in production systems. Question #47",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_048",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Database Design in an organization. Question #48",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_049",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Database Design in an organization. Question #49",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_050",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Database Design in an organization. Question #50",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_051",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Database Design in enterprise environments. Question #51",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_052",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Database Design in an organization. Question #52",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_053",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Database Design technology. Question #53",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_054",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Database Design in high-volume applications. Question #54",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_055",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Database Design and related technologies. Question #55",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_056",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Database Design in enterprise environments. Question #56",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_057",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Database Design technology. Question #57",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_058",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Database Design and related technologies. Question #58",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_059",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Database Design and their trade-offs. Question #59",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_060",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Database Design in high-volume applications. Question #60",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_061",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Database Design in an organization. Question #61",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_062",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Database Design in production systems. Question #62",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_063",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Database Design in an organization. Question #63",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_064",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Database Design implementations. Question #64",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_065",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Database Design and related technologies. Question #65",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_066",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Database Design in an organization. Question #66",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_067",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Database Design contributes to organizational success in complex scenarios. Question #67",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_068",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Database Design in production systems. Question #68",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_069",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Database Design in high-volume applications. Question #69",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_070",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Database Design. Question #70",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_071",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Database Design contributes to organizational success in complex scenarios. Question #71",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_072",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Database Design in high-volume applications. Question #72",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_073",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Database Design and their trade-offs. Question #73",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_074",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Database Design contributes to organizational success in complex scenarios. Question #74",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_075",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Database Design. Question #75",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_076",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Database Design. Question #76",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_077",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Database Design in enterprise environments. Question #77",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_078",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Database Design and related technologies. Question #78",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_079",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Database Design in an organization. Question #79",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_080",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Database Design in enterprise environments. Question #80",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_081",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Database Design in high-volume applications. Question #81",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which complex challenge is characteristic of senior-level Database Design?",
+        "options": [
+          "Optimizing extract refreshes and complex fixed/include/exclude lod performance",
+          "Designing sharded or multi-tenant schemas while preserving consistency and query performance",
+          "Avoiding misleading truncated axes, overplotting, and dual-axis distortion",
+          "Balancing deployment frequency with low change-failure rate and fast mttr"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_082",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Database Design. Question #82",
+        "correct_answer": "Designing sharded or multi-tenant schemas while preserving consistency and query performance",
+        "explanation": "At an advanced level, Database Design involves resolving designing sharded or multi-tenant schemas while preserving consistency and query performance.",
         "keywords": [
-          "database design",
+          "database_design",
           "advanced",
-          "strategic",
-          "complex"
+          "challenge"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_ADVANCED_083",
-        "type": "open",
+        "id": "TECH_DATABASE_DESIGN_ADV_02",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Assess the security implications of using Database Design in production systems. Question #83",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When confronted with designing sharded or multi-tenant schemas while preserving consistency and query performance in Database Design, what is the strongest architectural or strategic response?",
+        "options": [
+          "Add unmonitored complexity without clear ownership",
+          "Address root causes systematically using normalizing core transactional tables to 3NF before selective denormalization and verify via query latency and storage efficiency",
+          "Apply temporary surface patches without measuring downstream effects",
+          "Ignore the warning signs until a major failure forces an emergency halt"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_084",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Database Design and related technologies. Question #84",
+        "correct_answer": "Address root causes systematically using normalizing core transactional tables to 3NF before selective denormalization and verify via query latency and storage efficiency",
+        "explanation": "Senior execution resolves designing sharded or multi-tenant schemas while preserving consistency and query performance at the root while measuring query latency and storage efficiency.",
         "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
+          "database_design",
+          "strategy"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_ADVANCED_085",
-        "type": "open",
+        "id": "TECH_DATABASE_DESIGN_ADV_03",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Database Design implementations. Question #85",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "How does designing sharded or multi-tenant schemas while preserving consistency and query performance impact overall outcomes if left unaddressed in Database Design?",
+        "options": [
+          "It only affects cosmetic details with zero operational risk",
+          "It degrades query latency and storage efficiency and undermines structuring schemas for data integrity, low redundancy, and fast queries",
+          "It simplifies maintenance by removing guardrails",
+          "It automatically improves reliability over time"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_086",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Database Design in high-volume applications. Question #86",
+        "correct_answer": "It degrades query latency and storage efficiency and undermines structuring schemas for data integrity, low redundancy, and fast queries",
+        "explanation": "Unresolved designing sharded or multi-tenant schemas while preserving consistency and query performance directly harms query latency and storage efficiency and compromises structuring schemas for data integrity, low redundancy, and fast queries.",
         "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
+          "database_design",
+          "risk"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_ADVANCED_087",
-        "type": "open",
+        "id": "TECH_DATABASE_DESIGN_ADV_04",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Database Design in enterprise environments. Question #87",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "In high-stakes environments, how should a lead practitioner govern Database Design?",
+        "options": [
+          "Eliminate retrospectives to save meeting time",
+          "Mandate manual sign-offs for every minor change without automation",
+          "Optimize exclusively for short-term speed regardless of failure risk",
+          "Establish measurable guardrails around query latency and storage efficiency and audit normalizing core transactional tables to 3NF before selective denormalization"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_088",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Database Design in enterprise environments. Question #88",
+        "correct_answer": "Establish measurable guardrails around query latency and storage efficiency and audit normalizing core transactional tables to 3NF before selective denormalization",
+        "explanation": "Strong governance pairs normalizing core transactional tables to 3NF before selective denormalization with continuous tracking of query latency and storage efficiency.",
         "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
+          "database_design",
+          "governance"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_ADVANCED_089",
-        "type": "open",
+        "id": "TECH_DATABASE_DESIGN_ADV_05",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Describe how Database Design contributes to organizational success in complex scenarios. Question #89",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which advanced integration pattern elevates Database Design across an organization?",
+        "options": [
+          "Siloing {name} knowledge with a single individual",
+          "Combining normalization vs intentional denormalization, indexing strategies, and partitioning with automated feedback loops on query latency and storage efficiency",
+          "Replacing structured standards with ad-hoc tribal knowledge",
+          "Deferring all quality checks until after customer impact"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_090",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Database Design in an organization. Question #90",
+        "correct_answer": "Combining normalization vs intentional denormalization, indexing strategies, and partitioning with automated feedback loops on query latency and storage efficiency",
+        "explanation": "High-maturity organizations connect normalization vs intentional denormalization, indexing strategies, and partitioning to continuous query latency and storage efficiency feedback.",
         "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
+          "database_design",
+          "maturity"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_ADVANCED_091",
-        "type": "open",
+        "id": "TECH_DATABASE_DESIGN_ADV_06",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Database Design in an organization. Question #91",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When mentoring a team on Database Design, which principle should you emphasize most?",
+        "options": [
+          "Avoiding cross-functional reviews to move faster",
+          "Treating symptoms quickly instead of investigating root causes",
+          "Normalizing core transactional tables to 3nf before selective denormalization as the safeguard against designing sharded or multi-tenant schemas while preserving consistency and query performance",
+          "Never questioning legacy conventions even when requirements change"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_092",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Database Design in enterprise environments. Question #92",
+        "correct_answer": "Normalizing core transactional tables to 3nf before selective denormalization as the safeguard against designing sharded or multi-tenant schemas while preserving consistency and query performance",
+        "explanation": "Emphasizing normalizing core transactional tables to 3NF before selective denormalization equips teams to prevent designing sharded or multi-tenant schemas while preserving consistency and query performance.",
         "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
+          "database_design",
+          "mentoring"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_ADVANCED_093",
-        "type": "open",
+        "id": "TECH_DATABASE_DESIGN_ADV_07",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Database Design in high-volume applications. Question #93",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "If two senior proposals for Database Design conflict, how should you decide between them?",
+        "options": [
+          "Choose the newest trend without checking fit or risk",
+          "Evaluate both objectively against query latency and storage efficiency, risks of designing sharded or multi-tenant schemas while preserving consistency and query performance, and structuring schemas for data integrity, low redundancy, and fast queries",
+          "Select whichever proposal has the longest slide deck",
+          "Avoid deciding and run both incompatible approaches simultaneously"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_094",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Database Design implementations. Question #94",
+        "correct_answer": "Evaluate both objectively against query latency and storage efficiency, risks of designing sharded or multi-tenant schemas while preserving consistency and query performance, and structuring schemas for data integrity, low redundancy, and fast queries",
+        "explanation": "Objective evaluation weighs query latency and storage efficiency, designing sharded or multi-tenant schemas while preserving consistency and query performance risk, and alignment with structuring schemas for data integrity, low redundancy, and fast queries.",
         "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
+          "database_design",
+          "decision-making"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_ADVANCED_095",
-        "type": "open",
+        "id": "TECH_DATABASE_DESIGN_ADV_08",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Database Design in enterprise environments. Question #95",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "What is the subtle risk of over-engineering Database Design?",
+        "options": [
+          "Achieving excessively clear documentation for new team members",
+          "Making workflows too simple and easy to maintain",
+          "Introducing unnecessary friction while failing to improve query latency and storage efficiency or structuring schemas for data integrity, low redundancy, and fast queries",
+          "Reducing error rates faster than planned"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_096",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Database Design in production systems. Question #96",
+        "correct_answer": "Introducing unnecessary friction while failing to improve query latency and storage efficiency or structuring schemas for data integrity, low redundancy, and fast queries",
+        "explanation": "Over-engineering adds complexity without proportional gains in query latency and storage efficiency or structuring schemas for data integrity, low redundancy, and fast queries.",
         "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
+          "database_design",
+          "over-engineering"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_ADVANCED_097",
-        "type": "open",
+        "id": "TECH_DATABASE_DESIGN_ADV_09",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Database Design implementations. Question #97",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "After an incident involving designing sharded or multi-tenant schemas while preserving consistency and query performance in Database Design, what should happen next?",
+        "options": [
+          "Hide the incident metrics so dashboards look unchanged",
+          "Stop using {tools} altogether without a replacement plan",
+          "Conduct a blameless root-cause review and strengthen normalizing core transactional tables to 3NF before selective denormalization",
+          "Blame a single contributor without improving the underlying workflow"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_098",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Database Design. Question #98",
+        "correct_answer": "Conduct a blameless root-cause review and strengthen normalizing core transactional tables to 3NF before selective denormalization",
+        "explanation": "Blameless postmortems turn designing sharded or multi-tenant schemas while preserving consistency and query performance incidents into durable improvements in normalizing core transactional tables to 3NF before selective denormalization.",
         "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
+          "database_design",
+          "postmortem"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DATA_ADVANCED_099",
-        "type": "open",
+        "id": "TECH_DATABASE_DESIGN_ADV_10",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Explain the complex interactions between Database Design and related technologies. Question #99",
-        "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which outcome best demonstrates senior mastery of Database Design?",
+        "options": [
+          "Requiring constant heroic firefighting to keep basic workflows alive",
+          "Delivering one-off results that cannot be repeated by the rest of the team",
+          "Sustaining high query latency and storage efficiency at scale while proactively preventing designing sharded or multi-tenant schemas while preserving consistency and query performance",
+          "Ignoring evolving requirements once initial setup is finished"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DATA_ADVANCED_100",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Database Design contributes to organizational success in complex scenarios. Question #100",
+        "correct_answer": "Sustaining high query latency and storage efficiency at scale while proactively preventing designing sharded or multi-tenant schemas while preserving consistency and query performance",
+        "explanation": "Senior mastery means repeatable excellence in query latency and storage efficiency and resilience against designing sharded or multi-tenant schemas while preserving consistency and query performance.",
         "keywords": [
-          "database design",
-          "advanced",
-          "strategic",
-          "complex"
+          "database_design",
+          "senior-mastery"
         ],
         "track": "technical",
         "round_type": "mcq"

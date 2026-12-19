@@ -1,296 +1,619 @@
 {
-  "skill_metadata": {
-    "skill_id": "react_extended",
-    "skill_name": "React",
-    "category": "Technical",
-    "total_questions": 350,
-    "difficulty_distribution": {
-      "easy": 150,
-      "medium": 120,
-      "hard": 80
-    },
-    "question_types": ["MCQ", "CODING"]
-  },
-  "questions": [
-    {
-      "question_id": "REACTQ001",
-      "question_type": "MCQ",
-      "difficulty": "easy",
-      "question_text": "What is React?",
-      "options": [
-        "A JavaScript framework",
-        "A JavaScript library for building user interfaces",
-        "A database management system",
-        "A web server"
-      ],
-      "correct_answer": "A JavaScript library for building user interfaces",
-      "explanation": "React is a JavaScript library developed by Facebook for building user interfaces."
-    },
-    {
-      "question_id": "REACTQ002",
-      "question_type": "MCQ",
-      "difficulty": "easy",
-      "question_text": "Which method is used to render a React element to the DOM?",
-      "options": [
-        "react.render()",
-        "ReactDOM.render()",
-        "element.render()",
-        "component.render()"
-      ],
-      "correct_answer": "ReactDOM.render()",
-      "explanation": "ReactDOM.render() is used to render React elements to the DOM."
-    },
-    {
-      "question_id": "REACTQ003",
-      "question_type": "MCQ",
-      "difficulty": "easy",
-      "question_text": "What is JSX?",
-      "options": [
-        "A JavaScript extension that allows HTML in JavaScript",
-        "A JavaScript framework",
-        "A database query language",
-        "A CSS preprocessor"
-      ],
-      "correct_answer": "A JavaScript extension that allows HTML in JavaScript",
-      "explanation": "JSX is a syntax extension for JavaScript that allows writing HTML-like code in JavaScript."
-    },
-    {
-      "question_id": "REACTQ004",
-      "question_type": "MCQ",
-      "difficulty": "easy",
-      "question_text": "How do you write a comment in JSX?",
-      "options": [
-        "// Comment",
-        "/* Comment */",
-        "{/* Comment */}",
-        "<!-- Comment -->"
-      ],
-      "correct_answer": "{/* Comment */}",
-      "explanation": "In JSX, JavaScript expressions including comments are wrapped in curly braces."
-    },
-    {
-      "question_id": "REACTQ005",
-      "question_type": "MCQ",
-      "difficulty": "easy",
-      "question_text": "What is the correct way to create a React component?",
-      "options": [
-        "function MyComponent() { return <div>Hello</div>; }",
-        "class MyComponent extends React.Component { render() { return <div>Hello</div>; } }",
-        "Both function and class components are valid",
-        "React.component('MyComponent', () => <div>Hello</div>)"
-      ],
-      "correct_answer": "Both function and class components are valid",
-      "explanation": "React supports both functional and class-based components."
-    },
-    {
-      "question_id": "REACTQ006",
-      "question_type": "MCQ",
-      "difficulty": "easy",
-      "question_text": "What is the purpose of 'props' in React?",
-      "options": [
-        "To manage component state",
-        "To pass data from parent to child components",
-        "To handle events",
-        "To access the DOM"
-      ],
-      "correct_answer": "To pass data from parent to child components",
-      "explanation": "Props (short for properties) are used to pass data from parent to child components."
-    },
-    {
-      "question_id": "REACTQ007",
-      "question_type": "MCQ",
-      "difficulty": "easy",
-      "question_text": "How do you update state in a React class component?",
-      "options": [
-        "this.state = newValue",
-        "this.setState({key: value})",
-        "this.updateState({key: value})",
-        "state.key = value"
-      ],
-      "correct_answer": "this.setState({key: value})",
-      "explanation": "In class components, state is updated using the setState method."
-    },
-    {
-      "question_id": "REACTQ008",
-      "question_type": "MCQ",
-      "difficulty": "easy",
-      "question_text": "What is the virtual DOM in React?",
-      "options": [
-        "A lightweight representation of the actual DOM",
-        "A complete copy of the HTML document",
-        "A CSS styling system",
-        "A database for React components"
-      ],
-      "correct_answer": "A lightweight representation of the actual DOM",
-      "explanation": "The virtual DOM is React's lightweight copy of the actual DOM that improves performance."
-    },
-    {
-      "question_id": "REACTQ009",
-      "question_type": "MCQ",
-      "difficulty": "easy",
-      "question_text": "Which hook is used to manage state in functional components?",
-      "options": [
-        "useEffect",
-        "useContext",
-        "useState",
-        "useReducer"
-      ],
-      "correct_answer": "useState",
-      "explanation": "The useState hook is used to add state to functional components."
-    },
-    {
-      "question_id": "REACTQ010",
-      "question_type": "MCQ",
-      "difficulty": "easy",
-      "question_text": "What is the purpose of 'key' prop in React lists?",
-      "options": [
-        "To style list items",
-        "To identify elements uniquely for efficient updates",
-        "To add event handlers",
-        "To store data in the list"
-      ],
-      "correct_answer": "To identify elements uniquely for efficient updates",
-      "explanation": "Keys help React identify which items have changed, are added, or are removed."
-    },
-    {
-      "question_id": "REACTQ011",
-      "question_type": "MCQ",
-      "difficulty": "medium",
-      "question_text": "What is the correct way to bind event handlers in React class components?",
-      "options": [
-        "Using arrow functions in render",
-        "Binding in constructor",
-        "Using class properties with arrow functions",
-        "All of the above"
-      ],
-      "correct_answer": "All of the above",
-      "explanation": "Event handlers can be bound using any of these approaches in class components."
-    },
-    {
-      "question_id": "REACTQ012",
-      "question_type": "MCQ",
-      "difficulty": "medium",
-      "question_text": "What is the useEffect hook used for?",
-      "options": [
-        "To manage state",
-        "To perform side effects in functional components",
-        "To create components",
-        "To handle events"
-      ],
-      "correct_answer": "To perform side effects in functional components",
-      "explanation": "useEffect is used to handle side effects like data fetching, subscriptions, etc."
-    },
-    {
-      "question_id": "REACTQ013",
-      "question_type": "MCQ",
-      "difficulty": "medium",
-      "question_text": "What is the difference between controlled and uncontrolled components?",
-      "options": [
-        "Controlled components use refs, uncontrolled use state",
-        "Controlled components store data in state, uncontrolled use refs",
-        "There is no difference",
-        "Controlled components are faster"
-      ],
-      "correct_answer": "Controlled components store data in state, uncontrolled use refs",
-      "explanation": "Controlled components have their data controlled by React state, uncontrolled by DOM."
-    },
-    {
-      "question_id": "REACTQ014",
-      "question_type": "MCQ",
-      "difficulty": "medium",
-      "question_text": "What is the purpose of React Context?",
-      "options": [
-        "To manage global state",
-        "To pass data through component tree without props drilling",
-        "To handle events",
-        "To style components"
-      ],
-      "correct_answer": "To pass data through component tree without props drilling",
-      "explanation": "Context provides a way to share values between components without passing props."
-    },
-    {
-      "question_id": "REACTQ015",
-      "question_type": "MCQ",
-      "difficulty": "medium",
-      "question_text": "What is the correct syntax for conditional rendering in React?",
-      "options": [
-        "{condition && <Component />}",
-        "{condition ? <Component /> : <OtherComponent />}",
-        "Both && and ternary operator",
-        "None of the above"
-      ],
-      "correct_answer": "Both && and ternary operator",
-      "explanation": "React supports multiple approaches for conditional rendering."
-    },
-    {
-      "question_id": "REACTQ016",
-      "question_type": "MCQ",
-      "difficulty": "medium",
-      "question_text": "What is the purpose of React.memo()?",
-      "options": [
-        "To memoize component calculations",
-        "To prevent unnecessary re-renders",
-        "To manage state",
-        "To handle events"
-      ],
-      "correct_answer": "To prevent unnecessary re-renders",
-      "explanation": "React.memo() is a higher-order component that prevents re-renders if props haven't changed."
-    },
-    {
-      "question_id": "REACTQ017",
-      "question_type": "MCQ",
-      "difficulty": "medium",
-      "question_text": "What is the useReducer hook used for?",
-      "options": [
-        "To manage simple state",
-        "To manage complex state with multiple sub-values",
-        "To handle side effects",
-        "To create context"
-      ],
-      "correct_answer": "To manage complex state with multiple sub-values",
-      "explanation": "useReducer is used for complex state logic that involves multiple sub-values."
-    },
-    {
-      "question_id": "REACTQ018",
-      "question_type": "MCQ",
-      "difficulty": "medium",
-      "question_text": "What is the purpose of the useCallback hook?",
-      "options": [
-        "To memoize functions",
-        "To memoize values",
-        "To handle effects",
-        "To manage state"
-      ],
-      "correct_answer": "To memoize functions",
-      "explanation": "useCallback returns a memoized callback that only changes when dependencies change."
-    },
-    {
-      "question_id": "REACTQ019",
-      "question_type": "MCQ",
-      "difficulty": "medium",
-      "question_text": "What is the purpose of the useMemo hook?",
-      "options": [
-        "To memoize functions",
-        "To memoize computed values",
-        "To handle effects",
-        "To manage state"
-      ],
-      "correct_answer": "To memoize computed values",
-      "explanation": "useMemo returns a memoized value that only recalculates when dependencies change."
-    },
-    {
-      "question_id": "REACTQ020",
-      "question_type": "MCQ",
-      "difficulty": "medium",
-      "question_text": "What is the correct way to handle forms in React?",
-      "options": [
-        "Using controlled components with state",
-        "Using refs to access form data",
-        "Using uncontrolled components",
-        "All of the above are valid approaches"
-      ],
-      "correct_answer": "All of the above are valid approaches",
-      "explanation": "React supports multiple approaches for form handling depending on the use case."
-    }
-  ]
+  "skill_name": "React",
+  "skill_id": "react",
+  "track": "technical",
+  "description": "Technical assessment questions for React",
+  "questions": {
+    "easy": [
+      {
+        "id": "TECH_REACT_EASY_01",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the primary purpose of React?",
+        "options": [
+          "Ensuring web interfaces adapt seamlessly across mobile, tablet, and desktop screens",
+          "Tracking source code changes, branching, merging, and collaborating safely",
+          "Modeling and automating organizational workflows inside enterprise software",
+          "Building component-based interactive single-page user interfaces"
+        ],
+        "correct_answer": "Building component-based interactive single-page user interfaces",
+        "explanation": "React focuses on building component-based interactive single-page user interfaces.",
+        "keywords": [
+          "react",
+          "fundamentals",
+          "purpose"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_REACT_EASY_02",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which tools, elements, or concepts are most directly associated with React?",
+        "options": [
+          "HTTP/event triggers, stateless handlers, and auto-scaling",
+          "Terminal/zsh, FileVault, Gatekeeper, and MDM",
+          "Vendor Management, Supplies, Facilities, and Budgets",
+          "JSX, Hooks (useState, useEffect), and Virtual DOM"
+        ],
+        "correct_answer": "JSX, Hooks (useState, useEffect), and Virtual DOM",
+        "explanation": "React commonly relies on JSX, Hooks (useState, useEffect), and Virtual DOM.",
+        "keywords": [
+          "react",
+          "tools",
+          "basics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_REACT_EASY_03",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which foundational concept is central to understanding React?",
+        "options": [
+          "Unidirectional data flow from parent props to reusable ui components",
+          "Managing inputs, transformations, quality checks, and capacity constraints",
+          "Distinguishing rpo (acceptable data loss) from rto (acceptable downtime)",
+          "Subscriptions, resource groups, and role-based access control (rbac)"
+        ],
+        "correct_answer": "Unidirectional data flow from parent props to reusable ui components",
+        "explanation": "A core foundation of React is unidirectional data flow from parent props to reusable UI components.",
+        "keywords": [
+          "react",
+          "core",
+          "concept"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_REACT_EASY_04",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which practice is recommended as a standard best practice in React?",
+        "options": [
+          "Testing control loops in simulation (gazebo) before deploying to physical hardware",
+          "Using approved verb-noun naming and -whatif before destructive commands",
+          "Using semantic tags instead of generic divs for accessibility and seo",
+          "Keeping components pure and lifting shared state cleanly"
+        ],
+        "correct_answer": "Keeping components pure and lifting shared state cleanly",
+        "explanation": "In React, keeping components pure and lifting shared state cleanly helps ensure consistent, reliable outcomes.",
+        "keywords": [
+          "react",
+          "best-practice"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_REACT_EASY_05",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which metric or standard is commonly tracked to evaluate success in React?",
+        "options": [
+          "Component render time and core web vitals",
+          "Instance availability and cpu utilization",
+          "Tunnel uptime and throughput",
+          "Mean time to contain (mttc)"
+        ],
+        "correct_answer": "Component render time and core web vitals",
+        "explanation": "Component render time and core web vitals is a standard indicator used to assess React.",
+        "keywords": [
+          "react",
+          "metrics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_REACT_EASY_06",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "When starting a task involving React, what should you prioritize first?",
+        "options": [
+          "Skipping validation and ignoring component render time and Core Web Vitals",
+          "Understanding unidirectional data flow from parent props to reusable UI components and applying keeping components pure and lifting shared state cleanly",
+          "Replacing JSX, Hooks (useState, useEffect), and Virtual DOM with unverified manual guesswork",
+          "Applying random changes without checking requirements or inputs"
+        ],
+        "correct_answer": "Understanding unidirectional data flow from parent props to reusable UI components and applying keeping components pure and lifting shared state cleanly",
+        "explanation": "Effective work in React starts with understanding unidirectional data flow from parent props to reusable UI components and following keeping components pure and lifting shared state cleanly.",
+        "keywords": [
+          "react",
+          "getting-started"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_REACT_EASY_07",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "In a team setting, why is React valuable?",
+        "options": [
+          "It replaces all testing, verification, and peer review",
+          "It guarantees zero planning is ever required on a project",
+          "It directly supports building component-based interactive single-page user interfaces",
+          "It eliminates the need for any communication or documentation"
+        ],
+        "correct_answer": "It directly supports building component-based interactive single-page user interfaces",
+        "explanation": "Teams rely on React specifically because it enables building component-based interactive single-page user interfaces.",
+        "keywords": [
+          "react",
+          "team-value"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_REACT_EASY_08",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which statement accurately describes a basic building block of React?",
+        "options": [
+          "It avoids JSX, Hooks (useState, useEffect), and Virtual DOM completely in favor of undocumented shortcuts",
+          "It operates without any structured rules, inputs, or feedback",
+          "It combines JSX, Hooks (useState, useEffect), and Virtual DOM to achieve building component-based interactive single-page user interfaces",
+          "It is only useful when component render time and Core Web Vitals is completely ignored"
+        ],
+        "correct_answer": "It combines JSX, Hooks (useState, useEffect), and Virtual DOM to achieve building component-based interactive single-page user interfaces",
+        "explanation": "React uses JSX, Hooks (useState, useEffect), and Virtual DOM in a structured way to achieve building component-based interactive single-page user interfaces.",
+        "keywords": [
+          "react",
+          "building-blocks"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_REACT_EASY_09",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What indicates a healthy baseline implementation of React?",
+        "options": [
+          "Frequent ad-hoc fixes without tracking root causes",
+          "Bypassing quality checks to rush initial delivery",
+          "Consistent use of keeping components pure and lifting shared state cleanly with positive component render time and Core Web Vitals",
+          "Leaving configurations and expectations undocumented"
+        ],
+        "correct_answer": "Consistent use of keeping components pure and lifting shared state cleanly with positive component render time and Core Web Vitals",
+        "explanation": "A strong baseline in React demonstrates keeping components pure and lifting shared state cleanly and healthy component render time and Core Web Vitals.",
+        "keywords": [
+          "react",
+          "baseline"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_REACT_EASY_10",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which of the following would be considered a common beginner mistake in React?",
+        "options": [
+          "Neglecting unidirectional data flow from parent props to reusable UI components and failing to apply keeping components pure and lifting shared state cleanly",
+          "Aligning deliverables with building component-based interactive single-page user interfaces",
+          "Carefully utilizing JSX, Hooks (useState, useEffect), and Virtual DOM according to established standards",
+          "Monitoring component render time and Core Web Vitals to confirm outcomes"
+        ],
+        "correct_answer": "Neglecting unidirectional data flow from parent props to reusable UI components and failing to apply keeping components pure and lifting shared state cleanly",
+        "explanation": "Beginners often overlook unidirectional data flow from parent props to reusable UI components or skip keeping components pure and lifting shared state cleanly, causing preventable errors.",
+        "keywords": [
+          "react",
+          "mistakes"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ],
+    "medium": [
+      {
+        "id": "TECH_REACT_MED_01",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which intermediate technique or mechanism is essential for effective React?",
+        "options": [
+          "Role-based approvals, audit trails, and automated accounting postings",
+          "Boundary value analysis, state transition tables, and requirement traceability",
+          "Managing state, memoization (usememo/usecallback), and custom hooks",
+          "Normalizing log schemas, building correlation alerts, and investigating timelines"
+        ],
+        "correct_answer": "Managing state, memoization (usememo/usecallback), and custom hooks",
+        "explanation": "At an intermediate level, React requires mastering managing state, memoization (useMemo/useCallback), and custom hooks.",
+        "keywords": [
+          "react",
+          "intermediate",
+          "technique"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_REACT_MED_02",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "When applying React to a real project, how does managing state help?",
+        "options": [
+          "It improves reliability and supports building component-based interactive single-page user interfaces",
+          "It prevents other team members from reviewing your work",
+          "It intentionally increases complexity with no measurable benefit",
+          "It removes the need to measure component render time and Core Web Vitals"
+        ],
+        "correct_answer": "It improves reliability and supports building component-based interactive single-page user interfaces",
+        "explanation": "Using managing state strengthens execution and directly supports building component-based interactive single-page user interfaces.",
+        "keywords": [
+          "react",
+          "application"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_REACT_MED_03",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "If quality drops during a React workflow, what is the most effective diagnostic step?",
+        "options": [
+          "Proceed to final delivery without investigating the cause",
+          "Review how JSX, Hooks (useState, useEffect), and Virtual DOM are applied and verify component render time and Core Web Vitals",
+          "Ignore edge cases since they rarely occur in testing",
+          "Disable logging and metrics to speed up execution"
+        ],
+        "correct_answer": "Review how JSX, Hooks (useState, useEffect), and Virtual DOM are applied and verify component render time and Core Web Vitals",
+        "explanation": "Checking JSX, Hooks (useState, useEffect), and Virtual DOM usage and component render time and Core Web Vitals quickly isolates where React is failing.",
+        "keywords": [
+          "react",
+          "diagnostics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_REACT_MED_04",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "How do JSX, Hooks (useState, useEffect), and Virtual DOM relate to managing state in React?",
+        "options": [
+          "Neither has any impact on project outcomes",
+          "JSX, Hooks (useState, useEffect), and Virtual DOM only apply after managing state is removed",
+          "They are mutually exclusive and cannot be used together",
+          "JSX, Hooks (useState, useEffect), and Virtual DOM provide the concrete foundation for executing managing state"
+        ],
+        "correct_answer": "JSX, Hooks (useState, useEffect), and Virtual DOM provide the concrete foundation for executing managing state",
+        "explanation": "Practitioners use JSX, Hooks (useState, useEffect), and Virtual DOM to implement managing state effectively.",
+        "keywords": [
+          "react",
+          "integration"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_REACT_MED_05",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which approach best prevents recurring mistakes in React?",
+        "options": [
+          "Skipping peer review whenever timelines are tight",
+          "Making undocumented changes directly in final deliverables",
+          "Relying solely on memory during high-pressure deadlines",
+          "Standardizing keeping components pure and lifting shared state cleanly and tracking component render time and Core Web Vitals consistently"
+        ],
+        "correct_answer": "Standardizing keeping components pure and lifting shared state cleanly and tracking component render time and Core Web Vitals consistently",
+        "explanation": "Consistent keeping components pure and lifting shared state cleanly paired with component render time and Core Web Vitals tracking prevents repeat defects.",
+        "keywords": [
+          "react",
+          "quality"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_REACT_MED_06",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which scenario shows proper intermediate mastery of React?",
+        "options": [
+          "Applying managing state, memoization (useMemo/useCallback), and custom hooks while upholding keeping components pure and lifting shared state cleanly",
+          "Copying unverified templates without adapting them to requirements",
+          "Optimizing vanity outputs while ignoring core stakeholder needs",
+          "Working in isolation without validating assumptions"
+        ],
+        "correct_answer": "Applying managing state, memoization (useMemo/useCallback), and custom hooks while upholding keeping components pure and lifting shared state cleanly",
+        "explanation": "Intermediate proficiency combines managing state, memoization (useMemo/useCallback), and custom hooks with keeping components pure and lifting shared state cleanly.",
+        "keywords": [
+          "react",
+          "mastery"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_REACT_MED_07",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "When scaling React across a growing team, what becomes most critical?",
+        "options": [
+          "Removing all automated or peer verification steps",
+          "Clear standards around unidirectional data flow from parent props to reusable UI components and keeping components pure and lifting shared state cleanly",
+          "Allowing every team member to invent incompatible conventions",
+          "Hiding {metric} results from contributors"
+        ],
+        "correct_answer": "Clear standards around unidirectional data flow from parent props to reusable UI components and keeping components pure and lifting shared state cleanly",
+        "explanation": "Scaling React depends on shared standards for unidirectional data flow from parent props to reusable UI components and keeping components pure and lifting shared state cleanly.",
+        "keywords": [
+          "react",
+          "scaling"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_REACT_MED_08",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "During a review of React deliverables, which question is most important to ask?",
+        "options": [
+          "Does this satisfy keeping components pure and lifting shared state cleanly and measurably improve component render time and Core Web Vitals?",
+          "Which verification steps can be skipped permanently?",
+          "How can we avoid documenting the rationale behind key choices?",
+          "Can we ship this without checking edge cases or requirements?"
+        ],
+        "correct_answer": "Does this satisfy keeping components pure and lifting shared state cleanly and measurably improve component render time and Core Web Vitals?",
+        "explanation": "Effective reviews verify adherence to keeping components pure and lifting shared state cleanly and impact on component render time and Core Web Vitals.",
+        "keywords": [
+          "react",
+          "review"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_REACT_MED_09",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which trade-off must practitioners manage regularly in React?",
+        "options": [
+          "Choosing between accurate results and complete guesswork",
+          "Deciding whether to track any requirements at all",
+          "Balancing delivery speed against keeping components pure and lifting shared state cleanly and component render time and Core Web Vitals",
+          "Avoiding all collaboration with adjacent roles"
+        ],
+        "correct_answer": "Balancing delivery speed against keeping components pure and lifting shared state cleanly and component render time and Core Web Vitals",
+        "explanation": "Real-world React requires balancing speed with keeping components pure and lifting shared state cleanly and strong component render time and Core Web Vitals.",
+        "keywords": [
+          "react",
+          "tradeoffs"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_REACT_MED_10",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What distinguishes an intermediate React practitioner from a beginner?",
+        "options": [
+          "Applying one rigid template regardless of context",
+          "Avoiding feedback so work appears complete faster",
+          "Fluency with managing state, memoization (useMemo/useCallback), and custom hooks and proactive handling of edge cases",
+          "Memorizing buzzwords without applying them to real workflows"
+        ],
+        "correct_answer": "Fluency with managing state, memoization (useMemo/useCallback), and custom hooks and proactive handling of edge cases",
+        "explanation": "Intermediate practitioners apply managing state, memoization (useMemo/useCallback), and custom hooks thoughtfully to handle real-world edge cases.",
+        "keywords": [
+          "react",
+          "proficiency"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ],
+    "advanced": [
+      {
+        "id": "TECH_REACT_ADV_01",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "Which complex challenge is characteristic of senior-level React?",
+        "options": [
+          "Handling lighting/occlusion shifts and optimizing edge inference with onnx/tensorrt",
+          "Eliminating unnecessary re-renders, stale closures, and bundle bloat",
+          "Optimizing select queries inside loops (for all entries) and avoiding s/4hana deprecation issues",
+          "Handling late-arriving data, backfills, schema evolution, and pipeline observability"
+        ],
+        "correct_answer": "Eliminating unnecessary re-renders, stale closures, and bundle bloat",
+        "explanation": "At an advanced level, React involves resolving eliminating unnecessary re-renders, stale closures, and bundle bloat.",
+        "keywords": [
+          "react",
+          "advanced",
+          "challenge"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_REACT_ADV_02",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "When confronted with eliminating unnecessary re-renders, stale closures, and bundle bloat in React, what is the strongest architectural or strategic response?",
+        "options": [
+          "Apply temporary surface patches without measuring downstream effects",
+          "Address root causes systematically using keeping components pure and lifting shared state cleanly and verify via component render time and Core Web Vitals",
+          "Ignore the warning signs until a major failure forces an emergency halt",
+          "Add unmonitored complexity without clear ownership"
+        ],
+        "correct_answer": "Address root causes systematically using keeping components pure and lifting shared state cleanly and verify via component render time and Core Web Vitals",
+        "explanation": "Senior execution resolves eliminating unnecessary re-renders, stale closures, and bundle bloat at the root while measuring component render time and Core Web Vitals.",
+        "keywords": [
+          "react",
+          "strategy"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_REACT_ADV_03",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "How does eliminating unnecessary re-renders, stale closures, and bundle bloat impact overall outcomes if left unaddressed in React?",
+        "options": [
+          "It only affects cosmetic details with zero operational risk",
+          "It automatically improves reliability over time",
+          "It simplifies maintenance by removing guardrails",
+          "It degrades component render time and Core Web Vitals and undermines building component-based interactive single-page user interfaces"
+        ],
+        "correct_answer": "It degrades component render time and Core Web Vitals and undermines building component-based interactive single-page user interfaces",
+        "explanation": "Unresolved eliminating unnecessary re-renders, stale closures, and bundle bloat directly harms component render time and Core Web Vitals and compromises building component-based interactive single-page user interfaces.",
+        "keywords": [
+          "react",
+          "risk"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_REACT_ADV_04",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "In high-stakes environments, how should a lead practitioner govern React?",
+        "options": [
+          "Establish measurable guardrails around component render time and Core Web Vitals and audit keeping components pure and lifting shared state cleanly",
+          "Mandate manual sign-offs for every minor change without automation",
+          "Optimize exclusively for short-term speed regardless of failure risk",
+          "Eliminate retrospectives to save meeting time"
+        ],
+        "correct_answer": "Establish measurable guardrails around component render time and Core Web Vitals and audit keeping components pure and lifting shared state cleanly",
+        "explanation": "Strong governance pairs keeping components pure and lifting shared state cleanly with continuous tracking of component render time and Core Web Vitals.",
+        "keywords": [
+          "react",
+          "governance"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_REACT_ADV_05",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "Which advanced integration pattern elevates React across an organization?",
+        "options": [
+          "Combining managing state, memoization (useMemo/useCallback), and custom hooks with automated feedback loops on component render time and Core Web Vitals",
+          "Deferring all quality checks until after customer impact",
+          "Siloing {name} knowledge with a single individual",
+          "Replacing structured standards with ad-hoc tribal knowledge"
+        ],
+        "correct_answer": "Combining managing state, memoization (useMemo/useCallback), and custom hooks with automated feedback loops on component render time and Core Web Vitals",
+        "explanation": "High-maturity organizations connect managing state, memoization (useMemo/useCallback), and custom hooks to continuous component render time and Core Web Vitals feedback.",
+        "keywords": [
+          "react",
+          "maturity"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_REACT_ADV_06",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "When mentoring a team on React, which principle should you emphasize most?",
+        "options": [
+          "Treating symptoms quickly instead of investigating root causes",
+          "Keeping components pure and lifting shared state cleanly as the safeguard against eliminating unnecessary re-renders, stale closures, and bundle bloat",
+          "Never questioning legacy conventions even when requirements change",
+          "Avoiding cross-functional reviews to move faster"
+        ],
+        "correct_answer": "Keeping components pure and lifting shared state cleanly as the safeguard against eliminating unnecessary re-renders, stale closures, and bundle bloat",
+        "explanation": "Emphasizing keeping components pure and lifting shared state cleanly equips teams to prevent eliminating unnecessary re-renders, stale closures, and bundle bloat.",
+        "keywords": [
+          "react",
+          "mentoring"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_REACT_ADV_07",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "If two senior proposals for React conflict, how should you decide between them?",
+        "options": [
+          "Avoid deciding and run both incompatible approaches simultaneously",
+          "Evaluate both objectively against component render time and Core Web Vitals, risks of eliminating unnecessary re-renders, stale closures, and bundle bloat, and building component-based interactive single-page user interfaces",
+          "Select whichever proposal has the longest slide deck",
+          "Choose the newest trend without checking fit or risk"
+        ],
+        "correct_answer": "Evaluate both objectively against component render time and Core Web Vitals, risks of eliminating unnecessary re-renders, stale closures, and bundle bloat, and building component-based interactive single-page user interfaces",
+        "explanation": "Objective evaluation weighs component render time and Core Web Vitals, eliminating unnecessary re-renders, stale closures, and bundle bloat risk, and alignment with building component-based interactive single-page user interfaces.",
+        "keywords": [
+          "react",
+          "decision-making"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_REACT_ADV_08",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "What is the subtle risk of over-engineering React?",
+        "options": [
+          "Reducing error rates faster than planned",
+          "Achieving excessively clear documentation for new team members",
+          "Introducing unnecessary friction while failing to improve component render time and Core Web Vitals or building component-based interactive single-page user interfaces",
+          "Making workflows too simple and easy to maintain"
+        ],
+        "correct_answer": "Introducing unnecessary friction while failing to improve component render time and Core Web Vitals or building component-based interactive single-page user interfaces",
+        "explanation": "Over-engineering adds complexity without proportional gains in component render time and Core Web Vitals or building component-based interactive single-page user interfaces.",
+        "keywords": [
+          "react",
+          "over-engineering"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_REACT_ADV_09",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "After an incident involving eliminating unnecessary re-renders, stale closures, and bundle bloat in React, what should happen next?",
+        "options": [
+          "Conduct a blameless root-cause review and strengthen keeping components pure and lifting shared state cleanly",
+          "Stop using {tools} altogether without a replacement plan",
+          "Hide the incident metrics so dashboards look unchanged",
+          "Blame a single contributor without improving the underlying workflow"
+        ],
+        "correct_answer": "Conduct a blameless root-cause review and strengthen keeping components pure and lifting shared state cleanly",
+        "explanation": "Blameless postmortems turn eliminating unnecessary re-renders, stale closures, and bundle bloat incidents into durable improvements in keeping components pure and lifting shared state cleanly.",
+        "keywords": [
+          "react",
+          "postmortem"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_REACT_ADV_10",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "Which outcome best demonstrates senior mastery of React?",
+        "options": [
+          "Ignoring evolving requirements once initial setup is finished",
+          "Delivering one-off results that cannot be repeated by the rest of the team",
+          "Sustaining high component render time and Core Web Vitals at scale while proactively preventing eliminating unnecessary re-renders, stale closures, and bundle bloat",
+          "Requiring constant heroic firefighting to keep basic workflows alive"
+        ],
+        "correct_answer": "Sustaining high component render time and Core Web Vitals at scale while proactively preventing eliminating unnecessary re-renders, stale closures, and bundle bloat",
+        "explanation": "Senior mastery means repeatable excellence in component render time and Core Web Vitals and resilience against eliminating unnecessary re-renders, stale closures, and bundle bloat.",
+        "keywords": [
+          "react",
+          "senior-mastery"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ]
+  }
 }

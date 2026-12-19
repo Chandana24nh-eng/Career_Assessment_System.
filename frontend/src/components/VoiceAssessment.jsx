@@ -1,5 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { voiceRecordingService } from '../services/voiceRecording';
+const API_BASE_URL =
+  import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000/api';
 
 const VoiceAssessment = ({
   question,
@@ -120,7 +122,7 @@ const VoiceAssessment = ({
 
     try {
       // Send to backend for voice analysis
-      const response = await fetch('http://localhost:5000/api/voice/evaluate-answer', {
+      const response = await fetch(`${API_BASE_URL}/voice/evaluate-answer`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',

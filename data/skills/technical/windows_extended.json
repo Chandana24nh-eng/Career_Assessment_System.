@@ -1,0 +1,619 @@
+{
+  "skill_name": "Windows Administration",
+  "skill_id": "windows",
+  "track": "technical",
+  "description": "Technical assessment questions for Windows Administration",
+  "questions": {
+    "easy": [
+      {
+        "id": "TECH_WINDOWS_EASY_01",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the primary purpose of Windows Administration?",
+        "options": [
+          "Building resilient software immune to injection, broken auth, and data leaks",
+          "Structuring semantic web page content for browsers and assistive technologies",
+          "Designing and running reliable business processes that deliver value efficiently",
+          "Configuring, securing, and troubleshooting windows workstations and servers"
+        ],
+        "correct_answer": "Configuring, securing, and troubleshooting windows workstations and servers",
+        "explanation": "Windows Administration focuses on configuring, securing, and troubleshooting Windows workstations and servers.",
+        "keywords": [
+          "windows",
+          "fundamentals",
+          "purpose"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_WINDOWS_EASY_02",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which tools, elements, or concepts are most directly associated with Windows Administration?",
+        "options": [
+          "ADC resolution, Calibration, Thermistors, and IMUs",
+          "PowerShell, Event Viewer, Active Directory, and Registry",
+          "APIs, Webhooks, Message Queues, and ETL/ESB",
+          "Keras API, tf.data pipelines, and SavedModel/TF Serving"
+        ],
+        "correct_answer": "PowerShell, Event Viewer, Active Directory, and Registry",
+        "explanation": "Windows Administration commonly relies on PowerShell, Event Viewer, Active Directory, and Registry.",
+        "keywords": [
+          "windows",
+          "tools",
+          "basics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_WINDOWS_EASY_03",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which foundational concept is central to understanding Windows Administration?",
+        "options": [
+          "Batch vs incremental extraction, schema mapping, and target loading",
+          "Entities, relationships (1:1, 1:n, m:n), and primary/foreign key constraints",
+          "Automated build/lint/test triggers on pull requests and merges",
+          "Ntfs permissions, windows services, and task manager/resource monitor"
+        ],
+        "correct_answer": "Ntfs permissions, windows services, and task manager/resource monitor",
+        "explanation": "A core foundation of Windows Administration is NTFS permissions, Windows Services, and Task Manager/Resource Monitor.",
+        "keywords": [
+          "windows",
+          "core",
+          "concept"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_WINDOWS_EASY_04",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which practice is recommended as a standard best practice in Windows Administration?",
+        "options": [
+          "Handling async errors cleanly and avoiding synchronous fs calls in request handlers",
+          "Applying least-privilege ntfs/ad permissions and keeping windows updates staged",
+          "Establishing simple baselines first and validating on out-of-time/unseen splits",
+          "Confirming every action item has a single clear owner and due date"
+        ],
+        "correct_answer": "Applying least-privilege ntfs/ad permissions and keeping windows updates staged",
+        "explanation": "In Windows Administration, applying least-privilege NTFS/AD permissions and keeping Windows Updates staged helps ensure consistent, reliable outcomes.",
+        "keywords": [
+          "windows",
+          "best-practice"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_WINDOWS_EASY_05",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which metric or standard is commonly tracked to evaluate success in Windows Administration?",
+        "options": [
+          "Compliance audit pass rate",
+          "Formula audit accuracy and workbook refresh speed",
+          "Access latency and storage tier cost",
+          "Patch compliance and service availability"
+        ],
+        "correct_answer": "Patch compliance and service availability",
+        "explanation": "Patch compliance and service availability is a standard indicator used to assess Windows Administration.",
+        "keywords": [
+          "windows",
+          "metrics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_WINDOWS_EASY_06",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "When starting a task involving Windows Administration, what should you prioritize first?",
+        "options": [
+          "Replacing PowerShell, Event Viewer, Active Directory, and Registry with unverified manual guesswork",
+          "Applying random changes without checking requirements or inputs",
+          "Understanding NTFS permissions, Windows Services, and Task Manager/Resource Monitor and applying applying least-privilege NTFS/AD permissions and keeping Windows Updates staged",
+          "Skipping validation and ignoring patch compliance and service availability"
+        ],
+        "correct_answer": "Understanding NTFS permissions, Windows Services, and Task Manager/Resource Monitor and applying applying least-privilege NTFS/AD permissions and keeping Windows Updates staged",
+        "explanation": "Effective work in Windows Administration starts with understanding NTFS permissions, Windows Services, and Task Manager/Resource Monitor and following applying least-privilege NTFS/AD permissions and keeping Windows Updates staged.",
+        "keywords": [
+          "windows",
+          "getting-started"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_WINDOWS_EASY_07",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "In a team setting, why is Windows Administration valuable?",
+        "options": [
+          "It replaces all testing, verification, and peer review",
+          "It eliminates the need for any communication or documentation",
+          "It guarantees zero planning is ever required on a project",
+          "It directly supports configuring, securing, and troubleshooting Windows workstations and servers"
+        ],
+        "correct_answer": "It directly supports configuring, securing, and troubleshooting Windows workstations and servers",
+        "explanation": "Teams rely on Windows Administration specifically because it enables configuring, securing, and troubleshooting Windows workstations and servers.",
+        "keywords": [
+          "windows",
+          "team-value"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_WINDOWS_EASY_08",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which statement accurately describes a basic building block of Windows Administration?",
+        "options": [
+          "It avoids PowerShell, Event Viewer, Active Directory, and Registry completely in favor of undocumented shortcuts",
+          "It combines PowerShell, Event Viewer, Active Directory, and Registry to achieve configuring, securing, and troubleshooting Windows workstations and servers",
+          "It is only useful when patch compliance and service availability is completely ignored",
+          "It operates without any structured rules, inputs, or feedback"
+        ],
+        "correct_answer": "It combines PowerShell, Event Viewer, Active Directory, and Registry to achieve configuring, securing, and troubleshooting Windows workstations and servers",
+        "explanation": "Windows Administration uses PowerShell, Event Viewer, Active Directory, and Registry in a structured way to achieve configuring, securing, and troubleshooting Windows workstations and servers.",
+        "keywords": [
+          "windows",
+          "building-blocks"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_WINDOWS_EASY_09",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What indicates a healthy baseline implementation of Windows Administration?",
+        "options": [
+          "Frequent ad-hoc fixes without tracking root causes",
+          "Bypassing quality checks to rush initial delivery",
+          "Consistent use of applying least-privilege NTFS/AD permissions and keeping Windows Updates staged with positive patch compliance and service availability",
+          "Leaving configurations and expectations undocumented"
+        ],
+        "correct_answer": "Consistent use of applying least-privilege NTFS/AD permissions and keeping Windows Updates staged with positive patch compliance and service availability",
+        "explanation": "A strong baseline in Windows Administration demonstrates applying least-privilege NTFS/AD permissions and keeping Windows Updates staged and healthy patch compliance and service availability.",
+        "keywords": [
+          "windows",
+          "baseline"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_WINDOWS_EASY_10",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which of the following would be considered a common beginner mistake in Windows Administration?",
+        "options": [
+          "Monitoring patch compliance and service availability to confirm outcomes",
+          "Aligning deliverables with configuring, securing, and troubleshooting Windows workstations and servers",
+          "Neglecting NTFS permissions, Windows Services, and Task Manager/Resource Monitor and failing to apply applying least-privilege NTFS/AD permissions and keeping Windows Updates staged",
+          "Carefully utilizing PowerShell, Event Viewer, Active Directory, and Registry according to established standards"
+        ],
+        "correct_answer": "Neglecting NTFS permissions, Windows Services, and Task Manager/Resource Monitor and failing to apply applying least-privilege NTFS/AD permissions and keeping Windows Updates staged",
+        "explanation": "Beginners often overlook NTFS permissions, Windows Services, and Task Manager/Resource Monitor or skip applying least-privilege NTFS/AD permissions and keeping Windows Updates staged, causing preventable errors.",
+        "keywords": [
+          "windows",
+          "mistakes"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ],
+    "medium": [
+      {
+        "id": "TECH_WINDOWS_MED_01",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which intermediate technique or mechanism is essential for effective Windows Administration?",
+        "options": [
+          "Stateful connection tracking, nat rules, and application-layer inspection (waf)",
+          "Multi-stage builds, .dockerignore, bridge networks, and non-root container users",
+          "Group policy (gpo), active directory users/groups, and windows firewall rules",
+          "Closures, promises, and async/await on the event loop"
+        ],
+        "correct_answer": "Group policy (gpo), active directory users/groups, and windows firewall rules",
+        "explanation": "At an intermediate level, Windows Administration requires mastering Group Policy (GPO), Active Directory users/groups, and Windows Firewall rules.",
+        "keywords": [
+          "windows",
+          "intermediate",
+          "technique"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_WINDOWS_MED_02",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "When applying Windows Administration to a real project, how does Group Policy (GPO) help?",
+        "options": [
+          "It improves reliability and supports configuring, securing, and troubleshooting Windows workstations and servers",
+          "It intentionally increases complexity with no measurable benefit",
+          "It removes the need to measure patch compliance and service availability",
+          "It prevents other team members from reviewing your work"
+        ],
+        "correct_answer": "It improves reliability and supports configuring, securing, and troubleshooting Windows workstations and servers",
+        "explanation": "Using Group Policy (GPO) strengthens execution and directly supports configuring, securing, and troubleshooting Windows workstations and servers.",
+        "keywords": [
+          "windows",
+          "application"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_WINDOWS_MED_03",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "If quality drops during a Windows Administration workflow, what is the most effective diagnostic step?",
+        "options": [
+          "Disable logging and metrics to speed up execution",
+          "Review how PowerShell, Event Viewer, Active Directory, and Registry are applied and verify patch compliance and service availability",
+          "Proceed to final delivery without investigating the cause",
+          "Ignore edge cases since they rarely occur in testing"
+        ],
+        "correct_answer": "Review how PowerShell, Event Viewer, Active Directory, and Registry are applied and verify patch compliance and service availability",
+        "explanation": "Checking PowerShell, Event Viewer, Active Directory, and Registry usage and patch compliance and service availability quickly isolates where Windows Administration is failing.",
+        "keywords": [
+          "windows",
+          "diagnostics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_WINDOWS_MED_04",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "How do PowerShell, Event Viewer, Active Directory, and Registry relate to Group Policy (GPO) in Windows Administration?",
+        "options": [
+          "PowerShell, Event Viewer, Active Directory, and Registry provide the concrete foundation for executing Group Policy (GPO)",
+          "They are mutually exclusive and cannot be used together",
+          "Neither has any impact on project outcomes",
+          "PowerShell, Event Viewer, Active Directory, and Registry only apply after Group Policy (GPO) is removed"
+        ],
+        "correct_answer": "PowerShell, Event Viewer, Active Directory, and Registry provide the concrete foundation for executing Group Policy (GPO)",
+        "explanation": "Practitioners use PowerShell, Event Viewer, Active Directory, and Registry to implement Group Policy (GPO) effectively.",
+        "keywords": [
+          "windows",
+          "integration"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_WINDOWS_MED_05",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which approach best prevents recurring mistakes in Windows Administration?",
+        "options": [
+          "Making undocumented changes directly in final deliverables",
+          "Relying solely on memory during high-pressure deadlines",
+          "Skipping peer review whenever timelines are tight",
+          "Standardizing applying least-privilege NTFS/AD permissions and keeping Windows Updates staged and tracking patch compliance and service availability consistently"
+        ],
+        "correct_answer": "Standardizing applying least-privilege NTFS/AD permissions and keeping Windows Updates staged and tracking patch compliance and service availability consistently",
+        "explanation": "Consistent applying least-privilege NTFS/AD permissions and keeping Windows Updates staged paired with patch compliance and service availability tracking prevents repeat defects.",
+        "keywords": [
+          "windows",
+          "quality"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_WINDOWS_MED_06",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which scenario shows proper intermediate mastery of Windows Administration?",
+        "options": [
+          "Copying unverified templates without adapting them to requirements",
+          "Applying Group Policy (GPO), Active Directory users/groups, and Windows Firewall rules while upholding applying least-privilege NTFS/AD permissions and keeping Windows Updates staged",
+          "Working in isolation without validating assumptions",
+          "Optimizing vanity outputs while ignoring core stakeholder needs"
+        ],
+        "correct_answer": "Applying Group Policy (GPO), Active Directory users/groups, and Windows Firewall rules while upholding applying least-privilege NTFS/AD permissions and keeping Windows Updates staged",
+        "explanation": "Intermediate proficiency combines Group Policy (GPO), Active Directory users/groups, and Windows Firewall rules with applying least-privilege NTFS/AD permissions and keeping Windows Updates staged.",
+        "keywords": [
+          "windows",
+          "mastery"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_WINDOWS_MED_07",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "When scaling Windows Administration across a growing team, what becomes most critical?",
+        "options": [
+          "Hiding {metric} results from contributors",
+          "Removing all automated or peer verification steps",
+          "Allowing every team member to invent incompatible conventions",
+          "Clear standards around NTFS permissions, Windows Services, and Task Manager/Resource Monitor and applying least-privilege NTFS/AD permissions and keeping Windows Updates staged"
+        ],
+        "correct_answer": "Clear standards around NTFS permissions, Windows Services, and Task Manager/Resource Monitor and applying least-privilege NTFS/AD permissions and keeping Windows Updates staged",
+        "explanation": "Scaling Windows Administration depends on shared standards for NTFS permissions, Windows Services, and Task Manager/Resource Monitor and applying least-privilege NTFS/AD permissions and keeping Windows Updates staged.",
+        "keywords": [
+          "windows",
+          "scaling"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_WINDOWS_MED_08",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "During a review of Windows Administration deliverables, which question is most important to ask?",
+        "options": [
+          "Which verification steps can be skipped permanently?",
+          "Can we ship this without checking edge cases or requirements?",
+          "How can we avoid documenting the rationale behind key choices?",
+          "Does this satisfy applying least-privilege NTFS/AD permissions and keeping Windows Updates staged and measurably improve patch compliance and service availability?"
+        ],
+        "correct_answer": "Does this satisfy applying least-privilege NTFS/AD permissions and keeping Windows Updates staged and measurably improve patch compliance and service availability?",
+        "explanation": "Effective reviews verify adherence to applying least-privilege NTFS/AD permissions and keeping Windows Updates staged and impact on patch compliance and service availability.",
+        "keywords": [
+          "windows",
+          "review"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_WINDOWS_MED_09",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which trade-off must practitioners manage regularly in Windows Administration?",
+        "options": [
+          "Choosing between accurate results and complete guesswork",
+          "Deciding whether to track any requirements at all",
+          "Avoiding all collaboration with adjacent roles",
+          "Balancing delivery speed against applying least-privilege NTFS/AD permissions and keeping Windows Updates staged and patch compliance and service availability"
+        ],
+        "correct_answer": "Balancing delivery speed against applying least-privilege NTFS/AD permissions and keeping Windows Updates staged and patch compliance and service availability",
+        "explanation": "Real-world Windows Administration requires balancing speed with applying least-privilege NTFS/AD permissions and keeping Windows Updates staged and strong patch compliance and service availability.",
+        "keywords": [
+          "windows",
+          "tradeoffs"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_WINDOWS_MED_10",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What distinguishes an intermediate Windows Administration practitioner from a beginner?",
+        "options": [
+          "Avoiding feedback so work appears complete faster",
+          "Memorizing buzzwords without applying them to real workflows",
+          "Fluency with Group Policy (GPO), Active Directory users/groups, and Windows Firewall rules and proactive handling of edge cases",
+          "Applying one rigid template regardless of context"
+        ],
+        "correct_answer": "Fluency with Group Policy (GPO), Active Directory users/groups, and Windows Firewall rules and proactive handling of edge cases",
+        "explanation": "Intermediate practitioners apply Group Policy (GPO), Active Directory users/groups, and Windows Firewall rules thoughtfully to handle real-world edge cases.",
+        "keywords": [
+          "windows",
+          "proficiency"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ],
+    "advanced": [
+      {
+        "id": "TECH_WINDOWS_ADV_01",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "Which complex challenge is characteristic of senior-level Windows Administration?",
+        "options": [
+          "Analyzing event viewer security logs, crash dumps, and kerberos authentication issues",
+          "Fixing data skew, out-of-memory executors, and excessive shuffle partitions",
+          "Implementing automated canary analysis with instant rollback on error-rate spikes",
+          "Debugging main-thread hangs, background fetch limits, and memory warnings"
+        ],
+        "correct_answer": "Analyzing event viewer security logs, crash dumps, and kerberos authentication issues",
+        "explanation": "At an advanced level, Windows Administration involves resolving analyzing Event Viewer security logs, crash dumps, and Kerberos authentication issues.",
+        "keywords": [
+          "windows",
+          "advanced",
+          "challenge"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_WINDOWS_ADV_02",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "When confronted with analyzing Event Viewer security logs, crash dumps, and Kerberos authentication issues in Windows Administration, what is the strongest architectural or strategic response?",
+        "options": [
+          "Add unmonitored complexity without clear ownership",
+          "Address root causes systematically using applying least-privilege NTFS/AD permissions and keeping Windows Updates staged and verify via patch compliance and service availability",
+          "Apply temporary surface patches without measuring downstream effects",
+          "Ignore the warning signs until a major failure forces an emergency halt"
+        ],
+        "correct_answer": "Address root causes systematically using applying least-privilege NTFS/AD permissions and keeping Windows Updates staged and verify via patch compliance and service availability",
+        "explanation": "Senior execution resolves analyzing Event Viewer security logs, crash dumps, and Kerberos authentication issues at the root while measuring patch compliance and service availability.",
+        "keywords": [
+          "windows",
+          "strategy"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_WINDOWS_ADV_03",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "How does analyzing Event Viewer security logs, crash dumps, and Kerberos authentication issues impact overall outcomes if left unaddressed in Windows Administration?",
+        "options": [
+          "It only affects cosmetic details with zero operational risk",
+          "It automatically improves reliability over time",
+          "It simplifies maintenance by removing guardrails",
+          "It degrades patch compliance and service availability and undermines configuring, securing, and troubleshooting Windows workstations and servers"
+        ],
+        "correct_answer": "It degrades patch compliance and service availability and undermines configuring, securing, and troubleshooting Windows workstations and servers",
+        "explanation": "Unresolved analyzing Event Viewer security logs, crash dumps, and Kerberos authentication issues directly harms patch compliance and service availability and compromises configuring, securing, and troubleshooting Windows workstations and servers.",
+        "keywords": [
+          "windows",
+          "risk"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_WINDOWS_ADV_04",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "In high-stakes environments, how should a lead practitioner govern Windows Administration?",
+        "options": [
+          "Eliminate retrospectives to save meeting time",
+          "Optimize exclusively for short-term speed regardless of failure risk",
+          "Establish measurable guardrails around patch compliance and service availability and audit applying least-privilege NTFS/AD permissions and keeping Windows Updates staged",
+          "Mandate manual sign-offs for every minor change without automation"
+        ],
+        "correct_answer": "Establish measurable guardrails around patch compliance and service availability and audit applying least-privilege NTFS/AD permissions and keeping Windows Updates staged",
+        "explanation": "Strong governance pairs applying least-privilege NTFS/AD permissions and keeping Windows Updates staged with continuous tracking of patch compliance and service availability.",
+        "keywords": [
+          "windows",
+          "governance"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_WINDOWS_ADV_05",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "Which advanced integration pattern elevates Windows Administration across an organization?",
+        "options": [
+          "Combining Group Policy (GPO), Active Directory users/groups, and Windows Firewall rules with automated feedback loops on patch compliance and service availability",
+          "Replacing structured standards with ad-hoc tribal knowledge",
+          "Siloing {name} knowledge with a single individual",
+          "Deferring all quality checks until after customer impact"
+        ],
+        "correct_answer": "Combining Group Policy (GPO), Active Directory users/groups, and Windows Firewall rules with automated feedback loops on patch compliance and service availability",
+        "explanation": "High-maturity organizations connect Group Policy (GPO), Active Directory users/groups, and Windows Firewall rules to continuous patch compliance and service availability feedback.",
+        "keywords": [
+          "windows",
+          "maturity"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_WINDOWS_ADV_06",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "When mentoring a team on Windows Administration, which principle should you emphasize most?",
+        "options": [
+          "Treating symptoms quickly instead of investigating root causes",
+          "Avoiding cross-functional reviews to move faster",
+          "Applying least-privilege ntfs/ad permissions and keeping windows updates staged as the safeguard against analyzing Event Viewer security logs, crash dumps, and Kerberos authentication issues",
+          "Never questioning legacy conventions even when requirements change"
+        ],
+        "correct_answer": "Applying least-privilege ntfs/ad permissions and keeping windows updates staged as the safeguard against analyzing Event Viewer security logs, crash dumps, and Kerberos authentication issues",
+        "explanation": "Emphasizing applying least-privilege NTFS/AD permissions and keeping Windows Updates staged equips teams to prevent analyzing Event Viewer security logs, crash dumps, and Kerberos authentication issues.",
+        "keywords": [
+          "windows",
+          "mentoring"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_WINDOWS_ADV_07",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "If two senior proposals for Windows Administration conflict, how should you decide between them?",
+        "options": [
+          "Avoid deciding and run both incompatible approaches simultaneously",
+          "Evaluate both objectively against patch compliance and service availability, risks of analyzing Event Viewer security logs, crash dumps, and Kerberos authentication issues, and configuring, securing, and troubleshooting Windows workstations and servers",
+          "Select whichever proposal has the longest slide deck",
+          "Choose the newest trend without checking fit or risk"
+        ],
+        "correct_answer": "Evaluate both objectively against patch compliance and service availability, risks of analyzing Event Viewer security logs, crash dumps, and Kerberos authentication issues, and configuring, securing, and troubleshooting Windows workstations and servers",
+        "explanation": "Objective evaluation weighs patch compliance and service availability, analyzing Event Viewer security logs, crash dumps, and Kerberos authentication issues risk, and alignment with configuring, securing, and troubleshooting Windows workstations and servers.",
+        "keywords": [
+          "windows",
+          "decision-making"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_WINDOWS_ADV_08",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "What is the subtle risk of over-engineering Windows Administration?",
+        "options": [
+          "Introducing unnecessary friction while failing to improve patch compliance and service availability or configuring, securing, and troubleshooting Windows workstations and servers",
+          "Achieving excessively clear documentation for new team members",
+          "Making workflows too simple and easy to maintain",
+          "Reducing error rates faster than planned"
+        ],
+        "correct_answer": "Introducing unnecessary friction while failing to improve patch compliance and service availability or configuring, securing, and troubleshooting Windows workstations and servers",
+        "explanation": "Over-engineering adds complexity without proportional gains in patch compliance and service availability or configuring, securing, and troubleshooting Windows workstations and servers.",
+        "keywords": [
+          "windows",
+          "over-engineering"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_WINDOWS_ADV_09",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "After an incident involving analyzing Event Viewer security logs, crash dumps, and Kerberos authentication issues in Windows Administration, what should happen next?",
+        "options": [
+          "Hide the incident metrics so dashboards look unchanged",
+          "Conduct a blameless root-cause review and strengthen applying least-privilege NTFS/AD permissions and keeping Windows Updates staged",
+          "Blame a single contributor without improving the underlying workflow",
+          "Stop using {tools} altogether without a replacement plan"
+        ],
+        "correct_answer": "Conduct a blameless root-cause review and strengthen applying least-privilege NTFS/AD permissions and keeping Windows Updates staged",
+        "explanation": "Blameless postmortems turn analyzing Event Viewer security logs, crash dumps, and Kerberos authentication issues incidents into durable improvements in applying least-privilege NTFS/AD permissions and keeping Windows Updates staged.",
+        "keywords": [
+          "windows",
+          "postmortem"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_WINDOWS_ADV_10",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "Which outcome best demonstrates senior mastery of Windows Administration?",
+        "options": [
+          "Delivering one-off results that cannot be repeated by the rest of the team",
+          "Ignoring evolving requirements once initial setup is finished",
+          "Requiring constant heroic firefighting to keep basic workflows alive",
+          "Sustaining high patch compliance and service availability at scale while proactively preventing analyzing Event Viewer security logs, crash dumps, and Kerberos authentication issues"
+        ],
+        "correct_answer": "Sustaining high patch compliance and service availability at scale while proactively preventing analyzing Event Viewer security logs, crash dumps, and Kerberos authentication issues",
+        "explanation": "Senior mastery means repeatable excellence in patch compliance and service availability and resilience against analyzing Event Viewer security logs, crash dumps, and Kerberos authentication issues.",
+        "keywords": [
+          "windows",
+          "senior-mastery"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ]
+  }
+}

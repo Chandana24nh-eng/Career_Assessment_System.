@@ -1,1705 +1,209 @@
 {
-  "skill_name": "Deep Learning Extended",
-  "skill_id": "deep_learning_extended",
-  "description": "Comprehensive Deep Learning concepts and applications with extensive question coverage",
+  "skill_name": "Deep Learning",
+  "skill_id": "deep_learning",
+  "track": "technical",
+  "description": "Technical assessment questions for Deep Learning",
   "questions": {
     "easy": [
       {
-        "id": "DEEP_EASY_001",
+        "id": "TECH_DEEP_LEARNING_EASY_01",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What does Deep Learning stand for? Question #1",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What is the primary purpose of Deep Learning?",
         "options": [
-          "Option A for question 1",
-          "Option B for question 1",
-          "Option C for question 1",
-          "Option D for question 1"
+          "Preventing software defects through robust engineering processes and quality gates",
+          "Compiling, testing, linting, and packaging software reproducibly without manual steps",
+          "Authoring clear, traceable scenarios that verify both happy paths and edge cases",
+          "Training multi-layer neural networks for complex vision, text, and sequence tasks"
         ],
-        "correct_answer": "Option A for question 1",
-        "explanation": "This is the explanation for question 1."
-      },
-      {
-        "id": "DEEP_EASY_002",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Deep Learning? Question #2",
+        "correct_answer": "Training multi-layer neural networks for complex vision, text, and sequence tasks",
+        "explanation": "Deep Learning focuses on training multi-layer neural networks for complex vision, text, and sequence tasks.",
         "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
+          "deep_learning",
+          "fundamentals",
+          "purpose"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEEP_EASY_003",
+        "id": "TECH_DEEP_LEARNING_EASY_02",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "How does Deep Learning benefit software development? Question #3",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which tools, elements, or concepts are most directly associated with Deep Learning?",
         "options": [
-          "Option A for question 3",
-          "Option B for question 3",
-          "Option C for question 3",
-          "Option D for question 3"
+          "Maven or Gradle build tools",
+          "CREATE PROCEDURE, parameters, and transaction blocks",
+          "AES, RSA/ECC, SHA-256, and TLS",
+          "PyTorch/TensorFlow, Backpropagation, CNNs, and Transformers"
         ],
-        "correct_answer": "Option A for question 3",
-        "explanation": "This is the explanation for question 3."
-      },
-      {
-        "id": "DEEP_EASY_004",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Deep Learning? Question #4",
+        "correct_answer": "PyTorch/TensorFlow, Backpropagation, CNNs, and Transformers",
+        "explanation": "Deep Learning commonly relies on PyTorch/TensorFlow, Backpropagation, CNNs, and Transformers.",
         "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
+          "deep_learning",
+          "tools",
+          "basics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEEP_EASY_005",
+        "id": "TECH_DEEP_LEARNING_EASY_03",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Deep Learning? Question #5",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which foundational concept is central to understanding Deep Learning?",
         "options": [
-          "Option A for question 5",
-          "Option B for question 5",
-          "Option C for question 5",
-          "Option D for question 5"
+          "Layers, activation functions (relu/gelu), loss functions, and gradient descent",
+          "Type-1 vs type-2 hypervisors and vm isolation vs lightweight containers",
+          "Centralizing firewall, os, and auth logs for search and alerting",
+          "Connection-oriented reliable tcp vs low-overhead connectionless udp"
         ],
-        "correct_answer": "Option A for question 5",
-        "explanation": "This is the explanation for question 5."
-      },
-      {
-        "id": "DEEP_EASY_006",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Deep Learning benefit software development? Question #6",
+        "correct_answer": "Layers, activation functions (relu/gelu), loss functions, and gradient descent",
+        "explanation": "A core foundation of Deep Learning is layers, activation functions (ReLU/GELU), loss functions, and gradient descent.",
         "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
+          "deep_learning",
+          "core",
+          "concept"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEEP_EASY_007",
+        "id": "TECH_DEEP_LEARNING_EASY_04",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What are the basic components of Deep Learning? Question #7",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which practice is recommended as a standard best practice in Deep Learning?",
         "options": [
-          "Option A for question 7",
-          "Option B for question 7",
-          "Option C for question 7",
-          "Option D for question 7"
+          "Analyzing worst-case time and space complexity before choosing an implementation",
+          "Starting with pretrained backbones and monitoring both train and validation loss curves",
+          "Calculating required sample size before running an a/b experiment",
+          "Evaluating suppliers on quality, lead time, and tco—not unit price alone"
         ],
-        "correct_answer": "Option A for question 7",
-        "explanation": "This is the explanation for question 7."
-      },
-      {
-        "id": "DEEP_EASY_008",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Deep Learning? Question #8",
+        "correct_answer": "Starting with pretrained backbones and monitoring both train and validation loss curves",
+        "explanation": "In Deep Learning, starting with pretrained backbones and monitoring both train and validation loss curves helps ensure consistent, reliable outcomes.",
         "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
+          "deep_learning",
+          "best-practice"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEEP_EASY_009",
+        "id": "TECH_DEEP_LEARNING_EASY_05",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Deep Learning? Question #9",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which metric or standard is commonly tracked to evaluate success in Deep Learning?",
         "options": [
-          "Option A for question 9",
-          "Option B for question 9",
-          "Option C for question 9",
-          "Option D for question 9"
+          "Validation loss convergence and gpu utilization",
+          "Word error rate (<1%) and turnaround",
+          "Ltifr (lost time injury frequency rate)",
+          "Draw calls per frame and gpu frame time"
         ],
-        "correct_answer": "Option A for question 9",
-        "explanation": "This is the explanation for question 9."
-      },
-      {
-        "id": "DEEP_EASY_010",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Deep Learning? Question #10",
+        "correct_answer": "Validation loss convergence and gpu utilization",
+        "explanation": "Validation loss convergence and gpu utilization is a standard indicator used to assess Deep Learning.",
         "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
+          "deep_learning",
+          "metrics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEEP_EASY_011",
+        "id": "TECH_DEEP_LEARNING_EASY_06",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What does Deep Learning stand for? Question #11",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When starting a task involving Deep Learning, what should you prioritize first?",
         "options": [
-          "Option A for question 11",
-          "Option B for question 11",
-          "Option C for question 11",
-          "Option D for question 11"
+          "Understanding layers, activation functions (ReLU/GELU), loss functions, and gradient descent and applying starting with pretrained backbones and monitoring both train and validation loss curves",
+          "Replacing PyTorch/TensorFlow, Backpropagation, CNNs, and Transformers with unverified manual guesswork",
+          "Applying random changes without checking requirements or inputs",
+          "Skipping validation and ignoring validation loss convergence and GPU utilization"
         ],
-        "correct_answer": "Option A for question 11",
-        "explanation": "This is the explanation for question 11."
-      },
-      {
-        "id": "DEEP_EASY_012",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Deep Learning stand for? Question #12",
+        "correct_answer": "Understanding layers, activation functions (ReLU/GELU), loss functions, and gradient descent and applying starting with pretrained backbones and monitoring both train and validation loss curves",
+        "explanation": "Effective work in Deep Learning starts with understanding layers, activation functions (ReLU/GELU), loss functions, and gradient descent and following starting with pretrained backbones and monitoring both train and validation loss curves.",
         "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
+          "deep_learning",
+          "getting-started"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEEP_EASY_013",
+        "id": "TECH_DEEP_LEARNING_EASY_07",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of these is a common use case for Deep Learning? Question #13",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "In a team setting, why is Deep Learning valuable?",
         "options": [
-          "Option A for question 13",
-          "Option B for question 13",
-          "Option C for question 13",
-          "Option D for question 13"
+          "It eliminates the need for any communication or documentation",
+          "It directly supports training multi-layer neural networks for complex vision, text, and sequence tasks",
+          "It replaces all testing, verification, and peer review",
+          "It guarantees zero planning is ever required on a project"
         ],
-        "correct_answer": "Option A for question 13",
-        "explanation": "This is the explanation for question 13."
-      },
-      {
-        "id": "DEEP_EASY_014",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Deep Learning stand for? Question #14",
+        "correct_answer": "It directly supports training multi-layer neural networks for complex vision, text, and sequence tasks",
+        "explanation": "Teams rely on Deep Learning specifically because it enables training multi-layer neural networks for complex vision, text, and sequence tasks.",
         "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
+          "deep_learning",
+          "team-value"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEEP_EASY_015",
+        "id": "TECH_DEEP_LEARNING_EASY_08",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the main advantage of using Deep Learning? Question #15",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which statement accurately describes a basic building block of Deep Learning?",
         "options": [
-          "Option A for question 15",
-          "Option B for question 15",
-          "Option C for question 15",
-          "Option D for question 15"
+          "It operates without any structured rules, inputs, or feedback",
+          "It is only useful when validation loss convergence and GPU utilization is completely ignored",
+          "It combines PyTorch/TensorFlow, Backpropagation, CNNs, and Transformers to achieve training multi-layer neural networks for complex vision, text, and sequence tasks",
+          "It avoids PyTorch/TensorFlow, Backpropagation, CNNs, and Transformers completely in favor of undocumented shortcuts"
         ],
-        "correct_answer": "Option A for question 15",
-        "explanation": "This is the explanation for question 15."
-      },
-      {
-        "id": "DEEP_EASY_016",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Deep Learning? Question #16",
+        "correct_answer": "It combines PyTorch/TensorFlow, Backpropagation, CNNs, and Transformers to achieve training multi-layer neural networks for complex vision, text, and sequence tasks",
+        "explanation": "Deep Learning uses PyTorch/TensorFlow, Backpropagation, CNNs, and Transformers in a structured way to achieve training multi-layer neural networks for complex vision, text, and sequence tasks.",
         "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
+          "deep_learning",
+          "building-blocks"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEEP_EASY_017",
+        "id": "TECH_DEEP_LEARNING_EASY_09",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which statement best describes Deep Learning? Question #17",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What indicates a healthy baseline implementation of Deep Learning?",
         "options": [
-          "Option A for question 17",
-          "Option B for question 17",
-          "Option C for question 17",
-          "Option D for question 17"
+          "Leaving configurations and expectations undocumented",
+          "Frequent ad-hoc fixes without tracking root causes",
+          "Bypassing quality checks to rush initial delivery",
+          "Consistent use of starting with pretrained backbones and monitoring both train and validation loss curves with positive validation loss convergence and GPU utilization"
         ],
-        "correct_answer": "Option A for question 17",
-        "explanation": "This is the explanation for question 17."
-      },
-      {
-        "id": "DEEP_EASY_018",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Deep Learning benefit software development? Question #18",
+        "correct_answer": "Consistent use of starting with pretrained backbones and monitoring both train and validation loss curves with positive validation loss convergence and GPU utilization",
+        "explanation": "A strong baseline in Deep Learning demonstrates starting with pretrained backbones and monitoring both train and validation loss curves and healthy validation loss convergence and GPU utilization.",
         "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
+          "deep_learning",
+          "baseline"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEEP_EASY_019",
+        "id": "TECH_DEEP_LEARNING_EASY_10",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which statement best describes Deep Learning? Question #19",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which of the following would be considered a common beginner mistake in Deep Learning?",
         "options": [
-          "Option A for question 19",
-          "Option B for question 19",
-          "Option C for question 19",
-          "Option D for question 19"
-        ],
-        "correct_answer": "Option A for question 19",
-        "explanation": "This is the explanation for question 19."
-      },
-      {
-        "id": "DEEP_EASY_020",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Deep Learning stand for? Question #20",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_EASY_021",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Deep Learning? Question #21",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 21",
-          "Option B for question 21",
-          "Option C for question 21",
-          "Option D for question 21"
-        ],
-        "correct_answer": "Option A for question 21",
-        "explanation": "This is the explanation for question 21."
-      },
-      {
-        "id": "DEEP_EASY_022",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Deep Learning? Question #22",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_EASY_023",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Deep Learning? Question #23",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 23",
-          "Option B for question 23",
-          "Option C for question 23",
-          "Option D for question 23"
-        ],
-        "correct_answer": "Option A for question 23",
-        "explanation": "This is the explanation for question 23."
-      },
-      {
-        "id": "DEEP_EASY_024",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Deep Learning? Question #24",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_EASY_025",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Deep Learning? Question #25",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 25",
-          "Option B for question 25",
-          "Option C for question 25",
-          "Option D for question 25"
-        ],
-        "correct_answer": "Option A for question 25",
-        "explanation": "This is the explanation for question 25."
-      },
-      {
-        "id": "DEEP_EASY_026",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Deep Learning? Question #26",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_EASY_027",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Deep Learning? Question #27",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 27",
-          "Option B for question 27",
-          "Option C for question 27",
-          "Option D for question 27"
-        ],
-        "correct_answer": "Option A for question 27",
-        "explanation": "This is the explanation for question 27."
-      },
-      {
-        "id": "DEEP_EASY_028",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Deep Learning? Question #28",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_EASY_029",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Deep Learning? Question #29",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 29",
-          "Option B for question 29",
-          "Option C for question 29",
-          "Option D for question 29"
-        ],
-        "correct_answer": "Option A for question 29",
-        "explanation": "This is the explanation for question 29."
-      },
-      {
-        "id": "DEEP_EASY_030",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Deep Learning? Question #30",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_EASY_031",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Deep Learning? Question #31",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 31",
-          "Option B for question 31",
-          "Option C for question 31",
-          "Option D for question 31"
-        ],
-        "correct_answer": "Option A for question 31",
-        "explanation": "This is the explanation for question 31."
-      },
-      {
-        "id": "DEEP_EASY_032",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Deep Learning? Question #32",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_EASY_033",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Deep Learning? Question #33",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 33",
-          "Option B for question 33",
-          "Option C for question 33",
-          "Option D for question 33"
-        ],
-        "correct_answer": "Option A for question 33",
-        "explanation": "This is the explanation for question 33."
-      },
-      {
-        "id": "DEEP_EASY_034",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Deep Learning benefit software development? Question #34",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_EASY_035",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Deep Learning? Question #35",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 35",
-          "Option B for question 35",
-          "Option C for question 35",
-          "Option D for question 35"
-        ],
-        "correct_answer": "Option A for question 35",
-        "explanation": "This is the explanation for question 35."
-      },
-      {
-        "id": "DEEP_EASY_036",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Deep Learning? Question #36",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_EASY_037",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Deep Learning? Question #37",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 37",
-          "Option B for question 37",
-          "Option C for question 37",
-          "Option D for question 37"
-        ],
-        "correct_answer": "Option A for question 37",
-        "explanation": "This is the explanation for question 37."
-      },
-      {
-        "id": "DEEP_EASY_038",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Deep Learning? Question #38",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_EASY_039",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Deep Learning benefit software development? Question #39",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 39",
-          "Option B for question 39",
-          "Option C for question 39",
-          "Option D for question 39"
-        ],
-        "correct_answer": "Option A for question 39",
-        "explanation": "This is the explanation for question 39."
-      },
-      {
-        "id": "DEEP_EASY_040",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Deep Learning? Question #40",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_EASY_041",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Deep Learning? Question #41",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 41",
-          "Option B for question 41",
-          "Option C for question 41",
-          "Option D for question 41"
-        ],
-        "correct_answer": "Option A for question 41",
-        "explanation": "This is the explanation for question 41."
-      },
-      {
-        "id": "DEEP_EASY_042",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Deep Learning stand for? Question #42",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_EASY_043",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Deep Learning? Question #43",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 43",
-          "Option B for question 43",
-          "Option C for question 43",
-          "Option D for question 43"
-        ],
-        "correct_answer": "Option A for question 43",
-        "explanation": "This is the explanation for question 43."
-      },
-      {
-        "id": "DEEP_EASY_044",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Deep Learning? Question #44",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_EASY_045",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Deep Learning benefit software development? Question #45",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 45",
-          "Option B for question 45",
-          "Option C for question 45",
-          "Option D for question 45"
-        ],
-        "correct_answer": "Option A for question 45",
-        "explanation": "This is the explanation for question 45."
-      },
-      {
-        "id": "DEEP_EASY_046",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Deep Learning? Question #46",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_EASY_047",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Deep Learning? Question #47",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 47",
-          "Option B for question 47",
-          "Option C for question 47",
-          "Option D for question 47"
-        ],
-        "correct_answer": "Option A for question 47",
-        "explanation": "This is the explanation for question 47."
-      },
-      {
-        "id": "DEEP_EASY_048",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Deep Learning stand for? Question #48",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_EASY_049",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Deep Learning? Question #49",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 49",
-          "Option B for question 49",
-          "Option C for question 49",
-          "Option D for question 49"
-        ],
-        "correct_answer": "Option A for question 49",
-        "explanation": "This is the explanation for question 49."
-      },
-      {
-        "id": "DEEP_EASY_050",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Deep Learning? Question #50",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_EASY_051",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Deep Learning benefit software development? Question #51",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 51",
-          "Option B for question 51",
-          "Option C for question 51",
-          "Option D for question 51"
-        ],
-        "correct_answer": "Option A for question 51",
-        "explanation": "This is the explanation for question 51."
-      },
-      {
-        "id": "DEEP_EASY_052",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Deep Learning? Question #52",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_EASY_053",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Deep Learning? Question #53",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 53",
-          "Option B for question 53",
-          "Option C for question 53",
-          "Option D for question 53"
-        ],
-        "correct_answer": "Option A for question 53",
-        "explanation": "This is the explanation for question 53."
-      },
-      {
-        "id": "DEEP_EASY_054",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Deep Learning? Question #54",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_EASY_055",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Deep Learning? Question #55",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 55",
-          "Option B for question 55",
-          "Option C for question 55",
-          "Option D for question 55"
-        ],
-        "correct_answer": "Option A for question 55",
-        "explanation": "This is the explanation for question 55."
-      },
-      {
-        "id": "DEEP_EASY_056",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Deep Learning? Question #56",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_EASY_057",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Deep Learning stand for? Question #57",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 57",
-          "Option B for question 57",
-          "Option C for question 57",
-          "Option D for question 57"
-        ],
-        "correct_answer": "Option A for question 57",
-        "explanation": "This is the explanation for question 57."
-      },
-      {
-        "id": "DEEP_EASY_058",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Deep Learning benefit software development? Question #58",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_EASY_059",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Deep Learning benefit software development? Question #59",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 59",
-          "Option B for question 59",
-          "Option C for question 59",
-          "Option D for question 59"
-        ],
-        "correct_answer": "Option A for question 59",
-        "explanation": "This is the explanation for question 59."
-      },
-      {
-        "id": "DEEP_EASY_060",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Deep Learning? Question #60",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_EASY_061",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Deep Learning benefit software development? Question #61",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 61",
-          "Option B for question 61",
-          "Option C for question 61",
-          "Option D for question 61"
-        ],
-        "correct_answer": "Option A for question 61",
-        "explanation": "This is the explanation for question 61."
-      },
-      {
-        "id": "DEEP_EASY_062",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Deep Learning? Question #62",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_EASY_063",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Deep Learning? Question #63",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 63",
-          "Option B for question 63",
-          "Option C for question 63",
-          "Option D for question 63"
-        ],
-        "correct_answer": "Option A for question 63",
-        "explanation": "This is the explanation for question 63."
-      },
-      {
-        "id": "DEEP_EASY_064",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Deep Learning benefit software development? Question #64",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_EASY_065",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Deep Learning benefit software development? Question #65",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 65",
-          "Option B for question 65",
-          "Option C for question 65",
-          "Option D for question 65"
-        ],
-        "correct_answer": "Option A for question 65",
-        "explanation": "This is the explanation for question 65."
-      },
-      {
-        "id": "DEEP_EASY_066",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Deep Learning stand for? Question #66",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_EASY_067",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Deep Learning? Question #67",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 67",
-          "Option B for question 67",
-          "Option C for question 67",
-          "Option D for question 67"
-        ],
-        "correct_answer": "Option A for question 67",
-        "explanation": "This is the explanation for question 67."
-      },
-      {
-        "id": "DEEP_EASY_068",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Deep Learning? Question #68",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_EASY_069",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Deep Learning? Question #69",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 69",
-          "Option B for question 69",
-          "Option C for question 69",
-          "Option D for question 69"
-        ],
-        "correct_answer": "Option A for question 69",
-        "explanation": "This is the explanation for question 69."
-      },
-      {
-        "id": "DEEP_EASY_070",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Deep Learning? Question #70",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_EASY_071",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Deep Learning? Question #71",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 71",
-          "Option B for question 71",
-          "Option C for question 71",
-          "Option D for question 71"
-        ],
-        "correct_answer": "Option A for question 71",
-        "explanation": "This is the explanation for question 71."
-      },
-      {
-        "id": "DEEP_EASY_072",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Deep Learning benefit software development? Question #72",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_EASY_073",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Deep Learning? Question #73",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 73",
-          "Option B for question 73",
-          "Option C for question 73",
-          "Option D for question 73"
-        ],
-        "correct_answer": "Option A for question 73",
-        "explanation": "This is the explanation for question 73."
-      },
-      {
-        "id": "DEEP_EASY_074",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Deep Learning stand for? Question #74",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_EASY_075",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Deep Learning benefit software development? Question #75",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 75",
-          "Option B for question 75",
-          "Option C for question 75",
-          "Option D for question 75"
-        ],
-        "correct_answer": "Option A for question 75",
-        "explanation": "This is the explanation for question 75."
-      },
-      {
-        "id": "DEEP_EASY_076",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Deep Learning benefit software development? Question #76",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_EASY_077",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Deep Learning? Question #77",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 77",
-          "Option B for question 77",
-          "Option C for question 77",
-          "Option D for question 77"
-        ],
-        "correct_answer": "Option A for question 77",
-        "explanation": "This is the explanation for question 77."
-      },
-      {
-        "id": "DEEP_EASY_078",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Deep Learning? Question #78",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_EASY_079",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Deep Learning? Question #79",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 79",
-          "Option B for question 79",
-          "Option C for question 79",
-          "Option D for question 79"
-        ],
-        "correct_answer": "Option A for question 79",
-        "explanation": "This is the explanation for question 79."
-      },
-      {
-        "id": "DEEP_EASY_080",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Deep Learning? Question #80",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_EASY_081",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Deep Learning? Question #81",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 81",
-          "Option B for question 81",
-          "Option C for question 81",
-          "Option D for question 81"
-        ],
-        "correct_answer": "Option A for question 81",
-        "explanation": "This is the explanation for question 81."
-      },
-      {
-        "id": "DEEP_EASY_082",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Deep Learning? Question #82",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_EASY_083",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Deep Learning? Question #83",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 83",
-          "Option B for question 83",
-          "Option C for question 83",
-          "Option D for question 83"
-        ],
-        "correct_answer": "Option A for question 83",
-        "explanation": "This is the explanation for question 83."
-      },
-      {
-        "id": "DEEP_EASY_084",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Deep Learning benefit software development? Question #84",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_EASY_085",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Deep Learning benefit software development? Question #85",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 85",
-          "Option B for question 85",
-          "Option C for question 85",
-          "Option D for question 85"
-        ],
-        "correct_answer": "Option A for question 85",
-        "explanation": "This is the explanation for question 85."
-      },
-      {
-        "id": "DEEP_EASY_086",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Deep Learning stand for? Question #86",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_EASY_087",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Deep Learning? Question #87",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 87",
-          "Option B for question 87",
-          "Option C for question 87",
-          "Option D for question 87"
-        ],
-        "correct_answer": "Option A for question 87",
-        "explanation": "This is the explanation for question 87."
-      },
-      {
-        "id": "DEEP_EASY_088",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Deep Learning? Question #88",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_EASY_089",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Deep Learning? Question #89",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 89",
-          "Option B for question 89",
-          "Option C for question 89",
-          "Option D for question 89"
-        ],
-        "correct_answer": "Option A for question 89",
-        "explanation": "This is the explanation for question 89."
-      },
-      {
-        "id": "DEEP_EASY_090",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Deep Learning? Question #90",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_EASY_091",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Deep Learning? Question #91",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 91",
-          "Option B for question 91",
-          "Option C for question 91",
-          "Option D for question 91"
-        ],
-        "correct_answer": "Option A for question 91",
-        "explanation": "This is the explanation for question 91."
-      },
-      {
-        "id": "DEEP_EASY_092",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Deep Learning? Question #92",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_EASY_093",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Deep Learning? Question #93",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 93",
-          "Option B for question 93",
-          "Option C for question 93",
-          "Option D for question 93"
-        ],
-        "correct_answer": "Option A for question 93",
-        "explanation": "This is the explanation for question 93."
-      },
-      {
-        "id": "DEEP_EASY_094",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Deep Learning? Question #94",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_EASY_095",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Deep Learning? Question #95",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 95",
-          "Option B for question 95",
-          "Option C for question 95",
-          "Option D for question 95"
-        ],
-        "correct_answer": "Option A for question 95",
-        "explanation": "This is the explanation for question 95."
-      },
-      {
-        "id": "DEEP_EASY_096",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Deep Learning benefit software development? Question #96",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_EASY_097",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Deep Learning? Question #97",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 97",
-          "Option B for question 97",
-          "Option C for question 97",
-          "Option D for question 97"
-        ],
-        "correct_answer": "Option A for question 97",
-        "explanation": "This is the explanation for question 97."
-      },
-      {
-        "id": "DEEP_EASY_098",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Deep Learning? Question #98",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_EASY_099",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Deep Learning? Question #99",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 99",
-          "Option B for question 99",
-          "Option C for question 99",
-          "Option D for question 99"
-        ],
-        "correct_answer": "Option A for question 99",
-        "explanation": "This is the explanation for question 99."
-      },
-      {
-        "id": "DEEP_EASY_100",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Deep Learning? Question #100",
-        "keywords": [
-          "deep learning",
-          "basic",
-          "fundamental"
+          "Monitoring validation loss convergence and GPU utilization to confirm outcomes",
+          "Aligning deliverables with training multi-layer neural networks for complex vision, text, and sequence tasks",
+          "Neglecting layers, activation functions (ReLU/GELU), loss functions, and gradient descent and failing to apply starting with pretrained backbones and monitoring both train and validation loss curves",
+          "Carefully utilizing PyTorch/TensorFlow, Backpropagation, CNNs, and Transformers according to established standards"
+        ],
+        "correct_answer": "Neglecting layers, activation functions (ReLU/GELU), loss functions, and gradient descent and failing to apply starting with pretrained backbones and monitoring both train and validation loss curves",
+        "explanation": "Beginners often overlook layers, activation functions (ReLU/GELU), loss functions, and gradient descent or skip starting with pretrained backbones and monitoring both train and validation loss curves, causing preventable errors.",
+        "keywords": [
+          "deep_learning",
+          "mistakes"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -1707,1701 +211,202 @@
     ],
     "medium": [
       {
-        "id": "DEEP_MEDIUM_001",
+        "id": "TECH_DEEP_LEARNING_MED_01",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "In what situations should Deep Learning be avoided? Question #1",
+        "question": "Which intermediate technique or mechanism is essential for effective Deep Learning?",
+        "options": [
+          "Algorithmic complexity reductions, memoization, and i/o batching",
+          "Defense-in-depth, vulnerability scanning, mfa, and owasp top 10 mitigations",
+          "Alarm prioritization, historical trend logging, and communication polling",
+          "Batch normalization, dropout, adam optimization, and transfer learning"
+        ],
+        "correct_answer": "Batch normalization, dropout, adam optimization, and transfer learning",
+        "explanation": "At an intermediate level, Deep Learning requires mastering batch normalization, dropout, Adam optimization, and transfer learning.",
         "keywords": [
-          "deep learning",
+          "deep_learning",
           "intermediate",
-          "application"
+          "technique"
         ],
         "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 1",
-          "Option B for medium question 1",
-          "Option C for medium question 1",
-          "Option D for medium question 1"
-        ],
-        "correct_answer": "Option B for medium question 1",
-        "explanation": "This is the explanation for medium question 1."
+        "round_type": "mcq"
       },
       {
-        "id": "DEEP_MEDIUM_002",
-        "type": "open",
+        "id": "TECH_DEEP_LEARNING_MED_02",
+        "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Deep Learning integrate with other technologies? Question #2",
+        "question": "When applying Deep Learning to a real project, how does batch normalization help?",
+        "options": [
+          "It removes the need to measure validation loss convergence and GPU utilization",
+          "It improves reliability and supports training multi-layer neural networks for complex vision, text, and sequence tasks",
+          "It prevents other team members from reviewing your work",
+          "It intentionally increases complexity with no measurable benefit"
+        ],
+        "correct_answer": "It improves reliability and supports training multi-layer neural networks for complex vision, text, and sequence tasks",
+        "explanation": "Using batch normalization strengthens execution and directly supports training multi-layer neural networks for complex vision, text, and sequence tasks.",
         "keywords": [
-          "deep learning",
-          "intermediate",
+          "deep_learning",
           "application"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEEP_MEDIUM_003",
+        "id": "TECH_DEEP_LEARNING_MED_03",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Deep Learning integrate with other technologies? Question #3",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "If quality drops during a Deep Learning workflow, what is the most effective diagnostic step?",
         "options": [
-          "Option A for medium question 3",
-          "Option B for medium question 3",
-          "Option C for medium question 3",
-          "Option D for medium question 3"
+          "Ignore edge cases since they rarely occur in testing",
+          "Review how PyTorch/TensorFlow, Backpropagation, CNNs, and Transformers are applied and verify validation loss convergence and GPU utilization",
+          "Disable logging and metrics to speed up execution",
+          "Proceed to final delivery without investigating the cause"
         ],
-        "correct_answer": "Option B for medium question 3",
-        "explanation": "This is the explanation for medium question 3."
-      },
-      {
-        "id": "DEEP_MEDIUM_004",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Deep Learning for better results? Question #4",
+        "correct_answer": "Review how PyTorch/TensorFlow, Backpropagation, CNNs, and Transformers are applied and verify validation loss convergence and GPU utilization",
+        "explanation": "Checking PyTorch/TensorFlow, Backpropagation, CNNs, and Transformers usage and validation loss convergence and GPU utilization quickly isolates where Deep Learning is failing.",
         "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
+          "deep_learning",
+          "diagnostics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEEP_MEDIUM_005",
+        "id": "TECH_DEEP_LEARNING_MED_04",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are common pitfalls when using Deep Learning? Question #5",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "How do PyTorch/TensorFlow, Backpropagation, CNNs, and Transformers relate to batch normalization in Deep Learning?",
         "options": [
-          "Option A for medium question 5",
-          "Option B for medium question 5",
-          "Option C for medium question 5",
-          "Option D for medium question 5"
+          "PyTorch/TensorFlow, Backpropagation, CNNs, and Transformers provide the concrete foundation for executing batch normalization",
+          "They are mutually exclusive and cannot be used together",
+          "PyTorch/TensorFlow, Backpropagation, CNNs, and Transformers only apply after batch normalization is removed",
+          "Neither has any impact on project outcomes"
         ],
-        "correct_answer": "Option B for medium question 5",
-        "explanation": "This is the explanation for medium question 5."
-      },
-      {
-        "id": "DEEP_MEDIUM_006",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Deep Learning? Question #6",
+        "correct_answer": "PyTorch/TensorFlow, Backpropagation, CNNs, and Transformers provide the concrete foundation for executing batch normalization",
+        "explanation": "Practitioners use PyTorch/TensorFlow, Backpropagation, CNNs, and Transformers to implement batch normalization effectively.",
         "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
+          "deep_learning",
+          "integration"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEEP_MEDIUM_007",
+        "id": "TECH_DEEP_LEARNING_MED_05",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the performance considerations for Deep Learning? Question #7",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which approach best prevents recurring mistakes in Deep Learning?",
         "options": [
-          "Option A for medium question 7",
-          "Option B for medium question 7",
-          "Option C for medium question 7",
-          "Option D for medium question 7"
+          "Skipping peer review whenever timelines are tight",
+          "Relying solely on memory during high-pressure deadlines",
+          "Making undocumented changes directly in final deliverables",
+          "Standardizing starting with pretrained backbones and monitoring both train and validation loss curves and tracking validation loss convergence and GPU utilization consistently"
         ],
-        "correct_answer": "Option B for medium question 7",
-        "explanation": "This is the explanation for medium question 7."
-      },
-      {
-        "id": "DEEP_MEDIUM_008",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Deep Learning in a project? Question #8",
+        "correct_answer": "Standardizing starting with pretrained backbones and monitoring both train and validation loss curves and tracking validation loss convergence and GPU utilization consistently",
+        "explanation": "Consistent starting with pretrained backbones and monitoring both train and validation loss curves paired with validation loss convergence and GPU utilization tracking prevents repeat defects.",
         "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
+          "deep_learning",
+          "quality"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEEP_MEDIUM_009",
+        "id": "TECH_DEEP_LEARNING_MED_06",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the key challenges when working with Deep Learning? Question #9",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which scenario shows proper intermediate mastery of Deep Learning?",
         "options": [
-          "Option A for medium question 9",
-          "Option B for medium question 9",
-          "Option C for medium question 9",
-          "Option D for medium question 9"
+          "Copying unverified templates without adapting them to requirements",
+          "Applying batch normalization, dropout, Adam optimization, and transfer learning while upholding starting with pretrained backbones and monitoring both train and validation loss curves",
+          "Working in isolation without validating assumptions",
+          "Optimizing vanity outputs while ignoring core stakeholder needs"
         ],
-        "correct_answer": "Option B for medium question 9",
-        "explanation": "This is the explanation for medium question 9."
-      },
-      {
-        "id": "DEEP_MEDIUM_010",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Deep Learning? Question #10",
+        "correct_answer": "Applying batch normalization, dropout, Adam optimization, and transfer learning while upholding starting with pretrained backbones and monitoring both train and validation loss curves",
+        "explanation": "Intermediate proficiency combines batch normalization, dropout, Adam optimization, and transfer learning with starting with pretrained backbones and monitoring both train and validation loss curves.",
         "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
+          "deep_learning",
+          "mastery"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEEP_MEDIUM_011",
+        "id": "TECH_DEEP_LEARNING_MED_07",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "When should you use Deep Learning in a project? Question #11",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When scaling Deep Learning across a growing team, what becomes most critical?",
         "options": [
-          "Option A for medium question 11",
-          "Option B for medium question 11",
-          "Option C for medium question 11",
-          "Option D for medium question 11"
+          "Allowing every team member to invent incompatible conventions",
+          "Clear standards around layers, activation functions (ReLU/GELU), loss functions, and gradient descent and starting with pretrained backbones and monitoring both train and validation loss curves",
+          "Removing all automated or peer verification steps",
+          "Hiding {metric} results from contributors"
         ],
-        "correct_answer": "Option B for medium question 11",
-        "explanation": "This is the explanation for medium question 11."
-      },
-      {
-        "id": "DEEP_MEDIUM_012",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Deep Learning in a real-world scenario? Question #12",
+        "correct_answer": "Clear standards around layers, activation functions (ReLU/GELU), loss functions, and gradient descent and starting with pretrained backbones and monitoring both train and validation loss curves",
+        "explanation": "Scaling Deep Learning depends on shared standards for layers, activation functions (ReLU/GELU), loss functions, and gradient descent and starting with pretrained backbones and monitoring both train and validation loss curves.",
         "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
+          "deep_learning",
+          "scaling"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEEP_MEDIUM_013",
+        "id": "TECH_DEEP_LEARNING_MED_08",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "In what situations should Deep Learning be avoided? Question #13",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "During a review of Deep Learning deliverables, which question is most important to ask?",
         "options": [
-          "Option A for medium question 13",
-          "Option B for medium question 13",
-          "Option C for medium question 13",
-          "Option D for medium question 13"
+          "How can we avoid documenting the rationale behind key choices?",
+          "Does this satisfy starting with pretrained backbones and monitoring both train and validation loss curves and measurably improve validation loss convergence and GPU utilization?",
+          "Which verification steps can be skipped permanently?",
+          "Can we ship this without checking edge cases or requirements?"
         ],
-        "correct_answer": "Option B for medium question 13",
-        "explanation": "This is the explanation for medium question 13."
-      },
-      {
-        "id": "DEEP_MEDIUM_014",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Deep Learning? Question #14",
+        "correct_answer": "Does this satisfy starting with pretrained backbones and monitoring both train and validation loss curves and measurably improve validation loss convergence and GPU utilization?",
+        "explanation": "Effective reviews verify adherence to starting with pretrained backbones and monitoring both train and validation loss curves and impact on validation loss convergence and GPU utilization.",
         "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
+          "deep_learning",
+          "review"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEEP_MEDIUM_015",
+        "id": "TECH_DEEP_LEARNING_MED_09",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are common pitfalls when using Deep Learning? Question #15",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which trade-off must practitioners manage regularly in Deep Learning?",
         "options": [
-          "Option A for medium question 15",
-          "Option B for medium question 15",
-          "Option C for medium question 15",
-          "Option D for medium question 15"
+          "Avoiding all collaboration with adjacent roles",
+          "Balancing delivery speed against starting with pretrained backbones and monitoring both train and validation loss curves and validation loss convergence and GPU utilization",
+          "Deciding whether to track any requirements at all",
+          "Choosing between accurate results and complete guesswork"
         ],
-        "correct_answer": "Option B for medium question 15",
-        "explanation": "This is the explanation for medium question 15."
-      },
-      {
-        "id": "DEEP_MEDIUM_016",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Deep Learning? Question #16",
+        "correct_answer": "Balancing delivery speed against starting with pretrained backbones and monitoring both train and validation loss curves and validation loss convergence and GPU utilization",
+        "explanation": "Real-world Deep Learning requires balancing speed with starting with pretrained backbones and monitoring both train and validation loss curves and strong validation loss convergence and GPU utilization.",
         "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
+          "deep_learning",
+          "tradeoffs"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEEP_MEDIUM_017",
+        "id": "TECH_DEEP_LEARNING_MED_10",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "In what situations should Deep Learning be avoided? Question #17",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What distinguishes an intermediate Deep Learning practitioner from a beginner?",
         "options": [
-          "Option A for medium question 17",
-          "Option B for medium question 17",
-          "Option C for medium question 17",
-          "Option D for medium question 17"
-        ],
-        "correct_answer": "Option B for medium question 17",
-        "explanation": "This is the explanation for medium question 17."
-      },
-      {
-        "id": "DEEP_MEDIUM_018",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Deep Learning be avoided? Question #18",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_MEDIUM_019",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Deep Learning for better results? Question #19",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 19",
-          "Option B for medium question 19",
-          "Option C for medium question 19",
-          "Option D for medium question 19"
-        ],
-        "correct_answer": "Option B for medium question 19",
-        "explanation": "This is the explanation for medium question 19."
-      },
-      {
-        "id": "DEEP_MEDIUM_020",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Deep Learning in a project? Question #20",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_MEDIUM_021",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Deep Learning in a real-world scenario? Question #21",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 21",
-          "Option B for medium question 21",
-          "Option C for medium question 21",
-          "Option D for medium question 21"
-        ],
-        "correct_answer": "Option B for medium question 21",
-        "explanation": "This is the explanation for medium question 21."
-      },
-      {
-        "id": "DEEP_MEDIUM_022",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Deep Learning compare to alternative approaches? Question #22",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_MEDIUM_023",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Deep Learning integrate with other technologies? Question #23",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 23",
-          "Option B for medium question 23",
-          "Option C for medium question 23",
-          "Option D for medium question 23"
-        ],
-        "correct_answer": "Option B for medium question 23",
-        "explanation": "This is the explanation for medium question 23."
-      },
-      {
-        "id": "DEEP_MEDIUM_024",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Deep Learning compare to alternative approaches? Question #24",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_MEDIUM_025",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Deep Learning? Question #25",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 25",
-          "Option B for medium question 25",
-          "Option C for medium question 25",
-          "Option D for medium question 25"
-        ],
-        "correct_answer": "Option B for medium question 25",
-        "explanation": "This is the explanation for medium question 25."
-      },
-      {
-        "id": "DEEP_MEDIUM_026",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Deep Learning compare to alternative approaches? Question #26",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_MEDIUM_027",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Deep Learning compare to alternative approaches? Question #27",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 27",
-          "Option B for medium question 27",
-          "Option C for medium question 27",
-          "Option D for medium question 27"
-        ],
-        "correct_answer": "Option B for medium question 27",
-        "explanation": "This is the explanation for medium question 27."
-      },
-      {
-        "id": "DEEP_MEDIUM_028",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Deep Learning integrate with other technologies? Question #28",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_MEDIUM_029",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Deep Learning? Question #29",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 29",
-          "Option B for medium question 29",
-          "Option C for medium question 29",
-          "Option D for medium question 29"
-        ],
-        "correct_answer": "Option B for medium question 29",
-        "explanation": "This is the explanation for medium question 29."
-      },
-      {
-        "id": "DEEP_MEDIUM_030",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Deep Learning compare to alternative approaches? Question #30",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_MEDIUM_031",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Deep Learning in a project? Question #31",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 31",
-          "Option B for medium question 31",
-          "Option C for medium question 31",
-          "Option D for medium question 31"
-        ],
-        "correct_answer": "Option B for medium question 31",
-        "explanation": "This is the explanation for medium question 31."
-      },
-      {
-        "id": "DEEP_MEDIUM_032",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Deep Learning in a project? Question #32",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_MEDIUM_033",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Deep Learning in a project? Question #33",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 33",
-          "Option B for medium question 33",
-          "Option C for medium question 33",
-          "Option D for medium question 33"
-        ],
-        "correct_answer": "Option B for medium question 33",
-        "explanation": "This is the explanation for medium question 33."
-      },
-      {
-        "id": "DEEP_MEDIUM_034",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Deep Learning in a project? Question #34",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_MEDIUM_035",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Deep Learning? Question #35",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 35",
-          "Option B for medium question 35",
-          "Option C for medium question 35",
-          "Option D for medium question 35"
-        ],
-        "correct_answer": "Option B for medium question 35",
-        "explanation": "This is the explanation for medium question 35."
-      },
-      {
-        "id": "DEEP_MEDIUM_036",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Deep Learning for better results? Question #36",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_MEDIUM_037",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Deep Learning for better results? Question #37",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 37",
-          "Option B for medium question 37",
-          "Option C for medium question 37",
-          "Option D for medium question 37"
-        ],
-        "correct_answer": "Option B for medium question 37",
-        "explanation": "This is the explanation for medium question 37."
-      },
-      {
-        "id": "DEEP_MEDIUM_038",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Deep Learning be avoided? Question #38",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_MEDIUM_039",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Deep Learning? Question #39",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 39",
-          "Option B for medium question 39",
-          "Option C for medium question 39",
-          "Option D for medium question 39"
-        ],
-        "correct_answer": "Option B for medium question 39",
-        "explanation": "This is the explanation for medium question 39."
-      },
-      {
-        "id": "DEEP_MEDIUM_040",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Deep Learning in a real-world scenario? Question #40",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_MEDIUM_041",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Deep Learning compare to alternative approaches? Question #41",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 41",
-          "Option B for medium question 41",
-          "Option C for medium question 41",
-          "Option D for medium question 41"
-        ],
-        "correct_answer": "Option B for medium question 41",
-        "explanation": "This is the explanation for medium question 41."
-      },
-      {
-        "id": "DEEP_MEDIUM_042",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Deep Learning? Question #42",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_MEDIUM_043",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Deep Learning in a project? Question #43",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 43",
-          "Option B for medium question 43",
-          "Option C for medium question 43",
-          "Option D for medium question 43"
-        ],
-        "correct_answer": "Option B for medium question 43",
-        "explanation": "This is the explanation for medium question 43."
-      },
-      {
-        "id": "DEEP_MEDIUM_044",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Deep Learning? Question #44",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_MEDIUM_045",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Deep Learning be avoided? Question #45",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 45",
-          "Option B for medium question 45",
-          "Option C for medium question 45",
-          "Option D for medium question 45"
-        ],
-        "correct_answer": "Option B for medium question 45",
-        "explanation": "This is the explanation for medium question 45."
-      },
-      {
-        "id": "DEEP_MEDIUM_046",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Deep Learning? Question #46",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_MEDIUM_047",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Deep Learning? Question #47",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 47",
-          "Option B for medium question 47",
-          "Option C for medium question 47",
-          "Option D for medium question 47"
-        ],
-        "correct_answer": "Option B for medium question 47",
-        "explanation": "This is the explanation for medium question 47."
-      },
-      {
-        "id": "DEEP_MEDIUM_048",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Deep Learning? Question #48",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_MEDIUM_049",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Deep Learning in a real-world scenario? Question #49",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 49",
-          "Option B for medium question 49",
-          "Option C for medium question 49",
-          "Option D for medium question 49"
-        ],
-        "correct_answer": "Option B for medium question 49",
-        "explanation": "This is the explanation for medium question 49."
-      },
-      {
-        "id": "DEEP_MEDIUM_050",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Deep Learning integrate with other technologies? Question #50",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_MEDIUM_051",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Deep Learning in a project? Question #51",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 51",
-          "Option B for medium question 51",
-          "Option C for medium question 51",
-          "Option D for medium question 51"
-        ],
-        "correct_answer": "Option B for medium question 51",
-        "explanation": "This is the explanation for medium question 51."
-      },
-      {
-        "id": "DEEP_MEDIUM_052",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Deep Learning integrate with other technologies? Question #52",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_MEDIUM_053",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Deep Learning? Question #53",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 53",
-          "Option B for medium question 53",
-          "Option C for medium question 53",
-          "Option D for medium question 53"
-        ],
-        "correct_answer": "Option B for medium question 53",
-        "explanation": "This is the explanation for medium question 53."
-      },
-      {
-        "id": "DEEP_MEDIUM_054",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Deep Learning be avoided? Question #54",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_MEDIUM_055",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Deep Learning in a project? Question #55",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 55",
-          "Option B for medium question 55",
-          "Option C for medium question 55",
-          "Option D for medium question 55"
-        ],
-        "correct_answer": "Option B for medium question 55",
-        "explanation": "This is the explanation for medium question 55."
-      },
-      {
-        "id": "DEEP_MEDIUM_056",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Deep Learning in a project? Question #56",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_MEDIUM_057",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Deep Learning for better results? Question #57",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 57",
-          "Option B for medium question 57",
-          "Option C for medium question 57",
-          "Option D for medium question 57"
-        ],
-        "correct_answer": "Option B for medium question 57",
-        "explanation": "This is the explanation for medium question 57."
-      },
-      {
-        "id": "DEEP_MEDIUM_058",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Deep Learning in a project? Question #58",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_MEDIUM_059",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Deep Learning in a project? Question #59",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 59",
-          "Option B for medium question 59",
-          "Option C for medium question 59",
-          "Option D for medium question 59"
-        ],
-        "correct_answer": "Option B for medium question 59",
-        "explanation": "This is the explanation for medium question 59."
-      },
-      {
-        "id": "DEEP_MEDIUM_060",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Deep Learning? Question #60",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_MEDIUM_061",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Deep Learning compare to alternative approaches? Question #61",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 61",
-          "Option B for medium question 61",
-          "Option C for medium question 61",
-          "Option D for medium question 61"
-        ],
-        "correct_answer": "Option B for medium question 61",
-        "explanation": "This is the explanation for medium question 61."
-      },
-      {
-        "id": "DEEP_MEDIUM_062",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Deep Learning? Question #62",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_MEDIUM_063",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Deep Learning? Question #63",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 63",
-          "Option B for medium question 63",
-          "Option C for medium question 63",
-          "Option D for medium question 63"
-        ],
-        "correct_answer": "Option B for medium question 63",
-        "explanation": "This is the explanation for medium question 63."
-      },
-      {
-        "id": "DEEP_MEDIUM_064",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Deep Learning in a project? Question #64",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_MEDIUM_065",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Deep Learning for better results? Question #65",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 65",
-          "Option B for medium question 65",
-          "Option C for medium question 65",
-          "Option D for medium question 65"
-        ],
-        "correct_answer": "Option B for medium question 65",
-        "explanation": "This is the explanation for medium question 65."
-      },
-      {
-        "id": "DEEP_MEDIUM_066",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Deep Learning compare to alternative approaches? Question #66",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_MEDIUM_067",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Deep Learning? Question #67",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 67",
-          "Option B for medium question 67",
-          "Option C for medium question 67",
-          "Option D for medium question 67"
-        ],
-        "correct_answer": "Option B for medium question 67",
-        "explanation": "This is the explanation for medium question 67."
-      },
-      {
-        "id": "DEEP_MEDIUM_068",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Deep Learning compare to alternative approaches? Question #68",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_MEDIUM_069",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Deep Learning? Question #69",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 69",
-          "Option B for medium question 69",
-          "Option C for medium question 69",
-          "Option D for medium question 69"
-        ],
-        "correct_answer": "Option B for medium question 69",
-        "explanation": "This is the explanation for medium question 69."
-      },
-      {
-        "id": "DEEP_MEDIUM_070",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Deep Learning? Question #70",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_MEDIUM_071",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Deep Learning? Question #71",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 71",
-          "Option B for medium question 71",
-          "Option C for medium question 71",
-          "Option D for medium question 71"
-        ],
-        "correct_answer": "Option B for medium question 71",
-        "explanation": "This is the explanation for medium question 71."
-      },
-      {
-        "id": "DEEP_MEDIUM_072",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Deep Learning integrate with other technologies? Question #72",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_MEDIUM_073",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Deep Learning? Question #73",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 73",
-          "Option B for medium question 73",
-          "Option C for medium question 73",
-          "Option D for medium question 73"
-        ],
-        "correct_answer": "Option B for medium question 73",
-        "explanation": "This is the explanation for medium question 73."
-      },
-      {
-        "id": "DEEP_MEDIUM_074",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Deep Learning? Question #74",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_MEDIUM_075",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Deep Learning for better results? Question #75",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 75",
-          "Option B for medium question 75",
-          "Option C for medium question 75",
-          "Option D for medium question 75"
-        ],
-        "correct_answer": "Option B for medium question 75",
-        "explanation": "This is the explanation for medium question 75."
-      },
-      {
-        "id": "DEEP_MEDIUM_076",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Deep Learning for better results? Question #76",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_MEDIUM_077",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Deep Learning? Question #77",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 77",
-          "Option B for medium question 77",
-          "Option C for medium question 77",
-          "Option D for medium question 77"
-        ],
-        "correct_answer": "Option B for medium question 77",
-        "explanation": "This is the explanation for medium question 77."
-      },
-      {
-        "id": "DEEP_MEDIUM_078",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Deep Learning in a real-world scenario? Question #78",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_MEDIUM_079",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Deep Learning integrate with other technologies? Question #79",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 79",
-          "Option B for medium question 79",
-          "Option C for medium question 79",
-          "Option D for medium question 79"
-        ],
-        "correct_answer": "Option B for medium question 79",
-        "explanation": "This is the explanation for medium question 79."
-      },
-      {
-        "id": "DEEP_MEDIUM_080",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Deep Learning? Question #80",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_MEDIUM_081",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Deep Learning in a project? Question #81",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 81",
-          "Option B for medium question 81",
-          "Option C for medium question 81",
-          "Option D for medium question 81"
-        ],
-        "correct_answer": "Option B for medium question 81",
-        "explanation": "This is the explanation for medium question 81."
-      },
-      {
-        "id": "DEEP_MEDIUM_082",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Deep Learning? Question #82",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_MEDIUM_083",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Deep Learning be avoided? Question #83",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 83",
-          "Option B for medium question 83",
-          "Option C for medium question 83",
-          "Option D for medium question 83"
-        ],
-        "correct_answer": "Option B for medium question 83",
-        "explanation": "This is the explanation for medium question 83."
-      },
-      {
-        "id": "DEEP_MEDIUM_084",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Deep Learning? Question #84",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_MEDIUM_085",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Deep Learning in a project? Question #85",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 85",
-          "Option B for medium question 85",
-          "Option C for medium question 85",
-          "Option D for medium question 85"
-        ],
-        "correct_answer": "Option B for medium question 85",
-        "explanation": "This is the explanation for medium question 85."
-      },
-      {
-        "id": "DEEP_MEDIUM_086",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Deep Learning be avoided? Question #86",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_MEDIUM_087",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Deep Learning be avoided? Question #87",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 87",
-          "Option B for medium question 87",
-          "Option C for medium question 87",
-          "Option D for medium question 87"
-        ],
-        "correct_answer": "Option B for medium question 87",
-        "explanation": "This is the explanation for medium question 87."
-      },
-      {
-        "id": "DEEP_MEDIUM_088",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Deep Learning integrate with other technologies? Question #88",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_MEDIUM_089",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Deep Learning integrate with other technologies? Question #89",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 89",
-          "Option B for medium question 89",
-          "Option C for medium question 89",
-          "Option D for medium question 89"
-        ],
-        "correct_answer": "Option B for medium question 89",
-        "explanation": "This is the explanation for medium question 89."
-      },
-      {
-        "id": "DEEP_MEDIUM_090",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Deep Learning compare to alternative approaches? Question #90",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_MEDIUM_091",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Deep Learning be avoided? Question #91",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 91",
-          "Option B for medium question 91",
-          "Option C for medium question 91",
-          "Option D for medium question 91"
-        ],
-        "correct_answer": "Option B for medium question 91",
-        "explanation": "This is the explanation for medium question 91."
-      },
-      {
-        "id": "DEEP_MEDIUM_092",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Deep Learning? Question #92",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_MEDIUM_093",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Deep Learning compare to alternative approaches? Question #93",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 93",
-          "Option B for medium question 93",
-          "Option C for medium question 93",
-          "Option D for medium question 93"
-        ],
-        "correct_answer": "Option B for medium question 93",
-        "explanation": "This is the explanation for medium question 93."
-      },
-      {
-        "id": "DEEP_MEDIUM_094",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Deep Learning? Question #94",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_MEDIUM_095",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Deep Learning compare to alternative approaches? Question #95",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 95",
-          "Option B for medium question 95",
-          "Option C for medium question 95",
-          "Option D for medium question 95"
-        ],
-        "correct_answer": "Option B for medium question 95",
-        "explanation": "This is the explanation for medium question 95."
-      },
-      {
-        "id": "DEEP_MEDIUM_096",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Deep Learning integrate with other technologies? Question #96",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_MEDIUM_097",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Deep Learning compare to alternative approaches? Question #97",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 97",
-          "Option B for medium question 97",
-          "Option C for medium question 97",
-          "Option D for medium question 97"
-        ],
-        "correct_answer": "Option B for medium question 97",
-        "explanation": "This is the explanation for medium question 97."
-      },
-      {
-        "id": "DEEP_MEDIUM_098",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Deep Learning in a project? Question #98",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_MEDIUM_099",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Deep Learning be avoided? Question #99",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 99",
-          "Option B for medium question 99",
-          "Option C for medium question 99",
-          "Option D for medium question 99"
-        ],
-        "correct_answer": "Option B for medium question 99",
-        "explanation": "This is the explanation for medium question 99."
-      },
-      {
-        "id": "DEEP_MEDIUM_100",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Deep Learning in a real-world scenario? Question #100",
-        "keywords": [
-          "deep learning",
-          "intermediate",
-          "application"
+          "Fluency with batch normalization, dropout, Adam optimization, and transfer learning and proactive handling of edge cases",
+          "Applying one rigid template regardless of context",
+          "Memorizing buzzwords without applying them to real workflows",
+          "Avoiding feedback so work appears complete faster"
+        ],
+        "correct_answer": "Fluency with batch normalization, dropout, Adam optimization, and transfer learning and proactive handling of edge cases",
+        "explanation": "Intermediate practitioners apply batch normalization, dropout, Adam optimization, and transfer learning thoughtfully to handle real-world edge cases.",
+        "keywords": [
+          "deep_learning",
+          "proficiency"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -3409,1401 +414,202 @@
     ],
     "advanced": [
       {
-        "id": "DEEP_ADVANCED_001",
-        "type": "open",
+        "id": "TECH_DEEP_LEARNING_ADV_01",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Deep Learning in an organization. Question #1",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_002",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Deep Learning implementations. Question #2",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_003",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Deep Learning in production systems. Question #3",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_004",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Deep Learning and their trade-offs. Question #4",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_005",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Deep Learning in an organization. Question #5",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_006",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Deep Learning and related technologies. Question #6",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_007",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Deep Learning in enterprise environments. Question #7",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_008",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Deep Learning implementations. Question #8",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_009",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Deep Learning in high-volume applications. Question #9",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_010",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Deep Learning in high-volume applications. Question #10",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_011",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Deep Learning and related technologies. Question #11",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_012",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Deep Learning. Question #12",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_013",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Deep Learning technology. Question #13",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_014",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Deep Learning. Question #14",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_015",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Deep Learning and their trade-offs. Question #15",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_016",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Deep Learning in enterprise environments. Question #16",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_017",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Deep Learning in high-volume applications. Question #17",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_018",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Deep Learning in high-volume applications. Question #18",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_019",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Deep Learning in an organization. Question #19",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_020",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Deep Learning in an organization. Question #20",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_021",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Deep Learning in enterprise environments. Question #21",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_022",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Deep Learning. Question #22",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_023",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Deep Learning and related technologies. Question #23",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_024",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Deep Learning implementations. Question #24",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_025",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Deep Learning technology. Question #25",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_026",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Deep Learning. Question #26",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_027",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Deep Learning in enterprise environments. Question #27",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_028",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Deep Learning and related technologies. Question #28",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_029",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Deep Learning contributes to organizational success in complex scenarios. Question #29",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_030",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Deep Learning in high-volume applications. Question #30",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_031",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Deep Learning in enterprise environments. Question #31",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_032",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Deep Learning contributes to organizational success in complex scenarios. Question #32",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_033",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Deep Learning technology. Question #33",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_034",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Deep Learning in an organization. Question #34",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_035",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Deep Learning in an organization. Question #35",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_036",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Deep Learning and related technologies. Question #36",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_037",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Deep Learning and related technologies. Question #37",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_038",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Deep Learning in an organization. Question #38",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_039",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Deep Learning implementations. Question #39",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_040",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Deep Learning in high-volume applications. Question #40",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_041",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Deep Learning. Question #41",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_042",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Deep Learning in an organization. Question #42",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_043",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Deep Learning. Question #43",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_044",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Deep Learning in enterprise environments. Question #44",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_045",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Deep Learning technology. Question #45",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_046",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Deep Learning in high-volume applications. Question #46",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_047",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Deep Learning in enterprise environments. Question #47",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_048",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Deep Learning and their trade-offs. Question #48",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_049",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Deep Learning in production systems. Question #49",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_050",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Deep Learning. Question #50",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_051",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Deep Learning and related technologies. Question #51",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_052",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Deep Learning in enterprise environments. Question #52",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_053",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Deep Learning contributes to organizational success in complex scenarios. Question #53",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_054",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Deep Learning in production systems. Question #54",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_055",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Deep Learning technology. Question #55",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_056",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Deep Learning in enterprise environments. Question #56",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_057",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Deep Learning. Question #57",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_058",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Deep Learning implementations. Question #58",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_059",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Deep Learning and related technologies. Question #59",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_060",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Deep Learning. Question #60",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_061",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Deep Learning implementations. Question #61",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_062",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Deep Learning in enterprise environments. Question #62",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_063",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Deep Learning in enterprise environments. Question #63",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_064",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Deep Learning in enterprise environments. Question #64",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_065",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Deep Learning in production systems. Question #65",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_066",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Deep Learning and related technologies. Question #66",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_067",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Deep Learning in an organization. Question #67",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_068",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Deep Learning implementations. Question #68",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_069",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Deep Learning contributes to organizational success in complex scenarios. Question #69",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_070",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Deep Learning. Question #70",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_071",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Deep Learning implementations. Question #71",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_072",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Deep Learning technology. Question #72",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_073",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Deep Learning in production systems. Question #73",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_074",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Deep Learning implementations. Question #74",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_075",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Deep Learning in enterprise environments. Question #75",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_076",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Deep Learning and their trade-offs. Question #76",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_077",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Deep Learning in production systems. Question #77",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_078",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Deep Learning implementations. Question #78",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_079",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Deep Learning in production systems. Question #79",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_080",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Deep Learning and related technologies. Question #80",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_081",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Deep Learning and their trade-offs. Question #81",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which complex challenge is characteristic of senior-level Deep Learning?",
+        "options": [
+          "Troubleshooting noise, transient spikes, and component derating under load",
+          "Supporting multiple executives with conflicting priorities during peak quarters",
+          "Minimizing rpc round-trips and protecting users against blind-signing phishing",
+          "Diagnosing vanishing/exploding gradients, mixed-precision training, and gpu bottlenecks"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_082",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Deep Learning in production systems. Question #82",
+        "correct_answer": "Diagnosing vanishing/exploding gradients, mixed-precision training, and gpu bottlenecks",
+        "explanation": "At an advanced level, Deep Learning involves resolving diagnosing vanishing/exploding gradients, mixed-precision training, and GPU bottlenecks.",
         "keywords": [
-          "deep learning",
+          "deep_learning",
           "advanced",
-          "strategic",
-          "complex"
+          "challenge"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEEP_ADVANCED_083",
-        "type": "open",
+        "id": "TECH_DEEP_LEARNING_ADV_02",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Deep Learning in high-volume applications. Question #83",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When confronted with diagnosing vanishing/exploding gradients, mixed-precision training, and GPU bottlenecks in Deep Learning, what is the strongest architectural or strategic response?",
+        "options": [
+          "Address root causes systematically using starting with pretrained backbones and monitoring both train and validation loss curves and verify via validation loss convergence and GPU utilization",
+          "Apply temporary surface patches without measuring downstream effects",
+          "Add unmonitored complexity without clear ownership",
+          "Ignore the warning signs until a major failure forces an emergency halt"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_084",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Deep Learning contributes to organizational success in complex scenarios. Question #84",
+        "correct_answer": "Address root causes systematically using starting with pretrained backbones and monitoring both train and validation loss curves and verify via validation loss convergence and GPU utilization",
+        "explanation": "Senior execution resolves diagnosing vanishing/exploding gradients, mixed-precision training, and GPU bottlenecks at the root while measuring validation loss convergence and GPU utilization.",
         "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
+          "deep_learning",
+          "strategy"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEEP_ADVANCED_085",
-        "type": "open",
+        "id": "TECH_DEEP_LEARNING_ADV_03",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Deep Learning in enterprise environments. Question #85",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "How does diagnosing vanishing/exploding gradients, mixed-precision training, and GPU bottlenecks impact overall outcomes if left unaddressed in Deep Learning?",
+        "options": [
+          "It automatically improves reliability over time",
+          "It degrades validation loss convergence and GPU utilization and undermines training multi-layer neural networks for complex vision, text, and sequence tasks",
+          "It only affects cosmetic details with zero operational risk",
+          "It simplifies maintenance by removing guardrails"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_086",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Deep Learning in production systems. Question #86",
+        "correct_answer": "It degrades validation loss convergence and GPU utilization and undermines training multi-layer neural networks for complex vision, text, and sequence tasks",
+        "explanation": "Unresolved diagnosing vanishing/exploding gradients, mixed-precision training, and GPU bottlenecks directly harms validation loss convergence and GPU utilization and compromises training multi-layer neural networks for complex vision, text, and sequence tasks.",
         "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
+          "deep_learning",
+          "risk"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEEP_ADVANCED_087",
-        "type": "open",
+        "id": "TECH_DEEP_LEARNING_ADV_04",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Deep Learning technology. Question #87",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "In high-stakes environments, how should a lead practitioner govern Deep Learning?",
+        "options": [
+          "Mandate manual sign-offs for every minor change without automation",
+          "Eliminate retrospectives to save meeting time",
+          "Establish measurable guardrails around validation loss convergence and GPU utilization and audit starting with pretrained backbones and monitoring both train and validation loss curves",
+          "Optimize exclusively for short-term speed regardless of failure risk"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_088",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Deep Learning technology. Question #88",
+        "correct_answer": "Establish measurable guardrails around validation loss convergence and GPU utilization and audit starting with pretrained backbones and monitoring both train and validation loss curves",
+        "explanation": "Strong governance pairs starting with pretrained backbones and monitoring both train and validation loss curves with continuous tracking of validation loss convergence and GPU utilization.",
         "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
+          "deep_learning",
+          "governance"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEEP_ADVANCED_089",
-        "type": "open",
+        "id": "TECH_DEEP_LEARNING_ADV_05",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Describe how Deep Learning contributes to organizational success in complex scenarios. Question #89",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which advanced integration pattern elevates Deep Learning across an organization?",
+        "options": [
+          "Deferring all quality checks until after customer impact",
+          "Siloing {name} knowledge with a single individual",
+          "Replacing structured standards with ad-hoc tribal knowledge",
+          "Combining batch normalization, dropout, Adam optimization, and transfer learning with automated feedback loops on validation loss convergence and GPU utilization"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_090",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Deep Learning and their trade-offs. Question #90",
+        "correct_answer": "Combining batch normalization, dropout, Adam optimization, and transfer learning with automated feedback loops on validation loss convergence and GPU utilization",
+        "explanation": "High-maturity organizations connect batch normalization, dropout, Adam optimization, and transfer learning to continuous validation loss convergence and GPU utilization feedback.",
         "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
+          "deep_learning",
+          "maturity"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEEP_ADVANCED_091",
-        "type": "open",
+        "id": "TECH_DEEP_LEARNING_ADV_06",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Explain the complex interactions between Deep Learning and related technologies. Question #91",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When mentoring a team on Deep Learning, which principle should you emphasize most?",
+        "options": [
+          "Never questioning legacy conventions even when requirements change",
+          "Treating symptoms quickly instead of investigating root causes",
+          "Starting with pretrained backbones and monitoring both train and validation loss curves as the safeguard against diagnosing vanishing/exploding gradients, mixed-precision training, and GPU bottlenecks",
+          "Avoiding cross-functional reviews to move faster"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_092",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Deep Learning in enterprise environments. Question #92",
+        "correct_answer": "Starting with pretrained backbones and monitoring both train and validation loss curves as the safeguard against diagnosing vanishing/exploding gradients, mixed-precision training, and GPU bottlenecks",
+        "explanation": "Emphasizing starting with pretrained backbones and monitoring both train and validation loss curves equips teams to prevent diagnosing vanishing/exploding gradients, mixed-precision training, and GPU bottlenecks.",
         "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
+          "deep_learning",
+          "mentoring"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEEP_ADVANCED_093",
-        "type": "open",
+        "id": "TECH_DEEP_LEARNING_ADV_07",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Deep Learning in an organization. Question #93",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "If two senior proposals for Deep Learning conflict, how should you decide between them?",
+        "options": [
+          "Select whichever proposal has the longest slide deck",
+          "Evaluate both objectively against validation loss convergence and GPU utilization, risks of diagnosing vanishing/exploding gradients, mixed-precision training, and GPU bottlenecks, and training multi-layer neural networks for complex vision, text, and sequence tasks",
+          "Choose the newest trend without checking fit or risk",
+          "Avoid deciding and run both incompatible approaches simultaneously"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_094",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Deep Learning in an organization. Question #94",
+        "correct_answer": "Evaluate both objectively against validation loss convergence and GPU utilization, risks of diagnosing vanishing/exploding gradients, mixed-precision training, and GPU bottlenecks, and training multi-layer neural networks for complex vision, text, and sequence tasks",
+        "explanation": "Objective evaluation weighs validation loss convergence and GPU utilization, diagnosing vanishing/exploding gradients, mixed-precision training, and GPU bottlenecks risk, and alignment with training multi-layer neural networks for complex vision, text, and sequence tasks.",
         "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
+          "deep_learning",
+          "decision-making"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEEP_ADVANCED_095",
-        "type": "open",
+        "id": "TECH_DEEP_LEARNING_ADV_08",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Deep Learning implementations. Question #95",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "What is the subtle risk of over-engineering Deep Learning?",
+        "options": [
+          "Reducing error rates faster than planned",
+          "Introducing unnecessary friction while failing to improve validation loss convergence and GPU utilization or training multi-layer neural networks for complex vision, text, and sequence tasks",
+          "Achieving excessively clear documentation for new team members",
+          "Making workflows too simple and easy to maintain"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_096",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Deep Learning in high-volume applications. Question #96",
+        "correct_answer": "Introducing unnecessary friction while failing to improve validation loss convergence and GPU utilization or training multi-layer neural networks for complex vision, text, and sequence tasks",
+        "explanation": "Over-engineering adds complexity without proportional gains in validation loss convergence and GPU utilization or training multi-layer neural networks for complex vision, text, and sequence tasks.",
         "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
+          "deep_learning",
+          "over-engineering"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEEP_ADVANCED_097",
-        "type": "open",
+        "id": "TECH_DEEP_LEARNING_ADV_09",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Deep Learning technology. Question #97",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "After an incident involving diagnosing vanishing/exploding gradients, mixed-precision training, and GPU bottlenecks in Deep Learning, what should happen next?",
+        "options": [
+          "Conduct a blameless root-cause review and strengthen starting with pretrained backbones and monitoring both train and validation loss curves",
+          "Hide the incident metrics so dashboards look unchanged",
+          "Stop using {tools} altogether without a replacement plan",
+          "Blame a single contributor without improving the underlying workflow"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_098",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Deep Learning. Question #98",
+        "correct_answer": "Conduct a blameless root-cause review and strengthen starting with pretrained backbones and monitoring both train and validation loss curves",
+        "explanation": "Blameless postmortems turn diagnosing vanishing/exploding gradients, mixed-precision training, and GPU bottlenecks incidents into durable improvements in starting with pretrained backbones and monitoring both train and validation loss curves.",
         "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
+          "deep_learning",
+          "postmortem"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "DEEP_ADVANCED_099",
-        "type": "open",
+        "id": "TECH_DEEP_LEARNING_ADV_10",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Deep Learning implementations. Question #99",
-        "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which outcome best demonstrates senior mastery of Deep Learning?",
+        "options": [
+          "Requiring constant heroic firefighting to keep basic workflows alive",
+          "Sustaining high validation loss convergence and GPU utilization at scale while proactively preventing diagnosing vanishing/exploding gradients, mixed-precision training, and GPU bottlenecks",
+          "Ignoring evolving requirements once initial setup is finished",
+          "Delivering one-off results that cannot be repeated by the rest of the team"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "DEEP_ADVANCED_100",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Deep Learning and related technologies. Question #100",
+        "correct_answer": "Sustaining high validation loss convergence and GPU utilization at scale while proactively preventing diagnosing vanishing/exploding gradients, mixed-precision training, and GPU bottlenecks",
+        "explanation": "Senior mastery means repeatable excellence in validation loss convergence and GPU utilization and resilience against diagnosing vanishing/exploding gradients, mixed-precision training, and GPU bottlenecks.",
         "keywords": [
-          "deep learning",
-          "advanced",
-          "strategic",
-          "complex"
+          "deep_learning",
+          "senior-mastery"
         ],
         "track": "technical",
         "round_type": "mcq"

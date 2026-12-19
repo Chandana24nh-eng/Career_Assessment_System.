@@ -1,1705 +1,209 @@
 {
-  "skill_name": "Ethereum Extended",
-  "skill_id": "ethereum_extended",
-  "description": "Comprehensive Ethereum concepts and applications with extensive question coverage",
+  "skill_name": "Ethereum",
+  "skill_id": "ethereum",
+  "track": "technical",
+  "description": "Technical assessment questions for Ethereum",
   "questions": {
     "easy": [
       {
-        "id": "ETHE_EASY_001",
+        "id": "TECH_ETHEREUM_EASY_01",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Ethereum? Question #1",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What is the primary purpose of Ethereum?",
         "options": [
-          "Option A for question 1",
-          "Option B for question 1",
-          "Option C for question 1",
-          "Option D for question 1"
+          "Streaming high-throughput, fault-tolerant real-time event data across services",
+          "Making digital products usable by people with visual, motor, auditory, or cognitive disabilities",
+          "Executing decentralized smart contracts and dapps on the ethereum virtual machine",
+          "Accelerating frontend development with reusable accessible component libraries"
         ],
-        "correct_answer": "Option A for question 1",
-        "explanation": "This is the explanation for question 1."
-      },
-      {
-        "id": "ETHE_EASY_002",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Ethereum? Question #2",
+        "correct_answer": "Executing decentralized smart contracts and dapps on the ethereum virtual machine",
+        "explanation": "Ethereum focuses on executing decentralized smart contracts and dApps on the Ethereum Virtual Machine.",
         "keywords": [
           "ethereum",
-          "basic",
-          "fundamental"
+          "fundamentals",
+          "purpose"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ETHE_EASY_003",
+        "id": "TECH_ETHEREUM_EASY_02",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "In which scenario would you typically use Ethereum? Question #3",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which tools, elements, or concepts are most directly associated with Ethereum?",
         "options": [
-          "Option A for question 3",
-          "Option B for question 3",
-          "Option C for question 3",
-          "Option D for question 3"
+          "Likelihood x Impact, Mitigation, Contingency, and Risk Register",
+          "Reconnaissance, Scanning, Exploitation, and Reporting",
+          "Logs, Ping/Traceroute, Profiling, and Divide-and-Conquer",
+          "EVM, Gas, Ether, and JSON-RPC"
         ],
-        "correct_answer": "Option A for question 3",
-        "explanation": "This is the explanation for question 3."
-      },
-      {
-        "id": "ETHE_EASY_004",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Ethereum stand for? Question #4",
+        "correct_answer": "EVM, Gas, Ether, and JSON-RPC",
+        "explanation": "Ethereum commonly relies on EVM, Gas, Ether, and JSON-RPC.",
         "keywords": [
           "ethereum",
-          "basic",
-          "fundamental"
+          "tools",
+          "basics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ETHE_EASY_005",
+        "id": "TECH_ETHEREUM_EASY_03",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "How does Ethereum benefit software development? Question #5",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which foundational concept is central to understanding Ethereum?",
         "options": [
-          "Option A for question 5",
-          "Option B for question 5",
-          "Option C for question 5",
-          "Option D for question 5"
+          "Accounts (eoa vs contract), gas fees, and evm bytecode execution",
+          "Defining end-to-end process boundaries, owners, and service-level targets",
+          "Data dictionary objects, internal tables, and modularization (subroutines/methods)",
+          "Registers, memory-mapped i/o, polling vs interrupts, and volatile keyword"
         ],
-        "correct_answer": "Option A for question 5",
-        "explanation": "This is the explanation for question 5."
-      },
-      {
-        "id": "ETHE_EASY_006",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Ethereum? Question #6",
+        "correct_answer": "Accounts (eoa vs contract), gas fees, and evm bytecode execution",
+        "explanation": "A core foundation of Ethereum is accounts (EOA vs contract), gas fees, and EVM bytecode execution.",
         "keywords": [
           "ethereum",
-          "basic",
-          "fundamental"
+          "core",
+          "concept"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ETHE_EASY_007",
+        "id": "TECH_ETHEREUM_EASY_04",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the basic concept of Ethereum? Question #7",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which practice is recommended as a standard best practice in Ethereum?",
         "options": [
-          "Option A for question 7",
-          "Option B for question 7",
-          "Option C for question 7",
-          "Option D for question 7"
+          "Raw preservation",
+          "Automating formatting and linting in ci so reviews focus on logic rather than style",
+          "Designing mechanical, electrical, and software interfaces concurrently",
+          "Testing smart contracts thoroughly on testnets and forks before mainnet deployment"
         ],
-        "correct_answer": "Option A for question 7",
-        "explanation": "This is the explanation for question 7."
-      },
-      {
-        "id": "ETHE_EASY_008",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Ethereum? Question #8",
+        "correct_answer": "Testing smart contracts thoroughly on testnets and forks before mainnet deployment",
+        "explanation": "In Ethereum, testing smart contracts thoroughly on testnets and forks before mainnet deployment helps ensure consistent, reliable outcomes.",
         "keywords": [
           "ethereum",
-          "basic",
-          "fundamental"
+          "best-practice"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ETHE_EASY_009",
+        "id": "TECH_ETHEREUM_EASY_05",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What are the basic components of Ethereum? Question #9",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which metric or standard is commonly tracked to evaluate success in Ethereum?",
         "options": [
-          "Option A for question 9",
-          "Option B for question 9",
-          "Option C for question 9",
-          "Option D for question 9"
+          "Gas cost and transaction success rate",
+          "Completeness and schema validation pass rate",
+          "Office readiness and budget adherence",
+          "Gas efficiency and audit pass rate"
         ],
-        "correct_answer": "Option A for question 9",
-        "explanation": "This is the explanation for question 9."
-      },
-      {
-        "id": "ETHE_EASY_010",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Ethereum? Question #10",
+        "correct_answer": "Gas cost and transaction success rate",
+        "explanation": "Gas cost and transaction success rate is a standard indicator used to assess Ethereum.",
         "keywords": [
           "ethereum",
-          "basic",
-          "fundamental"
+          "metrics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ETHE_EASY_011",
+        "id": "TECH_ETHEREUM_EASY_06",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Ethereum? Question #11",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When starting a task involving Ethereum, what should you prioritize first?",
         "options": [
-          "Option A for question 11",
-          "Option B for question 11",
-          "Option C for question 11",
-          "Option D for question 11"
+          "Applying random changes without checking requirements or inputs",
+          "Skipping validation and ignoring gas cost and transaction success rate",
+          "Understanding accounts (EOA vs contract), gas fees, and EVM bytecode execution and applying testing smart contracts thoroughly on testnets and forks before mainnet deployment",
+          "Replacing EVM, Gas, Ether, and JSON-RPC with unverified manual guesswork"
         ],
-        "correct_answer": "Option A for question 11",
-        "explanation": "This is the explanation for question 11."
-      },
-      {
-        "id": "ETHE_EASY_012",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Ethereum? Question #12",
+        "correct_answer": "Understanding accounts (EOA vs contract), gas fees, and EVM bytecode execution and applying testing smart contracts thoroughly on testnets and forks before mainnet deployment",
+        "explanation": "Effective work in Ethereum starts with understanding accounts (EOA vs contract), gas fees, and EVM bytecode execution and following testing smart contracts thoroughly on testnets and forks before mainnet deployment.",
         "keywords": [
           "ethereum",
-          "basic",
-          "fundamental"
+          "getting-started"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ETHE_EASY_013",
+        "id": "TECH_ETHEREUM_EASY_07",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the main advantage of using Ethereum? Question #13",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "In a team setting, why is Ethereum valuable?",
         "options": [
-          "Option A for question 13",
-          "Option B for question 13",
-          "Option C for question 13",
-          "Option D for question 13"
+          "It directly supports executing decentralized smart contracts and dApps on the Ethereum Virtual Machine",
+          "It eliminates the need for any communication or documentation",
+          "It replaces all testing, verification, and peer review",
+          "It guarantees zero planning is ever required on a project"
         ],
-        "correct_answer": "Option A for question 13",
-        "explanation": "This is the explanation for question 13."
-      },
-      {
-        "id": "ETHE_EASY_014",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Ethereum? Question #14",
+        "correct_answer": "It directly supports executing decentralized smart contracts and dApps on the Ethereum Virtual Machine",
+        "explanation": "Teams rely on Ethereum specifically because it enables executing decentralized smart contracts and dApps on the Ethereum Virtual Machine.",
         "keywords": [
           "ethereum",
-          "basic",
-          "fundamental"
+          "team-value"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ETHE_EASY_015",
+        "id": "TECH_ETHEREUM_EASY_08",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the main advantage of using Ethereum? Question #15",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which statement accurately describes a basic building block of Ethereum?",
         "options": [
-          "Option A for question 15",
-          "Option B for question 15",
-          "Option C for question 15",
-          "Option D for question 15"
+          "It is only useful when gas cost and transaction success rate is completely ignored",
+          "It avoids EVM, Gas, Ether, and JSON-RPC completely in favor of undocumented shortcuts",
+          "It combines EVM, Gas, Ether, and JSON-RPC to achieve executing decentralized smart contracts and dApps on the Ethereum Virtual Machine",
+          "It operates without any structured rules, inputs, or feedback"
         ],
-        "correct_answer": "Option A for question 15",
-        "explanation": "This is the explanation for question 15."
-      },
-      {
-        "id": "ETHE_EASY_016",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Ethereum? Question #16",
+        "correct_answer": "It combines EVM, Gas, Ether, and JSON-RPC to achieve executing decentralized smart contracts and dApps on the Ethereum Virtual Machine",
+        "explanation": "Ethereum uses EVM, Gas, Ether, and JSON-RPC in a structured way to achieve executing decentralized smart contracts and dApps on the Ethereum Virtual Machine.",
         "keywords": [
           "ethereum",
-          "basic",
-          "fundamental"
+          "building-blocks"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ETHE_EASY_017",
+        "id": "TECH_ETHEREUM_EASY_09",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "Which statement best describes Ethereum? Question #17",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What indicates a healthy baseline implementation of Ethereum?",
         "options": [
-          "Option A for question 17",
-          "Option B for question 17",
-          "Option C for question 17",
-          "Option D for question 17"
+          "Frequent ad-hoc fixes without tracking root causes",
+          "Bypassing quality checks to rush initial delivery",
+          "Consistent use of testing smart contracts thoroughly on testnets and forks before mainnet deployment with positive gas cost and transaction success rate",
+          "Leaving configurations and expectations undocumented"
         ],
-        "correct_answer": "Option A for question 17",
-        "explanation": "This is the explanation for question 17."
-      },
-      {
-        "id": "ETHE_EASY_018",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Ethereum stand for? Question #18",
+        "correct_answer": "Consistent use of testing smart contracts thoroughly on testnets and forks before mainnet deployment with positive gas cost and transaction success rate",
+        "explanation": "A strong baseline in Ethereum demonstrates testing smart contracts thoroughly on testnets and forks before mainnet deployment and healthy gas cost and transaction success rate.",
         "keywords": [
           "ethereum",
-          "basic",
-          "fundamental"
+          "baseline"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ETHE_EASY_019",
+        "id": "TECH_ETHEREUM_EASY_10",
         "type": "mcq",
         "difficulty": "easy",
-        "question": "What is the primary purpose of Ethereum? Question #19",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which of the following would be considered a common beginner mistake in Ethereum?",
         "options": [
-          "Option A for question 19",
-          "Option B for question 19",
-          "Option C for question 19",
-          "Option D for question 19"
+          "Carefully utilizing EVM, Gas, Ether, and JSON-RPC according to established standards",
+          "Aligning deliverables with executing decentralized smart contracts and dApps on the Ethereum Virtual Machine",
+          "Neglecting accounts (EOA vs contract), gas fees, and EVM bytecode execution and failing to apply testing smart contracts thoroughly on testnets and forks before mainnet deployment",
+          "Monitoring gas cost and transaction success rate to confirm outcomes"
         ],
-        "correct_answer": "Option A for question 19",
-        "explanation": "This is the explanation for question 19."
-      },
-      {
-        "id": "ETHE_EASY_020",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Ethereum? Question #20",
+        "correct_answer": "Neglecting accounts (EOA vs contract), gas fees, and EVM bytecode execution and failing to apply testing smart contracts thoroughly on testnets and forks before mainnet deployment",
+        "explanation": "Beginners often overlook accounts (EOA vs contract), gas fees, and EVM bytecode execution or skip testing smart contracts thoroughly on testnets and forks before mainnet deployment, causing preventable errors.",
         "keywords": [
           "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_EASY_021",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Ethereum? Question #21",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 21",
-          "Option B for question 21",
-          "Option C for question 21",
-          "Option D for question 21"
-        ],
-        "correct_answer": "Option A for question 21",
-        "explanation": "This is the explanation for question 21."
-      },
-      {
-        "id": "ETHE_EASY_022",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Ethereum? Question #22",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_EASY_023",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Ethereum? Question #23",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 23",
-          "Option B for question 23",
-          "Option C for question 23",
-          "Option D for question 23"
-        ],
-        "correct_answer": "Option A for question 23",
-        "explanation": "This is the explanation for question 23."
-      },
-      {
-        "id": "ETHE_EASY_024",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Ethereum? Question #24",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_EASY_025",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Ethereum? Question #25",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 25",
-          "Option B for question 25",
-          "Option C for question 25",
-          "Option D for question 25"
-        ],
-        "correct_answer": "Option A for question 25",
-        "explanation": "This is the explanation for question 25."
-      },
-      {
-        "id": "ETHE_EASY_026",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Ethereum? Question #26",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_EASY_027",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Ethereum? Question #27",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 27",
-          "Option B for question 27",
-          "Option C for question 27",
-          "Option D for question 27"
-        ],
-        "correct_answer": "Option A for question 27",
-        "explanation": "This is the explanation for question 27."
-      },
-      {
-        "id": "ETHE_EASY_028",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Ethereum? Question #28",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_EASY_029",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Ethereum? Question #29",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 29",
-          "Option B for question 29",
-          "Option C for question 29",
-          "Option D for question 29"
-        ],
-        "correct_answer": "Option A for question 29",
-        "explanation": "This is the explanation for question 29."
-      },
-      {
-        "id": "ETHE_EASY_030",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Ethereum? Question #30",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_EASY_031",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Ethereum? Question #31",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 31",
-          "Option B for question 31",
-          "Option C for question 31",
-          "Option D for question 31"
-        ],
-        "correct_answer": "Option A for question 31",
-        "explanation": "This is the explanation for question 31."
-      },
-      {
-        "id": "ETHE_EASY_032",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Ethereum? Question #32",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_EASY_033",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Ethereum? Question #33",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 33",
-          "Option B for question 33",
-          "Option C for question 33",
-          "Option D for question 33"
-        ],
-        "correct_answer": "Option A for question 33",
-        "explanation": "This is the explanation for question 33."
-      },
-      {
-        "id": "ETHE_EASY_034",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Ethereum stand for? Question #34",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_EASY_035",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Ethereum? Question #35",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 35",
-          "Option B for question 35",
-          "Option C for question 35",
-          "Option D for question 35"
-        ],
-        "correct_answer": "Option A for question 35",
-        "explanation": "This is the explanation for question 35."
-      },
-      {
-        "id": "ETHE_EASY_036",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Ethereum? Question #36",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_EASY_037",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which statement best describes Ethereum? Question #37",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 37",
-          "Option B for question 37",
-          "Option C for question 37",
-          "Option D for question 37"
-        ],
-        "correct_answer": "Option A for question 37",
-        "explanation": "This is the explanation for question 37."
-      },
-      {
-        "id": "ETHE_EASY_038",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Ethereum benefit software development? Question #38",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_EASY_039",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Ethereum? Question #39",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 39",
-          "Option B for question 39",
-          "Option C for question 39",
-          "Option D for question 39"
-        ],
-        "correct_answer": "Option A for question 39",
-        "explanation": "This is the explanation for question 39."
-      },
-      {
-        "id": "ETHE_EASY_040",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Ethereum benefit software development? Question #40",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_EASY_041",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Ethereum? Question #41",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 41",
-          "Option B for question 41",
-          "Option C for question 41",
-          "Option D for question 41"
-        ],
-        "correct_answer": "Option A for question 41",
-        "explanation": "This is the explanation for question 41."
-      },
-      {
-        "id": "ETHE_EASY_042",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Ethereum benefit software development? Question #42",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_EASY_043",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Ethereum? Question #43",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 43",
-          "Option B for question 43",
-          "Option C for question 43",
-          "Option D for question 43"
-        ],
-        "correct_answer": "Option A for question 43",
-        "explanation": "This is the explanation for question 43."
-      },
-      {
-        "id": "ETHE_EASY_044",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Ethereum? Question #44",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_EASY_045",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Ethereum? Question #45",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 45",
-          "Option B for question 45",
-          "Option C for question 45",
-          "Option D for question 45"
-        ],
-        "correct_answer": "Option A for question 45",
-        "explanation": "This is the explanation for question 45."
-      },
-      {
-        "id": "ETHE_EASY_046",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Ethereum? Question #46",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_EASY_047",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Ethereum? Question #47",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 47",
-          "Option B for question 47",
-          "Option C for question 47",
-          "Option D for question 47"
-        ],
-        "correct_answer": "Option A for question 47",
-        "explanation": "This is the explanation for question 47."
-      },
-      {
-        "id": "ETHE_EASY_048",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Ethereum stand for? Question #48",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_EASY_049",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Ethereum? Question #49",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 49",
-          "Option B for question 49",
-          "Option C for question 49",
-          "Option D for question 49"
-        ],
-        "correct_answer": "Option A for question 49",
-        "explanation": "This is the explanation for question 49."
-      },
-      {
-        "id": "ETHE_EASY_050",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Ethereum? Question #50",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_EASY_051",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Ethereum? Question #51",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 51",
-          "Option B for question 51",
-          "Option C for question 51",
-          "Option D for question 51"
-        ],
-        "correct_answer": "Option A for question 51",
-        "explanation": "This is the explanation for question 51."
-      },
-      {
-        "id": "ETHE_EASY_052",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Ethereum? Question #52",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_EASY_053",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Ethereum stand for? Question #53",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 53",
-          "Option B for question 53",
-          "Option C for question 53",
-          "Option D for question 53"
-        ],
-        "correct_answer": "Option A for question 53",
-        "explanation": "This is the explanation for question 53."
-      },
-      {
-        "id": "ETHE_EASY_054",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Ethereum? Question #54",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_EASY_055",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Ethereum? Question #55",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 55",
-          "Option B for question 55",
-          "Option C for question 55",
-          "Option D for question 55"
-        ],
-        "correct_answer": "Option A for question 55",
-        "explanation": "This is the explanation for question 55."
-      },
-      {
-        "id": "ETHE_EASY_056",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Ethereum? Question #56",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_EASY_057",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Ethereum? Question #57",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 57",
-          "Option B for question 57",
-          "Option C for question 57",
-          "Option D for question 57"
-        ],
-        "correct_answer": "Option A for question 57",
-        "explanation": "This is the explanation for question 57."
-      },
-      {
-        "id": "ETHE_EASY_058",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Ethereum? Question #58",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_EASY_059",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Ethereum? Question #59",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 59",
-          "Option B for question 59",
-          "Option C for question 59",
-          "Option D for question 59"
-        ],
-        "correct_answer": "Option A for question 59",
-        "explanation": "This is the explanation for question 59."
-      },
-      {
-        "id": "ETHE_EASY_060",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Ethereum? Question #60",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_EASY_061",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Ethereum? Question #61",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 61",
-          "Option B for question 61",
-          "Option C for question 61",
-          "Option D for question 61"
-        ],
-        "correct_answer": "Option A for question 61",
-        "explanation": "This is the explanation for question 61."
-      },
-      {
-        "id": "ETHE_EASY_062",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Ethereum benefit software development? Question #62",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_EASY_063",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Ethereum benefit software development? Question #63",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 63",
-          "Option B for question 63",
-          "Option C for question 63",
-          "Option D for question 63"
-        ],
-        "correct_answer": "Option A for question 63",
-        "explanation": "This is the explanation for question 63."
-      },
-      {
-        "id": "ETHE_EASY_064",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Ethereum? Question #64",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_EASY_065",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Ethereum? Question #65",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 65",
-          "Option B for question 65",
-          "Option C for question 65",
-          "Option D for question 65"
-        ],
-        "correct_answer": "Option A for question 65",
-        "explanation": "This is the explanation for question 65."
-      },
-      {
-        "id": "ETHE_EASY_066",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Ethereum? Question #66",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_EASY_067",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Ethereum stand for? Question #67",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 67",
-          "Option B for question 67",
-          "Option C for question 67",
-          "Option D for question 67"
-        ],
-        "correct_answer": "Option A for question 67",
-        "explanation": "This is the explanation for question 67."
-      },
-      {
-        "id": "ETHE_EASY_068",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Ethereum benefit software development? Question #68",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_EASY_069",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Ethereum? Question #69",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 69",
-          "Option B for question 69",
-          "Option C for question 69",
-          "Option D for question 69"
-        ],
-        "correct_answer": "Option A for question 69",
-        "explanation": "This is the explanation for question 69."
-      },
-      {
-        "id": "ETHE_EASY_070",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Ethereum? Question #70",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_EASY_071",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What does Ethereum stand for? Question #71",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 71",
-          "Option B for question 71",
-          "Option C for question 71",
-          "Option D for question 71"
-        ],
-        "correct_answer": "Option A for question 71",
-        "explanation": "This is the explanation for question 71."
-      },
-      {
-        "id": "ETHE_EASY_072",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Ethereum benefit software development? Question #72",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_EASY_073",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Ethereum? Question #73",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 73",
-          "Option B for question 73",
-          "Option C for question 73",
-          "Option D for question 73"
-        ],
-        "correct_answer": "Option A for question 73",
-        "explanation": "This is the explanation for question 73."
-      },
-      {
-        "id": "ETHE_EASY_074",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Ethereum? Question #74",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_EASY_075",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Ethereum? Question #75",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 75",
-          "Option B for question 75",
-          "Option C for question 75",
-          "Option D for question 75"
-        ],
-        "correct_answer": "Option A for question 75",
-        "explanation": "This is the explanation for question 75."
-      },
-      {
-        "id": "ETHE_EASY_076",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "In which scenario would you typically use Ethereum? Question #76",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_EASY_077",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Ethereum? Question #77",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 77",
-          "Option B for question 77",
-          "Option C for question 77",
-          "Option D for question 77"
-        ],
-        "correct_answer": "Option A for question 77",
-        "explanation": "This is the explanation for question 77."
-      },
-      {
-        "id": "ETHE_EASY_078",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Ethereum? Question #78",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_EASY_079",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Ethereum benefit software development? Question #79",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 79",
-          "Option B for question 79",
-          "Option C for question 79",
-          "Option D for question 79"
-        ],
-        "correct_answer": "Option A for question 79",
-        "explanation": "This is the explanation for question 79."
-      },
-      {
-        "id": "ETHE_EASY_080",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of these is a common use case for Ethereum? Question #80",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_EASY_081",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Ethereum? Question #81",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 81",
-          "Option B for question 81",
-          "Option C for question 81",
-          "Option D for question 81"
-        ],
-        "correct_answer": "Option A for question 81",
-        "explanation": "This is the explanation for question 81."
-      },
-      {
-        "id": "ETHE_EASY_082",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Ethereum? Question #82",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_EASY_083",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Ethereum? Question #83",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 83",
-          "Option B for question 83",
-          "Option C for question 83",
-          "Option D for question 83"
-        ],
-        "correct_answer": "Option A for question 83",
-        "explanation": "This is the explanation for question 83."
-      },
-      {
-        "id": "ETHE_EASY_084",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Ethereum? Question #84",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_EASY_085",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Ethereum? Question #85",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 85",
-          "Option B for question 85",
-          "Option C for question 85",
-          "Option D for question 85"
-        ],
-        "correct_answer": "Option A for question 85",
-        "explanation": "This is the explanation for question 85."
-      },
-      {
-        "id": "ETHE_EASY_086",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which of the following is a fundamental principle of Ethereum? Question #86",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_EASY_087",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Ethereum? Question #87",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 87",
-          "Option B for question 87",
-          "Option C for question 87",
-          "Option D for question 87"
-        ],
-        "correct_answer": "Option A for question 87",
-        "explanation": "This is the explanation for question 87."
-      },
-      {
-        "id": "ETHE_EASY_088",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Ethereum? Question #88",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_EASY_089",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Ethereum? Question #89",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 89",
-          "Option B for question 89",
-          "Option C for question 89",
-          "Option D for question 89"
-        ],
-        "correct_answer": "Option A for question 89",
-        "explanation": "This is the explanation for question 89."
-      },
-      {
-        "id": "ETHE_EASY_090",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What does Ethereum stand for? Question #90",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_EASY_091",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Ethereum? Question #91",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 91",
-          "Option B for question 91",
-          "Option C for question 91",
-          "Option D for question 91"
-        ],
-        "correct_answer": "Option A for question 91",
-        "explanation": "This is the explanation for question 91."
-      },
-      {
-        "id": "ETHE_EASY_092",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the basic concept of Ethereum? Question #92",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_EASY_093",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Ethereum benefit software development? Question #93",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 93",
-          "Option B for question 93",
-          "Option C for question 93",
-          "Option D for question 93"
-        ],
-        "correct_answer": "Option A for question 93",
-        "explanation": "This is the explanation for question 93."
-      },
-      {
-        "id": "ETHE_EASY_094",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What are the basic components of Ethereum? Question #94",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_EASY_095",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What are the basic components of Ethereum? Question #95",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 95",
-          "Option B for question 95",
-          "Option C for question 95",
-          "Option D for question 95"
-        ],
-        "correct_answer": "Option A for question 95",
-        "explanation": "This is the explanation for question 95."
-      },
-      {
-        "id": "ETHE_EASY_096",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "What is the main advantage of using Ethereum? Question #96",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_EASY_097",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "What is the primary purpose of Ethereum? Question #97",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 97",
-          "Option B for question 97",
-          "Option C for question 97",
-          "Option D for question 97"
-        ],
-        "correct_answer": "Option A for question 97",
-        "explanation": "This is the explanation for question 97."
-      },
-      {
-        "id": "ETHE_EASY_098",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "How does Ethereum benefit software development? Question #98",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_EASY_099",
-        "type": "mcq",
-        "difficulty": "easy",
-        "question": "How does Ethereum benefit software development? Question #99",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for question 99",
-          "Option B for question 99",
-          "Option C for question 99",
-          "Option D for question 99"
-        ],
-        "correct_answer": "Option A for question 99",
-        "explanation": "This is the explanation for question 99."
-      },
-      {
-        "id": "ETHE_EASY_100",
-        "type": "open",
-        "difficulty": "easy",
-        "question": "Which statement best describes Ethereum? Question #100",
-        "keywords": [
-          "ethereum",
-          "basic",
-          "fundamental"
+          "mistakes"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -1707,1701 +211,202 @@
     ],
     "medium": [
       {
-        "id": "ETHE_MEDIUM_001",
+        "id": "TECH_ETHEREUM_MED_01",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How can you optimize Ethereum for better results? Question #1",
+        "question": "Which intermediate technique or mechanism is essential for effective Ethereum?",
+        "options": [
+          "Normalizing log schemas, building correlation alerts, and investigating timelines",
+          "Mobile-first css, clamp() fluid typography, and responsive srcset images",
+          "Erc-20/erc-721 token standards, abi encoding, and layer 2 rollups",
+          "Mitigating the bullwhip effect through shared demand visibility and safety stock"
+        ],
+        "correct_answer": "Erc-20/erc-721 token standards, abi encoding, and layer 2 rollups",
+        "explanation": "At an intermediate level, Ethereum requires mastering ERC-20/ERC-721 token standards, ABI encoding, and Layer 2 rollups.",
         "keywords": [
           "ethereum",
           "intermediate",
-          "application"
+          "technique"
         ],
         "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 1",
-          "Option B for medium question 1",
-          "Option C for medium question 1",
-          "Option D for medium question 1"
-        ],
-        "correct_answer": "Option B for medium question 1",
-        "explanation": "This is the explanation for medium question 1."
+        "round_type": "mcq"
       },
       {
-        "id": "ETHE_MEDIUM_002",
-        "type": "open",
+        "id": "TECH_ETHEREUM_MED_02",
+        "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Ethereum integrate with other technologies? Question #2",
+        "question": "When applying Ethereum to a real project, how does ERC-20/ERC-721 token standards help?",
+        "options": [
+          "It prevents other team members from reviewing your work",
+          "It improves reliability and supports executing decentralized smart contracts and dApps on the Ethereum Virtual Machine",
+          "It intentionally increases complexity with no measurable benefit",
+          "It removes the need to measure gas cost and transaction success rate"
+        ],
+        "correct_answer": "It improves reliability and supports executing decentralized smart contracts and dApps on the Ethereum Virtual Machine",
+        "explanation": "Using ERC-20/ERC-721 token standards strengthens execution and directly supports executing decentralized smart contracts and dApps on the Ethereum Virtual Machine.",
         "keywords": [
           "ethereum",
-          "intermediate",
           "application"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ETHE_MEDIUM_003",
+        "id": "TECH_ETHEREUM_MED_03",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How does Ethereum integrate with other technologies? Question #3",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "If quality drops during a Ethereum workflow, what is the most effective diagnostic step?",
         "options": [
-          "Option A for medium question 3",
-          "Option B for medium question 3",
-          "Option C for medium question 3",
-          "Option D for medium question 3"
+          "Review how EVM, Gas, Ether, and JSON-RPC are applied and verify gas cost and transaction success rate",
+          "Disable logging and metrics to speed up execution",
+          "Ignore edge cases since they rarely occur in testing",
+          "Proceed to final delivery without investigating the cause"
         ],
-        "correct_answer": "Option B for medium question 3",
-        "explanation": "This is the explanation for medium question 3."
-      },
-      {
-        "id": "ETHE_MEDIUM_004",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Ethereum be avoided? Question #4",
+        "correct_answer": "Review how EVM, Gas, Ether, and JSON-RPC are applied and verify gas cost and transaction success rate",
+        "explanation": "Checking EVM, Gas, Ether, and JSON-RPC usage and gas cost and transaction success rate quickly isolates where Ethereum is failing.",
         "keywords": [
           "ethereum",
-          "intermediate",
-          "application"
+          "diagnostics"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ETHE_MEDIUM_005",
+        "id": "TECH_ETHEREUM_MED_04",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the key challenges when working with Ethereum? Question #5",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "How do EVM, Gas, Ether, and JSON-RPC relate to ERC-20/ERC-721 token standards in Ethereum?",
         "options": [
-          "Option A for medium question 5",
-          "Option B for medium question 5",
-          "Option C for medium question 5",
-          "Option D for medium question 5"
+          "EVM, Gas, Ether, and JSON-RPC only apply after ERC-20/ERC-721 token standards is removed",
+          "They are mutually exclusive and cannot be used together",
+          "Neither has any impact on project outcomes",
+          "EVM, Gas, Ether, and JSON-RPC provide the concrete foundation for executing ERC-20/ERC-721 token standards"
         ],
-        "correct_answer": "Option B for medium question 5",
-        "explanation": "This is the explanation for medium question 5."
-      },
-      {
-        "id": "ETHE_MEDIUM_006",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Ethereum be avoided? Question #6",
+        "correct_answer": "EVM, Gas, Ether, and JSON-RPC provide the concrete foundation for executing ERC-20/ERC-721 token standards",
+        "explanation": "Practitioners use EVM, Gas, Ether, and JSON-RPC to implement ERC-20/ERC-721 token standards effectively.",
         "keywords": [
           "ethereum",
-          "intermediate",
-          "application"
+          "integration"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ETHE_MEDIUM_007",
+        "id": "TECH_ETHEREUM_MED_05",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "When should you use Ethereum in a project? Question #7",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which approach best prevents recurring mistakes in Ethereum?",
         "options": [
-          "Option A for medium question 7",
-          "Option B for medium question 7",
-          "Option C for medium question 7",
-          "Option D for medium question 7"
+          "Making undocumented changes directly in final deliverables",
+          "Relying solely on memory during high-pressure deadlines",
+          "Skipping peer review whenever timelines are tight",
+          "Standardizing testing smart contracts thoroughly on testnets and forks before mainnet deployment and tracking gas cost and transaction success rate consistently"
         ],
-        "correct_answer": "Option B for medium question 7",
-        "explanation": "This is the explanation for medium question 7."
-      },
-      {
-        "id": "ETHE_MEDIUM_008",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Ethereum? Question #8",
+        "correct_answer": "Standardizing testing smart contracts thoroughly on testnets and forks before mainnet deployment and tracking gas cost and transaction success rate consistently",
+        "explanation": "Consistent testing smart contracts thoroughly on testnets and forks before mainnet deployment paired with gas cost and transaction success rate tracking prevents repeat defects.",
         "keywords": [
           "ethereum",
-          "intermediate",
-          "application"
+          "quality"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ETHE_MEDIUM_009",
+        "id": "TECH_ETHEREUM_MED_06",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What best practices should be followed for Ethereum? Question #9",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which scenario shows proper intermediate mastery of Ethereum?",
         "options": [
-          "Option A for medium question 9",
-          "Option B for medium question 9",
-          "Option C for medium question 9",
-          "Option D for medium question 9"
+          "Copying unverified templates without adapting them to requirements",
+          "Optimizing vanity outputs while ignoring core stakeholder needs",
+          "Working in isolation without validating assumptions",
+          "Applying ERC-20/ERC-721 token standards, ABI encoding, and Layer 2 rollups while upholding testing smart contracts thoroughly on testnets and forks before mainnet deployment"
         ],
-        "correct_answer": "Option B for medium question 9",
-        "explanation": "This is the explanation for medium question 9."
-      },
-      {
-        "id": "ETHE_MEDIUM_010",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Ethereum integrate with other technologies? Question #10",
+        "correct_answer": "Applying ERC-20/ERC-721 token standards, ABI encoding, and Layer 2 rollups while upholding testing smart contracts thoroughly on testnets and forks before mainnet deployment",
+        "explanation": "Intermediate proficiency combines ERC-20/ERC-721 token standards, ABI encoding, and Layer 2 rollups with testing smart contracts thoroughly on testnets and forks before mainnet deployment.",
         "keywords": [
           "ethereum",
-          "intermediate",
-          "application"
+          "mastery"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ETHE_MEDIUM_011",
+        "id": "TECH_ETHEREUM_MED_07",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are common pitfalls when using Ethereum? Question #11",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "When scaling Ethereum across a growing team, what becomes most critical?",
         "options": [
-          "Option A for medium question 11",
-          "Option B for medium question 11",
-          "Option C for medium question 11",
-          "Option D for medium question 11"
+          "Clear standards around accounts (EOA vs contract), gas fees, and EVM bytecode execution and testing smart contracts thoroughly on testnets and forks before mainnet deployment",
+          "Hiding {metric} results from contributors",
+          "Allowing every team member to invent incompatible conventions",
+          "Removing all automated or peer verification steps"
         ],
-        "correct_answer": "Option B for medium question 11",
-        "explanation": "This is the explanation for medium question 11."
-      },
-      {
-        "id": "ETHE_MEDIUM_012",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Ethereum in a real-world scenario? Question #12",
+        "correct_answer": "Clear standards around accounts (EOA vs contract), gas fees, and EVM bytecode execution and testing smart contracts thoroughly on testnets and forks before mainnet deployment",
+        "explanation": "Scaling Ethereum depends on shared standards for accounts (EOA vs contract), gas fees, and EVM bytecode execution and testing smart contracts thoroughly on testnets and forks before mainnet deployment.",
         "keywords": [
           "ethereum",
-          "intermediate",
-          "application"
+          "scaling"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ETHE_MEDIUM_013",
+        "id": "TECH_ETHEREUM_MED_08",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are the key challenges when working with Ethereum? Question #13",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "During a review of Ethereum deliverables, which question is most important to ask?",
         "options": [
-          "Option A for medium question 13",
-          "Option B for medium question 13",
-          "Option C for medium question 13",
-          "Option D for medium question 13"
+          "Can we ship this without checking edge cases or requirements?",
+          "Does this satisfy testing smart contracts thoroughly on testnets and forks before mainnet deployment and measurably improve gas cost and transaction success rate?",
+          "How can we avoid documenting the rationale behind key choices?",
+          "Which verification steps can be skipped permanently?"
         ],
-        "correct_answer": "Option B for medium question 13",
-        "explanation": "This is the explanation for medium question 13."
-      },
-      {
-        "id": "ETHE_MEDIUM_014",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Ethereum? Question #14",
+        "correct_answer": "Does this satisfy testing smart contracts thoroughly on testnets and forks before mainnet deployment and measurably improve gas cost and transaction success rate?",
+        "explanation": "Effective reviews verify adherence to testing smart contracts thoroughly on testnets and forks before mainnet deployment and impact on gas cost and transaction success rate.",
         "keywords": [
           "ethereum",
-          "intermediate",
-          "application"
+          "review"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ETHE_MEDIUM_015",
+        "id": "TECH_ETHEREUM_MED_09",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "What are common pitfalls when using Ethereum? Question #15",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "Which trade-off must practitioners manage regularly in Ethereum?",
         "options": [
-          "Option A for medium question 15",
-          "Option B for medium question 15",
-          "Option C for medium question 15",
-          "Option D for medium question 15"
+          "Deciding whether to track any requirements at all",
+          "Balancing delivery speed against testing smart contracts thoroughly on testnets and forks before mainnet deployment and gas cost and transaction success rate",
+          "Choosing between accurate results and complete guesswork",
+          "Avoiding all collaboration with adjacent roles"
         ],
-        "correct_answer": "Option B for medium question 15",
-        "explanation": "This is the explanation for medium question 15."
-      },
-      {
-        "id": "ETHE_MEDIUM_016",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Ethereum? Question #16",
+        "correct_answer": "Balancing delivery speed against testing smart contracts thoroughly on testnets and forks before mainnet deployment and gas cost and transaction success rate",
+        "explanation": "Real-world Ethereum requires balancing speed with testing smart contracts thoroughly on testnets and forks before mainnet deployment and strong gas cost and transaction success rate.",
         "keywords": [
           "ethereum",
-          "intermediate",
-          "application"
+          "tradeoffs"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ETHE_MEDIUM_017",
+        "id": "TECH_ETHEREUM_MED_10",
         "type": "mcq",
         "difficulty": "medium",
-        "question": "How can you optimize Ethereum for better results? Question #17",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
+        "question": "What distinguishes an intermediate Ethereum practitioner from a beginner?",
         "options": [
-          "Option A for medium question 17",
-          "Option B for medium question 17",
-          "Option C for medium question 17",
-          "Option D for medium question 17"
+          "Avoiding feedback so work appears complete faster",
+          "Applying one rigid template regardless of context",
+          "Fluency with ERC-20/ERC-721 token standards, ABI encoding, and Layer 2 rollups and proactive handling of edge cases",
+          "Memorizing buzzwords without applying them to real workflows"
         ],
-        "correct_answer": "Option B for medium question 17",
-        "explanation": "This is the explanation for medium question 17."
-      },
-      {
-        "id": "ETHE_MEDIUM_018",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Ethereum in a real-world scenario? Question #18",
+        "correct_answer": "Fluency with ERC-20/ERC-721 token standards, ABI encoding, and Layer 2 rollups and proactive handling of edge cases",
+        "explanation": "Intermediate practitioners apply ERC-20/ERC-721 token standards, ABI encoding, and Layer 2 rollups thoughtfully to handle real-world edge cases.",
         "keywords": [
           "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_MEDIUM_019",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Ethereum compare to alternative approaches? Question #19",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 19",
-          "Option B for medium question 19",
-          "Option C for medium question 19",
-          "Option D for medium question 19"
-        ],
-        "correct_answer": "Option B for medium question 19",
-        "explanation": "This is the explanation for medium question 19."
-      },
-      {
-        "id": "ETHE_MEDIUM_020",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Ethereum be avoided? Question #20",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_MEDIUM_021",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Ethereum? Question #21",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 21",
-          "Option B for medium question 21",
-          "Option C for medium question 21",
-          "Option D for medium question 21"
-        ],
-        "correct_answer": "Option B for medium question 21",
-        "explanation": "This is the explanation for medium question 21."
-      },
-      {
-        "id": "ETHE_MEDIUM_022",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Ethereum in a real-world scenario? Question #22",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_MEDIUM_023",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Ethereum integrate with other technologies? Question #23",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 23",
-          "Option B for medium question 23",
-          "Option C for medium question 23",
-          "Option D for medium question 23"
-        ],
-        "correct_answer": "Option B for medium question 23",
-        "explanation": "This is the explanation for medium question 23."
-      },
-      {
-        "id": "ETHE_MEDIUM_024",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Ethereum in a real-world scenario? Question #24",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_MEDIUM_025",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Ethereum in a real-world scenario? Question #25",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 25",
-          "Option B for medium question 25",
-          "Option C for medium question 25",
-          "Option D for medium question 25"
-        ],
-        "correct_answer": "Option B for medium question 25",
-        "explanation": "This is the explanation for medium question 25."
-      },
-      {
-        "id": "ETHE_MEDIUM_026",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Ethereum integrate with other technologies? Question #26",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_MEDIUM_027",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Ethereum integrate with other technologies? Question #27",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 27",
-          "Option B for medium question 27",
-          "Option C for medium question 27",
-          "Option D for medium question 27"
-        ],
-        "correct_answer": "Option B for medium question 27",
-        "explanation": "This is the explanation for medium question 27."
-      },
-      {
-        "id": "ETHE_MEDIUM_028",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Ethereum? Question #28",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_MEDIUM_029",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Ethereum in a real-world scenario? Question #29",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 29",
-          "Option B for medium question 29",
-          "Option C for medium question 29",
-          "Option D for medium question 29"
-        ],
-        "correct_answer": "Option B for medium question 29",
-        "explanation": "This is the explanation for medium question 29."
-      },
-      {
-        "id": "ETHE_MEDIUM_030",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Ethereum for better results? Question #30",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_MEDIUM_031",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Ethereum integrate with other technologies? Question #31",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 31",
-          "Option B for medium question 31",
-          "Option C for medium question 31",
-          "Option D for medium question 31"
-        ],
-        "correct_answer": "Option B for medium question 31",
-        "explanation": "This is the explanation for medium question 31."
-      },
-      {
-        "id": "ETHE_MEDIUM_032",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Ethereum? Question #32",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_MEDIUM_033",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Ethereum for better results? Question #33",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 33",
-          "Option B for medium question 33",
-          "Option C for medium question 33",
-          "Option D for medium question 33"
-        ],
-        "correct_answer": "Option B for medium question 33",
-        "explanation": "This is the explanation for medium question 33."
-      },
-      {
-        "id": "ETHE_MEDIUM_034",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Ethereum? Question #34",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_MEDIUM_035",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Ethereum integrate with other technologies? Question #35",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 35",
-          "Option B for medium question 35",
-          "Option C for medium question 35",
-          "Option D for medium question 35"
-        ],
-        "correct_answer": "Option B for medium question 35",
-        "explanation": "This is the explanation for medium question 35."
-      },
-      {
-        "id": "ETHE_MEDIUM_036",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Ethereum? Question #36",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_MEDIUM_037",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Ethereum in a project? Question #37",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 37",
-          "Option B for medium question 37",
-          "Option C for medium question 37",
-          "Option D for medium question 37"
-        ],
-        "correct_answer": "Option B for medium question 37",
-        "explanation": "This is the explanation for medium question 37."
-      },
-      {
-        "id": "ETHE_MEDIUM_038",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Ethereum be avoided? Question #38",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_MEDIUM_039",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "When should you use Ethereum in a project? Question #39",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 39",
-          "Option B for medium question 39",
-          "Option C for medium question 39",
-          "Option D for medium question 39"
-        ],
-        "correct_answer": "Option B for medium question 39",
-        "explanation": "This is the explanation for medium question 39."
-      },
-      {
-        "id": "ETHE_MEDIUM_040",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Ethereum integrate with other technologies? Question #40",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_MEDIUM_041",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Ethereum integrate with other technologies? Question #41",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 41",
-          "Option B for medium question 41",
-          "Option C for medium question 41",
-          "Option D for medium question 41"
-        ],
-        "correct_answer": "Option B for medium question 41",
-        "explanation": "This is the explanation for medium question 41."
-      },
-      {
-        "id": "ETHE_MEDIUM_042",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Ethereum in a real-world scenario? Question #42",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_MEDIUM_043",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Ethereum integrate with other technologies? Question #43",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 43",
-          "Option B for medium question 43",
-          "Option C for medium question 43",
-          "Option D for medium question 43"
-        ],
-        "correct_answer": "Option B for medium question 43",
-        "explanation": "This is the explanation for medium question 43."
-      },
-      {
-        "id": "ETHE_MEDIUM_044",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Ethereum? Question #44",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_MEDIUM_045",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Ethereum? Question #45",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 45",
-          "Option B for medium question 45",
-          "Option C for medium question 45",
-          "Option D for medium question 45"
-        ],
-        "correct_answer": "Option B for medium question 45",
-        "explanation": "This is the explanation for medium question 45."
-      },
-      {
-        "id": "ETHE_MEDIUM_046",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Ethereum? Question #46",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_MEDIUM_047",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Ethereum be avoided? Question #47",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 47",
-          "Option B for medium question 47",
-          "Option C for medium question 47",
-          "Option D for medium question 47"
-        ],
-        "correct_answer": "Option B for medium question 47",
-        "explanation": "This is the explanation for medium question 47."
-      },
-      {
-        "id": "ETHE_MEDIUM_048",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Ethereum? Question #48",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_MEDIUM_049",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Ethereum? Question #49",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 49",
-          "Option B for medium question 49",
-          "Option C for medium question 49",
-          "Option D for medium question 49"
-        ],
-        "correct_answer": "Option B for medium question 49",
-        "explanation": "This is the explanation for medium question 49."
-      },
-      {
-        "id": "ETHE_MEDIUM_050",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Ethereum be avoided? Question #50",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_MEDIUM_051",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Ethereum integrate with other technologies? Question #51",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 51",
-          "Option B for medium question 51",
-          "Option C for medium question 51",
-          "Option D for medium question 51"
-        ],
-        "correct_answer": "Option B for medium question 51",
-        "explanation": "This is the explanation for medium question 51."
-      },
-      {
-        "id": "ETHE_MEDIUM_052",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Ethereum for better results? Question #52",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_MEDIUM_053",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Ethereum for better results? Question #53",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 53",
-          "Option B for medium question 53",
-          "Option C for medium question 53",
-          "Option D for medium question 53"
-        ],
-        "correct_answer": "Option B for medium question 53",
-        "explanation": "This is the explanation for medium question 53."
-      },
-      {
-        "id": "ETHE_MEDIUM_054",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Ethereum? Question #54",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_MEDIUM_055",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Ethereum compare to alternative approaches? Question #55",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 55",
-          "Option B for medium question 55",
-          "Option C for medium question 55",
-          "Option D for medium question 55"
-        ],
-        "correct_answer": "Option B for medium question 55",
-        "explanation": "This is the explanation for medium question 55."
-      },
-      {
-        "id": "ETHE_MEDIUM_056",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Ethereum for better results? Question #56",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_MEDIUM_057",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Ethereum for better results? Question #57",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 57",
-          "Option B for medium question 57",
-          "Option C for medium question 57",
-          "Option D for medium question 57"
-        ],
-        "correct_answer": "Option B for medium question 57",
-        "explanation": "This is the explanation for medium question 57."
-      },
-      {
-        "id": "ETHE_MEDIUM_058",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Ethereum? Question #58",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_MEDIUM_059",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Ethereum compare to alternative approaches? Question #59",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 59",
-          "Option B for medium question 59",
-          "Option C for medium question 59",
-          "Option D for medium question 59"
-        ],
-        "correct_answer": "Option B for medium question 59",
-        "explanation": "This is the explanation for medium question 59."
-      },
-      {
-        "id": "ETHE_MEDIUM_060",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Ethereum be avoided? Question #60",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_MEDIUM_061",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Ethereum compare to alternative approaches? Question #61",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 61",
-          "Option B for medium question 61",
-          "Option C for medium question 61",
-          "Option D for medium question 61"
-        ],
-        "correct_answer": "Option B for medium question 61",
-        "explanation": "This is the explanation for medium question 61."
-      },
-      {
-        "id": "ETHE_MEDIUM_062",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Ethereum for better results? Question #62",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_MEDIUM_063",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Ethereum integrate with other technologies? Question #63",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 63",
-          "Option B for medium question 63",
-          "Option C for medium question 63",
-          "Option D for medium question 63"
-        ],
-        "correct_answer": "Option B for medium question 63",
-        "explanation": "This is the explanation for medium question 63."
-      },
-      {
-        "id": "ETHE_MEDIUM_064",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Ethereum in a project? Question #64",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_MEDIUM_065",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Ethereum? Question #65",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 65",
-          "Option B for medium question 65",
-          "Option C for medium question 65",
-          "Option D for medium question 65"
-        ],
-        "correct_answer": "Option B for medium question 65",
-        "explanation": "This is the explanation for medium question 65."
-      },
-      {
-        "id": "ETHE_MEDIUM_066",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Ethereum? Question #66",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_MEDIUM_067",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Ethereum integrate with other technologies? Question #67",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 67",
-          "Option B for medium question 67",
-          "Option C for medium question 67",
-          "Option D for medium question 67"
-        ],
-        "correct_answer": "Option B for medium question 67",
-        "explanation": "This is the explanation for medium question 67."
-      },
-      {
-        "id": "ETHE_MEDIUM_068",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Ethereum? Question #68",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_MEDIUM_069",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Ethereum? Question #69",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 69",
-          "Option B for medium question 69",
-          "Option C for medium question 69",
-          "Option D for medium question 69"
-        ],
-        "correct_answer": "Option B for medium question 69",
-        "explanation": "This is the explanation for medium question 69."
-      },
-      {
-        "id": "ETHE_MEDIUM_070",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How can you optimize Ethereum for better results? Question #70",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_MEDIUM_071",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Ethereum? Question #71",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 71",
-          "Option B for medium question 71",
-          "Option C for medium question 71",
-          "Option D for medium question 71"
-        ],
-        "correct_answer": "Option B for medium question 71",
-        "explanation": "This is the explanation for medium question 71."
-      },
-      {
-        "id": "ETHE_MEDIUM_072",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Ethereum in a real-world scenario? Question #72",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_MEDIUM_073",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Ethereum? Question #73",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 73",
-          "Option B for medium question 73",
-          "Option C for medium question 73",
-          "Option D for medium question 73"
-        ],
-        "correct_answer": "Option B for medium question 73",
-        "explanation": "This is the explanation for medium question 73."
-      },
-      {
-        "id": "ETHE_MEDIUM_074",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Ethereum in a project? Question #74",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_MEDIUM_075",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Ethereum compare to alternative approaches? Question #75",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 75",
-          "Option B for medium question 75",
-          "Option C for medium question 75",
-          "Option D for medium question 75"
-        ],
-        "correct_answer": "Option B for medium question 75",
-        "explanation": "This is the explanation for medium question 75."
-      },
-      {
-        "id": "ETHE_MEDIUM_076",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the performance considerations for Ethereum? Question #76",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_MEDIUM_077",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Ethereum? Question #77",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 77",
-          "Option B for medium question 77",
-          "Option C for medium question 77",
-          "Option D for medium question 77"
-        ],
-        "correct_answer": "Option B for medium question 77",
-        "explanation": "This is the explanation for medium question 77."
-      },
-      {
-        "id": "ETHE_MEDIUM_078",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Ethereum? Question #78",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_MEDIUM_079",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Ethereum integrate with other technologies? Question #79",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 79",
-          "Option B for medium question 79",
-          "Option C for medium question 79",
-          "Option D for medium question 79"
-        ],
-        "correct_answer": "Option B for medium question 79",
-        "explanation": "This is the explanation for medium question 79."
-      },
-      {
-        "id": "ETHE_MEDIUM_080",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are the key challenges when working with Ethereum? Question #80",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_MEDIUM_081",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Ethereum compare to alternative approaches? Question #81",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 81",
-          "Option B for medium question 81",
-          "Option C for medium question 81",
-          "Option D for medium question 81"
-        ],
-        "correct_answer": "Option B for medium question 81",
-        "explanation": "This is the explanation for medium question 81."
-      },
-      {
-        "id": "ETHE_MEDIUM_082",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Ethereum integrate with other technologies? Question #82",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_MEDIUM_083",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Ethereum compare to alternative approaches? Question #83",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 83",
-          "Option B for medium question 83",
-          "Option C for medium question 83",
-          "Option D for medium question 83"
-        ],
-        "correct_answer": "Option B for medium question 83",
-        "explanation": "This is the explanation for medium question 83."
-      },
-      {
-        "id": "ETHE_MEDIUM_084",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Ethereum? Question #84",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_MEDIUM_085",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "In what situations should Ethereum be avoided? Question #85",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 85",
-          "Option B for medium question 85",
-          "Option C for medium question 85",
-          "Option D for medium question 85"
-        ],
-        "correct_answer": "Option B for medium question 85",
-        "explanation": "This is the explanation for medium question 85."
-      },
-      {
-        "id": "ETHE_MEDIUM_086",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "In what situations should Ethereum be avoided? Question #86",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_MEDIUM_087",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Ethereum? Question #87",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 87",
-          "Option B for medium question 87",
-          "Option C for medium question 87",
-          "Option D for medium question 87"
-        ],
-        "correct_answer": "Option B for medium question 87",
-        "explanation": "This is the explanation for medium question 87."
-      },
-      {
-        "id": "ETHE_MEDIUM_088",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Ethereum? Question #88",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_MEDIUM_089",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How can you optimize Ethereum for better results? Question #89",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 89",
-          "Option B for medium question 89",
-          "Option C for medium question 89",
-          "Option D for medium question 89"
-        ],
-        "correct_answer": "Option B for medium question 89",
-        "explanation": "This is the explanation for medium question 89."
-      },
-      {
-        "id": "ETHE_MEDIUM_090",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Ethereum? Question #90",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_MEDIUM_091",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Ethereum in a real-world scenario? Question #91",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 91",
-          "Option B for medium question 91",
-          "Option C for medium question 91",
-          "Option D for medium question 91"
-        ],
-        "correct_answer": "Option B for medium question 91",
-        "explanation": "This is the explanation for medium question 91."
-      },
-      {
-        "id": "ETHE_MEDIUM_092",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Ethereum in a real-world scenario? Question #92",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_MEDIUM_093",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How would you implement Ethereum in a real-world scenario? Question #93",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 93",
-          "Option B for medium question 93",
-          "Option C for medium question 93",
-          "Option D for medium question 93"
-        ],
-        "correct_answer": "Option B for medium question 93",
-        "explanation": "This is the explanation for medium question 93."
-      },
-      {
-        "id": "ETHE_MEDIUM_094",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How would you implement Ethereum in a real-world scenario? Question #94",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_MEDIUM_095",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What are common pitfalls when using Ethereum? Question #95",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 95",
-          "Option B for medium question 95",
-          "Option C for medium question 95",
-          "Option D for medium question 95"
-        ],
-        "correct_answer": "Option B for medium question 95",
-        "explanation": "This is the explanation for medium question 95."
-      },
-      {
-        "id": "ETHE_MEDIUM_096",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "When should you use Ethereum in a project? Question #96",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_MEDIUM_097",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "What best practices should be followed for Ethereum? Question #97",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 97",
-          "Option B for medium question 97",
-          "Option C for medium question 97",
-          "Option D for medium question 97"
-        ],
-        "correct_answer": "Option B for medium question 97",
-        "explanation": "This is the explanation for medium question 97."
-      },
-      {
-        "id": "ETHE_MEDIUM_098",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Ethereum integrate with other technologies? Question #98",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_MEDIUM_099",
-        "type": "mcq",
-        "difficulty": "medium",
-        "question": "How does Ethereum integrate with other technologies? Question #99",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
-        ],
-        "track": "technical",
-        "round_type": "mcq",
-        "options": [
-          "Option A for medium question 99",
-          "Option B for medium question 99",
-          "Option C for medium question 99",
-          "Option D for medium question 99"
-        ],
-        "correct_answer": "Option B for medium question 99",
-        "explanation": "This is the explanation for medium question 99."
-      },
-      {
-        "id": "ETHE_MEDIUM_100",
-        "type": "open",
-        "difficulty": "medium",
-        "question": "How does Ethereum compare to alternative approaches? Question #100",
-        "keywords": [
-          "ethereum",
-          "intermediate",
-          "application"
+          "proficiency"
         ],
         "track": "technical",
         "round_type": "mcq"
@@ -3409,1401 +414,202 @@
     ],
     "advanced": [
       {
-        "id": "ETHE_ADVANCED_001",
-        "type": "open",
+        "id": "TECH_ETHEREUM_ADV_01",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Ethereum in an organization. Question #1",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_002",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Ethereum and their trade-offs. Question #2",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_003",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Ethereum contributes to organizational success in complex scenarios. Question #3",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_004",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Ethereum technology. Question #4",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_005",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Ethereum in high-volume applications. Question #5",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_006",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Ethereum technology. Question #6",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_007",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Ethereum and related technologies. Question #7",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_008",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Ethereum. Question #8",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_009",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Ethereum implementations. Question #9",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_010",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Ethereum technology. Question #10",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_011",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Ethereum in an organization. Question #11",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_012",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Ethereum and related technologies. Question #12",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_013",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Ethereum implementations. Question #13",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_014",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Ethereum in an organization. Question #14",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_015",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Ethereum in an organization. Question #15",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_016",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Ethereum in an organization. Question #16",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_017",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Ethereum. Question #17",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_018",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Ethereum in production systems. Question #18",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_019",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Ethereum in enterprise environments. Question #19",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_020",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Ethereum technology. Question #20",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_021",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Ethereum in an organization. Question #21",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_022",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Ethereum in an organization. Question #22",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_023",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Ethereum in an organization. Question #23",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_024",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Ethereum implementations. Question #24",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_025",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Ethereum and their trade-offs. Question #25",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_026",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Ethereum and related technologies. Question #26",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_027",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Ethereum and their trade-offs. Question #27",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_028",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Ethereum technology. Question #28",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_029",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Ethereum contributes to organizational success in complex scenarios. Question #29",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_030",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Ethereum and related technologies. Question #30",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_031",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Ethereum and their trade-offs. Question #31",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_032",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Ethereum in an organization. Question #32",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_033",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Ethereum. Question #33",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_034",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Ethereum in an organization. Question #34",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_035",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Ethereum in production systems. Question #35",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_036",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Ethereum in high-volume applications. Question #36",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_037",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Ethereum in an organization. Question #37",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_038",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Ethereum and their trade-offs. Question #38",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_039",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Ethereum in an organization. Question #39",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_040",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Ethereum and their trade-offs. Question #40",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_041",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Ethereum and their trade-offs. Question #41",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_042",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Ethereum in enterprise environments. Question #42",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_043",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Ethereum implementations. Question #43",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_044",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Ethereum and related technologies. Question #44",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_045",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Ethereum contributes to organizational success in complex scenarios. Question #45",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_046",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Ethereum in enterprise environments. Question #46",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_047",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Ethereum and related technologies. Question #47",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_048",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Ethereum in enterprise environments. Question #48",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_049",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Ethereum implementations. Question #49",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_050",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Ethereum technology. Question #50",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_051",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Ethereum contributes to organizational success in complex scenarios. Question #51",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_052",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Ethereum in an organization. Question #52",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_053",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Ethereum in enterprise environments. Question #53",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_054",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Ethereum. Question #54",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_055",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Ethereum technology. Question #55",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_056",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Ethereum in high-volume applications. Question #56",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_057",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Ethereum contributes to organizational success in complex scenarios. Question #57",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_058",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Ethereum in an organization. Question #58",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_059",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Ethereum and related technologies. Question #59",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_060",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Ethereum in an organization. Question #60",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_061",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Ethereum and related technologies. Question #61",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_062",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Ethereum and related technologies. Question #62",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which complex challenge is characteristic of senior-level Ethereum?",
+        "options": [
+          "Optimizing gas storage writes (sstore) and defending against mev/front-running",
+          "Mitigating n+1 database queries using dataloader batching and query depth limits",
+          "Preventing memory leaks from detached dom nodes and uncleaned closures",
+          "Eliminating lock contention, memory thrashing, and tail-latency (p99) spikes"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_063",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Ethereum technology. Question #63",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_064",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Ethereum in an organization. Question #64",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_065",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Ethereum implementations. Question #65",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_066",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Ethereum in high-volume applications. Question #66",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_067",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Ethereum contributes to organizational success in complex scenarios. Question #67",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_068",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Ethereum contributes to organizational success in complex scenarios. Question #68",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_069",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Evaluate the strategic implications of implementing Ethereum in an organization. Question #69",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_070",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Ethereum in high-volume applications. Question #70",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_071",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the advanced applications of Ethereum in enterprise environments. Question #71",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_072",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Ethereum and their trade-offs. Question #72",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_073",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Ethereum technology. Question #73",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_074",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Ethereum in production systems. Question #74",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_075",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Ethereum and their trade-offs. Question #75",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_076",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Ethereum implementations. Question #76",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_077",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Ethereum in production systems. Question #77",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_078",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Ethereum. Question #78",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_079",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Ethereum and their trade-offs. Question #79",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_080",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Explain the complex interactions between Ethereum and related technologies. Question #80",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_081",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Ethereum and their trade-offs. Question #81",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
-        ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_082",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Ethereum in production systems. Question #82",
+        "correct_answer": "Optimizing gas storage writes (sstore) and defending against mev/front-running",
+        "explanation": "At an advanced level, Ethereum involves resolving optimizing gas storage writes (SSTORE) and defending against MEV/front-running.",
         "keywords": [
           "ethereum",
           "advanced",
-          "strategic",
-          "complex"
+          "challenge"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ETHE_ADVANCED_083",
-        "type": "open",
+        "id": "TECH_ETHEREUM_ADV_02",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Ethereum technology. Question #83",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When confronted with optimizing gas storage writes (SSTORE) and defending against MEV/front-running in Ethereum, what is the strongest architectural or strategic response?",
+        "options": [
+          "Apply temporary surface patches without measuring downstream effects",
+          "Ignore the warning signs until a major failure forces an emergency halt",
+          "Add unmonitored complexity without clear ownership",
+          "Address root causes systematically using testing smart contracts thoroughly on testnets and forks before mainnet deployment and verify via gas cost and transaction success rate"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_084",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Ethereum. Question #84",
+        "correct_answer": "Address root causes systematically using testing smart contracts thoroughly on testnets and forks before mainnet deployment and verify via gas cost and transaction success rate",
+        "explanation": "Senior execution resolves optimizing gas storage writes (SSTORE) and defending against MEV/front-running at the root while measuring gas cost and transaction success rate.",
         "keywords": [
           "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
+          "strategy"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ETHE_ADVANCED_085",
-        "type": "open",
+        "id": "TECH_ETHEREUM_ADV_03",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the architecture decisions involved in large-scale Ethereum implementations. Question #85",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "How does optimizing gas storage writes (SSTORE) and defending against MEV/front-running impact overall outcomes if left unaddressed in Ethereum?",
+        "options": [
+          "It simplifies maintenance by removing guardrails",
+          "It only affects cosmetic details with zero operational risk",
+          "It degrades gas cost and transaction success rate and undermines executing decentralized smart contracts and dApps on the Ethereum Virtual Machine",
+          "It automatically improves reliability over time"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_086",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Ethereum. Question #86",
+        "correct_answer": "It degrades gas cost and transaction success rate and undermines executing decentralized smart contracts and dApps on the Ethereum Virtual Machine",
+        "explanation": "Unresolved optimizing gas storage writes (SSTORE) and defending against MEV/front-running directly harms gas cost and transaction success rate and compromises executing decentralized smart contracts and dApps on the Ethereum Virtual Machine.",
         "keywords": [
           "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
+          "risk"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ETHE_ADVANCED_087",
-        "type": "open",
+        "id": "TECH_ETHEREUM_ADV_04",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Discuss the future trends and evolution of Ethereum technology. Question #87",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "In high-stakes environments, how should a lead practitioner govern Ethereum?",
+        "options": [
+          "Eliminate retrospectives to save meeting time",
+          "Establish measurable guardrails around gas cost and transaction success rate and audit testing smart contracts thoroughly on testnets and forks before mainnet deployment",
+          "Optimize exclusively for short-term speed regardless of failure risk",
+          "Mandate manual sign-offs for every minor change without automation"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_088",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Assess the security implications of using Ethereum in production systems. Question #88",
+        "correct_answer": "Establish measurable guardrails around gas cost and transaction success rate and audit testing smart contracts thoroughly on testnets and forks before mainnet deployment",
+        "explanation": "Strong governance pairs testing smart contracts thoroughly on testnets and forks before mainnet deployment with continuous tracking of gas cost and transaction success rate.",
         "keywords": [
           "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
+          "governance"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ETHE_ADVANCED_089",
-        "type": "open",
+        "id": "TECH_ETHEREUM_ADV_05",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Explain the complex interactions between Ethereum and related technologies. Question #89",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which advanced integration pattern elevates Ethereum across an organization?",
+        "options": [
+          "Replacing structured standards with ad-hoc tribal knowledge",
+          "Deferring all quality checks until after customer impact",
+          "Combining ERC-20/ERC-721 token standards, ABI encoding, and Layer 2 rollups with automated feedback loops on gas cost and transaction success rate",
+          "Siloing {name} knowledge with a single individual"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_090",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Ethereum in high-volume applications. Question #90",
+        "correct_answer": "Combining ERC-20/ERC-721 token standards, ABI encoding, and Layer 2 rollups with automated feedback loops on gas cost and transaction success rate",
+        "explanation": "High-maturity organizations connect ERC-20/ERC-721 token standards, ABI encoding, and Layer 2 rollups to continuous gas cost and transaction success rate feedback.",
         "keywords": [
           "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
+          "maturity"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ETHE_ADVANCED_091",
-        "type": "open",
+        "id": "TECH_ETHEREUM_ADV_06",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Analyze the scalability challenges with Ethereum in high-volume applications. Question #91",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "When mentoring a team on Ethereum, which principle should you emphasize most?",
+        "options": [
+          "Testing smart contracts thoroughly on testnets and forks before mainnet deployment as the safeguard against optimizing gas storage writes (SSTORE) and defending against MEV/front-running",
+          "Avoiding cross-functional reviews to move faster",
+          "Never questioning legacy conventions even when requirements change",
+          "Treating symptoms quickly instead of investigating root causes"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_092",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Ethereum and their trade-offs. Question #92",
+        "correct_answer": "Testing smart contracts thoroughly on testnets and forks before mainnet deployment as the safeguard against optimizing gas storage writes (SSTORE) and defending against MEV/front-running",
+        "explanation": "Emphasizing testing smart contracts thoroughly on testnets and forks before mainnet deployment equips teams to prevent optimizing gas storage writes (SSTORE) and defending against MEV/front-running.",
         "keywords": [
           "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
+          "mentoring"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ETHE_ADVANCED_093",
-        "type": "open",
+        "id": "TECH_ETHEREUM_ADV_07",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Ethereum. Question #93",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "If two senior proposals for Ethereum conflict, how should you decide between them?",
+        "options": [
+          "Choose the newest trend without checking fit or risk",
+          "Select whichever proposal has the longest slide deck",
+          "Evaluate both objectively against gas cost and transaction success rate, risks of optimizing gas storage writes (SSTORE) and defending against MEV/front-running, and executing decentralized smart contracts and dApps on the Ethereum Virtual Machine",
+          "Avoid deciding and run both incompatible approaches simultaneously"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_094",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Ethereum. Question #94",
+        "correct_answer": "Evaluate both objectively against gas cost and transaction success rate, risks of optimizing gas storage writes (SSTORE) and defending against MEV/front-running, and executing decentralized smart contracts and dApps on the Ethereum Virtual Machine",
+        "explanation": "Objective evaluation weighs gas cost and transaction success rate, optimizing gas storage writes (SSTORE) and defending against MEV/front-running risk, and alignment with executing decentralized smart contracts and dApps on the Ethereum Virtual Machine.",
         "keywords": [
           "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
+          "decision-making"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ETHE_ADVANCED_095",
-        "type": "open",
+        "id": "TECH_ETHEREUM_ADV_08",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Explain the complex interactions between Ethereum and related technologies. Question #95",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "What is the subtle risk of over-engineering Ethereum?",
+        "options": [
+          "Achieving excessively clear documentation for new team members",
+          "Making workflows too simple and easy to maintain",
+          "Introducing unnecessary friction while failing to improve gas cost and transaction success rate or executing decentralized smart contracts and dApps on the Ethereum Virtual Machine",
+          "Reducing error rates faster than planned"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_096",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Ethereum. Question #96",
+        "correct_answer": "Introducing unnecessary friction while failing to improve gas cost and transaction success rate or executing decentralized smart contracts and dApps on the Ethereum Virtual Machine",
+        "explanation": "Over-engineering adds complexity without proportional gains in gas cost and transaction success rate or executing decentralized smart contracts and dApps on the Ethereum Virtual Machine.",
         "keywords": [
           "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
+          "over-engineering"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ETHE_ADVANCED_097",
-        "type": "open",
+        "id": "TECH_ETHEREUM_ADV_09",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Explain the complex interactions between Ethereum and related technologies. Question #97",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "After an incident involving optimizing gas storage writes (SSTORE) and defending against MEV/front-running in Ethereum, what should happen next?",
+        "options": [
+          "Stop using {tools} altogether without a replacement plan",
+          "Hide the incident metrics so dashboards look unchanged",
+          "Conduct a blameless root-cause review and strengthen testing smart contracts thoroughly on testnets and forks before mainnet deployment",
+          "Blame a single contributor without improving the underlying workflow"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_098",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Describe how Ethereum contributes to organizational success in complex scenarios. Question #98",
+        "correct_answer": "Conduct a blameless root-cause review and strengthen testing smart contracts thoroughly on testnets and forks before mainnet deployment",
+        "explanation": "Blameless postmortems turn optimizing gas storage writes (SSTORE) and defending against MEV/front-running incidents into durable improvements in testing smart contracts thoroughly on testnets and forks before mainnet deployment.",
         "keywords": [
           "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
+          "postmortem"
         ],
         "track": "technical",
         "round_type": "mcq"
       },
       {
-        "id": "ETHE_ADVANCED_099",
-        "type": "open",
+        "id": "TECH_ETHEREUM_ADV_10",
+        "type": "mcq",
         "difficulty": "advanced",
-        "question": "Examine the performance optimization strategies for Ethereum. Question #99",
-        "keywords": [
-          "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
+        "question": "Which outcome best demonstrates senior mastery of Ethereum?",
+        "options": [
+          "Ignoring evolving requirements once initial setup is finished",
+          "Delivering one-off results that cannot be repeated by the rest of the team",
+          "Requiring constant heroic firefighting to keep basic workflows alive",
+          "Sustaining high gas cost and transaction success rate at scale while proactively preventing optimizing gas storage writes (SSTORE) and defending against MEV/front-running"
         ],
-        "track": "technical",
-        "round_type": "mcq"
-      },
-      {
-        "id": "ETHE_ADVANCED_100",
-        "type": "open",
-        "difficulty": "advanced",
-        "question": "Compare different methodologies for implementing Ethereum and their trade-offs. Question #100",
+        "correct_answer": "Sustaining high gas cost and transaction success rate at scale while proactively preventing optimizing gas storage writes (SSTORE) and defending against MEV/front-running",
+        "explanation": "Senior mastery means repeatable excellence in gas cost and transaction success rate and resilience against optimizing gas storage writes (SSTORE) and defending against MEV/front-running.",
         "keywords": [
           "ethereum",
-          "advanced",
-          "strategic",
-          "complex"
+          "senior-mastery"
         ],
         "track": "technical",
         "round_type": "mcq"

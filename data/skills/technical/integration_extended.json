@@ -1,0 +1,619 @@
+{
+  "skill_name": "System Integration",
+  "skill_id": "integration",
+  "track": "technical",
+  "description": "Technical assessment questions for System Integration",
+  "questions": {
+    "easy": [
+      {
+        "id": "TECH_INTEGRATION_EASY_01",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the primary purpose of System Integration?",
+        "options": [
+          "Mastering core coding building blocks: variables, control flow, functions, and debugging",
+          "Executing decentralized smart contracts and dapps on the ethereum virtual machine",
+          "Connecting disparate software applications so they exchange data reliably",
+          "Programming resource-constrained microcontrollers for dedicated hardware tasks"
+        ],
+        "correct_answer": "Connecting disparate software applications so they exchange data reliably",
+        "explanation": "System Integration focuses on connecting disparate software applications so they exchange data reliably.",
+        "keywords": [
+          "integration",
+          "fundamentals",
+          "purpose"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_INTEGRATION_EASY_02",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which tools, elements, or concepts are most directly associated with System Integration?",
+        "options": [
+          "Functional Specs, Edge Cases, and Acceptance Criteria",
+          "APIs, Webhooks, Message Queues, and ETL/ESB",
+          "CAD, Stress/Strain, Tolerances, and Thermodynamics",
+          "Metrics, Logs, Traces, Prometheus, and Grafana"
+        ],
+        "correct_answer": "APIs, Webhooks, Message Queues, and ETL/ESB",
+        "explanation": "System Integration commonly relies on APIs, Webhooks, Message Queues, and ETL/ESB.",
+        "keywords": [
+          "integration",
+          "tools",
+          "basics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_INTEGRATION_EASY_03",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which foundational concept is central to understanding System Integration?",
+        "options": [
+          "Stateless function handlers triggered by api gateway, s3, or sqs events",
+          "Point-to-point vs hub-and-spoke/event-driven integration patterns",
+          "Separating configuration from application code (12-factor app)",
+          "Documenting triggers, inputs, numbered steps, decision points, and outputs"
+        ],
+        "correct_answer": "Point-to-point vs hub-and-spoke/event-driven integration patterns",
+        "explanation": "A core foundation of System Integration is point-to-point vs hub-and-spoke/event-driven integration patterns.",
+        "keywords": [
+          "integration",
+          "core",
+          "concept"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_INTEGRATION_EASY_04",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which practice is recommended as a standard best practice in System Integration?",
+        "options": [
+          "Automating build, test, and deployment pipelines with version-controlled config",
+          "Modeling data as a clean star schema rather than a single flat table",
+          "Using correlation ids across integrated services to trace end-to-end flows",
+          "Testing with realistic production-like data volumes and warm caches"
+        ],
+        "correct_answer": "Using correlation ids across integrated services to trace end-to-end flows",
+        "explanation": "In System Integration, using correlation IDs across integrated services to trace end-to-end flows helps ensure consistent, reliable outcomes.",
+        "keywords": [
+          "integration",
+          "best-practice"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_INTEGRATION_EASY_05",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which metric or standard is commonly tracked to evaluate success in System Integration?",
+        "options": [
+          "F1 score, bleu/rouge, and inference latency",
+          "Measurement accuracy and snr",
+          "System load average and uptime",
+          "Integration delivery reliability"
+        ],
+        "correct_answer": "Integration delivery reliability",
+        "explanation": "Integration delivery reliability is a standard indicator used to assess System Integration.",
+        "keywords": [
+          "integration",
+          "metrics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_INTEGRATION_EASY_06",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "When starting a task involving System Integration, what should you prioritize first?",
+        "options": [
+          "Applying random changes without checking requirements or inputs",
+          "Skipping validation and ignoring integration delivery reliability",
+          "Replacing APIs, Webhooks, Message Queues, and ETL/ESB with unverified manual guesswork",
+          "Understanding point-to-point vs hub-and-spoke/event-driven integration patterns and applying using correlation IDs across integrated services to trace end-to-end flows"
+        ],
+        "correct_answer": "Understanding point-to-point vs hub-and-spoke/event-driven integration patterns and applying using correlation IDs across integrated services to trace end-to-end flows",
+        "explanation": "Effective work in System Integration starts with understanding point-to-point vs hub-and-spoke/event-driven integration patterns and following using correlation IDs across integrated services to trace end-to-end flows.",
+        "keywords": [
+          "integration",
+          "getting-started"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_INTEGRATION_EASY_07",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "In a team setting, why is System Integration valuable?",
+        "options": [
+          "It guarantees zero planning is ever required on a project",
+          "It replaces all testing, verification, and peer review",
+          "It directly supports connecting disparate software applications so they exchange data reliably",
+          "It eliminates the need for any communication or documentation"
+        ],
+        "correct_answer": "It directly supports connecting disparate software applications so they exchange data reliably",
+        "explanation": "Teams rely on System Integration specifically because it enables connecting disparate software applications so they exchange data reliably.",
+        "keywords": [
+          "integration",
+          "team-value"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_INTEGRATION_EASY_08",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which statement accurately describes a basic building block of System Integration?",
+        "options": [
+          "It is only useful when integration delivery reliability is completely ignored",
+          "It operates without any structured rules, inputs, or feedback",
+          "It avoids APIs, Webhooks, Message Queues, and ETL/ESB completely in favor of undocumented shortcuts",
+          "It combines APIs, Webhooks, Message Queues, and ETL/ESB to achieve connecting disparate software applications so they exchange data reliably"
+        ],
+        "correct_answer": "It combines APIs, Webhooks, Message Queues, and ETL/ESB to achieve connecting disparate software applications so they exchange data reliably",
+        "explanation": "System Integration uses APIs, Webhooks, Message Queues, and ETL/ESB in a structured way to achieve connecting disparate software applications so they exchange data reliably.",
+        "keywords": [
+          "integration",
+          "building-blocks"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_INTEGRATION_EASY_09",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What indicates a healthy baseline implementation of System Integration?",
+        "options": [
+          "Bypassing quality checks to rush initial delivery",
+          "Leaving configurations and expectations undocumented",
+          "Frequent ad-hoc fixes without tracking root causes",
+          "Consistent use of using correlation IDs across integrated services to trace end-to-end flows with positive integration delivery reliability"
+        ],
+        "correct_answer": "Consistent use of using correlation IDs across integrated services to trace end-to-end flows with positive integration delivery reliability",
+        "explanation": "A strong baseline in System Integration demonstrates using correlation IDs across integrated services to trace end-to-end flows and healthy integration delivery reliability.",
+        "keywords": [
+          "integration",
+          "baseline"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_INTEGRATION_EASY_10",
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "Which of the following would be considered a common beginner mistake in System Integration?",
+        "options": [
+          "Neglecting point-to-point vs hub-and-spoke/event-driven integration patterns and failing to apply using correlation IDs across integrated services to trace end-to-end flows",
+          "Carefully utilizing APIs, Webhooks, Message Queues, and ETL/ESB according to established standards",
+          "Monitoring integration delivery reliability to confirm outcomes",
+          "Aligning deliverables with connecting disparate software applications so they exchange data reliably"
+        ],
+        "correct_answer": "Neglecting point-to-point vs hub-and-spoke/event-driven integration patterns and failing to apply using correlation IDs across integrated services to trace end-to-end flows",
+        "explanation": "Beginners often overlook point-to-point vs hub-and-spoke/event-driven integration patterns or skip using correlation IDs across integrated services to trace end-to-end flows, causing preventable errors.",
+        "keywords": [
+          "integration",
+          "mistakes"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ],
+    "medium": [
+      {
+        "id": "TECH_INTEGRATION_MED_01",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which intermediate technique or mechanism is essential for effective System Integration?",
+        "options": [
+          "Batching similar tasks, automating templates, and measuring cycle times",
+          "Interfaces, abstract classes, method overriding, and solid principles",
+          "Schema transformation, idempotent webhook consumers, and retry with exponential backoff",
+          "Boundary value analysis, equivalence partitioning, and test mocking/stubbing"
+        ],
+        "correct_answer": "Schema transformation, idempotent webhook consumers, and retry with exponential backoff",
+        "explanation": "At an intermediate level, System Integration requires mastering schema transformation, idempotent webhook consumers, and retry with exponential backoff.",
+        "keywords": [
+          "integration",
+          "intermediate",
+          "technique"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_INTEGRATION_MED_02",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "When applying System Integration to a real project, how does schema transformation help?",
+        "options": [
+          "It prevents other team members from reviewing your work",
+          "It improves reliability and supports connecting disparate software applications so they exchange data reliably",
+          "It removes the need to measure integration delivery reliability",
+          "It intentionally increases complexity with no measurable benefit"
+        ],
+        "correct_answer": "It improves reliability and supports connecting disparate software applications so they exchange data reliably",
+        "explanation": "Using schema transformation strengthens execution and directly supports connecting disparate software applications so they exchange data reliably.",
+        "keywords": [
+          "integration",
+          "application"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_INTEGRATION_MED_03",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "If quality drops during a System Integration workflow, what is the most effective diagnostic step?",
+        "options": [
+          "Proceed to final delivery without investigating the cause",
+          "Review how APIs, Webhooks, Message Queues, and ETL/ESB are applied and verify integration delivery reliability",
+          "Ignore edge cases since they rarely occur in testing",
+          "Disable logging and metrics to speed up execution"
+        ],
+        "correct_answer": "Review how APIs, Webhooks, Message Queues, and ETL/ESB are applied and verify integration delivery reliability",
+        "explanation": "Checking APIs, Webhooks, Message Queues, and ETL/ESB usage and integration delivery reliability quickly isolates where System Integration is failing.",
+        "keywords": [
+          "integration",
+          "diagnostics"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_INTEGRATION_MED_04",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "How do APIs, Webhooks, Message Queues, and ETL/ESB relate to schema transformation in System Integration?",
+        "options": [
+          "APIs, Webhooks, Message Queues, and ETL/ESB only apply after schema transformation is removed",
+          "They are mutually exclusive and cannot be used together",
+          "APIs, Webhooks, Message Queues, and ETL/ESB provide the concrete foundation for executing schema transformation",
+          "Neither has any impact on project outcomes"
+        ],
+        "correct_answer": "APIs, Webhooks, Message Queues, and ETL/ESB provide the concrete foundation for executing schema transformation",
+        "explanation": "Practitioners use APIs, Webhooks, Message Queues, and ETL/ESB to implement schema transformation effectively.",
+        "keywords": [
+          "integration",
+          "integration"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_INTEGRATION_MED_05",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which approach best prevents recurring mistakes in System Integration?",
+        "options": [
+          "Making undocumented changes directly in final deliverables",
+          "Standardizing using correlation IDs across integrated services to trace end-to-end flows and tracking integration delivery reliability consistently",
+          "Relying solely on memory during high-pressure deadlines",
+          "Skipping peer review whenever timelines are tight"
+        ],
+        "correct_answer": "Standardizing using correlation IDs across integrated services to trace end-to-end flows and tracking integration delivery reliability consistently",
+        "explanation": "Consistent using correlation IDs across integrated services to trace end-to-end flows paired with integration delivery reliability tracking prevents repeat defects.",
+        "keywords": [
+          "integration",
+          "quality"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_INTEGRATION_MED_06",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which scenario shows proper intermediate mastery of System Integration?",
+        "options": [
+          "Applying schema transformation, idempotent webhook consumers, and retry with exponential backoff while upholding using correlation IDs across integrated services to trace end-to-end flows",
+          "Copying unverified templates without adapting them to requirements",
+          "Working in isolation without validating assumptions",
+          "Optimizing vanity outputs while ignoring core stakeholder needs"
+        ],
+        "correct_answer": "Applying schema transformation, idempotent webhook consumers, and retry with exponential backoff while upholding using correlation IDs across integrated services to trace end-to-end flows",
+        "explanation": "Intermediate proficiency combines schema transformation, idempotent webhook consumers, and retry with exponential backoff with using correlation IDs across integrated services to trace end-to-end flows.",
+        "keywords": [
+          "integration",
+          "mastery"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_INTEGRATION_MED_07",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "When scaling System Integration across a growing team, what becomes most critical?",
+        "options": [
+          "Clear standards around point-to-point vs hub-and-spoke/event-driven integration patterns and using correlation IDs across integrated services to trace end-to-end flows",
+          "Hiding {metric} results from contributors",
+          "Removing all automated or peer verification steps",
+          "Allowing every team member to invent incompatible conventions"
+        ],
+        "correct_answer": "Clear standards around point-to-point vs hub-and-spoke/event-driven integration patterns and using correlation IDs across integrated services to trace end-to-end flows",
+        "explanation": "Scaling System Integration depends on shared standards for point-to-point vs hub-and-spoke/event-driven integration patterns and using correlation IDs across integrated services to trace end-to-end flows.",
+        "keywords": [
+          "integration",
+          "scaling"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_INTEGRATION_MED_08",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "During a review of System Integration deliverables, which question is most important to ask?",
+        "options": [
+          "How can we avoid documenting the rationale behind key choices?",
+          "Which verification steps can be skipped permanently?",
+          "Can we ship this without checking edge cases or requirements?",
+          "Does this satisfy using correlation IDs across integrated services to trace end-to-end flows and measurably improve integration delivery reliability?"
+        ],
+        "correct_answer": "Does this satisfy using correlation IDs across integrated services to trace end-to-end flows and measurably improve integration delivery reliability?",
+        "explanation": "Effective reviews verify adherence to using correlation IDs across integrated services to trace end-to-end flows and impact on integration delivery reliability.",
+        "keywords": [
+          "integration",
+          "review"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_INTEGRATION_MED_09",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "Which trade-off must practitioners manage regularly in System Integration?",
+        "options": [
+          "Choosing between accurate results and complete guesswork",
+          "Avoiding all collaboration with adjacent roles",
+          "Deciding whether to track any requirements at all",
+          "Balancing delivery speed against using correlation IDs across integrated services to trace end-to-end flows and integration delivery reliability"
+        ],
+        "correct_answer": "Balancing delivery speed against using correlation IDs across integrated services to trace end-to-end flows and integration delivery reliability",
+        "explanation": "Real-world System Integration requires balancing speed with using correlation IDs across integrated services to trace end-to-end flows and strong integration delivery reliability.",
+        "keywords": [
+          "integration",
+          "tradeoffs"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_INTEGRATION_MED_10",
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "What distinguishes an intermediate System Integration practitioner from a beginner?",
+        "options": [
+          "Memorizing buzzwords without applying them to real workflows",
+          "Avoiding feedback so work appears complete faster",
+          "Fluency with schema transformation, idempotent webhook consumers, and retry with exponential backoff and proactive handling of edge cases",
+          "Applying one rigid template regardless of context"
+        ],
+        "correct_answer": "Fluency with schema transformation, idempotent webhook consumers, and retry with exponential backoff and proactive handling of edge cases",
+        "explanation": "Intermediate practitioners apply schema transformation, idempotent webhook consumers, and retry with exponential backoff thoughtfully to handle real-world edge cases.",
+        "keywords": [
+          "integration",
+          "proficiency"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ],
+    "advanced": [
+      {
+        "id": "TECH_INTEGRATION_ADV_01",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "Which complex challenge is characteristic of senior-level System Integration?",
+        "options": [
+          "Handling zero-day mitigations via virtual patching when vendor fixes are pending",
+          "Handling partial failures, eventual consistency, and distributed dead-letter queues",
+          "Managing implicit resolution and variance",
+          "Re-assessing supply-chain and third-party vendor risks after architecture changes"
+        ],
+        "correct_answer": "Handling partial failures, eventual consistency, and distributed dead-letter queues",
+        "explanation": "At an advanced level, System Integration involves resolving handling partial failures, eventual consistency, and distributed dead-letter queues.",
+        "keywords": [
+          "integration",
+          "advanced",
+          "challenge"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_INTEGRATION_ADV_02",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "When confronted with handling partial failures, eventual consistency, and distributed dead-letter queues in System Integration, what is the strongest architectural or strategic response?",
+        "options": [
+          "Address root causes systematically using using correlation IDs across integrated services to trace end-to-end flows and verify via integration delivery reliability",
+          "Apply temporary surface patches without measuring downstream effects",
+          "Add unmonitored complexity without clear ownership",
+          "Ignore the warning signs until a major failure forces an emergency halt"
+        ],
+        "correct_answer": "Address root causes systematically using using correlation IDs across integrated services to trace end-to-end flows and verify via integration delivery reliability",
+        "explanation": "Senior execution resolves handling partial failures, eventual consistency, and distributed dead-letter queues at the root while measuring integration delivery reliability.",
+        "keywords": [
+          "integration",
+          "strategy"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_INTEGRATION_ADV_03",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "How does handling partial failures, eventual consistency, and distributed dead-letter queues impact overall outcomes if left unaddressed in System Integration?",
+        "options": [
+          "It degrades integration delivery reliability and undermines connecting disparate software applications so they exchange data reliably",
+          "It automatically improves reliability over time",
+          "It only affects cosmetic details with zero operational risk",
+          "It simplifies maintenance by removing guardrails"
+        ],
+        "correct_answer": "It degrades integration delivery reliability and undermines connecting disparate software applications so they exchange data reliably",
+        "explanation": "Unresolved handling partial failures, eventual consistency, and distributed dead-letter queues directly harms integration delivery reliability and compromises connecting disparate software applications so they exchange data reliably.",
+        "keywords": [
+          "integration",
+          "risk"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_INTEGRATION_ADV_04",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "In high-stakes environments, how should a lead practitioner govern System Integration?",
+        "options": [
+          "Mandate manual sign-offs for every minor change without automation",
+          "Establish measurable guardrails around integration delivery reliability and audit using correlation IDs across integrated services to trace end-to-end flows",
+          "Optimize exclusively for short-term speed regardless of failure risk",
+          "Eliminate retrospectives to save meeting time"
+        ],
+        "correct_answer": "Establish measurable guardrails around integration delivery reliability and audit using correlation IDs across integrated services to trace end-to-end flows",
+        "explanation": "Strong governance pairs using correlation IDs across integrated services to trace end-to-end flows with continuous tracking of integration delivery reliability.",
+        "keywords": [
+          "integration",
+          "governance"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_INTEGRATION_ADV_05",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "Which advanced integration pattern elevates System Integration across an organization?",
+        "options": [
+          "Deferring all quality checks until after customer impact",
+          "Combining schema transformation, idempotent webhook consumers, and retry with exponential backoff with automated feedback loops on integration delivery reliability",
+          "Siloing {name} knowledge with a single individual",
+          "Replacing structured standards with ad-hoc tribal knowledge"
+        ],
+        "correct_answer": "Combining schema transformation, idempotent webhook consumers, and retry with exponential backoff with automated feedback loops on integration delivery reliability",
+        "explanation": "High-maturity organizations connect schema transformation, idempotent webhook consumers, and retry with exponential backoff to continuous integration delivery reliability feedback.",
+        "keywords": [
+          "integration",
+          "maturity"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_INTEGRATION_ADV_06",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "When mentoring a team on System Integration, which principle should you emphasize most?",
+        "options": [
+          "Using correlation ids across integrated services to trace end-to-end flows as the safeguard against handling partial failures, eventual consistency, and distributed dead-letter queues",
+          "Treating symptoms quickly instead of investigating root causes",
+          "Never questioning legacy conventions even when requirements change",
+          "Avoiding cross-functional reviews to move faster"
+        ],
+        "correct_answer": "Using correlation ids across integrated services to trace end-to-end flows as the safeguard against handling partial failures, eventual consistency, and distributed dead-letter queues",
+        "explanation": "Emphasizing using correlation IDs across integrated services to trace end-to-end flows equips teams to prevent handling partial failures, eventual consistency, and distributed dead-letter queues.",
+        "keywords": [
+          "integration",
+          "mentoring"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_INTEGRATION_ADV_07",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "If two senior proposals for System Integration conflict, how should you decide between them?",
+        "options": [
+          "Evaluate both objectively against integration delivery reliability, risks of handling partial failures, eventual consistency, and distributed dead-letter queues, and connecting disparate software applications so they exchange data reliably",
+          "Avoid deciding and run both incompatible approaches simultaneously",
+          "Select whichever proposal has the longest slide deck",
+          "Choose the newest trend without checking fit or risk"
+        ],
+        "correct_answer": "Evaluate both objectively against integration delivery reliability, risks of handling partial failures, eventual consistency, and distributed dead-letter queues, and connecting disparate software applications so they exchange data reliably",
+        "explanation": "Objective evaluation weighs integration delivery reliability, handling partial failures, eventual consistency, and distributed dead-letter queues risk, and alignment with connecting disparate software applications so they exchange data reliably.",
+        "keywords": [
+          "integration",
+          "decision-making"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_INTEGRATION_ADV_08",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "What is the subtle risk of over-engineering System Integration?",
+        "options": [
+          "Achieving excessively clear documentation for new team members",
+          "Introducing unnecessary friction while failing to improve integration delivery reliability or connecting disparate software applications so they exchange data reliably",
+          "Reducing error rates faster than planned",
+          "Making workflows too simple and easy to maintain"
+        ],
+        "correct_answer": "Introducing unnecessary friction while failing to improve integration delivery reliability or connecting disparate software applications so they exchange data reliably",
+        "explanation": "Over-engineering adds complexity without proportional gains in integration delivery reliability or connecting disparate software applications so they exchange data reliably.",
+        "keywords": [
+          "integration",
+          "over-engineering"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_INTEGRATION_ADV_09",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "After an incident involving handling partial failures, eventual consistency, and distributed dead-letter queues in System Integration, what should happen next?",
+        "options": [
+          "Stop using {tools} altogether without a replacement plan",
+          "Conduct a blameless root-cause review and strengthen using correlation IDs across integrated services to trace end-to-end flows",
+          "Hide the incident metrics so dashboards look unchanged",
+          "Blame a single contributor without improving the underlying workflow"
+        ],
+        "correct_answer": "Conduct a blameless root-cause review and strengthen using correlation IDs across integrated services to trace end-to-end flows",
+        "explanation": "Blameless postmortems turn handling partial failures, eventual consistency, and distributed dead-letter queues incidents into durable improvements in using correlation IDs across integrated services to trace end-to-end flows.",
+        "keywords": [
+          "integration",
+          "postmortem"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      },
+      {
+        "id": "TECH_INTEGRATION_ADV_10",
+        "type": "mcq",
+        "difficulty": "advanced",
+        "question": "Which outcome best demonstrates senior mastery of System Integration?",
+        "options": [
+          "Ignoring evolving requirements once initial setup is finished",
+          "Sustaining high integration delivery reliability at scale while proactively preventing handling partial failures, eventual consistency, and distributed dead-letter queues",
+          "Delivering one-off results that cannot be repeated by the rest of the team",
+          "Requiring constant heroic firefighting to keep basic workflows alive"
+        ],
+        "correct_answer": "Sustaining high integration delivery reliability at scale while proactively preventing handling partial failures, eventual consistency, and distributed dead-letter queues",
+        "explanation": "Senior mastery means repeatable excellence in integration delivery reliability and resilience against handling partial failures, eventual consistency, and distributed dead-letter queues.",
+        "keywords": [
+          "integration",
+          "senior-mastery"
+        ],
+        "track": "technical",
+        "round_type": "mcq"
+      }
+    ]
+  }
+}

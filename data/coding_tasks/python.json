@@ -74,7 +74,7 @@
       "description": "Write a function to check if a string is a palindrome.",
       "difficulty": "easy",
       "inputFormat": "A single string",
-      "outputFormat": "\"true\" if palindrome, \"false\" otherwise",
+      "outputFormat": "true if palindrome, false otherwise",
       "constraints": "String length between 1 and 1000",
       "sampleInput": "racecar",
       "sampleOutput": "true",
@@ -166,6 +166,856 @@
           {
             "input": "10",
             "output": "55"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PY_TASK_006",
+      "title": "Count Vowels",
+      "description": "Count the vowels (a, e, i, o, u) in a single input string. Treat uppercase and lowercase letters equally.",
+      "difficulty": "easy",
+      "inputFormat": "A single line containing a string",
+      "outputFormat": "One integer: the number of vowels",
+      "constraints": "String length: 1 to 10000",
+      "sampleInput": "OpenAI",
+      "sampleOutput": "4",
+      "expectedInputOutput": "Count each vowel character regardless of case. Read from standard input and write the requested result to standard output.",
+      "testCases": {
+        "visible": [
+          {
+            "input": "hello",
+            "output": "2"
+          },
+          {
+            "input": "EDUCATION",
+            "output": "5"
+          }
+        ],
+        "hidden": [
+          {
+            "input": "rhythm",
+            "output": "0"
+          },
+          {
+            "input": "Beautiful",
+            "output": "5"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PY_TASK_007",
+      "title": "Reverse a String",
+      "description": "Print the input string in reverse order.",
+      "difficulty": "easy",
+      "inputFormat": "A single line containing a string",
+      "outputFormat": "The reversed string",
+      "constraints": "String length: 1 to 10000",
+      "sampleInput": "career",
+      "sampleOutput": "reerac",
+      "expectedInputOutput": "Reverse all characters. Read from standard input and write the requested result to standard output.",
+      "testCases": {
+        "visible": [
+          {
+            "input": "abc",
+            "output": "cba"
+          },
+          {
+            "input": "level",
+            "output": "level"
+          }
+        ],
+        "hidden": [
+          {
+            "input": "a",
+            "output": "a"
+          },
+          {
+            "input": "ChatGPT",
+            "output": "TPGtahC"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PY_TASK_008",
+      "title": "Maximum of Three",
+      "description": "Read three integers and print the largest.",
+      "difficulty": "easy",
+      "inputFormat": "Three integers separated by spaces",
+      "outputFormat": "One integer: the maximum",
+      "constraints": "Integers fit in a signed 32-bit value",
+      "sampleInput": "4 9 2",
+      "sampleOutput": "9",
+      "expectedInputOutput": "Return the greatest of the three values. Read from standard input and write the requested result to standard output.",
+      "testCases": {
+        "visible": [
+          {
+            "input": "4 9 2",
+            "output": "9"
+          },
+          {
+            "input": "-5 -2 -9",
+            "output": "-2"
+          }
+        ],
+        "hidden": [
+          {
+            "input": "7 7 3",
+            "output": "7"
+          },
+          {
+            "input": "0 -1 0",
+            "output": "0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PY_TASK_009",
+      "title": "Even or Odd",
+      "description": "Read an integer and print EVEN if it is even; otherwise print ODD.",
+      "difficulty": "easy",
+      "inputFormat": "One integer",
+      "outputFormat": "EVEN or ODD",
+      "constraints": "Integer fits in a signed 32-bit value",
+      "sampleInput": "12",
+      "sampleOutput": "EVEN",
+      "expectedInputOutput": "Check divisibility by two. Read from standard input and write the requested result to standard output.",
+      "testCases": {
+        "visible": [
+          {
+            "input": "12",
+            "output": "EVEN"
+          },
+          {
+            "input": "7",
+            "output": "ODD"
+          }
+        ],
+        "hidden": [
+          {
+            "input": "0",
+            "output": "EVEN"
+          },
+          {
+            "input": "-3",
+            "output": "ODD"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PY_TASK_010",
+      "title": "Count Positive Numbers",
+      "description": "Read n followed by n integers. Count how many are greater than zero.",
+      "difficulty": "easy",
+      "inputFormat": "First line n; second line n space-separated integers",
+      "outputFormat": "One integer: count of positive values",
+      "constraints": "1 <= n <= 1000; values fit in signed 32-bit",
+      "sampleInput": "5\\n-1 0 2 3 -4",
+      "sampleOutput": "2",
+      "expectedInputOutput": "Zero is not positive. Read from standard input and write the requested result to standard output.",
+      "testCases": {
+        "visible": [
+          {
+            "input": "5\\n-1 0 2 3 -4",
+            "output": "2"
+          },
+          {
+            "input": "3\\n1 2 3",
+            "output": "3"
+          }
+        ],
+        "hidden": [
+          {
+            "input": "4\\n0 0 -1 -2",
+            "output": "0"
+          },
+          {
+            "input": "1\\n9",
+            "output": "1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PY_TASK_011",
+      "title": "Sum of Digits",
+      "description": "Read a non-negative integer and print the sum of its decimal digits.",
+      "difficulty": "easy",
+      "inputFormat": "One non-negative integer",
+      "outputFormat": "One integer: digit sum",
+      "constraints": "0 <= n <= 10^18",
+      "sampleInput": "508",
+      "sampleOutput": "13",
+      "expectedInputOutput": "Add each decimal digit. Read from standard input and write the requested result to standard output.",
+      "testCases": {
+        "visible": [
+          {
+            "input": "508",
+            "output": "13"
+          },
+          {
+            "input": "1234",
+            "output": "10"
+          }
+        ],
+        "hidden": [
+          {
+            "input": "0",
+            "output": "0"
+          },
+          {
+            "input": "99999",
+            "output": "45"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PY_TASK_012",
+      "title": "Find the Minimum",
+      "description": "Read n followed by n integers and print the smallest value.",
+      "difficulty": "easy",
+      "inputFormat": "First line n; second line n space-separated integers",
+      "outputFormat": "One integer: minimum value",
+      "constraints": "1 <= n <= 1000",
+      "sampleInput": "5\\n8 -2 4 0 9",
+      "sampleOutput": "-2",
+      "expectedInputOutput": "Find the smallest array element. Read from standard input and write the requested result to standard output.",
+      "testCases": {
+        "visible": [
+          {
+            "input": "5\\n8 -2 4 0 9",
+            "output": "-2"
+          },
+          {
+            "input": "3\\n7 7 7",
+            "output": "7"
+          }
+        ],
+        "hidden": [
+          {
+            "input": "1\\n-10",
+            "output": "-10"
+          },
+          {
+            "input": "4\\n0 -1 2 -3",
+            "output": "-3"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PY_TASK_013",
+      "title": "Second Largest Distinct",
+      "description": "Read n integers and print the second-largest distinct value. Print NONE if it does not exist.",
+      "difficulty": "medium",
+      "inputFormat": "First line n; second line n space-separated integers",
+      "outputFormat": "Second-largest distinct integer, or NONE",
+      "constraints": "2 <= n <= 10000",
+      "sampleInput": "6\\n4 1 7 7 3 5",
+      "sampleOutput": "5",
+      "expectedInputOutput": "Duplicates do not count as separate distinct values. Read from standard input and write the requested result to standard output.",
+      "testCases": {
+        "visible": [
+          {
+            "input": "6\\n4 1 7 7 3 5",
+            "output": "5"
+          },
+          {
+            "input": "4\\n10 9 8 7",
+            "output": "9"
+          }
+        ],
+        "hidden": [
+          {
+            "input": "3\\n5 5 4",
+            "output": "4"
+          },
+          {
+            "input": "3\\n2 2 2",
+            "output": "NONE"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PY_TASK_014",
+      "title": "Remove Duplicates",
+      "description": "Read n integers and print the values in first-occurrence order, separated by spaces.",
+      "difficulty": "medium",
+      "inputFormat": "First line n; second line n space-separated integers",
+      "outputFormat": "Unique values in original order",
+      "constraints": "1 <= n <= 10000",
+      "sampleInput": "7\\n1 2 1 3 2 4 3",
+      "sampleOutput": "1 2 3 4",
+      "expectedInputOutput": "Keep only the first occurrence of each value. Read from standard input and write the requested result to standard output.",
+      "testCases": {
+        "visible": [
+          {
+            "input": "7\\n1 2 1 3 2 4 3",
+            "output": "1 2 3 4"
+          },
+          {
+            "input": "4\\n5 5 5 5",
+            "output": "5"
+          }
+        ],
+        "hidden": [
+          {
+            "input": "5\\n-1 0 -1 2 0",
+            "output": "-1 0 2"
+          },
+          {
+            "input": "3\\n1 2 3",
+            "output": "1 2 3"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PY_TASK_015",
+      "title": "Valid Parentheses",
+      "description": "Given a string containing only (), [], and {}, determine whether brackets are balanced.",
+      "difficulty": "medium",
+      "inputFormat": "A single line containing bracket characters",
+      "outputFormat": "true or false",
+      "constraints": "0 <= string length <= 10000",
+      "sampleInput": "{[()]}",
+      "sampleOutput": "true",
+      "expectedInputOutput": "Every opening bracket must be closed in correct order. Read from standard input and write the requested result to standard output.",
+      "testCases": {
+        "visible": [
+          {
+            "input": "{[()]}",
+            "output": "true"
+          },
+          {
+            "input": "([)]",
+            "output": "false"
+          }
+        ],
+        "hidden": [
+          {
+            "input": "",
+            "output": "true"
+          },
+          {
+            "input": "((()))",
+            "output": "true"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PY_TASK_016",
+      "title": "Anagram Check",
+      "description": "Read two lowercase words and determine whether they contain the same letters with the same frequencies.",
+      "difficulty": "medium",
+      "inputFormat": "Two words on separate lines",
+      "outputFormat": "true or false",
+      "constraints": "Each word length: 1 to 10000",
+      "sampleInput": "listen\\nsilent",
+      "sampleOutput": "true",
+      "expectedInputOutput": "Compare character frequencies, not just sorted lengths. Read from standard input and write the requested result to standard output.",
+      "testCases": {
+        "visible": [
+          {
+            "input": "listen\\nsilent",
+            "output": "true"
+          },
+          {
+            "input": "hello\\nworld",
+            "output": "false"
+          }
+        ],
+        "hidden": [
+          {
+            "input": "a\\na",
+            "output": "true"
+          },
+          {
+            "input": "aab\\nabb",
+            "output": "false"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PY_TASK_017",
+      "title": "Binary Search",
+      "description": "Read n, a sorted array of n integers, and a target. Print its zero-based index or -1.",
+      "difficulty": "medium",
+      "inputFormat": "Line 1: n; line 2: n sorted integers; line 3: target",
+      "outputFormat": "Zero-based index, or -1",
+      "constraints": "1 <= n <= 100000; array is sorted ascending",
+      "sampleInput": "5\\n1 3 5 7 9\\n7",
+      "sampleOutput": "3",
+      "expectedInputOutput": "Use binary search; if repeated values occur, any matching index is accepted. Read from standard input and write the requested result to standard output.",
+      "testCases": {
+        "visible": [
+          {
+            "input": "5\\n1 3 5 7 9\\n7",
+            "output": "3"
+          },
+          {
+            "input": "4\\n2 4 6 8\\n5",
+            "output": "-1"
+          }
+        ],
+        "hidden": [
+          {
+            "input": "1\\n10\\n10",
+            "output": "0"
+          },
+          {
+            "input": "6\\n1 2 2 2 4 5\\n2",
+            "output": "1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PY_TASK_018",
+      "title": "Rotate Array Right",
+      "description": "Read n, an array, and k. Rotate the array right by k positions.",
+      "difficulty": "medium",
+      "inputFormat": "Line 1: n and k; line 2: n integers",
+      "outputFormat": "Rotated array, space-separated",
+      "constraints": "1 <= n <= 100000; 0 <= k <= 10^9",
+      "sampleInput": "5 2\\n1 2 3 4 5",
+      "sampleOutput": "4 5 1 2 3",
+      "expectedInputOutput": "Rotation count may exceed array length. Read from standard input and write the requested result to standard output.",
+      "testCases": {
+        "visible": [
+          {
+            "input": "5 2\\n1 2 3 4 5",
+            "output": "4 5 1 2 3"
+          },
+          {
+            "input": "4 0\\n1 2 3 4",
+            "output": "1 2 3 4"
+          }
+        ],
+        "hidden": [
+          {
+            "input": "3 4\\n1 2 3",
+            "output": "3 1 2"
+          },
+          {
+            "input": "1 100\\n9",
+            "output": "9"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PY_TASK_019",
+      "title": "Longest Word",
+      "description": "Read a line of words separated by spaces and print the longest word. If tied, print the first.",
+      "difficulty": "medium",
+      "inputFormat": "A single line of space-separated words",
+      "outputFormat": "The longest word",
+      "constraints": "At least one word; words contain letters only",
+      "sampleInput": "data science is useful",
+      "sampleOutput": "science",
+      "expectedInputOutput": "Keep the first word when multiple words have equal maximum length. Read from standard input and write the requested result to standard output.",
+      "testCases": {
+        "visible": [
+          {
+            "input": "data science is useful",
+            "output": "science"
+          },
+          {
+            "input": "one three four",
+            "output": "three"
+          }
+        ],
+        "hidden": [
+          {
+            "input": "hello",
+            "output": "hello"
+          },
+          {
+            "input": "aa bb ccc ddd",
+            "output": "ccc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PY_TASK_020",
+      "title": "Subarray Maximum Sum",
+      "description": "Read n integers and print the maximum sum of any non-empty contiguous subarray.",
+      "difficulty": "medium",
+      "inputFormat": "First line n; second line n space-separated integers",
+      "outputFormat": "One integer: maximum contiguous-subarray sum",
+      "constraints": "1 <= n <= 100000; values fit in signed 32-bit",
+      "sampleInput": "8\\n-2 -3 4 -1 -2 1 5 -3",
+      "sampleOutput": "7",
+      "expectedInputOutput": "Use an efficient linear-time approach. Read from standard input and write the requested result to standard output.",
+      "testCases": {
+        "visible": [
+          {
+            "input": "8\\n-2 -3 4 -1 -2 1 5 -3",
+            "output": "7"
+          },
+          {
+            "input": "5\\n1 2 3 -2 5",
+            "output": "9"
+          }
+        ],
+        "hidden": [
+          {
+            "input": "4\\n-8 -3 -6 -2",
+            "output": "-2"
+          },
+          {
+            "input": "1\\n10",
+            "output": "10"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PY_TASK_021",
+      "title": "Merge Intervals",
+      "description": "Read n intervals and merge all overlapping intervals. Print merged intervals sorted by start.",
+      "difficulty": "advanced",
+      "inputFormat": "First line n; next n lines each contain start end",
+      "outputFormat": "One merged interval per line: start end",
+      "constraints": "1 <= n <= 100000; start <= end",
+      "sampleInput": "4\\n1 3\\n2 6\\n8 10\\n15 18",
+      "sampleOutput": "1 6\\n8 10\\n15 18",
+      "expectedInputOutput": "Intervals sharing an endpoint are considered overlapping. Read from standard input and write the requested result to standard output.",
+      "testCases": {
+        "visible": [
+          {
+            "input": "4\\n1 3\\n2 6\\n8 10\\n15 18",
+            "output": "1 6\\n8 10\\n15 18"
+          },
+          {
+            "input": "3\\n1 4\\n4 5\\n7 9",
+            "output": "1 5\\n7 9"
+          }
+        ],
+        "hidden": [
+          {
+            "input": "1\\n2 3",
+            "output": "2 3"
+          },
+          {
+            "input": "3\\n1 10\\n2 3\\n4 8",
+            "output": "1 10"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PY_TASK_022",
+      "title": "Longest Increasing Subsequence",
+      "description": "Read n integers and print the length of the longest strictly increasing subsequence.",
+      "difficulty": "advanced",
+      "inputFormat": "First line n; second line n space-separated integers",
+      "outputFormat": "One integer: LIS length",
+      "constraints": "1 <= n <= 100000",
+      "sampleInput": "8\\n10 9 2 5 3 7 101 18",
+      "sampleOutput": "4",
+      "expectedInputOutput": "The subsequence need not be contiguous. Read from standard input and write the requested result to standard output.",
+      "testCases": {
+        "visible": [
+          {
+            "input": "8\\n10 9 2 5 3 7 101 18",
+            "output": "4"
+          },
+          {
+            "input": "4\\n1 2 3 4",
+            "output": "4"
+          }
+        ],
+        "hidden": [
+          {
+            "input": "5\\n5 4 3 2 1",
+            "output": "1"
+          },
+          {
+            "input": "6\\n2 2 2 2 2 2",
+            "output": "1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PY_TASK_023",
+      "title": "Coin Change Minimum",
+      "description": "Read coin count, coin denominations, and an amount. Print the minimum number of coins needed, or -1 if impossible.",
+      "difficulty": "advanced",
+      "inputFormat": "Line 1: n; line 2: n positive denominations; line 3: amount",
+      "outputFormat": "Minimum coin count, or -1",
+      "constraints": "1 <= n <= 100; amount <= 100000",
+      "sampleInput": "3\\n1 2 5\\n11",
+      "sampleOutput": "3",
+      "expectedInputOutput": "Each denomination can be used unlimited times. Read from standard input and write the requested result to standard output.",
+      "testCases": {
+        "visible": [
+          {
+            "input": "3\\n1 2 5\\n11",
+            "output": "3"
+          },
+          {
+            "input": "2\\n2 4\\n7",
+            "output": "-1"
+          }
+        ],
+        "hidden": [
+          {
+            "input": "1\\n3\\n6",
+            "output": "2"
+          },
+          {
+            "input": "3\\n1 3 4\\n6",
+            "output": "2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PY_TASK_024",
+      "title": "Dijkstra Shortest Path",
+      "description": "Given a weighted undirected graph with non-negative weights, find the shortest distance from source to target.",
+      "difficulty": "advanced",
+      "inputFormat": "Line 1: n m; next m lines: u v weight (vertices 0..n-1); final line: source target",
+      "outputFormat": "Shortest distance, or -1 if unreachable",
+      "constraints": "1 <= n <= 10000; 0 <= m <= 50000; weights non-negative",
+      "sampleInput": "5 6\\n0 1 2\\n0 2 5\\n1 2 1\\n1 3 3\\n2 4 2\\n3 4 1\\n0 4",
+      "sampleOutput": "5",
+      "expectedInputOutput": "Use an efficient shortest-path algorithm for non-negative edge weights. Read from standard input and write the requested result to standard output.",
+      "testCases": {
+        "visible": [
+          {
+            "input": "5 6\\n0 1 2\\n0 2 5\\n1 2 1\\n1 3 3\\n2 4 2\\n3 4 1\\n0 4",
+            "output": "5"
+          },
+          {
+            "input": "3 1\\n0 1 4\\n0 2",
+            "output": "-1"
+          }
+        ],
+        "hidden": [
+          {
+            "input": "2 1\\n0 1 7\\n1 0",
+            "output": "7"
+          },
+          {
+            "input": "1 0\\n0 0",
+            "output": "0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PY_TASK_025",
+      "title": "Topological Ordering",
+      "description": "Given a directed acyclic graph, print one valid topological ordering. If a cycle exists, print CYCLE.",
+      "difficulty": "advanced",
+      "inputFormat": "Line 1: n m; next m lines: directed edge u v (vertices 0..n-1)",
+      "outputFormat": "A space-separated topological ordering, or CYCLE",
+      "constraints": "1 <= n <= 10000; 0 <= m <= 50000",
+      "sampleInput": "4 3\\n0 1\\n0 2\\n1 3",
+      "sampleOutput": "0 1 2 3",
+      "expectedInputOutput": "If multiple valid orders exist, any valid order is accepted. Read from standard input and write the requested result to standard output.",
+      "testCases": {
+        "visible": [
+          {
+            "input": "4 3\\n0 1\\n0 2\\n1 3",
+            "output": "0 1 2 3"
+          },
+          {
+            "input": "3 3\\n0 1\\n1 2\\n2 0",
+            "output": "CYCLE"
+          }
+        ],
+        "hidden": [
+          {
+            "input": "1 0",
+            "output": "0"
+          },
+          {
+            "input": "3 2\\n2 0\\n2 1",
+            "output": "2 0 1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PY_TASK_026",
+      "title": "Word Break",
+      "description": "Given a string and a dictionary, determine whether the string can be segmented into dictionary words.",
+      "difficulty": "advanced",
+      "inputFormat": "Line 1: string; line 2: dictionary size n; line 3: n space-separated words",
+      "outputFormat": "true or false",
+      "constraints": "String length <= 1000; 1 <= n <= 1000",
+      "sampleInput": "applepenapple\\n2\\napple pen",
+      "sampleOutput": "true",
+      "expectedInputOutput": "Words may be reused any number of times. Read from standard input and write the requested result to standard output.",
+      "testCases": {
+        "visible": [
+          {
+            "input": "applepenapple\\n2\\napple pen",
+            "output": "true"
+          },
+          {
+            "input": "catsandog\\n5\\ncats dog sand and cat",
+            "output": "false"
+          }
+        ],
+        "hidden": [
+          {
+            "input": "leetcode\\n2\\nleet code",
+            "output": "true"
+          },
+          {
+            "input": "aaaa\\n1\\naaa",
+            "output": "false"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PY_TASK_027",
+      "title": "Number of Islands",
+      "description": "Given a binary grid, count connected groups of 1s using horizontal and vertical adjacency.",
+      "difficulty": "advanced",
+      "inputFormat": "Line 1: rows cols; next rows lines: strings of 0s and 1s",
+      "outputFormat": "One integer: number of islands",
+      "constraints": "1 <= rows, cols <= 500",
+      "sampleInput": "4 5\\n11000\\n11010\\n00100\\n00011",
+      "sampleOutput": "3",
+      "expectedInputOutput": "Diagonal cells are not connected. Read from standard input and write the requested result to standard output.",
+      "testCases": {
+        "visible": [
+          {
+            "input": "4 5\\n11000\\n11010\\n00100\\n00011",
+            "output": "3"
+          },
+          {
+            "input": "2 2\\n11\\n11",
+            "output": "1"
+          }
+        ],
+        "hidden": [
+          {
+            "input": "1 1\\n0",
+            "output": "0"
+          },
+          {
+            "input": "3 3\\n101\\n010\\n101",
+            "output": "5"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PY_TASK_028",
+      "title": "Edit Distance",
+      "description": "Compute the minimum number of insertions, deletions, and substitutions required to transform one string into another.",
+      "difficulty": "advanced",
+      "inputFormat": "Two strings on separate lines",
+      "outputFormat": "One integer: edit distance",
+      "constraints": "Each string length <= 2000",
+      "sampleInput": "kitten\\nsitting",
+      "sampleOutput": "3",
+      "expectedInputOutput": "Each insertion, deletion, or substitution costs one. Read from standard input and write the requested result to standard output.",
+      "testCases": {
+        "visible": [
+          {
+            "input": "kitten\\nsitting",
+            "output": "3"
+          },
+          {
+            "input": "horse\\nros",
+            "output": "3"
+          }
+        ],
+        "hidden": [
+          {
+            "input": "abc\\nabc",
+            "output": "0"
+          },
+          {
+            "input": "a\\n",
+            "output": "1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PY_TASK_029",
+      "title": "Maximum Flow",
+      "description": "Given a directed capacity graph, compute the maximum flow from source to sink.",
+      "difficulty": "advanced",
+      "inputFormat": "Line 1: n m; next m lines: u v capacity; final line: source sink",
+      "outputFormat": "One integer: maximum flow",
+      "constraints": "2 <= n <= 100; 1 <= m <= 1000; capacities are non-negative",
+      "sampleInput": "4 5\\n0 1 3\\n0 2 2\\n1 2 1\\n1 3 2\\n2 3 3\\n0 3",
+      "sampleOutput": "5",
+      "expectedInputOutput": "Parallel directed edges are allowed; residual reverse edges must be handled. Read from standard input and write the requested result to standard output.",
+      "testCases": {
+        "visible": [
+          {
+            "input": "4 5\\n0 1 3\\n0 2 2\\n1 2 1\\n1 3 2\\n2 3 3\\n0 3",
+            "output": "5"
+          },
+          {
+            "input": "2 1\\n0 1 9\\n0 1",
+            "output": "9"
+          }
+        ],
+        "hidden": [
+          {
+            "input": "3 1\\n0 1 4\\n0 2",
+            "output": "0"
+          },
+          {
+            "input": "3 3\\n0 1 2\\n1 2 2\\n0 2 1\\n0 2",
+            "output": "3"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PY_TASK_030",
+      "title": "Largest Rectangle in Histogram",
+      "description": "Given bar heights, find the area of the largest rectangle that fits entirely within the histogram.",
+      "difficulty": "advanced",
+      "inputFormat": "First line n; second line n non-negative heights",
+      "outputFormat": "One integer: maximum rectangle area",
+      "constraints": "1 <= n <= 200000; 0 <= height <= 10^9",
+      "sampleInput": "6\\n2 1 5 6 2 3",
+      "sampleOutput": "10",
+      "expectedInputOutput": "The rectangle may span one or more adjacent bars. Read from standard input and write the requested result to standard output.",
+      "testCases": {
+        "visible": [
+          {
+            "input": "6\\n2 1 5 6 2 3",
+            "output": "10"
+          },
+          {
+            "input": "2\\n2 4",
+            "output": "4"
+          }
+        ],
+        "hidden": [
+          {
+            "input": "1\\n7",
+            "output": "7"
+          },
+          {
+            "input": "5\\n2 2 2 2 2",
+            "output": "10"
           }
         ]
       }

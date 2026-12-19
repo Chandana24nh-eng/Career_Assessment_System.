@@ -28,11 +28,13 @@ class HrAnswerScorer:
         self.db = None
 
         # Initialize NLTK resources
-        try:
-            nltk.download('punkt', quiet=True)
-            nltk.download('stopwords', quiet=True)
-        except:
-            pass  # NLTK download might fail in some environments
+       # Initialize NLTK resources
+    try:
+        nltk.download('punkt', quiet=True)
+        nltk.download('punkt_tab', quiet=True)
+        nltk.download('stopwords', quiet=True)
+    except Exception as e:
+        print(f"NLTK resource download warning: {e}")
 
     def connect_to_mongodb(self):
         """Connect to MongoDB for dataset storage"""
